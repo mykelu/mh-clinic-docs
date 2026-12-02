@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 98 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 84 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2531,6 +2531,86 @@
       "impact": "A reader may treat the generic action label as permission to review a prescription, or search a separate clinical workflow for the same wording.",
       "suggested_next_action": "Label the action as structured prescription review in training and keep the authorized psychiatrist handoff close to the applicable prescription workflow.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking"
+    },
+    {
+      "id": "F-254",
+      "category": "A voucher can be applied before the portal gets its confirmation",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "GCP simulated an interrupted reply after the checked voucher was applied. The portal displayed We could not confirm the result. Reopening the account showed the exact applied benefit and its dates.",
+      "impact": "A reader can make a second submission while unsure whether the previous attempt succeeded.",
+      "suggested_next_action": "Keep the pending confirmation guidance and the recovered applied state easy to find from the same clinic account.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
+    },
+    {
+      "id": "F-255",
+      "category": "Work email verification and a sponsored benefit claim have separate outcomes",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked adult verified the work email and initially saw no eligible benefit for that proof. After the roster changed, Claim sponsored benefit became available. The exact claim persisted after reload. A later roster change closed the benefit to new bookings.",
+      "impact": "A verified work email can be mistaken for an active benefit or permission to make a new booking.",
+      "suggested_next_action": "Keep verification, current eligibility, claim and booking availability visibly distinct throughout the sponsor handoff.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
+    },
+    {
+      "id": "F-256",
+      "category": "A verified guardian case still needs a linked portal for the checked actions",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "In the checked staff-verified guardian case, the separate signed-in portal remained unlinked. The household-specific consent and preparation actions and the sponsor voucher were absent. Weekly lifestyle and encrypted record pages showed the unavailable message.",
+      "impact": "A guardian may think staff review has already connected the portal to the child’s records.",
+      "suggested_next_action": "Explain the authorized guardian handoff when staff review is complete and a portal action is still unavailable.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
+    },
+    {
+      "id": "F-257",
+      "category": "A saved weekly lifestyle check-in becomes a history entry for that week",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "After saving a check-in, the checked adult reloaded the current shared plan. The exact weekly result appeared under Recorded check-ins and the same-week save action was absent.",
+      "impact": "A reader returning to the plan may think a missing save button means the plan became unavailable.",
+      "suggested_next_action": "Keep the already-recorded week visible alongside the plan’s current week or make the orientation to Recorded check-ins clearer.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
+    },
+    {
+      "id": "F-258",
+      "category": "The signed-out referrals operations entry opens staff sign-in",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "Opening the checked referrals operations address while signed out redirected to Staff sign-in. The raw inventory had described the route as a visitor referrals entry.",
+      "impact": "A visitor following the operations label may arrive at a staff-only sign-in screen without a public referral path.",
+      "suggested_next_action": "Keep public referral and contact instructions separate from staff operations links. Use the staff audience in the route’s training label.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
+    },
+    {
+      "id": "F-259",
+      "category": "The brand directory can appear in both a draft preview and a published page",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The administrator preview showed the draft heading and a directory. The signed-out visitor saw the last published heading and opened the intended published brand through its directory link.",
+      "impact": "An administrator may use a preview screenshot to confirm what visitors currently see.",
+      "suggested_next_action": "Keep the draft preview status visible when checking directory changes and verify the published page separately.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
+    },
+    {
+      "id": "F-260",
+      "category": "The signed-out home page and public brand directory use separate entries",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked signed-out home page forwarded to the clinic client-access screen. A separate published company page displayed Explore our brands and opened the selected published brand.",
+      "impact": "A visitor expecting the brand chooser from the main home entry may miss the published company directory.",
+      "suggested_next_action": "Use the matching entry point in visitor and onboarding materials for the clinic configuration.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
+    },
+    {
+      "id": "F-261",
+      "category": "The voucher receipt needed a second screenshot after reload",
+      "status": "Capture finding · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "One post-reload capture showed Your appointments while the checked page text confirmed the voucher. A separate synthetic replay captured the same applied receipt in the image.",
+      "impact": "A screenshot of the neighboring panel would send the reader looking for the voucher result in the wrong place.",
+      "suggested_next_action": "When capturing a message after reload, compare the screenshot pixels with the expected visible label before using the image as proof.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
     }
   ]
 }

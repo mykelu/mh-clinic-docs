@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,864 / 1,962 checked task paths (95.0%)**, 7,627 reviewed images and 98 pending Clinic candidates. Use the [1,864-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,885 / 1,969 checked task paths (95.7%)**, 7,674 reviewed images and 84 pending Clinic candidates. Use the [1,885-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -273,6 +273,14 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-251](#f-251) | The appointment tracking button changes with the action | Observed workflow · Verified in GCP QA | Medium |
 | [F-252](#f-252) | The appointment tracking confirmation omits the notification status | Observed workflow · Verified in GCP QA | Medium |
 | [F-253](#f-253) | A generic Clinical history action implies prescription review for roles without that capability | Observed workflow · Verified in GCP QA | Medium |
+| [F-254](#f-254) | A voucher can be applied before the portal gets its confirmation | Observed workflow · Verified in GCP QA | Medium |
+| [F-255](#f-255) | Work email verification and a sponsored benefit claim have separate outcomes | Observed workflow · Verified in GCP QA | Medium |
+| [F-256](#f-256) | A verified guardian case still needs a linked portal for the checked actions | Observed workflow · Verified in GCP QA | Medium |
+| [F-257](#f-257) | A saved weekly lifestyle check-in becomes a history entry for that week | Observed workflow · Verified in GCP QA | Low |
+| [F-258](#f-258) | The signed-out referrals operations entry opens staff sign-in | Observed workflow · Verified in GCP QA | Low |
+| [F-259](#f-259) | The brand directory can appear in both a draft preview and a published page | Observed workflow · Verified in GCP QA | Low |
+| [F-260](#f-260) | The signed-out home page and public brand directory use separate entries | Observed workflow · Verified in GCP QA | Low |
+| [F-261](#f-261) | The voucher receipt needed a second screenshot after reload | Capture finding · Verified in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -496,7 +504,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 98 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 84 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3311,6 +3319,102 @@ Reader or process impact. A reader may treat the generic action label as permiss
 Suggested next action. Label the action as structured prescription review in training and keep the authorized psychiatrist handoff close to the applicable prescription workflow.
 
 [Reviewed screenshot](assets/screenshots/short-guides/appointment-safety-tracking-counselor-document-signatures-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/appointment-safety-tracking-counselor-psychiatrist-requirement-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking).
+
+### F-254
+
+**A voucher can be applied before the portal gets its confirmation** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. GCP simulated an interrupted reply after the checked voucher was applied. The portal displayed We could not confirm the result. Reopening the account showed the exact applied benefit and its dates.
+
+Reader or process impact. A reader can make a second submission while unsure whether the previous attempt succeeded.
+
+Suggested next action. Keep the pending confirmation guidance and the recovered applied state easy to find from the same clinic account.
+
+[Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-interrupted-receipt-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-applied-after-reload-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
+
+### F-255
+
+**Work email verification and a sponsored benefit claim have separate outcomes** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked adult verified the work email and initially saw no eligible benefit for that proof. After the roster changed, Claim sponsored benefit became available. The exact claim persisted after reload. A later roster change closed the benefit to new bookings.
+
+Reader or process impact. A verified work email can be mistaken for an active benefit or permission to make a new booking.
+
+Suggested next action. Keep verification, current eligibility, claim and booking availability visibly distinct throughout the sponsor handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-no-eligible-benefit-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-claimed-after-reload-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
+
+### F-256
+
+**A verified guardian case still needs a linked portal for the checked actions** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. In the checked staff-verified guardian case, the separate signed-in portal remained unlinked. The household-specific consent and preparation actions and the sponsor voucher were absent. Weekly lifestyle and encrypted record pages showed the unavailable message.
+
+Reader or process impact. A guardian may think staff review has already connected the portal to the child’s records.
+
+Suggested next action. Explain the authorized guardian handoff when staff review is complete and a portal action is still unavailable.
+
+[Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-portal-guidance-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-guardian-adult-only-profile-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
+
+### F-257
+
+**A saved weekly lifestyle check-in becomes a history entry for that week** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. After saving a check-in, the checked adult reloaded the current shared plan. The exact weekly result appeared under Recorded check-ins and the same-week save action was absent.
+
+Reader or process impact. A reader returning to the plan may think a missing save button means the plan became unavailable.
+
+Suggested next action. Keep the already-recorded week visible alongside the plan’s current week or make the orientation to Recorded check-ins clearer.
+
+[Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-checkin-saved-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-confirmed-weekly-result-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
+
+### F-258
+
+**The signed-out referrals operations entry opens staff sign-in** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. Opening the checked referrals operations address while signed out redirected to Staff sign-in. The raw inventory had described the route as a visitor referrals entry.
+
+Reader or process impact. A visitor following the operations label may arrive at a staff-only sign-in screen without a public referral path.
+
+Suggested next action. Keep public referral and contact instructions separate from staff operations links. Use the staff audience in the route’s training label.
+
+[Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-visitor-referrals-visitor-boundary-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-link-requirement-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
+
+### F-259
+
+**The brand directory can appear in both a draft preview and a published page** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The administrator preview showed the draft heading and a directory. The signed-out visitor saw the last published heading and opened the intended published brand through its directory link.
+
+Reader or process impact. An administrator may use a preview screenshot to confirm what visitors currently see.
+
+Suggested next action. Keep the draft preview status visible when checking directory changes and verify the published page separately.
+
+[Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-company-administrator-draft-preview-notice-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-visitor-public-headline-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
+
+### F-260
+
+**The signed-out home page and public brand directory use separate entries** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked signed-out home page forwarded to the clinic client-access screen. A separate published company page displayed Explore our brands and opened the selected published brand.
+
+Reader or process impact. A visitor expecting the brand chooser from the main home entry may miss the published company directory.
+
+Suggested next action. Use the matching entry point in visitor and onboarding materials for the clinic configuration.
+
+[Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-client-access-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-visitor-public-brand-directory-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
+
+### F-261
+
+**The voucher receipt needed a second screenshot after reload** · Capture finding · Verified in GCP QA. Suggested priority Low.
+
+Observed. One post-reload capture showed Your appointments while the checked page text confirmed the voucher. A separate synthetic replay captured the same applied receipt in the image.
+
+Reader or process impact. A screenshot of the neighboring panel would send the reader looking for the voucher result in the wrong place.
+
+Suggested next action. When capturing a message after reload, compare the screenshot pixels with the expected visible label before using the image as proof.
+
+[Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-interrupted-receipt-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-applied-after-reload-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
 
 ## 4. Record findings during every remaining walkthrough
 

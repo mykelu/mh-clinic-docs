@@ -19070,6 +19070,272 @@
         "variant": "review"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9e1f680919e0c3864a46",
+          "route": "/client/[brand]",
+          "feature": "Apply voucher — Open your linked client workspace",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]",
+        "feature": "Apply a sponsor voucher in the linked client account",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "238685dee8470e55cf6a",
+          "route": "/client/[brand]/work-email/confirm",
+          "feature": "Confirm your work email",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/work-email/confirm",
+        "feature": "Confirm a work email from the original message",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c0a647e963e5fcae2efc",
+          "route": "/client/[brand]",
+          "feature": "Record decline — Open your linked client workspace",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]",
+        "feature": "Check consent access in a guardian’s unlinked portal",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "18da2795116d5071e4cd",
+          "route": "/client/[brand]",
+          "feature": "Save intake preparation — Open your linked client workspace",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]",
+        "feature": "Check intake preparation in a guardian’s unlinked portal",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7f4bc379aeedfd981f4d",
+          "route": "/client/[brand]",
+          "feature": "Apply voucher — Open your linked client workspace",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]",
+        "feature": "Check sponsor voucher access in a guardian’s unlinked portal",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f2dc2868ffcc6a350aa9",
+          "route": "/client/[brand]/lifestyle-rx",
+          "feature": "Save weekly check-in — My lifestyle plans",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/lifestyle-rx",
+        "feature": "Check weekly lifestyle access in a guardian’s unlinked portal",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "722f703b4fb1f79312fb",
+          "route": "/client/[brand]/portability",
+          "feature": "Download encrypted trust pack — Request a copy of my records",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/portability",
+        "feature": "Check encrypted record access in a guardian’s unlinked portal",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d6e434fa7beb2d7e8093",
+          "route": "/client/[brand]/work-email/confirm",
+          "feature": "Confirm your work email",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/work-email/confirm",
+        "feature": "Recognize an incomplete work-email link in the guardian portal",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3bb049ef88863a3aa282",
+          "route": "/client/[brand]/lifestyle-rx",
+          "feature": "Save weekly check-in — My lifestyle plans",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/lifestyle-rx",
+        "feature": "Save a weekly check-in for your shared lifestyle plan",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "visitor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "40443d7ab295128b9f31",
+          "route": "/",
+          "feature": "Choose a brand and care entry",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/",
+        "feature": "Open the clinic access screen from the signed-out home page",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "visitor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8058b35f271b76299ead",
+          "route": "/learn",
+          "feature": "Psychoeducation Library & Self-Reading Hub",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/learn",
+        "feature": "Find and read a guide in the public learning hub",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "visitor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f9fc8e871bdeebc1468c",
+          "route": "/operations/referrals",
+          "feature": "Referrals",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/operations/referrals",
+        "feature": "Recognize the staff sign-in boundary on the referrals route",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "visitor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ba7ddd93bb280a3ff21a",
+          "route": "/sites/[company]/[target]",
+          "feature": "Explore our brands",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/sites/[company]/[target]",
+        "feature": "Choose a brand from the published clinic directory",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4c1f9dfba3b59cbf28f3",
+          "route": "/admin/landing-pages/preview/[pageId]",
+          "feature": "Explore our brands",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/landing-pages/preview/[pageId]",
+        "feature": "Check the brand directory in the administrator draft preview",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

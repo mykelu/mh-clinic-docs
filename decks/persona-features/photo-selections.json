@@ -220530,5 +220530,1468 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0890b0ba24af5fe7aae41aaae7febc93d982afaea481c5ed9f1b2b6c3dd2f451",
+    "alt": "Use a sponsor voucher",
+    "guide_features": [
+      "Apply a sponsor voucher in the linked client account",
+      "Check a voucher when the result could not be confirmed"
+    ],
+    "guide_steps": {
+      "Apply a sponsor voucher in the linked client account": 1,
+      "Check a voucher when the result could not be confirmed": 1
+    },
+    "guide_phases": {
+      "Apply a sponsor voucher in the linked client account": [
+        "entry"
+      ],
+      "Check a voucher when the result could not be confirmed": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-code-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "89b8ea9e25f7eb981ecd95d4377b612ac7e5350c5653d734943a3cfba01cb922",
+    "alt": "Voucher code",
+    "guide_features": [
+      "Apply a sponsor voucher in the linked client account"
+    ],
+    "guide_steps": {
+      "Apply a sponsor voucher in the linked client account": 2
+    },
+    "guide_phases": {
+      "Apply a sponsor voucher in the linked client account": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-apply-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d4bd32e65d988b2d113af5ae1d02985b31f8ffc3462e3412881fbdce58f7da20",
+    "alt": "Apply voucher",
+    "guide_features": [
+      "Apply a sponsor voucher in the linked client account"
+    ],
+    "guide_steps": {
+      "Apply a sponsor voucher in the linked client account": 3
+    },
+    "guide_phases": {
+      "Apply a sponsor voucher in the linked client account": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-applied-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7293cd70edc1c7bf3c12c8d0e1654650bf7190409eb1a4be69e3ea8e2f499fa4",
+    "alt": "Voucher applied. Your benefit includes 6 sessions from 2026-12-02 through 2027-01-01.",
+    "guide_features": [
+      "Apply a sponsor voucher in the linked client account",
+      "Check a voucher when the result could not be confirmed"
+    ],
+    "guide_steps": {
+      "Apply a sponsor voucher in the linked client account": 0,
+      "Check a voucher when the result could not be confirmed": 3
+    },
+    "guide_phases": {
+      "Apply a sponsor voucher in the linked client account": [
+        "result"
+      ],
+      "Check a voucher when the result could not be confirmed": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-interrupted-receipt-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b7f50d1ffde8a4d52516844d8adc5cd29d8f6aff943c70683d60a1792924f8fd",
+    "alt": "We could not confirm the result. Retry this voucher to check whether it was applied.",
+    "guide_features": [
+      "Apply a sponsor voucher in the linked client account",
+      "Check a voucher when the result could not be confirmed"
+    ],
+    "guide_steps": {
+      "Apply a sponsor voucher in the linked client account": 0,
+      "Check a voucher when the result could not be confirmed": 2
+    },
+    "guide_phases": {
+      "Apply a sponsor voucher in the linked client account": [
+        "form"
+      ],
+      "Check a voucher when the result could not be confirmed": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-email-confirm-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "390a1b9a09a1aadab2c518583684ff4912397b4457b2c50e020d8290ae557cf7",
+    "alt": "Confirm your work email",
+    "guide_features": [
+      "Confirm a work email from the original message",
+      "Check a verified work email with no eligible benefit",
+      "Check a sponsored benefit after it closes to new bookings"
+    ],
+    "guide_steps": {
+      "Confirm a work email from the original message": 1,
+      "Check a verified work email with no eligible benefit": 1,
+      "Check a sponsored benefit after it closes to new bookings": 1
+    },
+    "guide_phases": {
+      "Confirm a work email from the original message": [
+        "entry"
+      ],
+      "Check a verified work email with no eligible benefit": [
+        "entry"
+      ],
+      "Check a sponsored benefit after it closes to new bookings": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-confirm-work-email-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ee7aa34218980beb20034c9d5430147a17471810cea5ec4921d5fe7ccede78c5",
+    "alt": "Confirm work email",
+    "guide_features": [
+      "Confirm a work email from the original message"
+    ],
+    "guide_steps": {
+      "Confirm a work email from the original message": 2
+    },
+    "guide_phases": {
+      "Confirm a work email from the original message": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-work-email-verified-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ee656ca1d72881caee7fcd0f11c574603cf10a0359a0f5aa7745d3f434886c15",
+    "alt": "Your work email is verified.",
+    "guide_features": [
+      "Confirm a work email from the original message",
+      "Check a verified work email with no eligible benefit",
+      "Claim an eligible sponsored benefit after work-email verification"
+    ],
+    "guide_steps": {
+      "Confirm a work email from the original message": 3,
+      "Check a verified work email with no eligible benefit": 2,
+      "Claim an eligible sponsored benefit after work-email verification": 1
+    },
+    "guide_phases": {
+      "Confirm a work email from the original message": [
+        "action",
+        "result"
+      ],
+      "Check a verified work email with no eligible benefit": [
+        "form"
+      ],
+      "Claim an eligible sponsored benefit after work-email verification": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-no-eligible-benefit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a95d884150b747ecef34873d2b9f03a802bee809ec0163ad38d65e86246ff890",
+    "alt": "No eligible sponsored benefit is open for this proof.",
+    "guide_features": [
+      "Check a verified work email with no eligible benefit"
+    ],
+    "guide_steps": {
+      "Check a verified work email with no eligible benefit": 3
+    },
+    "guide_phases": {
+      "Check a verified work email with no eligible benefit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-claim-sponsored-benefit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "74a6959416f646e68e7e24507b1f828fc3e72f77fe405f6f310e9d5ee8be24c2",
+    "alt": "Claim sponsored benefit",
+    "guide_features": [
+      "Claim an eligible sponsored benefit after work-email verification"
+    ],
+    "guide_steps": {
+      "Claim an eligible sponsored benefit after work-email verification": 2
+    },
+    "guide_phases": {
+      "Claim an eligible sponsored benefit after work-email verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-claimed-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "67b5ef92ccd5d245c48d77f8370a55827e6dfa7a0525da2ee533be29e5dde6af",
+    "alt": "Sponsored benefit claimed. It includes 6 sessions from 2027-01-31 through 2027-03-02.",
+    "guide_features": [
+      "Claim an eligible sponsored benefit after work-email verification",
+      "Check a sponsored benefit after it closes to new bookings"
+    ],
+    "guide_steps": {
+      "Claim an eligible sponsored benefit after work-email verification": 3,
+      "Check a sponsored benefit after it closes to new bookings": 2
+    },
+    "guide_phases": {
+      "Claim an eligible sponsored benefit after work-email verification": [
+        "action",
+        "result"
+      ],
+      "Check a sponsored benefit after it closes to new bookings": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-benefit-new-booking-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0712a57a6a44ca03f1124d930f00a87673b9460d948c7a6f536a5ee7bb88b14",
+    "alt": "This sponsored benefit is no longer available for new bookings.",
+    "guide_features": [
+      "Check a sponsored benefit after it closes to new bookings"
+    ],
+    "guide_steps": {
+      "Check a sponsored benefit after it closes to new bookings": 3
+    },
+    "guide_phases": {
+      "Check a sponsored benefit after it closes to new bookings": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-portal-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]",
+      "/client/[brand]/lifestyle-rx",
+      "/client/[brand]/portability",
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad22e2f999a5691f4fd65aef1b66dc246b72a11dcd1ddc97755393abaf972505",
+    "alt": "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+    "guide_features": [
+      "Check consent access in a guardian’s unlinked portal",
+      "Check intake preparation in a guardian’s unlinked portal",
+      "Check sponsor voucher access in a guardian’s unlinked portal",
+      "Check weekly lifestyle access in a guardian’s unlinked portal",
+      "Check encrypted record access in a guardian’s unlinked portal",
+      "Recognize an incomplete work-email link in the guardian portal"
+    ],
+    "guide_steps": {
+      "Check consent access in a guardian’s unlinked portal": 1,
+      "Check intake preparation in a guardian’s unlinked portal": 1,
+      "Check sponsor voucher access in a guardian’s unlinked portal": 1,
+      "Check weekly lifestyle access in a guardian’s unlinked portal": 1,
+      "Check encrypted record access in a guardian’s unlinked portal": 1,
+      "Recognize an incomplete work-email link in the guardian portal": 1
+    },
+    "guide_phases": {
+      "Check consent access in a guardian’s unlinked portal": [
+        "entry"
+      ],
+      "Check intake preparation in a guardian’s unlinked portal": [
+        "entry"
+      ],
+      "Check sponsor voucher access in a guardian’s unlinked portal": [
+        "entry"
+      ],
+      "Check weekly lifestyle access in a guardian’s unlinked portal": [
+        "entry"
+      ],
+      "Check encrypted record access in a guardian’s unlinked portal": [
+        "entry"
+      ],
+      "Recognize an incomplete work-email link in the guardian portal": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-guardian-adult-only-profile-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]",
+      "/client/[brand]/lifestyle-rx",
+      "/client/[brand]/portability"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fadaa304ea4f270b4abd6d4bbc6fffe17a97394ff720affa24cd5aeab1db7de3",
+    "alt": "I confirm that I am 18 years old or older. Online self-registration is for adults.",
+    "guide_features": [
+      "Check consent access in a guardian’s unlinked portal",
+      "Check intake preparation in a guardian’s unlinked portal",
+      "Check sponsor voucher access in a guardian’s unlinked portal",
+      "Check weekly lifestyle access in a guardian’s unlinked portal",
+      "Check encrypted record access in a guardian’s unlinked portal"
+    ],
+    "guide_steps": {
+      "Check consent access in a guardian’s unlinked portal": 2,
+      "Check intake preparation in a guardian’s unlinked portal": 2,
+      "Check sponsor voucher access in a guardian’s unlinked portal": 2,
+      "Check weekly lifestyle access in a guardian’s unlinked portal": 3,
+      "Check encrypted record access in a guardian’s unlinked portal": 3
+    },
+    "guide_phases": {
+      "Check consent access in a guardian’s unlinked portal": [
+        "form"
+      ],
+      "Check intake preparation in a guardian’s unlinked portal": [
+        "form"
+      ],
+      "Check sponsor voucher access in a guardian’s unlinked portal": [
+        "form"
+      ],
+      "Check weekly lifestyle access in a guardian’s unlinked portal": [
+        "action"
+      ],
+      "Check encrypted record access in a guardian’s unlinked portal": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad22e2f999a5691f4fd65aef1b66dc246b72a11dcd1ddc97755393abaf972505",
+    "alt": "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+    "guide_features": [
+      "Check consent access in a guardian’s unlinked portal",
+      "Check intake preparation in a guardian’s unlinked portal",
+      "Check sponsor voucher access in a guardian’s unlinked portal"
+    ],
+    "guide_steps": {
+      "Check consent access in a guardian’s unlinked portal": 3,
+      "Check intake preparation in a guardian’s unlinked portal": 3,
+      "Check sponsor voucher access in a guardian’s unlinked portal": 3
+    },
+    "guide_phases": {
+      "Check consent access in a guardian’s unlinked portal": [
+        "action",
+        "result"
+      ],
+      "Check intake preparation in a guardian’s unlinked portal": [
+        "action",
+        "result"
+      ],
+      "Check sponsor voucher access in a guardian’s unlinked portal": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-lifestyle-checkin-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check weekly lifestyle access in a guardian’s unlinked portal"
+    ],
+    "guide_steps": {
+      "Check weekly lifestyle access in a guardian’s unlinked portal": 2
+    },
+    "guide_phases": {
+      "Check weekly lifestyle access in a guardian’s unlinked portal": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-portable-records-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check encrypted record access in a guardian’s unlinked portal"
+    ],
+    "guide_steps": {
+      "Check encrypted record access in a guardian’s unlinked portal": 2
+    },
+    "guide_phases": {
+      "Check encrypted record access in a guardian’s unlinked portal": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-work-email-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "390a1b9a09a1aadab2c518583684ff4912397b4457b2c50e020d8290ae557cf7",
+    "alt": "Confirm your work email",
+    "guide_features": [
+      "Recognize an incomplete work-email link in the guardian portal"
+    ],
+    "guide_steps": {
+      "Recognize an incomplete work-email link in the guardian portal": 2
+    },
+    "guide_phases": {
+      "Recognize an incomplete work-email link in the guardian portal": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-guardian-work-email-link-needed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/work-email/confirm",
+    "guide_routes": [
+      "/client/[brand]/work-email/confirm"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "02c8c65888bb4c2d2abd653029461b5d7862cf27c6c6a05c2fe1c5d9e222e220",
+    "alt": "Open the complete work-email link again.",
+    "guide_features": [
+      "Recognize an incomplete work-email link in the guardian portal"
+    ],
+    "guide_steps": {
+      "Recognize an incomplete work-email link in the guardian portal": 3
+    },
+    "guide_phases": {
+      "Recognize an incomplete work-email link in the guardian portal": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-current-week-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "801bb324bd969c6d6992da6b467e1da6ffa6aedb57ff368d1e0fa1924c54a07e",
+    "alt": "Week 1 of 2",
+    "guide_features": [
+      "Save a weekly check-in for your shared lifestyle plan"
+    ],
+    "guide_steps": {
+      "Save a weekly check-in for your shared lifestyle plan": 1
+    },
+    "guide_phases": {
+      "Save a weekly check-in for your shared lifestyle plan": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-choose-progress-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fdc302e250371a3df1776b6dcb660c2d34c5fd76b029b86a144b1a8e5798800d",
+    "alt": "How did it go this week? · I met my goal",
+    "guide_features": [
+      "Save a weekly check-in for your shared lifestyle plan"
+    ],
+    "guide_steps": {
+      "Save a weekly check-in for your shared lifestyle plan": 2
+    },
+    "guide_phases": {
+      "Save a weekly check-in for your shared lifestyle plan": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-save-weekly-checkin-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82acfb7070ec0461e3a228d4162f31a05cf1ad55d940e831395bff7953d5ad04",
+    "alt": "Save weekly check-in",
+    "guide_features": [
+      "Save a weekly check-in for your shared lifestyle plan"
+    ],
+    "guide_steps": {
+      "Save a weekly check-in for your shared lifestyle plan": 3
+    },
+    "guide_phases": {
+      "Save a weekly check-in for your shared lifestyle plan": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-checkin-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fcf115788a8ba037c39b2cccc4ea3fb628091b9b0c9f15c3cfb58114471d1c9e",
+    "alt": "Your check-in was saved.",
+    "guide_features": [
+      "Save a weekly check-in for your shared lifestyle plan"
+    ],
+    "guide_steps": {
+      "Save a weekly check-in for your shared lifestyle plan": 0
+    },
+    "guide_phases": {
+      "Save a weekly check-in for your shared lifestyle plan": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-lifestyle-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ede45d82dd7fb81acedea1c66ef2a122ee393769b2d792e4b84c91b6799e49c5",
+    "alt": "My lifestyle plans",
+    "guide_features": [
+      "Save a weekly check-in for your shared lifestyle plan",
+      "Read a recorded check-in for the same week"
+    ],
+    "guide_steps": {
+      "Save a weekly check-in for your shared lifestyle plan": 0,
+      "Read a recorded check-in for the same week": 1
+    },
+    "guide_phases": {
+      "Save a weekly check-in for your shared lifestyle plan": [
+        "form"
+      ],
+      "Read a recorded check-in for the same week": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-one-checkin-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "19c7d1637932ebd559995c18739512b667874f2cad5c1e381ca99262dc5c430c",
+    "alt": "Recorded check-ins (1)",
+    "guide_features": [
+      "Read a recorded check-in for the same week"
+    ],
+    "guide_steps": {
+      "Read a recorded check-in for the same week": 2
+    },
+    "guide_phases": {
+      "Read a recorded check-in for the same week": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-adult-client-confirmed-weekly-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "516f174e2fd8bc2d7e6ba497c2723ed7d2067393dc43c0520ec9be8a813194a7",
+    "alt": "Week 1 · I met my goal",
+    "guide_features": [
+      "Read a recorded check-in for the same week"
+    ],
+    "guide_steps": {
+      "Read a recorded check-in for the same week": 3
+    },
+    "guide_phases": {
+      "Read a recorded check-in for the same week": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-client-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/",
+      "/operations/referrals"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "54c8ab50a82242925010f2c9aa15894d06c590d28e00c2e5df4e230b73c61572",
+    "alt": "A secure place for your appointments.",
+    "guide_features": [
+      "Open the clinic access screen from the signed-out home page",
+      "Recognize the staff sign-in boundary on the referrals route"
+    ],
+    "guide_steps": {
+      "Open the clinic access screen from the signed-out home page": 1,
+      "Recognize the staff sign-in boundary on the referrals route": 1
+    },
+    "guide_phases": {
+      "Open the clinic access screen from the signed-out home page": [
+        "entry",
+        "result"
+      ],
+      "Recognize the staff sign-in boundary on the referrals route": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-link-requirement-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "194ed24b47d3fa8c70a8c0dd99850c789bfb2ea9bf3e2aee8b5b9b781fca734a",
+    "alt": "Your clinic information appears only after this account is linked to your record",
+    "guide_features": [
+      "Open the clinic access screen from the signed-out home page"
+    ],
+    "guide_steps": {
+      "Open the clinic access screen from the signed-out home page": 2
+    },
+    "guide_phases": {
+      "Open the clinic access screen from the signed-out home page": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-new-or-returning-account-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/",
+      "/operations/referrals"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dc9b701c67f64194b36120e71104e61c5076783d62c9518d012c04c9d723db35",
+    "alt": "New here? You can create a profile after signing in. If you’ve visited before, ask the clinic for a one-time link to your existing record.",
+    "guide_features": [
+      "Open the clinic access screen from the signed-out home page",
+      "Recognize the staff sign-in boundary on the referrals route"
+    ],
+    "guide_steps": {
+      "Open the clinic access screen from the signed-out home page": 3,
+      "Recognize the staff sign-in boundary on the referrals route": 3
+    },
+    "guide_phases": {
+      "Open the clinic access screen from the signed-out home page": [
+        "action"
+      ],
+      "Recognize the staff sign-in boundary on the referrals route": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-library-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/learn",
+    "guide_routes": [
+      "/learn"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7f9aa8d83d93232ce4f6656700a93863d74894b7badb84ab5cf9c6c210892a5",
+    "alt": "Psychoeducation Library & Self-Reading Hub",
+    "guide_features": [
+      "Find and read a guide in the public learning hub",
+      "Recover from an empty search in the public learning hub"
+    ],
+    "guide_steps": {
+      "Find and read a guide in the public learning hub": 1,
+      "Recover from an empty search in the public learning hub": 1
+    },
+    "guide_phases": {
+      "Find and read a guide in the public learning hub": [
+        "entry"
+      ],
+      "Recover from an empty search in the public learning hub": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-search-learning-guides-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/learn",
+    "guide_routes": [
+      "/learn"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c9fa0f1a32c9dbc866e7501ecc8e1e52ba033ffc75a2382ef0c3ee0eec999a24",
+    "alt": "Search guides & homework",
+    "guide_features": [
+      "Find and read a guide in the public learning hub",
+      "Recover from an empty search in the public learning hub"
+    ],
+    "guide_steps": {
+      "Find and read a guide in the public learning hub": 2,
+      "Recover from an empty search in the public learning hub": 2
+    },
+    "guide_phases": {
+      "Find and read a guide in the public learning hub": [
+        "form"
+      ],
+      "Recover from an empty search in the public learning hub": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-read-guide-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/learn",
+    "guide_routes": [
+      "/learn"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7bed15946c7187e10f62228d88d62ac9cc04fae277cabfe9f76bbb222ed23b89",
+    "alt": "Read guide",
+    "guide_features": [
+      "Find and read a guide in the public learning hub"
+    ],
+    "guide_steps": {
+      "Find and read a guide in the public learning hub": 3
+    },
+    "guide_phases": {
+      "Find and read a guide in the public learning hub": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-hide-full-guide-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/learn",
+    "guide_routes": [
+      "/learn"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "49fb92ac64e85e91ea5db0594ae5019ef0d05f96c9efddc531c5b6daafa89173",
+    "alt": "Hide full guide",
+    "guide_features": [
+      "Find and read a guide in the public learning hub"
+    ],
+    "guide_steps": {
+      "Find and read a guide in the public learning hub": 0
+    },
+    "guide_phases": {
+      "Find and read a guide in the public learning hub": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-learning-guide-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/learn",
+    "guide_routes": [
+      "/learn"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5c41127b9d22c7ad05a8cdcac556347e72c4d7e9c308a93856cad498a44cfad4",
+    "alt": "CBT Thought Record: Catching & Reframing Unhelpful Loops",
+    "guide_features": [
+      "Find and read a guide in the public learning hub",
+      "Recover from an empty search in the public learning hub"
+    ],
+    "guide_steps": {
+      "Find and read a guide in the public learning hub": 0,
+      "Recover from an empty search in the public learning hub": 0
+    },
+    "guide_phases": {
+      "Find and read a guide in the public learning hub": [
+        "form"
+      ],
+      "Recover from an empty search in the public learning hub": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-learning-empty-filter-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/learn",
+    "guide_routes": [
+      "/learn"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "478fac0affd1d00f94e187330fa0234fe28e1cc8dc04760fea28d46ecae4ad65",
+    "alt": "No guides match your current filter.",
+    "guide_features": [
+      "Recover from an empty search in the public learning hub"
+    ],
+    "guide_steps": {
+      "Recover from an empty search in the public learning hub": 3
+    },
+    "guide_phases": {
+      "Recover from an empty search in the public learning hub": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-referrals-visitor-boundary-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sign-in",
+    "guide_routes": [
+      "/operations/referrals"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "11ea3026ccfc1c5de1b1de8afb3db33d1296031ce3caa0654e7a4f4241dde792",
+    "alt": "Staff sign-in",
+    "guide_features": [
+      "Recognize the staff sign-in boundary on the referrals route"
+    ],
+    "guide_steps": {
+      "Recognize the staff sign-in boundary on the referrals route": 2
+    },
+    "guide_phases": {
+      "Recognize the staff sign-in boundary on the referrals route": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sites/[company]/[target]",
+    "guide_routes": [
+      "/sites/[company]/[target]"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recover when a published clinic page is unavailable"
+    ],
+    "guide_steps": {
+      "Recover when a published clinic page is unavailable": 1
+    },
+    "guide_phases": {
+      "Recover when a published clinic page is unavailable": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-cause-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sites/[company]/[target]",
+    "guide_routes": [
+      "/sites/[company]/[target]"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Recover when a published clinic page is unavailable"
+    ],
+    "guide_steps": {
+      "Recover when a published clinic page is unavailable": 2
+    },
+    "guide_phases": {
+      "Recover when a published clinic page is unavailable": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-home-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sites/[company]/[target]",
+    "guide_routes": [
+      "/sites/[company]/[target]"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recover when a published clinic page is unavailable"
+    ],
+    "guide_steps": {
+      "Recover when a published clinic page is unavailable": 3
+    },
+    "guide_phases": {
+      "Recover when a published clinic page is unavailable": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-public-headline-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sites/[company]/[target]",
+    "guide_routes": [
+      "/sites/[company]/[target]"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b710eb1b5563516afc423443c345e25652bf11f27c8854f36e852d3e0102976",
+    "alt": "Synthetic public clinic welcome",
+    "guide_features": [
+      "Choose a brand from the published clinic directory"
+    ],
+    "guide_steps": {
+      "Choose a brand from the published clinic directory": 1
+    },
+    "guide_phases": {
+      "Choose a brand from the published clinic directory": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-public-brand-directory-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sites/[company]/[target]",
+    "guide_routes": [
+      "/sites/[company]/[target]"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a982ac1bbf38af873de183c0502e3715f40f90c214a96c20f6f8ab18cb832990",
+    "alt": "Explore our brands",
+    "guide_features": [
+      "Choose a brand from the published clinic directory"
+    ],
+    "guide_steps": {
+      "Choose a brand from the published clinic directory": 2
+    },
+    "guide_phases": {
+      "Choose a brand from the published clinic directory": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-public-brand-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sites/[company]/[target]",
+    "guide_routes": [
+      "/sites/[company]/[target]"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4a5f811106d97691c13325a143d45369ebf6ea4dd15c78c3ac338139d0d9e763",
+    "alt": "Synthetic brand directory clinic",
+    "guide_features": [
+      "Choose a brand from the published clinic directory"
+    ],
+    "guide_steps": {
+      "Choose a brand from the published clinic directory": 3
+    },
+    "guide_phases": {
+      "Choose a brand from the published clinic directory": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-visitor-published-brand-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/sites/[company]/[target]",
+    "guide_routes": [
+      "/sites/[company]/[target]"
+    ],
+    "persona": "visitor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Prospective client or visitor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3f6b6380998d3e3bfc3642963b0bbe5eadf53508d754676e26210345879cf5cf",
+    "alt": "Synthetic brand clinic welcome",
+    "guide_features": [
+      "Choose a brand from the published clinic directory"
+    ],
+    "guide_steps": {
+      "Choose a brand from the published clinic directory": 0
+    },
+    "guide_phases": {
+      "Choose a brand from the published clinic directory": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-company-administrator-draft-preview-notice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/landing-pages/preview/[pageId]",
+    "guide_routes": [
+      "/admin/landing-pages/preview/[pageId]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "428af29ac6dcb03dd55734ff5b2c77b2596ed811b7ca4e18b3cd4fb5ccb10a51",
+    "alt": "Administrator draft preview — not published",
+    "guide_features": [
+      "Check the brand directory in the administrator draft preview"
+    ],
+    "guide_steps": {
+      "Check the brand directory in the administrator draft preview": 1
+    },
+    "guide_phases": {
+      "Check the brand directory in the administrator draft preview": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-company-administrator-draft-brand-directory-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/landing-pages/preview/[pageId]",
+    "guide_routes": [
+      "/admin/landing-pages/preview/[pageId]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a982ac1bbf38af873de183c0502e3715f40f90c214a96c20f6f8ab18cb832990",
+    "alt": "Explore our brands",
+    "guide_features": [
+      "Check the brand directory in the administrator draft preview"
+    ],
+    "guide_steps": {
+      "Check the brand directory in the administrator draft preview": 2
+    },
+    "guide_phases": {
+      "Check the brand directory in the administrator draft preview": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-company-administrator-draft-brand-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/landing-pages/preview/[pageId]",
+    "guide_routes": [
+      "/admin/landing-pages/preview/[pageId]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4a5f811106d97691c13325a143d45369ebf6ea4dd15c78c3ac338139d0d9e763",
+    "alt": "Synthetic brand directory clinic",
+    "guide_features": [
+      "Check the brand directory in the administrator draft preview"
+    ],
+    "guide_steps": {
+      "Check the brand directory in the administrator draft preview": 3
+    },
+    "guide_phases": {
+      "Check the brand directory in the administrator draft preview": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-portal-benefit-access-company-administrator-draft-headline-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/landing-pages/preview/[pageId]",
+    "guide_routes": [
+      "/admin/landing-pages/preview/[pageId]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28815efd311d42ece65797951250ad20bf601df2f0a7395b99299793f79ed406",
+    "alt": "Synthetic administrator draft welcome",
+    "guide_features": [
+      "Check the brand directory in the administrator draft preview"
+    ],
+    "guide_steps": {
+      "Check the brand directory in the administrator draft preview": 0
+    },
+    "guide_phases": {
+      "Check the brand directory in the administrator draft preview": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

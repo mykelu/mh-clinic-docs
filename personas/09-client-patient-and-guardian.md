@@ -155,6 +155,31 @@ Review the intended packet in Referral sharing. Select the desired choice and th
 - Adult client · [Allow sharing of the reviewed referral packet](../decks/persona-features/1819-adult-client-allow-sharing-of-the-reviewed-referral-packet.md)
 - Adult client · [Withdraw referral sharing permission before issue](../decks/persona-features/1820-adult-client-withdraw-referral-sharing-permission-before-issue.md)
 
+### Checked sponsor benefits and guardian portal access
+
+Use the exact linked clinic account for sponsor benefits and weekly check-ins. Staff-assisted guardian review and portal linking are separate. The public learning hub, clinic entry and brand directory have their own visitor paths.
+
+- Adult client · [Apply a sponsor voucher in the linked client account](../decks/persona-features/1868-adult-client-apply-a-sponsor-voucher-in-the-linked-client-account.md)
+- Adult client · [Check a voucher when the result could not be confirmed](../decks/persona-features/1869-adult-client-check-a-voucher-when-the-result-could-not-be-confirmed.md)
+- Adult client · [Confirm a work email from the original message](../decks/persona-features/1870-adult-client-confirm-a-work-email-from-the-original-message.md)
+- Adult client · [Check a verified work email with no eligible benefit](../decks/persona-features/1871-adult-client-check-a-verified-work-email-with-no-eligible-benefit.md)
+- Adult client · [Claim an eligible sponsored benefit after work-email verification](../decks/persona-features/1872-adult-client-claim-an-eligible-sponsored-benefit-after-work-email-verification.md)
+- Adult client · [Check a sponsored benefit after it closes to new bookings](../decks/persona-features/1873-adult-client-check-a-sponsored-benefit-after-it-closes-to-new-bookings.md)
+- Adult client · [Save a weekly check-in for your shared lifestyle plan](../decks/persona-features/1880-adult-client-save-a-weekly-check-in-for-your-shared-lifestyle-plan.md)
+- Adult client · [Read a recorded check-in for the same week](../decks/persona-features/1881-adult-client-read-a-recorded-check-in-for-the-same-week.md)
+- Parent or guardian · [Check consent access in a guardian’s unlinked portal](../decks/persona-features/1874-guardian-check-consent-access-in-a-guardian-s-unlinked-portal.md)
+- Parent or guardian · [Check intake preparation in a guardian’s unlinked portal](../decks/persona-features/1875-guardian-check-intake-preparation-in-a-guardian-s-unlinked-portal.md)
+- Parent or guardian · [Check sponsor voucher access in a guardian’s unlinked portal](../decks/persona-features/1876-guardian-check-sponsor-voucher-access-in-a-guardian-s-unlinked-portal.md)
+- Parent or guardian · [Check weekly lifestyle access in a guardian’s unlinked portal](../decks/persona-features/1877-guardian-check-weekly-lifestyle-access-in-a-guardian-s-unlinked-portal.md)
+- Parent or guardian · [Check encrypted record access in a guardian’s unlinked portal](../decks/persona-features/1878-guardian-check-encrypted-record-access-in-a-guardian-s-unlinked-portal.md)
+- Parent or guardian · [Recognize an incomplete work-email link in the guardian portal](../decks/persona-features/1879-guardian-recognize-an-incomplete-work-email-link-in-the-guardian-portal.md)
+- Prospective client or visitor · [Open the clinic access screen from the signed-out home page](../decks/persona-features/1882-visitor-open-the-clinic-access-screen-from-the-signed-out-home-page.md)
+- Prospective client or visitor · [Find and read a guide in the public learning hub](../decks/persona-features/1883-visitor-find-and-read-a-guide-in-the-public-learning-hub.md)
+- Prospective client or visitor · [Recover from an empty search in the public learning hub](../decks/persona-features/1884-visitor-recover-from-an-empty-search-in-the-public-learning-hub.md)
+- Prospective client or visitor · [Recognize the staff sign-in boundary on the referrals route](../decks/persona-features/1885-visitor-recognize-the-staff-sign-in-boundary-on-the-referrals-route.md)
+- Prospective client or visitor · [Recover when a published clinic page is unavailable](../decks/persona-features/1886-visitor-recover-when-a-published-clinic-page-is-unavailable.md)
+- Prospective client or visitor · [Choose a brand from the published clinic directory](../decks/persona-features/1887-visitor-choose-a-brand-from-the-published-clinic-directory.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 09** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review portal and helpline details in [Manual 07: Helpline, Learning Hub & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md).

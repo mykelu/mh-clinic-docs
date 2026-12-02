@@ -84595,6 +84595,702 @@
         "Document signatures and issuance",
         "Electronic signatures record the authenticated signer, exact version and signing time. Psychiatrists, psychologists, psychotherapists and counselors may sign independently. Optional acknowledgements never hold up issuance. Prescriptions require a psychiatrist."
       ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1868",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]",
+      "feature": "Apply a sponsor voucher in the linked client account",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Use a sponsor voucher",
+        "Enter the issued voucher code",
+        "Select Apply voucher"
+      ],
+      "steps": [
+        "Confirm the clinic and linked adult account. Open Use a sponsor voucher.",
+        "Use the code supplied for you. Check it before submitting.",
+        "Read the benefit confirmation and check the allowed dates and sessions."
+      ],
+      "result": "The checked sponsor voucher was applied to the linked adult account. The benefit confirmation remained available after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had an exact linked clinic account for the eligible synthetic sponsor program.",
+      "ui_labels": [
+        "Use a sponsor voucher",
+        "Voucher code",
+        "Apply voucher",
+        "Voucher applied. Your benefit includes 6 sessions from 2026-12-02 through 2027-01-01."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1869",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]",
+      "feature": "Check a voucher when the result could not be confirmed",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the result for your submitted voucher",
+        "Read the confirmation problem",
+        "Reopen the account and check the benefit"
+      ],
+      "steps": [
+        "Stay in the intended linked client account.",
+        "If the workspace cannot confirm the result, use the displayed guidance for the same voucher.",
+        "Look for Voucher applied and review the approved sessions and dates before entering another voucher."
+      ],
+      "result": "In the checked interrupted-response example, opening the clinic account again showed that the voucher had already been applied.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had an exact linked clinic account for the eligible synthetic sponsor program.",
+      "ui_labels": [
+        "Use a sponsor voucher",
+        "We could not confirm the result. Retry this voucher to check whether it was applied.",
+        "Voucher applied. Your benefit includes 6 sessions from 2026-12-02 through 2027-01-01."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1870",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/work-email/confirm",
+      "feature": "Confirm a work email from the original message",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the complete confirmation link",
+        "Select Confirm work email",
+        "Check the work-email verification result"
+      ],
+      "steps": [
+        "Open the original message’s confirmation link for the intended clinic and account.",
+        "Read the workspace heading and use the displayed confirmation action.",
+        "Read Your work email is verified. Review benefit availability separately."
+      ],
+      "result": "The checked adult confirmed the exact work email. The verification result appeared after the adult selected the separate control.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had an exact linked clinic account for the eligible synthetic sponsor program.",
+      "ui_labels": [
+        "Confirm your work email",
+        "Confirm work email",
+        "Your work email is verified."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1871",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/work-email/confirm",
+      "feature": "Check a verified work email with no eligible benefit",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Reopen Confirm your work email",
+        "Check the recorded verification",
+        "Read the benefit availability message"
+      ],
+      "steps": [
+        "Use the correct clinic account and work-email confirmation for the sponsor program.",
+        "Look for Your work email is verified.",
+        "If no eligible sponsored benefit is open for the proof, use the program’s approved help path."
+      ],
+      "result": "The checked work email was verified while no eligible sponsored benefit was open.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had an exact linked clinic account for the eligible synthetic sponsor program.",
+      "ui_labels": [
+        "Confirm your work email",
+        "Your work email is verified.",
+        "No eligible sponsored benefit is open for this proof."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1872",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/work-email/confirm",
+      "feature": "Claim an eligible sponsored benefit after work-email verification",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the workspace for the verified work email",
+        "Select Claim sponsored benefit when available",
+        "Check your recorded benefit"
+      ],
+      "steps": [
+        "Confirm that the exact clinic and sponsor benefit match your account.",
+        "Review the program details before submitting the separate claim.",
+        "Reopen the workspace and check the displayed sessions and dates."
+      ],
+      "result": "The checked adult claimed the eligible benefit. The exact number of sessions and dates remained visible after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had an exact linked clinic account for the eligible synthetic sponsor program.",
+      "ui_labels": [
+        "Your work email is verified.",
+        "Claim sponsored benefit",
+        "Sponsored benefit claimed. It includes 6 sessions from 2027-01-31 through 2027-03-02."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1873",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/work-email/confirm",
+      "feature": "Check a sponsored benefit after it closes to new bookings",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Return to the exact sponsored benefit",
+        "Check the earlier claim details",
+        "Read the current availability notice"
+      ],
+      "steps": [
+        "Confirm you are signed in to the relevant linked clinic account.",
+        "Identify the claimed benefit before relying on it for a new booking.",
+        "Follow the clinic’s current booking help path when new bookings have closed."
+      ],
+      "result": "After the checked roster change, the work-email workspace said This sponsored benefit is no longer available for new bookings.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had an exact linked clinic account for the eligible synthetic sponsor program.",
+      "ui_labels": [
+        "Confirm your work email",
+        "Sponsored benefit claimed. It includes 6 sessions from 2027-01-31 through 2027-03-02.",
+        "This sponsored benefit is no longer available for new bookings."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1874",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]",
+      "feature": "Check consent access in a guardian’s unlinked portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the clinic portal for the intended account",
+        "Read the current account guidance",
+        "Return to the clinic’s staff-assisted guardian process"
+      ],
+      "steps": [
+        "Confirm the clinic and check whether the portal shows a linked record.",
+        "In the checked unlinked account, the consent action was absent. The portal displayed its adult registration and clinic claim options.",
+        "Use the clinic’s guardian handoff to clarify what access applies to this case."
+      ],
+      "result": "The verified staff case and adult sign-in did not make the consent action appear in the unlinked portal.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked guardian’s staff case had verified authority and a child record reference. The guardian’s signed-in portal account was unlinked.",
+      "ui_labels": [
+        "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+        "I confirm that I am 18 years old or older. Online self-registration is for adults."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1875",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]",
+      "feature": "Check intake preparation in a guardian’s unlinked portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the clinic portal for the intended account",
+        "Read the current account guidance",
+        "Return to the clinic’s staff-assisted guardian process"
+      ],
+      "steps": [
+        "Confirm the clinic and check whether the portal shows a linked record.",
+        "In the checked unlinked account, the intake preparation save action was absent. The portal displayed its adult registration and clinic claim options.",
+        "Use the clinic’s guardian handoff to clarify what access applies to this case."
+      ],
+      "result": "The verified staff case and adult sign-in did not make the intake preparation save action appear in the unlinked portal.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked guardian’s staff case had verified authority and a child record reference. The guardian’s signed-in portal account was unlinked.",
+      "ui_labels": [
+        "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+        "I confirm that I am 18 years old or older. Online self-registration is for adults."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1876",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]",
+      "feature": "Check sponsor voucher access in a guardian’s unlinked portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the clinic portal for the intended account",
+        "Read the current account guidance",
+        "Return to the clinic’s staff-assisted guardian process"
+      ],
+      "steps": [
+        "Confirm the clinic and check whether the portal shows a linked record.",
+        "In the checked unlinked account, the sponsor voucher action was absent. The portal displayed its adult registration and clinic claim options.",
+        "Use the clinic’s guardian handoff to clarify what access applies to this case."
+      ],
+      "result": "The verified staff case and adult sign-in did not make the sponsor voucher action appear in the unlinked portal.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked guardian’s staff case had verified authority and a child record reference. The guardian’s signed-in portal account was unlinked.",
+      "ui_labels": [
+        "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+        "I confirm that I am 18 years old or older. Online self-registration is for adults."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1877",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/lifestyle-rx",
+      "feature": "Check weekly lifestyle access in a guardian’s unlinked portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check whether the guardian portal is linked",
+        "Read the unavailable message",
+        "Return to the supported guardian access process"
+      ],
+      "steps": [
+        "Confirm the clinic and review the current guidance in the portal.",
+        "The checked weekly check-in page displayed This page isn’t available when the guardian portal was unlinked.",
+        "Use the clinic’s staff-assisted process for this exact case and requested access."
+      ],
+      "result": "The weekly check-in action was absent in the checked unlinked portal.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked guardian’s staff case had verified authority and a child record reference. The guardian’s signed-in portal account was unlinked.",
+      "ui_labels": [
+        "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+        "This page isn’t available",
+        "I confirm that I am 18 years old or older. Online self-registration is for adults."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1878",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/portability",
+      "feature": "Check encrypted record access in a guardian’s unlinked portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check whether the guardian portal is linked",
+        "Read the unavailable message",
+        "Return to the supported guardian access process"
+      ],
+      "steps": [
+        "Confirm the clinic and review the current guidance in the portal.",
+        "The checked encrypted download page displayed This page isn’t available when the guardian portal was unlinked.",
+        "Use the clinic’s staff-assisted process for this exact case and requested access."
+      ],
+      "result": "The encrypted download action was absent in the checked unlinked portal.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked guardian’s staff case had verified authority and a child record reference. The guardian’s signed-in portal account was unlinked.",
+      "ui_labels": [
+        "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+        "This page isn’t available",
+        "I confirm that I am 18 years old or older. Online self-registration is for adults."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1879",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/work-email/confirm",
+      "feature": "Recognize an incomplete work-email link in the guardian portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your intended clinic portal and check the current account",
+        "Check the work-email confirmation heading",
+        "Read Open the complete work-email link again"
+      ],
+      "steps": [
+        "The checked guardian had a verified staff case and an unlinked portal session.",
+        "Opening the confirmation address without the complete email link showed the confirmation page.",
+        "Use the original message when the clinic has sent a confirmation link for the exact account."
+      ],
+      "result": "The checked confirmation address asked for the complete work-email link and offered no Confirm work email action in that state.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked guardian’s staff case had verified authority and a child record reference. The guardian’s signed-in portal account was unlinked.",
+      "ui_labels": [
+        "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+        "Confirm your work email",
+        "Open the complete work-email link again."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1880",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/lifestyle-rx",
+      "feature": "Save a weekly check-in for your shared lifestyle plan",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open My lifestyle plans and identify the current week",
+        "Select your progress for that week",
+        "Select Save weekly check-in"
+      ],
+      "steps": [
+        "Confirm the intended shared plan and check which week is open for a check-in.",
+        "Use How did it go this week? to select the option that reflects your progress.",
+        "Look for Your check-in was saved. Use Recorded check-ins to check the entry again later."
+      ],
+      "result": "The exact week and selected progress appeared after the checked account reopened the same shared plan.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had an exact linked clinic account and a current lifestyle plan shared by the clinician.",
+      "ui_labels": [
+        "Week 1 of 2",
+        "How did it go this week? · I met my goal",
+        "Save weekly check-in",
+        "Your check-in was saved."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1881",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/lifestyle-rx",
+      "feature": "Read a recorded check-in for the same week",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My lifestyle plans",
+        "Open Recorded check-ins",
+        "Read the week and recorded progress"
+      ],
+      "steps": [
+        "Select the same shared plan and read the current week.",
+        "Find the list for the exact shared plan.",
+        "Check the previously saved outcome for the intended week."
+      ],
+      "result": "The checked plan retained one Week 1 result after reload. The same-week save action was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had an exact linked clinic account and a current lifestyle plan shared by the clinician.",
+      "ui_labels": [
+        "My lifestyle plans",
+        "Recorded check-ins (1)",
+        "Week 1 · I met my goal"
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1882",
+      "revised": "2 December 2026",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the public brand page you selected",
+      "application": "Clinic",
+      "route": "/",
+      "feature": "Open the clinic access screen from the signed-out home page",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the clinic home page",
+        "Read the record-linking requirement",
+        "Choose the instructions for a new or returning client"
+      ],
+      "steps": [
+        "On the checked configuration, the home page opens the clinic access screen.",
+        "The portal explains when clinic information becomes available in the signed-in account.",
+        "Follow the displayed new-profile or clinic claim-link guidance that applies to you."
+      ],
+      "result": "The checked signed-out home page opened the clinic’s public client access screen and explained the next account step.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This walkthrough began without signing in on the checked Clinic configuration.",
+      "ui_labels": [
+        "A secure place for your appointments.",
+        "Your clinic information appears only after this account is linked to your record",
+        "New here? You can create a profile after signing in. If you’ve visited before, ask the clinic for a one-time link to your existing record."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1883",
+      "revised": "2 December 2026",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the public brand page you selected",
+      "application": "Clinic",
+      "route": "/learn",
+      "feature": "Find and read a guide in the public learning hub",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Psychoeducation Library & Self-Reading Hub",
+        "Search guides and homework by topic",
+        "Select Read guide"
+      ],
+      "steps": [
+        "Start in the public learning workspace.",
+        "Use the search field or topic controls to find a relevant guide.",
+        "Open the intended guide. Select Hide full guide to close the expanded text."
+      ],
+      "result": "The checked public guide opened inline and offered Hide full guide.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This walkthrough began without signing in on the checked Clinic configuration.",
+      "ui_labels": [
+        "Psychoeducation Library & Self-Reading Hub",
+        "Search guides & homework",
+        "Read guide",
+        "Hide full guide"
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1884",
+      "revised": "2 December 2026",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the public brand page you selected",
+      "application": "Clinic",
+      "route": "/learn",
+      "feature": "Recover from an empty search in the public learning hub",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the learning hub",
+        "Review the current search filter",
+        "Read the empty result and clear the filter"
+      ],
+      "steps": [
+        "Confirm that you are searching the public guide library.",
+        "If the exact wording is too narrow, check the search field.",
+        "Clear the search or change the topic to see the available guides again."
+      ],
+      "result": "The checked search showed No guides match your current filter. Clearing the query restored the guide list.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This walkthrough began without signing in on the checked Clinic configuration.",
+      "ui_labels": [
+        "Psychoeducation Library & Self-Reading Hub",
+        "Search guides & homework",
+        "No guides match your current filter.",
+        "CBT Thought Record: Catching & Reframing Unhelpful Loops"
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1885",
+      "revised": "2 December 2026",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the public brand page you selected",
+      "application": "Clinic",
+      "route": "/operations/referrals",
+      "feature": "Recognize the staff sign-in boundary on the referrals route",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Identify the clinic’s public access screen",
+        "Read the heading if you reach the referrals operations entry",
+        "Return to the public clinic entry for help"
+      ],
+      "steps": [
+        "Start from your clinic’s public access page or approved contact path.",
+        "The checked operations address opened Staff sign-in while the visitor was signed out.",
+        "Use the public account guidance or your clinic’s contact path when you need help."
+      ],
+      "result": "The checked referrals operations route opened Staff sign-in. No referral action was displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This walkthrough began without signing in on the checked Clinic configuration.",
+      "ui_labels": [
+        "A secure place for your appointments.",
+        "Staff sign-in",
+        "New here? You can create a profile after signing in. If you’ve visited before, ask the clinic for a one-time link to your existing record."
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1886",
+      "revised": "2 December 2026",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the public brand page you selected",
+      "application": "Clinic",
+      "route": "/sites/[company]/[target]",
+      "feature": "Recover when a published clinic page is unavailable",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended clinic page address",
+        "Read the unavailable-page explanation",
+        "Select Go to home page"
+      ],
+      "steps": [
+        "Check the clinic page you were given.",
+        "If the page is unavailable, check the address or open the current clinic home.",
+        "Use the verified clinic contact path when you need the current public address."
+      ],
+      "result": "The checked unpublished clinic address displayed This page isn’t available and offered Go to home page.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This walkthrough began without signing in on the checked Clinic configuration.",
+      "ui_labels": [
+        "This page isn’t available",
+        "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1887",
+      "revised": "2 December 2026",
+      "persona": "visitor",
+      "persona_name": "Prospective client or visitor",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the public brand page you selected",
+      "application": "Clinic",
+      "route": "/sites/[company]/[target]",
+      "feature": "Choose a brand from the published clinic directory",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the published clinic page",
+        "Find Explore our brands",
+        "Select the intended brand"
+      ],
+      "steps": [
+        "Check the clinic and current public page.",
+        "Review the listed clinic brands.",
+        "Check the brand name on the page that opens."
+      ],
+      "result": "The checked directory link opened the intended published brand page.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This walkthrough began without signing in on the checked Clinic configuration.",
+      "ui_labels": [
+        "Synthetic public clinic welcome",
+        "Explore our brands",
+        "Synthetic brand directory clinic",
+        "Synthetic brand clinic welcome"
+      ]
+    },
+    {
+      "key": "client-portal-benefit-access-visual-guide-1888",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/landing-pages/preview/[pageId]",
+      "feature": "Check the brand directory in the administrator draft preview",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the administrator draft preview",
+        "Find Explore our brands in the preview",
+        "Check the brand entry before publishing"
+      ],
+      "steps": [
+        "Confirm the exact page and the Administrator draft preview notice.",
+        "Check the currently displayed directory for the intended draft.",
+        "Review the intended public brand choices and return to the editor when ready."
+      ],
+      "result": "The administrator’s draft and its directory were visible in preview. The separate signed-out page continued to show its published version.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked administrator opened a signed-in draft preview for an already published clinic page.",
+      "ui_labels": [
+        "Administrator draft preview — not published",
+        "Explore our brands",
+        "Synthetic brand directory clinic",
+        "Synthetic administrator draft welcome"
+      ]
     }
   ],
   "revised": "2 December 2026"

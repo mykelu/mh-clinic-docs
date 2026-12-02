@@ -137,6 +137,12 @@ Check the exact brand and clinical scope before recording evidence from an alrea
 - Company administrator · [Pause ordinary prescription issuance for the selected brand](../decks/persona-features/1855-company-administrator-pause-ordinary-prescription-issuance-for-the-selected-brand.md)
 - Company administrator · [Pause a clinician’s controlled-form recording authority](../decks/persona-features/1856-company-administrator-pause-a-clinician-s-controlled-form-recording-authority.md)
 
+### Checked public brand directory in administrator preview
+
+Confirm the draft preview label and the intended directory entries before publication. The published visitor page has its own heading and brand links.
+
+- Company administrator · [Check the brand directory in the administrator draft preview](../decks/persona-features/1888-company-administrator-check-the-brand-directory-in-the-administrator-draft-preview.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

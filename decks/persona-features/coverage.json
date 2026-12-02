@@ -42872,6 +42872,489 @@
     "exported": true
   },
   {
+    "plan_key": "1f14393f491bfc39ead4",
+    "id": "MHD-DCK-1868",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Apply a sponsor voucher in the linked client account",
+    "route": "/client/[brand]",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1868-adult-client-apply-a-sponsor-voucher-in-the-linked-client-account.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "21b0cf91a003780e49fb",
+    "id": "MHD-DCK-1869",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check a voucher when the result could not be confirmed",
+    "route": "/client/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1869-adult-client-check-a-voucher-when-the-result-could-not-be-confirmed.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0ccae5bd3946b91ae426",
+    "id": "MHD-DCK-1870",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Confirm a work email from the original message",
+    "route": "/client/[brand]/work-email/confirm",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1870-adult-client-confirm-a-work-email-from-the-original-message.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4c0537b8ef5cadd725e9",
+    "id": "MHD-DCK-1871",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check a verified work email with no eligible benefit",
+    "route": "/client/[brand]/work-email/confirm",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1871-adult-client-check-a-verified-work-email-with-no-eligible-benefit.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5ca4fc572e007436f7d5",
+    "id": "MHD-DCK-1872",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Claim an eligible sponsored benefit after work-email verification",
+    "route": "/client/[brand]/work-email/confirm",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1872-adult-client-claim-an-eligible-sponsored-benefit-after-work-email-verification.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fac5f6b96db872a43788",
+    "id": "MHD-DCK-1873",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check a sponsored benefit after it closes to new bookings",
+    "route": "/client/[brand]/work-email/confirm",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1873-adult-client-check-a-sponsored-benefit-after-it-closes-to-new-bookings.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "45ecd198b91849807244",
+    "id": "MHD-DCK-1874",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check consent access in a guardian’s unlinked portal",
+    "route": "/client/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1874-guardian-check-consent-access-in-a-guardian-s-unlinked-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "43a6f349803ab3a03404",
+    "id": "MHD-DCK-1875",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check intake preparation in a guardian’s unlinked portal",
+    "route": "/client/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1875-guardian-check-intake-preparation-in-a-guardian-s-unlinked-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9b5158f8ad864f9cf77d",
+    "id": "MHD-DCK-1876",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check sponsor voucher access in a guardian’s unlinked portal",
+    "route": "/client/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1876-guardian-check-sponsor-voucher-access-in-a-guardian-s-unlinked-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "561bd0fab404f056582c",
+    "id": "MHD-DCK-1877",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check weekly lifestyle access in a guardian’s unlinked portal",
+    "route": "/client/[brand]/lifestyle-rx",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1877-guardian-check-weekly-lifestyle-access-in-a-guardian-s-unlinked-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "16cf4c9a9ba8dcd3f548",
+    "id": "MHD-DCK-1878",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check encrypted record access in a guardian’s unlinked portal",
+    "route": "/client/[brand]/portability",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1878-guardian-check-encrypted-record-access-in-a-guardian-s-unlinked-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "24390496c2520814ee26",
+    "id": "MHD-DCK-1879",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Recognize an incomplete work-email link in the guardian portal",
+    "route": "/client/[brand]/work-email/confirm",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1879-guardian-recognize-an-incomplete-work-email-link-in-the-guardian-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "70c1ba3bc3f17c0ee08a",
+    "id": "MHD-DCK-1880",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Save a weekly check-in for your shared lifestyle plan",
+    "route": "/client/[brand]/lifestyle-rx",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1880-adult-client-save-a-weekly-check-in-for-your-shared-lifestyle-plan.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "078fae576ef805ab0f74",
+    "id": "MHD-DCK-1881",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Read a recorded check-in for the same week",
+    "route": "/client/[brand]/lifestyle-rx",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1881-adult-client-read-a-recorded-check-in-for-the-same-week.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bd4d3ebafdf13e19139b",
+    "id": "MHD-DCK-1882",
+    "persona": "visitor",
+    "persona_name": "Prospective client or visitor",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Open the clinic access screen from the signed-out home page",
+    "route": "/",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1882-visitor-open-the-clinic-access-screen-from-the-signed-out-home-page.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dc951565fdc0c6d5891f",
+    "id": "MHD-DCK-1883",
+    "persona": "visitor",
+    "persona_name": "Prospective client or visitor",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Find and read a guide in the public learning hub",
+    "route": "/learn",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1883-visitor-find-and-read-a-guide-in-the-public-learning-hub.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cb55877d988658ae0708",
+    "id": "MHD-DCK-1884",
+    "persona": "visitor",
+    "persona_name": "Prospective client or visitor",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Recover from an empty search in the public learning hub",
+    "route": "/learn",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1884-visitor-recover-from-an-empty-search-in-the-public-learning-hub.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c7fcbea7968fb5dbc7a3",
+    "id": "MHD-DCK-1885",
+    "persona": "visitor",
+    "persona_name": "Prospective client or visitor",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Recognize the staff sign-in boundary on the referrals route",
+    "route": "/operations/referrals",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1885-visitor-recognize-the-staff-sign-in-boundary-on-the-referrals-route.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4047dd05ee1f9f92d1b6",
+    "id": "MHD-DCK-1886",
+    "persona": "visitor",
+    "persona_name": "Prospective client or visitor",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Recover when a published clinic page is unavailable",
+    "route": "/sites/[company]/[target]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1886-visitor-recover-when-a-published-clinic-page-is-unavailable.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d1763c21918fc0e86ef1",
+    "id": "MHD-DCK-1887",
+    "persona": "visitor",
+    "persona_name": "Prospective client or visitor",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Choose a brand from the published clinic directory",
+    "route": "/sites/[company]/[target]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1887-visitor-choose-a-brand-from-the-published-clinic-directory.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1b3e8d7b3d081e145461",
+    "id": "MHD-DCK-1888",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Check the brand directory in the administrator draft preview",
+    "route": "/admin/landing-pages/preview/[pageId]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1888-company-administrator-check-the-brand-directory-in-the-administrator-draft-preview.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -43223,31 +43706,6 @@
     "exported": false
   },
   {
-    "plan_key": "4c1f9dfba3b59cbf28f3",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Explore our brands",
-    "route": "/admin/landing-pages/preview/[pageId]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "507c8977518060c55333",
     "id": null,
     "persona": "company-administrator",
@@ -43512,87 +43970,6 @@
     "exported": false
   },
   {
-    "plan_key": "3bb049ef88863a3aa282",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Save weekly check-in — My lifestyle plans",
-    "route": "/client/[brand]/lifestyle-rx",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f2dc2868ffcc6a350aa9",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Save weekly check-in — My lifestyle plans",
-    "route": "/client/[brand]/lifestyle-rx",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c0a647e963e5fcae2efc",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Record decline — Open your linked client workspace",
-    "route": "/client/[brand]",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "b54a27a2a6c4b81293c2",
     "id": null,
     "persona": "adult-client",
@@ -43608,164 +43985,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "18da2795116d5071e4cd",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Save intake preparation — Open your linked client workspace",
-    "route": "/client/[brand]",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9e1f680919e0c3864a46",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Apply voucher — Open your linked client workspace",
-    "route": "/client/[brand]",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7f4bc379aeedfd981f4d",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Apply voucher — Open your linked client workspace",
-    "route": "/client/[brand]",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "722f703b4fb1f79312fb",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Download encrypted trust pack — Request a copy of my records",
-    "route": "/client/[brand]/portability",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "238685dee8470e55cf6a",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Confirm your work email",
-    "route": "/client/[brand]/work-email/confirm",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d6e434fa7beb2d7e8093",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Confirm your work email",
-    "route": "/client/[brand]/work-email/confirm",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -43861,81 +44080,6 @@
     "area": "Clinic operations",
     "feature": "Check in",
     "route": "/events/[eventSlug]/check-in",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8058b35f271b76299ead",
-    "id": null,
-    "persona": "visitor",
-    "persona_name": "Prospective client or visitor",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Psychoeducation Library & Self-Reading Hub",
-    "route": "/learn",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f9fc8e871bdeebc1468c",
-    "id": null,
-    "persona": "visitor",
-    "persona_name": "Prospective client or visitor",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Referrals",
-    "route": "/operations/referrals",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "40443d7ab295128b9f31",
-    "id": null,
-    "persona": "visitor",
-    "persona_name": "Prospective client or visitor",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Choose a brand and care entry",
-    "route": "/",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -44830,31 +44974,6 @@
     "area": "Professional and clinical work",
     "feature": "Accept your professional invitation",
     "route": "/professional-invite",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ba7ddd93bb280a3ff21a",
-    "id": null,
-    "persona": "visitor",
-    "persona_name": "Prospective client or visitor",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Explore our brands",
-    "route": "/sites/[company]/[target]",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
