@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 357 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 353 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1591,6 +1591,16 @@
       "impact": "A new professional may stop after setting a password, wait for a second access grant after acceptance, or read the planned role as credential verification.",
       "suggested_next_action": "Use separate instructions for staff-account setup, professional invitation acceptance and later readiness checks. Preserve the exact activation and planned-type messages in the guide.",
       "evidence": "manuals/01-getting-started-and-mfa.md#checked-professional-invitations-and-brand-activation"
+    },
+    {
+      "id": "F-160",
+      "category": "Reviewed assessment stays visible when its portability actions are unavailable",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Four assigned professional accounts could read their own reviewed fictional result and find Open clinical history. The same result showed no portability release or revocation panel before or after reload. The checked app requires a current verified psychologist qualification and the applicable review and release ownership.",
+      "impact": "A professional searching for a portability action may have trouble distinguishing the clinical-history link from the workflow that changes an eligible release.",
+      "suggested_next_action": "Consider role-specific guidance for professionals who expect a portability action. Keep eligibility and ownership checks in place and limit guidance to the result the account can already view.",
+      "evidence": "manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments"
     }
   ]
 }

@@ -14695,6 +14695,82 @@
         "variant": "review"
       },
       "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a2fae26d9e8cb3032b22",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Find clinical history when portability release controls are absent",
+        "variant": "review"
+      },
+      "reason": "The exact professional read their own assigned result and retained the clinical-history entry. Native portability controls remained absent without any recorded release or revocation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f9de0691229e14188fc4",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Find clinical history when portability release controls are absent",
+        "variant": "review"
+      },
+      "reason": "The exact professional read their own assigned result and retained the clinical-history entry. Native portability controls remained absent without any recorded release or revocation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2823762a3aa9f490fecf",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Find clinical history when portability release controls are absent",
+        "variant": "review"
+      },
+      "reason": "The exact professional read their own assigned result and retained the clinical-history entry. Native portability controls remained absent without any recorded release or revocation."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "86b4a49a8ba12af823df",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Find clinical history when portability release controls are absent",
+        "variant": "review"
+      },
+      "reason": "The exact professional read their own assigned result and retained the clinical-history entry. Native portability controls remained absent without any recorded release or revocation."
     }
   ]
 }

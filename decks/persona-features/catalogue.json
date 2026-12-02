@@ -73528,6 +73528,118 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
+    },
+    {
+      "key": "assessment-portability-visual-guide-1558",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Find clinical history when portability release controls are absent",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Find the assigned reviewed result",
+        "Find Open clinical history"
+      ],
+      "steps": [
+        "Go to Reviews and drafts in your professional workspace.",
+        "Find the reviewed result for the correct client. The screenshot uses a fictional result.",
+        "Use the Open clinical history link to continue with the care record. The checked result did not offer a portability release or revocation in this account."
+      ],
+      "result": "The checked result and its clinical-history link remained available after reload. The same account had no release or revocation control.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the professional assigned to this reviewed assessment. This checked account has its own verified qualification and current care access."
+    },
+    {
+      "key": "assessment-portability-visual-guide-1559",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Find clinical history when portability release controls are absent",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Find the assigned reviewed result",
+        "Find Open clinical history"
+      ],
+      "steps": [
+        "Go to Reviews and drafts in your professional workspace.",
+        "Find the reviewed result for the correct client. The screenshot uses a fictional result.",
+        "Use the Open clinical history link to continue with the care record. The checked result did not offer a portability release or revocation in this account."
+      ],
+      "result": "The checked result and its clinical-history link remained available after reload. The same account had no release or revocation control.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the professional assigned to this reviewed assessment. This checked account has its own verified qualification and current care access."
+    },
+    {
+      "key": "assessment-portability-visual-guide-1560",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Find clinical history when portability release controls are absent",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Find the assigned reviewed result",
+        "Find Open clinical history"
+      ],
+      "steps": [
+        "Go to Reviews and drafts in your professional workspace.",
+        "Find the reviewed result for the correct client. The screenshot uses a fictional result.",
+        "Use the Open clinical history link to continue with the care record. The checked result did not offer a portability release or revocation in this account."
+      ],
+      "result": "The checked result and its clinical-history link remained available after reload. The same account had no release or revocation control.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the professional assigned to this reviewed assessment. This checked account has its own verified qualification and current care access."
+    },
+    {
+      "key": "assessment-portability-visual-guide-1561",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/04-assessments-and-specialty-tracks.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Find clinical history when portability release controls are absent",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Find the assigned reviewed result",
+        "Find Open clinical history"
+      ],
+      "steps": [
+        "Go to Reviews and drafts in your professional workspace.",
+        "Find the reviewed result for the correct client. The screenshot uses a fictional result.",
+        "Use the Open clinical history link to continue with the care record. The checked result did not offer a portability release or revocation in this account."
+      ],
+      "result": "The checked result and its clinical-history link remained available after reload. The same account had no release or revocation control.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the professional assigned to this reviewed assessment. This checked account has its own verified qualification and current care access."
     }
   ],
   "revised": "2 December 2026"

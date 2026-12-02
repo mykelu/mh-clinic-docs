@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1554 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1558 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -21757,6 +21757,62 @@
       "walkthrough_steps": "Go to Consultations to attest for the assigned sponsored visit. | For the checked visit, Booking was confirmed and Current outcome showed no show. | The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1557-coach-check-who-records-a-sponsored-benefit-decision.md"
+    },
+    {
+      "key": "assessment-portability-visual-guide-1558",
+      "persona": "Psychiatrist",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Find clinical history when portability release controls are absent",
+      "variant": "review",
+      "observation_type": "Verified own reviewed assessment and portability role boundary",
+      "recorded_context_and_limits": "You are the professional assigned to this reviewed assessment. This checked account has its own verified qualification and current care access.",
+      "checked_expected_result": "The checked result and its clinical-history link remained available after reload. The same account had no release or revocation control.",
+      "walkthrough_steps": "Go to Reviews and drafts in your professional workspace. | Find the reviewed result for the correct client. The screenshot uses a fictional result. | Use the Open clinical history link to continue with the care record. The checked result did not offer a portability release or revocation in this account.",
+      "persona_guide": "manuals/04-assessments-and-specialty-tracks.md",
+      "deck": "decks/persona-features/1558-psychiatrist-find-clinical-history-when-portability-release-controls-are-absent.md"
+    },
+    {
+      "key": "assessment-portability-visual-guide-1559",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Find clinical history when portability release controls are absent",
+      "variant": "review",
+      "observation_type": "Verified own reviewed assessment and portability role boundary",
+      "recorded_context_and_limits": "You are the professional assigned to this reviewed assessment. This checked account has its own verified qualification and current care access.",
+      "checked_expected_result": "The checked result and its clinical-history link remained available after reload. The same account had no release or revocation control.",
+      "walkthrough_steps": "Go to Reviews and drafts in your professional workspace. | Find the reviewed result for the correct client. The screenshot uses a fictional result. | Use the Open clinical history link to continue with the care record. The checked result did not offer a portability release or revocation in this account.",
+      "persona_guide": "manuals/04-assessments-and-specialty-tracks.md",
+      "deck": "decks/persona-features/1559-counselor-find-clinical-history-when-portability-release-controls-are-absent.md"
+    },
+    {
+      "key": "assessment-portability-visual-guide-1560",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Find clinical history when portability release controls are absent",
+      "variant": "review",
+      "observation_type": "Verified own reviewed assessment and portability role boundary",
+      "recorded_context_and_limits": "You are the professional assigned to this reviewed assessment. This checked account has its own verified qualification and current care access.",
+      "checked_expected_result": "The checked result and its clinical-history link remained available after reload. The same account had no release or revocation control.",
+      "walkthrough_steps": "Go to Reviews and drafts in your professional workspace. | Find the reviewed result for the correct client. The screenshot uses a fictional result. | Use the Open clinical history link to continue with the care record. The checked result did not offer a portability release or revocation in this account.",
+      "persona_guide": "manuals/04-assessments-and-specialty-tracks.md",
+      "deck": "decks/persona-features/1560-coach-find-clinical-history-when-portability-release-controls-are-absent.md"
+    },
+    {
+      "key": "assessment-portability-visual-guide-1561",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Find clinical history when portability release controls are absent",
+      "variant": "review",
+      "observation_type": "Verified own reviewed assessment and portability role boundary",
+      "recorded_context_and_limits": "You are the professional assigned to this reviewed assessment. This checked account has its own verified qualification and current care access.",
+      "checked_expected_result": "The checked result and its clinical-history link remained available after reload. The same account had no release or revocation control.",
+      "walkthrough_steps": "Go to Reviews and drafts in your professional workspace. | Find the reviewed result for the correct client. The screenshot uses a fictional result. | Use the Open clinical history link to continue with the care record. The checked result did not offer a portability release or revocation in this account.",
+      "persona_guide": "manuals/04-assessments-and-specialty-tracks.md",
+      "deck": "decks/persona-features/1561-psychotherapist-find-clinical-history-when-portability-release-controls-are-absent.md"
     }
   ]
 }

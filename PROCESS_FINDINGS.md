@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,554 / 1,911 checked task paths (81.3%)**, 6,523 reviewed images and 357 pending Clinic candidates. Use the [1,554-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,558 / 1,911 checked task paths (81.5%)**, 6,535 reviewed images and 353 pending Clinic candidates. Use the [1,558-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -179,6 +179,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-157](#f-157) | Sticky save controls covered parts of the first note screenshots | Observed during capture · Documentation QA | Low |
 | [F-158](#f-158) | The draft review empty message gives no qualification context | Observed workflow · Verified in GCP QA | Medium |
 | [F-159](#f-159) | The sign-in instructions did not show what pre-approved acceptance activates | Resolved for the verified pre-approval flow · Documentation | Medium |
+| [F-160](#f-160) | Reviewed assessment stays visible when its portability actions are unavailable | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -402,7 +403,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 357 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 353 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2089,6 +2090,18 @@ Reader or process impact. A new professional may stop after setting a password, 
 Suggested next action. Use separate instructions for staff-account setup, professional invitation acceptance and later readiness checks. Preserve the exact activation and planned-type messages in the guide.
 
 [Invited-account instructions](assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-invited-account-instructions-2026-12-02.png) · [Brand-access confirmation](assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-activated-message-2026-12-02.png) · [Evidence](manuals/01-getting-started-and-mfa.md#checked-professional-invitations-and-brand-activation).
+
+### F-160
+
+**Reviewed assessment stays visible when its portability actions are unavailable** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Four assigned professional accounts could read their own reviewed fictional result and find Open clinical history. The same result showed no portability release or revocation panel before or after reload. The checked app requires a current verified psychologist qualification and the applicable review and release ownership.
+
+Reader or process impact. A professional searching for a portability action may have trouble distinguishing the clinical-history link from the workflow that changes an eligible release.
+
+Suggested next action. Consider role-specific guidance for professionals who expect a portability action. Keep eligibility and ownership checks in place and limit guidance to the result the account can already view.
+
+[Assigned result](assets/screenshots/short-guides/assessment-result-release-role-availability-psychiatrist-assigned-result-2026-12-02.png) · [Clinical history link](assets/screenshots/short-guides/assessment-result-release-role-availability-coach-clinical-history-link-2026-12-02.png) · [Evidence](manuals/04-assessments-and-specialty-tracks.md#checked-portability-controls-for-reviewed-assessments).
 
 ## 4. Record findings during every remaining walkthrough
 

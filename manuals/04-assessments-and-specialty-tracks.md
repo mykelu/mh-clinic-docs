@@ -65,6 +65,15 @@ The checked Neurologist, Registered nutritionist-dietitian, Medical acupuncturis
 - [Read an empty assessment review workspace](../decks/persona-features/1521-lifestyle-medicine-physician-read-an-empty-assessment-review-workspace.md)
 - [Check when assessment draft approval controls are absent](../decks/persona-features/1522-lifestyle-medicine-physician-check-when-assessment-draft-approval-controls-are-absent.md)
 
+### Checked portability controls for reviewed assessments
+
+The checked Psychiatrist, Counselor, Coach and Psychotherapist each read their assigned fictional reviewed result and saw Open clinical history after reload. The release and revocation controls were absent. Clinic requires the current verified psychologist qualification, brand specialization and review ownership for eligible portability results. Revocation also requires an active release created by that same professional. The four walkthroughs made no changes to release records.
+
+- Psychiatrist · [Find clinical history when portability release controls are absent](../decks/persona-features/1558-psychiatrist-find-clinical-history-when-portability-release-controls-are-absent.md)
+- Counselor · [Find clinical history when portability release controls are absent](../decks/persona-features/1559-counselor-find-clinical-history-when-portability-release-controls-are-absent.md)
+- Coach · [Find clinical history when portability release controls are absent](../decks/persona-features/1560-coach-find-clinical-history-when-portability-release-controls-are-absent.md)
+- Psychotherapist · [Find clinical history when portability release controls are absent](../decks/persona-features/1561-psychotherapist-find-clinical-history-when-portability-release-controls-are-absent.md)
+
 ## 3. 6-Pillar `Lifestyle Rx` & Psychotropic Safety Monitoring (`WP-26`)
 - **6 Pillars (`Nutrition`, `Movement`, `Sleep`, `Stress`, `Connection`, `Substances`):** Clinicians publish SMART plans; clients log weekly check-ins (`/client/[brand]/lifestyle-rx`); tracked in `R10`.
 - **Psychotropic Monitoring (`R07`):** Tracks baseline, week 4/8/12, quarterly, and annual labs (`BMI`, `HbA1c`, `Lipids`, `QTc`, `AIMS`, `Lithium`, `Clozapine ANC`), blocking renewal issuance if mandatory monitoring evidence is missing.
