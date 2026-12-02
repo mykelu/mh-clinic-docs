@@ -72,6 +72,13 @@ The checked staff-assisted family case had no separate portal access. If you see
 - Parent or guardian · [Check appointment offers for a guardian](../decks/persona-features/1580-guardian-check-appointment-offers-for-a-guardian.md)
 - Parent or guardian · [Check whether a guardian can request a copy of records](../decks/persona-features/1581-guardian-check-whether-a-guardian-can-request-a-copy-of-records.md)
 
+#### Checked appointment offers for a linked adult
+
+In your linked clinic portal, open **Appointment offers** while the offered time is active. After selecting **Request this time**, check **Awaiting clinic confirmation**. Follow the clinic’s confirmation process.
+
+- Adult client · [Open an active appointment offer in the adult client portal](../decks/persona-features/1633-adult-client-open-an-active-appointment-offer-in-the-adult-client-portal.md)
+- Adult client · [Request a waitlist time and verify the clinic confirmation status](../decks/persona-features/1634-adult-client-request-a-waitlist-time-and-verify-the-clinic-confirmation-status.md)
+
 ### 2.5 Anonymous Helpline & Learning Hub (`/helpline`, `/learn`)
 - **Check helpline availability at `/helpline`** (`WP-31`). If the page says the helpline is unavailable, it shows public crisis-support information and has no passcode form. Where anonymous sessions are enabled, an issued corporate passcode or blinded member token opens the entitlement flow.
 - **Want self-guided psychoeducation?** Browse **`/learn`** for evidence-based articles, breathing/grounding exercises, and Filipino/English mental health resources. The library does not require a clinic login.

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 318 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 299 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1721,6 +1721,56 @@
       "impact": "The heading alone leaves the reader without the result that distinguishes an open empty chart from an unavailable page.",
       "suggested_next_action": "Keep the complete empty-state wording with the addenda walkthrough. Use the same account and participant for follow-up checks.",
       "evidence": "manuals/05-ihc-and-case-management.md#checked-institutional-couples-chart-and-roster"
+    },
+    {
+      "id": "F-173",
+      "category": "A waitlist offer creates a request that still needs clinic confirmation",
+      "status": "Documentation gap · Verified in GCP QA",
+      "priority": "High",
+      "observed": "The older coordinator guide described an Offer Slot action and automatic confirmation. In the checked workflow, staff opened the waitlist from the cancelled appointment and selected Record offer window. The linked adult selected Request this time and saw Awaiting clinic confirmation. Staff could reopen the new request from the original cancellation, which remained cancelled.",
+      "impact": "Staff may tell the client the appointment is confirmed while the new request is still awaiting clinic action. The bare waitlist address also lacks the selected cancellation context.",
+      "suggested_next_action": "Teach staff to open the waitlist from the cancelled appointment. Show the 15-minute offer, the client request and the separate clinic confirmation step.",
+      "evidence": "manuals/02-scheduling-and-hmo-operations.md#checked-waitlist-preferences-offers-and-confirmation"
+    },
+    {
+      "id": "F-174",
+      "category": "The pricing preview can open without a connected Accounting draft",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked coordinator’s Connected workspaces page showed no available choices and still offered HMO pricing preview. The preview displayed There are no pricing drafts available under your current Accounting grants, including after refresh.",
+      "impact": "A staff member may expect a pricing draft simply because the preview link is available.",
+      "suggested_next_action": "Explain that draft availability depends on Accounting access and tell the front desk where to route pricing questions.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits"
+    },
+    {
+      "id": "F-175",
+      "category": "The professional directory checks type and brand while booking has its own checks",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Find a professional showed verified professional types and brand filtering. The page states that service eligibility, availability and booking are not connected to the directory.",
+      "impact": "A matching professional in the directory may still need separate service, availability and booking checks.",
+      "suggested_next_action": "Direct staff from the directory to the scheduled-visit checks when they need to confirm a booking.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits"
+    },
+    {
+      "id": "F-176",
+      "category": "The coordinator can read Assessment library while a separate measure workspace is unavailable",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked coordinator saw Assessment library marked Catalog reference only. The separate DSM-5-TR Standard Assessment Measures workspace displayed This page isn’t available.",
+      "impact": "Staff may treat the reference catalogue and the measure workspace as interchangeable and miss the appropriate clinical handoff.",
+      "suggested_next_action": "Explain which assessment resources are reference-only for the desk and where authorization for separate measure workflows comes from.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits"
+    },
+    {
+      "id": "F-177",
+      "category": "Corporate events was unavailable to the selected front desk account",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked front desk account could open its staff workspace, appointments and inquiries. Corporate events displayed This page isn’t available and offered the general home page.",
+      "impact": "A coordinator following the role inventory may expect the event workspace to open and may have no clear route to the authorized organizer.",
+      "suggested_next_action": "Show which role owns event planning and where a coordinator should send event requests. Check action guides against the appropriate authorized role.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits"
     }
   ]
 }

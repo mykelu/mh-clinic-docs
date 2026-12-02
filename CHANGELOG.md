@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Coordinator workspaces and waiting-list handoffs
+
+- Added 21 guides for the Front desk coordinator and linked adult. The waitlist walkthrough covers preferences, the offer window, the client request and the separate clinic confirmation.
+- Coverage is 1,631 of 1,930 checked paths, with 299 pending. The findings register contains 177 entries.
+
 ## 2 December 2026: Institutional couples chart and roster
 
 - Added 5 guides for institutional couples rosters, counselor chart access, signing readiness and individual addenda.

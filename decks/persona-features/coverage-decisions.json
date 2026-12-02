@@ -15436,6 +15436,367 @@
         "variant": "review"
       },
       "reason": "The actual assigned role checked this exact group chart, signing or participant addenda outcome in the illustrated synthetic case."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3956b686024c5d7538b9",
+          "route": "/staff",
+          "feature": "Find work that needs your attention",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff",
+        "feature": "Find work that needs attention in the staff workspace",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8c2a4719c1f52495fbba",
+          "route": "/staff/appointments",
+          "feature": "Appointments",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/appointments",
+        "feature": "Read the appointment workspace and booking scope",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "39d148d5e03885d09e75",
+          "route": "/staff/clients",
+          "feature": "Clients",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/clients",
+        "feature": "Find the client list for an authorized clinic brand",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cb024b1cbd5a5cd7d4c7",
+          "route": "/staff/assessments",
+          "feature": "Assessment library",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/assessments",
+        "feature": "Read the assessment catalog reference as coordinator",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a0a575f2e0b75f1884c9",
+          "route": "/staff/encounters",
+          "feature": "Attendance and service outcomes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/encounters",
+        "feature": "Read encounter outcomes for the selected clinic brand",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "377b98e1ad7c82e7cf37",
+          "route": "/staff/payments",
+          "feature": "Appointment billing and payment evidence",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/payments",
+        "feature": "Find the current appointment billing and payment evidence workspace",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e4ab4ca5fdd065a112e3",
+          "route": "/staff/inquiries",
+          "feature": "Inquiries",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/inquiries",
+        "feature": "Find the inquiry capture form for the selected brand",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2fd231085c6ee36d972d",
+          "route": "/staff/prescription-drafts",
+          "feature": "Prescription draft encoding",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/prescription-drafts",
+        "feature": "Find prescription drafts for a specific client",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a560194f2c2530fa2ef6",
+          "route": "/staff/professional-matching",
+          "feature": "Find a professional",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/professional-matching",
+        "feature": "Find professionals by brand and verified professional type",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9d2f0ccb949ccf75c1c0",
+          "route": "/staff/assessments/dsm5tr",
+          "feature": "DSM-5-TR Standard Assessment Measures (Section III)",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/assessments/dsm5tr",
+        "feature": "Check DSM-5-TR measure availability as coordinator",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c203250a29f4eb111f67",
+          "route": "/staff/corporate-events",
+          "feature": "Corporate events",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/corporate-events",
+        "feature": "Check corporate event workspace availability as coordinator",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "acb0961323281c789777",
+          "route": "/staff/connected-workspaces",
+          "feature": "Connected workspaces",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/connected-workspaces",
+        "feature": "Check which connected workspaces are available to the coordinator",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d97b6e1cce794abe5dc8",
+          "route": "/staff/hmo-pricing",
+          "feature": "HMO pricing preview",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/hmo-pricing",
+        "feature": "Read the HMO pricing preview when there are no Accounting drafts",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8057eea1866eee8a5119",
+          "route": "/staff/waitlist/preferences",
+          "feature": "Waitlist preferences",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/waitlist/preferences",
+        "feature": "Open waitlist preferences for the chosen client and service",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2e293a212524db7f3656",
+          "route": "/staff/waitlist/preferences",
+          "feature": "Add to waitlist — Waitlist preferences",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/waitlist/preferences",
+        "feature": "Add a client’s waitlist preferences and verify the saved entry",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "17bda9322bb8fe529d5c",
+          "route": "/staff/waitlist/preferences",
+          "feature": "Withdraw entry — Waitlist preferences",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/waitlist/preferences",
+        "feature": "Withdraw a client’s waitlist entry and verify the result",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "362a7f80d9046afdd2b8",
+          "route": "/staff/waitlist",
+          "feature": "Cancellation waitlist",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/waitlist",
+        "feature": "Open the waitlist for an eligible cancellation",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9f07a0ddddc3f649e535",
+          "route": "/staff/waitlist",
+          "feature": "Record offer window — Cancellation waitlist",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/waitlist",
+        "feature": "Record a 15-minute waitlist offer for a matching client",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b3da38cb428ce8c9b3a5",
+          "route": "/client/[brand]/waitlist",
+          "feature": "Appointment offers",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/waitlist",
+        "feature": "Open an active appointment offer in the adult client portal",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
     }
   ]
 }

@@ -56,6 +56,17 @@ On the linked client checklist, find the correct appointment and select Open int
 - When a confirmed appointment is cancelled, `/staff/waitlist` surfaces ranked waitlisted clients matching the clinician, service, mode, and time preference.
 - Staff (or the `WP-32` AI Coordinator in `HITL` mode) can offer the vacated slot with a bounded hold expiry, tracked by `R29` Waitlist Backfill & Recovery.
 
+### Checked waitlist preferences, offers and confirmation
+
+Start from **Manage waitlist preferences** for the exact client and service or from **Review cancellation waitlist** on the cancelled appointment. Check the client’s stated preference. A recorded 15-minute offer lets the linked adult request the time. The new request awaits clinic confirmation. The checked source appointment remained cancelled.
+
+- Front desk coordinator · [Open waitlist preferences for the chosen client and service](../decks/persona-features/1627-coordinator-open-waitlist-preferences-for-the-chosen-client-and-service.md)
+- Front desk coordinator · [Add a client’s waitlist preferences and verify the saved entry](../decks/persona-features/1628-coordinator-add-a-client-s-waitlist-preferences-and-verify-the-saved-entry.md)
+- Front desk coordinator · [Withdraw a client’s waitlist entry and verify the result](../decks/persona-features/1629-coordinator-withdraw-a-client-s-waitlist-entry-and-verify-the-result.md)
+- Front desk coordinator · [Open the waitlist for an eligible cancellation](../decks/persona-features/1630-coordinator-open-the-waitlist-for-an-eligible-cancellation.md)
+- Front desk coordinator · [Record a 15-minute waitlist offer for a matching client](../decks/persona-features/1631-coordinator-record-a-15-minute-waitlist-offer-for-a-matching-client.md)
+- Front desk coordinator · [Find the appointment request after a client uses a waitlist offer](../decks/persona-features/1632-coordinator-find-the-appointment-request-after-a-client-uses-a-waitlist-offer.md)
+
 ## 3. 7-Step Aventus HMO Workflow (`WP-15`)
 1. **Referral Capture (`/staff/hmo-requests`):** Paste the 8-field Aventus referral slip; system validates LOA number, validity window, and covered service.
 2. **Slot Hold & Clinic Confirmation:** Link the referral to a calendar slot and confirm attendance.

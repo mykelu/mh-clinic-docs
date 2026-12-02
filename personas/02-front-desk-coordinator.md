@@ -37,10 +37,12 @@ The **Front Desk Coordinator** (`FRONT_DESK`) is the operational hub for patient
 5. Confirm booking; the system dispatches appointment confirmation and telehealth link (if virtual).
 
 ### 2.2 Managing Waitlist & Same-Day Backfill (`WP-27`)
-1. When a patient cancels, open **`/staff/waitlist`**.
-2. Filter ranked waitlist candidates matching **Service SKU**, **Clinician/Specialty**, and **Modality**.
-3. Click **Offer Slot** to send an automated time-bounded backfill offer.
-4. Once accepted, the slot converts to `CONFIRMED` without manual double-entry.
+1. Open the exact cancelled appointment and select **Review cancellation waitlist** when available.
+2. Review **Matching clients** for the opening. In Appointments, **Manage waitlist preferences** opens preferences for the selected client and service.
+3. Choose **Record offer window** for the exact candidate. Check the 15-minute window.
+4. When the linked adult chooses **Request this time**, the new appointment request displays **Awaiting clinic confirmation**. Use **Review the appointment request** to follow the clinic’s confirmation process.
+
+[Checked waitlist guides](../manuals/02-scheduling-and-hmo-operations.md#checked-waitlist-preferences-offers-and-confirmation).
 
 ### 2.3 Executing the 7-Step Aventus HMO Intake (`WP-15`)
 1. Verify **Member ID** and **Active Coverage** against Aventus eligibility rules.
@@ -56,6 +58,25 @@ The **Front Desk Coordinator** (`FRONT_DESK`) is the operational hub for patient
 2. Confirm **Informed Consent** and **RA 10173 Privacy Consent** are signed.
 3. If applying **Senior Citizen (`RA 9994`)** or **PWD (`RA 10754`)** benefits, record the ID number and expiration so Billing applies the **20% discount + VAT exemption**.
 4. Transition status to `CHECKED_IN` to notify the clinician's queue.
+
+
+### Checked coordinator workspaces and reference limits
+
+Use these three-step guides to find the checked coordinator workspace, read its scope and recognize unavailable routes. Keep appointment, inquiry, billing and clinical handoffs in their own workspaces.
+
+- Front desk coordinator · [Find work that needs attention in the staff workspace](../decks/persona-features/1614-coordinator-find-work-that-needs-attention-in-the-staff-workspace.md)
+- Front desk coordinator · [Read the appointment workspace and booking scope](../decks/persona-features/1615-coordinator-read-the-appointment-workspace-and-booking-scope.md)
+- Front desk coordinator · [Find the client list for an authorized clinic brand](../decks/persona-features/1616-coordinator-find-the-client-list-for-an-authorized-clinic-brand.md)
+- Front desk coordinator · [Read the assessment catalog reference as coordinator](../decks/persona-features/1617-coordinator-read-the-assessment-catalog-reference-as-coordinator.md)
+- Front desk coordinator · [Read encounter outcomes for the selected clinic brand](../decks/persona-features/1618-coordinator-read-encounter-outcomes-for-the-selected-clinic-brand.md)
+- Front desk coordinator · [Find the current appointment billing and payment evidence workspace](../decks/persona-features/1619-coordinator-find-the-current-appointment-billing-and-payment-evidence-workspace.md)
+- Front desk coordinator · [Find the inquiry capture form for the selected brand](../decks/persona-features/1620-coordinator-find-the-inquiry-capture-form-for-the-selected-brand.md)
+- Front desk coordinator · [Find prescription drafts for a specific client](../decks/persona-features/1621-coordinator-find-prescription-drafts-for-a-specific-client.md)
+- Front desk coordinator · [Find professionals by brand and verified professional type](../decks/persona-features/1622-coordinator-find-professionals-by-brand-and-verified-professional-type.md)
+- Front desk coordinator · [Check DSM-5-TR measure availability as coordinator](../decks/persona-features/1623-coordinator-check-dsm-5-tr-measure-availability-as-coordinator.md)
+- Front desk coordinator · [Check corporate event workspace availability as coordinator](../decks/persona-features/1624-coordinator-check-corporate-event-workspace-availability-as-coordinator.md)
+- Front desk coordinator · [Check which connected workspaces are available to the coordinator](../decks/persona-features/1625-coordinator-check-which-connected-workspaces-are-available-to-the-coordinator.md)
+- Front desk coordinator · [Read the HMO pricing preview when there are no Accounting drafts](../decks/persona-features/1626-coordinator-read-the-hmo-pricing-preview-when-there-are-no-accounting-drafts.md)
 
 ---
 

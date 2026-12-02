@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,610 / 1,928 checked task paths (83.5%)**, 6,681 reviewed images and 318 pending Clinic candidates. Use the [1,610-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,631 / 1,930 checked task paths (84.5%)**, 6,753 reviewed images and 299 pending Clinic candidates. Use the [1,631-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -192,6 +192,11 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-170](#f-170) | A confirmed specialty visit can lack ongoing care and group chart access | Observed workflow · Verified in GCP QA | Medium |
 | [F-171](#f-171) | The Coach signature button crop obscured part of the label | Capture gap · Corrected in GCP QA | Low |
 | [F-172](#f-172) | The first institutional addenda capture omitted the account-specific empty state | Capture gap · Corrected in GCP QA | Low |
+| [F-173](#f-173) | A waitlist offer creates a request that still needs clinic confirmation | Documentation gap · Verified in GCP QA | High |
+| [F-174](#f-174) | The pricing preview can open without a connected Accounting draft | Observed workflow · Verified in GCP QA | Low |
+| [F-175](#f-175) | The professional directory checks type and brand while booking has its own checks | Observed workflow · Verified in GCP QA | Medium |
+| [F-176](#f-176) | The coordinator can read Assessment library while a separate measure workspace is unavailable | Observed workflow · Verified in GCP QA | Low |
+| [F-177](#f-177) | Corporate events was unavailable to the selected front desk account | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -415,7 +420,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 318 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 299 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2258,6 +2263,66 @@ Reader or process impact. The heading alone leaves the reader without the result
 Suggested next action. Keep the complete empty-state wording with the addenda walkthrough. Use the same account and participant for follow-up checks.
 
 [Reviewed empty addenda screenshot](assets/screenshots/short-guides/institutional-couples-chart-empty-addenda-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-institutional-couples-chart-and-roster).
+
+### F-173
+
+**A waitlist offer creates a request that still needs clinic confirmation** · Documentation gap · Verified in GCP QA. Suggested priority High.
+
+Observed. The older coordinator guide described an Offer Slot action and automatic confirmation. In the checked workflow, staff opened the waitlist from the cancelled appointment and selected Record offer window. The linked adult selected Request this time and saw Awaiting clinic confirmation. Staff could reopen the new request from the original cancellation, which remained cancelled.
+
+Reader or process impact. Staff may tell the client the appointment is confirmed while the new request is still awaiting clinic action. The bare waitlist address also lacks the selected cancellation context.
+
+Suggested next action. Teach staff to open the waitlist from the cancelled appointment. Show the 15-minute offer, the client request and the separate clinic confirmation step.
+
+[Reviewed screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-record-offer-window-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-adult-pending-confirmation-2026-12-02.png) · [Evidence](manuals/02-scheduling-and-hmo-operations.md#checked-waitlist-preferences-offers-and-confirmation).
+
+### F-174
+
+**The pricing preview can open without a connected Accounting draft** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked coordinator’s Connected workspaces page showed no available choices and still offered HMO pricing preview. The preview displayed There are no pricing drafts available under your current Accounting grants, including after refresh.
+
+Reader or process impact. A staff member may expect a pricing draft simply because the preview link is available.
+
+Suggested next action. Explain that draft availability depends on Accounting access and tell the front desk where to route pricing questions.
+
+[Reviewed screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-no-connected-workspaces-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-no-pricing-drafts-after-reload-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits).
+
+### F-175
+
+**The professional directory checks type and brand while booking has its own checks** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Find a professional showed verified professional types and brand filtering. The page states that service eligibility, availability and booking are not connected to the directory.
+
+Reader or process impact. A matching professional in the directory may still need separate service, availability and booking checks.
+
+Suggested next action. Direct staff from the directory to the scheduled-visit checks when they need to confirm a booking.
+
+[Reviewed screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-matching-cue-2-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-matching-extra-5-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits).
+
+### F-176
+
+**The coordinator can read Assessment library while a separate measure workspace is unavailable** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked coordinator saw Assessment library marked Catalog reference only. The separate DSM-5-TR Standard Assessment Measures workspace displayed This page isn’t available.
+
+Reader or process impact. Staff may treat the reference catalogue and the measure workspace as interchangeable and miss the appropriate clinical handoff.
+
+Suggested next action. Explain which assessment resources are reference-only for the desk and where authorization for separate measure workflows comes from.
+
+[Reviewed screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-assessments-cue-1-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-dsm-measures-unavailable-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits).
+
+### F-177
+
+**Corporate events was unavailable to the selected front desk account** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked front desk account could open its staff workspace, appointments and inquiries. Corporate events displayed This page isn’t available and offered the general home page.
+
+Reader or process impact. A coordinator following the role inventory may expect the event workspace to open and may have no clear route to the authorized organizer.
+
+Suggested next action. Show which role owns event planning and where a coordinator should send event requests. Check action guides against the appropriate authorized role.
+
+[Reviewed screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-home-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-events-unavailable-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits).
 
 ## 4. Record findings during every remaining walkthrough
 
