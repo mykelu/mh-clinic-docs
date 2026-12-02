@@ -85562,6 +85562,380 @@
         "Save structured draft",
         "Open structured draft"
       ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1897",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/brands/new-wizard",
+      "feature": "Publish the reviewed setup for a direct self-pay brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Direct self-pay",
+        "Review services, then run the readiness review",
+        "Select Publish brand setup"
+      ],
+      "steps": [
+        "Choose the exact company and template. Save the identity, URL slug and parent organization with the reason for the changes.",
+        "Review the self-pay service price and client booking channel. Save the care and billing stage, then check the recorded readiness result.",
+        "Enter the publication reason. Verify the created brand and open the linked booking policies or default care pathway draft as needed."
+      ],
+      "result": "The checked Direct self-pay setup published successfully. Client access remained disabled. The default care pathway opened separately as a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized company administrator account. Save each stage with a reason and use the exact parent organization.",
+      "ui_labels": [
+        "Direct self-pay",
+        "Readiness",
+        "Publish brand setup",
+        "Brand setup published."
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1898",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/brands/new-wizard",
+      "feature": "Publish the reviewed setup for a corporate HMO and referral brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Corporate HMO / referral",
+        "Review services, then run the readiness review",
+        "Select Publish brand setup"
+      ],
+      "steps": [
+        "Choose the exact company and template. Save the identity, URL slug and parent organization with the reason for the changes.",
+        "Review the source policy snapshot, the HMO-invoice service and the approved payer contract details. Save the care and billing stage, then check the recorded readiness result.",
+        "Enter the publication reason. Verify the created brand and open the linked booking policies or default care pathway draft as needed."
+      ],
+      "result": "The checked Corporate HMO / referral setup published successfully. Client access remained disabled. The default care pathway opened separately as a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized company administrator account. Save each stage with a reason and use the exact parent organization.",
+      "ui_labels": [
+        "Corporate HMO / referral",
+        "Readiness",
+        "Publish brand setup",
+        "Brand setup published."
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1899",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/brands/new-wizard",
+      "feature": "Publish the reviewed setup for an in-house non-billable brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose In-house non-billable",
+        "Review services, then run the readiness review",
+        "Select Publish brand setup"
+      ],
+      "steps": [
+        "Choose the exact company and template. Save the identity, URL slug and parent organization with the reason for the changes.",
+        "Review the no-charge service, internal booking channel and care pathway notes. Save the care and billing stage, then check the recorded readiness result.",
+        "Enter the publication reason. Verify the created brand and open the linked booking policies or default care pathway draft as needed."
+      ],
+      "result": "The checked In-house non-billable setup published successfully. Client access remained disabled. The default care pathway opened separately as a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized company administrator account. Save each stage with a reason and use the exact parent organization.",
+      "ui_labels": [
+        "In-house non-billable",
+        "Readiness",
+        "Publish brand setup",
+        "Brand setup published."
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1900",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/brands/new-wizard",
+      "feature": "Publish the reviewed setup for a sponsored no-charge brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Sponsored EAP no-charge",
+        "Review services, then run the readiness review",
+        "Select Publish brand setup"
+      ],
+      "steps": [
+        "Choose the exact company and template. Save the identity, URL slug and parent organization with the reason for the changes.",
+        "Review the no-charge service and staff booking channel for the employee assistance program. Save the care and billing stage, then check the recorded readiness result.",
+        "Enter the publication reason. Verify the created brand and open the linked booking policies or default care pathway draft as needed."
+      ],
+      "result": "The checked Sponsored EAP no-charge setup published successfully. Client access remained disabled. The default care pathway opened separately as a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized company administrator account. Save each stage with a reason and use the exact parent organization.",
+      "ui_labels": [
+        "Sponsored EAP no-charge",
+        "Readiness",
+        "Publish brand setup",
+        "Brand setup published."
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1901",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/brands/new-wizard",
+      "feature": "Publish the reviewed setup for a hybrid care brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Hybrid care",
+        "Review services, then run the readiness review",
+        "Select Publish brand setup"
+      ],
+      "steps": [
+        "Choose the exact company and template. Save the identity, URL slug and parent organization with the reason for the changes.",
+        "Review the two services separately. Check the self-pay channel and the HMO payer details. Save the care and billing stage, then check the recorded readiness result.",
+        "Enter the publication reason. Verify the created brand and open the linked booking policies or default care pathway draft as needed."
+      ],
+      "result": "The checked Hybrid care setup published successfully. Client access remained disabled. The default care pathway opened separately as a draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an authorized company administrator account. Save each stage with a reason and use the exact parent organization.",
+      "ui_labels": [
+        "Hybrid care",
+        "Readiness",
+        "Publish brand setup",
+        "Brand setup published."
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1902",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration",
+      "feature": "Run booking diagnostics from administrator configuration",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Why can’t I book?",
+        "Choose the exact booking scenario",
+        "Select Run booking checks"
+      ],
+      "steps": [
+        "In Configuration and permissions, open the Booking diagnostics panel.",
+        "Choose the brand, service, channel and date. Enter the client age when you need an age-range check.",
+        "Review the listed booking conditions and follow the matching workspace link for the issue you need to resolve."
+      ],
+      "result": "The checked administrator saw eight booking checks and the staff-assisted guardian path for the minor. The diagnostic saved no appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the exact company and intended brand. Verify the service, professional or contract before changing any record.",
+      "ui_labels": [
+        "Why can’t I book?",
+        "Check a service and date before booking. The result does not reserve an appointment.",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1903",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/encounter-approvers",
+      "feature": "Save a clinical completion correction designation for one brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Clinical completion correction approvers",
+        "Enter the correction designation details",
+        "Select Save designation version"
+      ],
+      "steps": [
+        "Choose the brand and the intended eligible professional. Check the current designation.",
+        "Allow completion correction in the selected brand. Enter the reviewed qualification or training reference and the reason.",
+        "Reopen the exact professional and verify the saved designation and history."
+      ],
+      "result": "The checked professional had an active designation at version 1 after reload. The designation applied to correction in the selected brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the exact company and intended brand. Verify the service, professional or contract before changing any record.",
+      "ui_labels": [
+        "Clinical completion correction approvers",
+        "No designation has been granted",
+        "Save designation version",
+        "Designation v1"
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1904",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/hmo-services",
+      "feature": "Preview a contract service mapping before saving it",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Contract service mapping",
+        "Select Preview service mapping",
+        "Read Review service mapping"
+      ],
+      "steps": [
+        "Choose the correct payer contract, brand service and consultation category.",
+        "Enter the HMO contract rate and change reason. Verify the intended active status in the preview.",
+        "Check the category, service, rate and proposed version. Use Save service mapping only after review."
+      ],
+      "result": "The checked preview displayed the proposed rate and version. The separate save action was visible.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the exact company and intended brand. Verify the service, professional or contract before changing any record.",
+      "ui_labels": [
+        "Contract service mapping",
+        "Preview service mapping",
+        "Review service mapping",
+        "HMO contract rate: ₱4,150.00 · Enabled · version 1"
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1905",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/hmo-services",
+      "feature": "Preview a contract volume pricing draft before saving it",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Volume pricing drafts",
+        "Select Preview volume pricing draft",
+        "Read Review draft only"
+      ],
+      "steps": [
+        "Choose the exact contract and consultation category.",
+        "Enter the period, counting scope, rate calculation, tiers and the reason.",
+        "Check the proposed draft, then decide whether to use the separate Save volume pricing draft action."
+      ],
+      "result": "The checked preview showed the unsaved draft and the separate save action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the exact company and intended brand. Verify the service, professional or contract before changing any record.",
+      "ui_labels": [
+        "Volume-based contract pricing drafts",
+        "Preview volume pricing draft",
+        "Review draft only",
+        "Save volume pricing draft"
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1906",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/learning-hub",
+      "feature": "Publish a public Learning Hub guide",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the Learning Hub publisher",
+        "Fill in the article and select the audience",
+        "Select Publish article"
+      ],
+      "steps": [
+        "Select the intended brand. Use the reviewed article or worksheet content for that brand.",
+        "Enter the title, topic, reading time, summary and content. Review the selected visibility.",
+        "Verify the new title in the published list. Check its visibility in the intended reader workspace."
+      ],
+      "result": "The published article appeared in the checked signed-out learning library.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked administrator used the same exact brand for both visibility choices.",
+      "ui_labels": [
+        "Psychoeducation & Self-Reading Hub Publisher",
+        "Publish Guide / Homework Pack",
+        "Publish article",
+        "Synthetic public guide"
+      ]
+    },
+    {
+      "key": "administrator-publication-and-booking-previews-visual-guide-1907",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/learning-hub",
+      "feature": "Publish an entitled-only Learning Hub guide",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the Learning Hub publisher",
+        "Fill in the article and select the audience",
+        "Select Publish article"
+      ],
+      "steps": [
+        "Select the intended brand. Use the reviewed article or worksheet content for that brand.",
+        "Enter the title, topic, reading time, summary and content. Review the selected visibility.",
+        "Verify the new title in the published list. Check its visibility in the intended reader workspace."
+      ],
+      "result": "The article appeared in the administrator’s published list and was absent from the checked signed-out library.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked administrator used the same exact brand for both visibility choices.",
+      "ui_labels": [
+        "Psychoeducation & Self-Reading Hub Publisher",
+        "Publish Guide / Homework Pack",
+        "Publish article",
+        "Synthetic entitled guide"
+      ]
     }
   ],
   "revised": "2 December 2026"

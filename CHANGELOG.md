@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Admin brand publication and booking previews
+
+- Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `dcf696a7f65debf0b05ac55679461aa853a7acc5`.
+- Added 11 checked guides for brand setup publication, booking diagnostics and clinical completion correction, and reviewed contract previews, including Learning Hub visibility.
+- Coverage is 1,904 of 1,977 checked paths, with 73 pending. The findings register contains 270 entries.
+
 ## 2 December 2026: Clinical administration and prescription drafts
 
 - Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `be58e71a97297fbcdcd5d78bc10ecb7b15badea9`.

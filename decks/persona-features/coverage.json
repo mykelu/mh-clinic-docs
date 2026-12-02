@@ -43539,31 +43539,257 @@
     "exported": true
   },
   {
-    "plan_key": "4970190dc75a89c0846b",
-    "id": null,
+    "plan_key": "0315df196699a2b2e206",
+    "id": "MHD-DCK-1897",
     "persona": "company-administrator",
     "persona_name": "Company administrator",
     "application": "Clinic",
     "area": "Administration and configuration",
-    "feature": "Publish brand setup — Brand launch wizard",
+    "feature": "Publish the reviewed setup for a direct self-pay brand",
     "route": "/admin/brands/new-wizard",
     "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 13,
+    "file": "decks/persona-features/1897-company-administrator-publish-the-reviewed-setup-for-a-direct-self-pay-brand.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
+  },
+  {
+    "plan_key": "9540fb26334bd5194142",
+    "id": "MHD-DCK-1898",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish the reviewed setup for a corporate HMO and referral brand",
+    "route": "/admin/brands/new-wizard",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 13,
+    "file": "decks/persona-features/1898-company-administrator-publish-the-reviewed-setup-for-a-corporate-hmo-and-referral-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f39b08214b463430b6b9",
+    "id": "MHD-DCK-1899",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish the reviewed setup for an in-house non-billable brand",
+    "route": "/admin/brands/new-wizard",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 13,
+    "file": "decks/persona-features/1899-company-administrator-publish-the-reviewed-setup-for-an-in-house-non-billable-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8dbd3076a25282be7d7d",
+    "id": "MHD-DCK-1900",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish the reviewed setup for a sponsored no-charge brand",
+    "route": "/admin/brands/new-wizard",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 13,
+    "file": "decks/persona-features/1900-company-administrator-publish-the-reviewed-setup-for-a-sponsored-no-charge-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "38937f6f7984005e37dc",
+    "id": "MHD-DCK-1901",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish the reviewed setup for a hybrid care brand",
+    "route": "/admin/brands/new-wizard",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 14,
+    "file": "decks/persona-features/1901-company-administrator-publish-the-reviewed-setup-for-a-hybrid-care-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c3c190891cc28f70cca2",
+    "id": "MHD-DCK-1902",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Run booking diagnostics from administrator configuration",
+    "route": "/admin/configuration",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1902-company-administrator-run-booking-diagnostics-from-administrator-configuration.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e76aad5c8a4967ca9547",
+    "id": "MHD-DCK-1903",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a clinical completion correction designation for one brand",
+    "route": "/admin/encounter-approvers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1903-company-administrator-save-a-clinical-completion-correction-designation-for-one-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3e908283212b6cbddd08",
+    "id": "MHD-DCK-1904",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Preview a contract service mapping before saving it",
+    "route": "/admin/hmo-services",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1904-company-administrator-preview-a-contract-service-mapping-before-saving-it.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7a9542291701b0da97fb",
+    "id": "MHD-DCK-1905",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Preview a contract volume pricing draft before saving it",
+    "route": "/admin/hmo-services",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1905-company-administrator-preview-a-contract-volume-pricing-draft-before-saving-it.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f38dd5fb7bbfd212db2f",
+    "id": "MHD-DCK-1906",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish a public Learning Hub guide",
+    "route": "/admin/learning-hub",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1906-company-administrator-publish-a-public-learning-hub-guide.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "167dba330c7a57b111da",
+    "id": "MHD-DCK-1907",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish an entitled-only Learning Hub guide",
+    "route": "/admin/learning-hub",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1907-company-administrator-publish-an-entitled-only-learning-hub-guide.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
   },
   {
     "plan_key": "745bcad596ba5fe4e34b",
@@ -43601,33 +43827,6 @@
     "area": "Administration and configuration",
     "feature": "Retire rule — Review nutrition medication rules",
     "route": "/admin/configuration/nutrition-medication-rules",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e7ec600ff1797f1ca48c",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Run booking checks — Configuration and permissions",
-    "route": "/admin/configuration",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -43728,87 +43927,6 @@
     "exported": false
   },
   {
-    "plan_key": "d633f0179d784a08585a",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save designation version — Clinical completion correction approvers",
-    "route": "/admin/encounter-approvers",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "119a91fecbfaf952d3b2",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Preview service mapping — Contract service mapping",
-    "route": "/admin/hmo-services",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e0401a231859fa14b5ed",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Preview volume pricing draft — Contract service mapping",
-    "route": "/admin/hmo-services",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "5f253b1a9b583e3a11c3",
     "id": null,
     "persona": "company-administrator",
@@ -43817,33 +43935,6 @@
     "area": "Administration and configuration",
     "feature": "Review mapping — Integration status",
     "route": "/admin/integration-status",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "507c8977518060c55333",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Publish article — Psychoeducation & Self-Reading Hub Publisher",
-    "route": "/admin/learning-hub",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

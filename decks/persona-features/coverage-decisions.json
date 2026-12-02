@@ -19431,6 +19431,120 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4970190dc75a89c0846b",
+          "route": "/admin/brands/new-wizard",
+          "feature": "Publish brand setup — Brand launch wizard",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/brands/new-wizard",
+        "feature": "Publish the reviewed setup for a direct self-pay brand",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e7ec600ff1797f1ca48c",
+          "route": "/admin/configuration",
+          "feature": "Run booking checks — Configuration and permissions",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration",
+        "feature": "Run booking diagnostics from administrator configuration",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d633f0179d784a08585a",
+          "route": "/admin/encounter-approvers",
+          "feature": "Save designation version — Clinical completion correction approvers",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/encounter-approvers",
+        "feature": "Save a clinical completion correction designation for one brand",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "119a91fecbfaf952d3b2",
+          "route": "/admin/hmo-services",
+          "feature": "Preview service mapping — Contract service mapping",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-services",
+        "feature": "Preview a contract service mapping before saving it",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e0401a231859fa14b5ed",
+          "route": "/admin/hmo-services",
+          "feature": "Preview volume pricing draft — Contract service mapping",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/hmo-services",
+        "feature": "Preview a contract volume pricing draft before saving it",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "507c8977518060c55333",
+          "route": "/admin/learning-hub",
+          "feature": "Publish article — Psychoeducation & Self-Reading Hub Publisher",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/learning-hub",
+        "feature": "Publish a public Learning Hub guide",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

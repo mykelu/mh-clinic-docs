@@ -154,6 +154,22 @@ Confirm the intended brand and current revision. Use the separate reviewed chang
 - Company administrator · [Review and save a clinical follow-up reviewer designation](../decks/persona-features/1893-company-administrator-review-and-save-a-clinical-follow-up-reviewer-designation.md)
 - Company administrator · [Review and save revocation of a clinical follow-up reviewer designation](../decks/persona-features/1894-company-administrator-review-and-save-revocation-of-a-clinical-follow-up-reviewer-designatio.md)
 
+### Checked brand publication, configuration and previews
+
+Use the exact brand, service or professional in each workspace. Publishing a brand setup has a separate client-access handoff. Booking diagnostics and contract previews have their own review and save states.
+
+- Company administrator · [Publish the reviewed setup for a direct self-pay brand](../decks/persona-features/1897-company-administrator-publish-the-reviewed-setup-for-a-direct-self-pay-brand.md)
+- Company administrator · [Publish the reviewed setup for a corporate HMO and referral brand](../decks/persona-features/1898-company-administrator-publish-the-reviewed-setup-for-a-corporate-hmo-and-referral-brand.md)
+- Company administrator · [Publish the reviewed setup for an in-house non-billable brand](../decks/persona-features/1899-company-administrator-publish-the-reviewed-setup-for-an-in-house-non-billable-brand.md)
+- Company administrator · [Publish the reviewed setup for a sponsored no-charge brand](../decks/persona-features/1900-company-administrator-publish-the-reviewed-setup-for-a-sponsored-no-charge-brand.md)
+- Company administrator · [Publish the reviewed setup for a hybrid care brand](../decks/persona-features/1901-company-administrator-publish-the-reviewed-setup-for-a-hybrid-care-brand.md)
+- Company administrator · [Run booking diagnostics from administrator configuration](../decks/persona-features/1902-company-administrator-run-booking-diagnostics-from-administrator-configuration.md)
+- Company administrator · [Save a clinical completion correction designation for one brand](../decks/persona-features/1903-company-administrator-save-a-clinical-completion-correction-designation-for-one-brand.md)
+- Company administrator · [Preview a contract service mapping before saving it](../decks/persona-features/1904-company-administrator-preview-a-contract-service-mapping-before-saving-it.md)
+- Company administrator · [Preview a contract volume pricing draft before saving it](../decks/persona-features/1905-company-administrator-preview-a-contract-volume-pricing-draft-before-saving-it.md)
+- Company administrator · [Publish a public Learning Hub guide](../decks/persona-features/1906-company-administrator-publish-a-public-learning-hub-guide.md)
+- Company administrator · [Publish an entitled-only Learning Hub guide](../decks/persona-features/1907-company-administrator-publish-an-entitled-only-learning-hub-guide.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

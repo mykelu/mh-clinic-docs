@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,893 / 1,972 checked task paths (96.0%)**, 7,714 reviewed images and 79 pending Clinic candidates. Use the [1,893-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,904 / 1,977 checked task paths (96.3%)**, 7,811 reviewed images and 73 pending Clinic candidates. Use the [1,904-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -285,6 +285,11 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-263](#f-263) | The encoding revocation reason lives above the current-designations list | Observed workflow · Verified in GCP QA | Medium |
 | [F-264](#f-264) | A reviewer designation and access to the individual client are separate | Observed workflow · Verified in GCP QA | Medium |
 | [F-265](#f-265) | Plain-text and structured prescription drafts reopen through different controls | Observed workflow · Verified in GCP QA | Medium |
+| [F-266](#f-266) | Publishing brand setup leaves client access disabled | Observed workflow · Verified in GCP QA | Medium |
+| [F-267](#f-267) | The administrator booking diagnostic sends a minor to a different staff workspace | Observed workflow · Verified in GCP QA | Medium |
+| [F-268](#f-268) | Completion correction authority is recorded separately from clinical reviewer designation | Observed workflow · Verified in GCP QA | Medium |
+| [F-269](#f-269) | Contract service mapping and volume draft previews have separate save actions | Observed workflow · Verified in GCP QA | Medium |
+| [F-270](#f-270) | Learning Hub publication and signed-out visibility are separate checks | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -508,7 +513,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 79 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 73 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3467,6 +3472,66 @@ Reader or process impact. A coordinator can look for the same edit action on bot
 Suggested next action. Give each row an explicit draft type beside its edit or open action and preserve the unsigned status.
 
 [Reviewed screenshot](assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-readback-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-structured-readback-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-unsigned-prescription-drafts).
+
+### F-266
+
+**Publishing brand setup leaves client access disabled** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. All five checked templates created the brand only after Publish brand setup. The resulting setup kept client self-service disabled, and the default care pathway was a separate draft.
+
+Reader or process impact. An administrator can read Brand setup published as confirmation that clients can already book or that the draft pathway is live.
+
+Suggested next action. Show client access status and the separate pathway draft status beside the publication result. Keep the next setup links available.
+
+[Reviewed screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-direct-selfpay-published-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-direct-selfpay-access-handoff-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews).
+
+### F-267
+
+**The administrator booking diagnostic sends a minor to a different staff workspace** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked administrator saw the staff-assisted guardian requirement and the link pointed to the same brand’s guardian enrollment path. Eight diagnostic conditions were shown. No appointment was reserved.
+
+Reader or process impact. An administrator can expect to resolve the age finding inside configuration or assume a date entered in the form is held.
+
+Suggested next action. Make the destination and brand clear on the guardian handoff and keep the read-only status visible at the results.
+
+[Reviewed screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-diagnostic-minor-result-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-diagnostic-next-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews).
+
+### F-268
+
+**Completion correction authority is recorded separately from clinical reviewer designation** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked administrator saved completion correction designation version 1 in its own workspace. The clinical follow-up reviewer had a distinct workspace and revision history.
+
+Reader or process impact. Staff may rely on a generic reviewer designation for two separately recorded responsibilities.
+
+Suggested next action. Use the full responsibility label in administrative navigation and handoff materials.
+
+[Reviewed screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-approver-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-approver-retained-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews).
+
+### F-269
+
+**Contract service mapping and volume draft previews have separate save actions** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked service mapping preview showed the proposed mapping rate and version. The volume preview showed Review draft only and a separate Save volume pricing draft action.
+
+Reader or process impact. An administrator may expect a volume draft to set the active service contract rate or apply to current bookings.
+
+Suggested next action. Name the record affected by each preview and show whether a later save activates pricing.
+
+[Reviewed screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-hmo-service-review-result-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-hmo-volume-draft-scope-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews).
+
+### F-270
+
+**Learning Hub publication and signed-out visibility are separate checks** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked public article and entitled-only article both appeared in the publisher’s list. Only the public article was visible in the signed-out learning library.
+
+Reader or process impact. A designer may use the publisher’s list as proof that all readers can open the published content.
+
+Suggested next action. Keep the audience label in the publisher list and verify the matching reader experience during handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-learning-public-retained-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-learning-entitled-only-retained-2026-12-02.png) · [Signed-out reader screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-learning-public-visitor-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews).
 
 ## 4. Record findings during every remaining walkthrough
 

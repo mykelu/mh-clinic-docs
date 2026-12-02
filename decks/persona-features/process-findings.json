@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 79 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 73 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2651,6 +2651,56 @@
       "impact": "A coordinator can look for the same edit action on both records and miss the saved structured draft.",
       "suggested_next_action": "Give each row an explicit draft type beside its edit or open action and preserve the unsigned status.",
       "evidence": "personas/02-front-desk-coordinator.md#checked-unsigned-prescription-drafts"
+    },
+    {
+      "id": "F-266",
+      "category": "Publishing brand setup leaves client access disabled",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "All five checked templates created the brand only after Publish brand setup. The resulting setup kept client self-service disabled, and the default care pathway was a separate draft.",
+      "impact": "An administrator can read Brand setup published as confirmation that clients can already book or that the draft pathway is live.",
+      "suggested_next_action": "Show client access status and the separate pathway draft status beside the publication result. Keep the next setup links available.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews"
+    },
+    {
+      "id": "F-267",
+      "category": "The administrator booking diagnostic sends a minor to a different staff workspace",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked administrator saw the staff-assisted guardian requirement and the link pointed to the same brand’s guardian enrollment path. Eight diagnostic conditions were shown. No appointment was reserved.",
+      "impact": "An administrator can expect to resolve the age finding inside configuration or assume a date entered in the form is held.",
+      "suggested_next_action": "Make the destination and brand clear on the guardian handoff and keep the read-only status visible at the results.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews"
+    },
+    {
+      "id": "F-268",
+      "category": "Completion correction authority is recorded separately from clinical reviewer designation",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked administrator saved completion correction designation version 1 in its own workspace. The clinical follow-up reviewer had a distinct workspace and revision history.",
+      "impact": "Staff may rely on a generic reviewer designation for two separately recorded responsibilities.",
+      "suggested_next_action": "Use the full responsibility label in administrative navigation and handoff materials.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews"
+    },
+    {
+      "id": "F-269",
+      "category": "Contract service mapping and volume draft previews have separate save actions",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked service mapping preview showed the proposed mapping rate and version. The volume preview showed Review draft only and a separate Save volume pricing draft action.",
+      "impact": "An administrator may expect a volume draft to set the active service contract rate or apply to current bookings.",
+      "suggested_next_action": "Name the record affected by each preview and show whether a later save activates pricing.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews"
+    },
+    {
+      "id": "F-270",
+      "category": "Learning Hub publication and signed-out visibility are separate checks",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked public article and entitled-only article both appeared in the publisher’s list. Only the public article was visible in the signed-out learning library.",
+      "impact": "A designer may use the publisher’s list as proof that all readers can open the published content.",
+      "suggested_next_action": "Keep the audience label in the publisher list and verify the matching reader experience during handoff.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews"
     }
   ]
 }
