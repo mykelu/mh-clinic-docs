@@ -209757,5 +209757,3293 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychologist-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f44e772d30a52593aead1851c31e83fa621d6bacc1f47d24c1cd055a1a4176a9",
+    "alt": "Clinical supervision",
+    "guide_features": [
+      "Find the supervision request form for the saved note"
+    ],
+    "guide_steps": {
+      "Find the supervision request form for the saved note": 1
+    },
+    "guide_phases": {
+      "Find the supervision request form for the saved note": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-prepare-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eb23bce2053ffa5f3b0f6cef20d220b5d3310b331cfd49b073fa53de1e3c8624",
+    "alt": "Prepare a focused supervision request",
+    "guide_features": [
+      "Find the supervision request form for the saved note",
+      "Submit a reviewed supervision request with the note body private"
+    ],
+    "guide_steps": {
+      "Find the supervision request form for the saved note": 2,
+      "Submit a reviewed supervision request with the note body private": 1
+    },
+    "guide_phases": {
+      "Find the supervision request form for the saved note": [
+        "form",
+        "result"
+      ],
+      "Submit a reviewed supervision request with the note body private": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-review-request-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b56528bdd209a978bc08d33286faf54563e4f6cf4ae7a9a4647b97771be72fa",
+    "alt": "Review supervision request",
+    "guide_features": [
+      "Find the supervision request form for the saved note",
+      "Submit a reviewed supervision request with the note body private"
+    ],
+    "guide_steps": {
+      "Find the supervision request form for the saved note": 3,
+      "Submit a reviewed supervision request with the note body private": 2
+    },
+    "guide_phases": {
+      "Find the supervision request form for the saved note": [
+        "action"
+      ],
+      "Submit a reviewed supervision request with the note body private": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-author-request-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "54ecb05f562264340f5eed7fc0de0aa5bd42d742d7e59c3f0df57013e1e914a1",
+    "alt": "Confirm reviewed supervision change",
+    "guide_features": [
+      "Submit a reviewed supervision request with the note body private"
+    ],
+    "guide_steps": {
+      "Submit a reviewed supervision request with the note body private": 3
+    },
+    "guide_phases": {
+      "Submit a reviewed supervision request with the note body private": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-author-submitted-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30f7859b213a916e7ce99f832a0d31e80d832e51c9e0432d8ceb4e83b5070315",
+    "alt": "Source share: not active. Current assignment, qualification and MFA are checked on every source read.",
+    "guide_features": [
+      "Submit a reviewed supervision request with the note body private"
+    ],
+    "guide_steps": {
+      "Submit a reviewed supervision request with the note body private": 0
+    },
+    "guide_phases": {
+      "Submit a reviewed supervision request with the note body private": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-author-request-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ce47c4e2641d15085830464a244a8e346dc065d47f8adac512939a00ecdb7f51",
+    "alt": "Review supervision change",
+    "guide_features": [
+      "Submit a reviewed supervision request with the note body private"
+    ],
+    "guide_steps": {
+      "Submit a reviewed supervision request with the note body private": 0
+    },
+    "guide_phases": {
+      "Submit a reviewed supervision request with the note body private": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-author-feedback-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f49096ee174ac26e97ba54894d00949ea0f026dbd340fa6e135825487068252c",
+    "alt": "Author review of feedback",
+    "guide_features": [
+      "Acknowledge the assigned supervisor’s feedback"
+    ],
+    "guide_steps": {
+      "Acknowledge the assigned supervisor’s feedback": 1
+    },
+    "guide_phases": {
+      "Acknowledge the assigned supervisor’s feedback": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-author-review-ack-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f8a27803b12e027499f79d049e352f884d08adf3f89d616d7cb320c7d385467",
+    "alt": "Review feedback acknowledgement",
+    "guide_features": [
+      "Acknowledge the assigned supervisor’s feedback"
+    ],
+    "guide_steps": {
+      "Acknowledge the assigned supervisor’s feedback": 2
+    },
+    "guide_phases": {
+      "Acknowledge the assigned supervisor’s feedback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-author-ack-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1acb9cba9ee2685b7ad5afed8de4b44687da057a421dd997d493a65639d5ae01",
+    "alt": "Confirm reviewed supervision change",
+    "guide_features": [
+      "Acknowledge the assigned supervisor’s feedback"
+    ],
+    "guide_steps": {
+      "Acknowledge the assigned supervisor’s feedback": 3
+    },
+    "guide_phases": {
+      "Acknowledge the assigned supervisor’s feedback": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-author-completed-actions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cdbf873f55ead358abe982d534bc0e48636efb141b8e35d8727fa29a609bac10",
+    "alt": "Review completed actions",
+    "guide_features": [
+      "Acknowledge the assigned supervisor’s feedback"
+    ],
+    "guide_steps": {
+      "Acknowledge the assigned supervisor’s feedback": 0
+    },
+    "guide_phases": {
+      "Acknowledge the assigned supervisor’s feedback": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-author-ack-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ce47c4e2641d15085830464a244a8e346dc065d47f8adac512939a00ecdb7f51",
+    "alt": "Review supervision change",
+    "guide_features": [
+      "Acknowledge the assigned supervisor’s feedback"
+    ],
+    "guide_steps": {
+      "Acknowledge the assigned supervisor’s feedback": 0
+    },
+    "guide_phases": {
+      "Acknowledge the assigned supervisor’s feedback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f44e772d30a52593aead1851c31e83fa621d6bacc1f47d24c1cd055a1a4176a9",
+    "alt": "Clinical supervision",
+    "guide_features": [
+      "Open an assigned request when the source note is private"
+    ],
+    "guide_steps": {
+      "Open an assigned request when the source note is private": 1
+    },
+    "guide_phases": {
+      "Open an assigned request when the source note is private": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-queue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6d97f42e1475954ba35593323defb43740b8a8a044e31bab850abda998e864af",
+    "alt": "My supervision requests",
+    "guide_features": [
+      "Open an assigned request when the source note is private"
+    ],
+    "guide_steps": {
+      "Open an assigned request when the source note is private": 2
+    },
+    "guide_phases": {
+      "Open an assigned request when the source note is private": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-read-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "58b8e383616a6e3b20b306579546bfbb005186e01a14c6e924399da4f1af994e",
+    "alt": "Read selected shared note revision",
+    "guide_features": [
+      "Open an assigned request when the source note is private"
+    ],
+    "guide_steps": {
+      "Open an assigned request when the source note is private": 3
+    },
+    "guide_phases": {
+      "Open an assigned request when the source note is private": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-ack-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "85650afdaa69b03d7f4ca1bbf19a8e42f87554582c5a9bea2c29ff1ccab3755f",
+    "alt": "Review acknowledgement",
+    "guide_features": [
+      "Acknowledge and start review of an assigned supervision request"
+    ],
+    "guide_steps": {
+      "Acknowledge and start review of an assigned supervision request": 1
+    },
+    "guide_phases": {
+      "Acknowledge and start review of an assigned supervision request": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-ack-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1acb9cba9ee2685b7ad5afed8de4b44687da057a421dd997d493a65639d5ae01",
+    "alt": "Confirm reviewed supervision change",
+    "guide_features": [
+      "Acknowledge and start review of an assigned supervision request"
+    ],
+    "guide_steps": {
+      "Acknowledge and start review of an assigned supervision request": 2
+    },
+    "guide_phases": {
+      "Acknowledge and start review of an assigned supervision request": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-start-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1acb9cba9ee2685b7ad5afed8de4b44687da057a421dd997d493a65639d5ae01",
+    "alt": "Confirm reviewed supervision change",
+    "guide_features": [
+      "Acknowledge and start review of an assigned supervision request"
+    ],
+    "guide_steps": {
+      "Acknowledge and start review of an assigned supervision request": 3
+    },
+    "guide_phases": {
+      "Acknowledge and start review of an assigned supervision request": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-feedback-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "660339878bc513e873c8fef63e9cfb9252d6e8e778f790e3fad041651a3667fa",
+    "alt": "Attributed supervisor feedback",
+    "guide_features": [
+      "Acknowledge and start review of an assigned supervision request",
+      "Issue attributed feedback on the exact supervision request"
+    ],
+    "guide_steps": {
+      "Acknowledge and start review of an assigned supervision request": 0,
+      "Issue attributed feedback on the exact supervision request": 1
+    },
+    "guide_phases": {
+      "Acknowledge and start review of an assigned supervision request": [
+        "result"
+      ],
+      "Issue attributed feedback on the exact supervision request": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-ack-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ce47c4e2641d15085830464a244a8e346dc065d47f8adac512939a00ecdb7f51",
+    "alt": "Review supervision change",
+    "guide_features": [
+      "Acknowledge and start review of an assigned supervision request"
+    ],
+    "guide_steps": {
+      "Acknowledge and start review of an assigned supervision request": 0
+    },
+    "guide_phases": {
+      "Acknowledge and start review of an assigned supervision request": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-start-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ce47c4e2641d15085830464a244a8e346dc065d47f8adac512939a00ecdb7f51",
+    "alt": "Review supervision change",
+    "guide_features": [
+      "Acknowledge and start review of an assigned supervision request"
+    ],
+    "guide_steps": {
+      "Acknowledge and start review of an assigned supervision request": 0
+    },
+    "guide_phases": {
+      "Acknowledge and start review of an assigned supervision request": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-review-feedback-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e4e93da2d2527f978ede5a386a7ae17508eb4ce3bce41d11e8f0e89fc3edb825",
+    "alt": "Review supervisor feedback",
+    "guide_features": [
+      "Issue attributed feedback on the exact supervision request"
+    ],
+    "guide_steps": {
+      "Issue attributed feedback on the exact supervision request": 2
+    },
+    "guide_phases": {
+      "Issue attributed feedback on the exact supervision request": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-feedback-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1acb9cba9ee2685b7ad5afed8de4b44687da057a421dd997d493a65639d5ae01",
+    "alt": "Confirm reviewed supervision change",
+    "guide_features": [
+      "Issue attributed feedback on the exact supervision request"
+    ],
+    "guide_steps": {
+      "Issue attributed feedback on the exact supervision request": 3
+    },
+    "guide_phases": {
+      "Issue attributed feedback on the exact supervision request": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-feedback-issued-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d83c0dba48049e986c6c356964bbfcc563bfa88957da9cc89d94c08221aba7fa",
+    "alt": "Feedback issued · request revision 4",
+    "guide_features": [
+      "Issue attributed feedback on the exact supervision request"
+    ],
+    "guide_steps": {
+      "Issue attributed feedback on the exact supervision request": 0
+    },
+    "guide_phases": {
+      "Issue attributed feedback on the exact supervision request": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-supervisor-feedback-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/supervision",
+    "guide_routes": [
+      "/professional/supervision"
+    ],
+    "persona": "clinical-supervisor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinical supervisor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ce47c4e2641d15085830464a244a8e346dc065d47f8adac512939a00ecdb7f51",
+    "alt": "Review supervision change",
+    "guide_features": [
+      "Issue attributed feedback on the exact supervision request"
+    ],
+    "guide_steps": {
+      "Issue attributed feedback on the exact supervision request": 0
+    },
+    "guide_phases": {
+      "Issue attributed feedback on the exact supervision request": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-observations-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9a3d19cd9416528cbd9db0ff14d1c3b90e6ed4ee9f52f889319f1ecab4499010",
+    "alt": "Record measurement",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 1
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-observations-value-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "46e73cb38b5a0b46eecca2b55fc7ea75164cd885e53bb4e2f16d65fbfceb113a",
+    "alt": "Weight (kg)",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 2
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-observations-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ed9e9a58383f6f6b1824e933b3a5fca4985c8486163f75d6a1bd80a00519801e",
+    "alt": "Sign and save observation",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 3
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-observations-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0807f97cbc4a94885845cc0b29d74d01d988d7c4ad2ccf748c649344d6180689",
+    "alt": "BMI 22.2 kg/m²",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 0
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-observations-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41a0bbe43d3a7e6d9dab0d2279863f9ad934c10659a2a653d6f75276393e9f6f",
+    "alt": "Signed observation saved.",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 0
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-domain-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "431fa4935cda340c9cf14c51de214eb4aa4aa72137e57c4269982118a08eacbd",
+    "alt": "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 1
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-habit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "702147f275bdf9426bcf1cb77c99b6c8bdc88d01bc60c224fe26c8bc2eb2c83d",
+    "alt": "Specific habit",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 2
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8f60d67ce39736ea634183dece68906a241af5d3977e2e4b6d2e868761df99b",
+    "alt": "Sign and share",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 3
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14db142ba91c5153408d2d66cbfa65656c38b43b8f585642be57aa9b950a866a",
+    "alt": "Current shared plan · revision 1",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 0
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d913e0193564e12aeb59fe472ff12ad6b4dbaa5a9cbb5fcf848c816cfd7dcd6",
+    "alt": "Lifestyle plan shared.",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 0
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-aims-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "59acd5d9e458e95e8df4982705738abca9b3ff09656fe2e7041d7b1a5daf7a1e",
+    "alt": "Synthetic reviewed AIMS form · form revision 1",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 1
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-aims-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f962a5363cbacadf1133f49a00d26e0d1454c77069c0cd4dbdefd241b1a27a5",
+    "alt": "Movement item 1 Choose score 0 1 2 3 4",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 2
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-aims-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "742a70720486e9be3bb31244544f296b09bfa218a06cc0f17b0ecf7c1dc1fd7b",
+    "alt": "Sign and record AIMS score",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 3
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-aims-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae9239712c2696741e2d046c7327af67d83927d98859bf85438e92c4b819b910",
+    "alt": "Saved movement subtotal 7 / 28 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 0
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-gass-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "420402dbe5507e4ed520cfad8cbee04cbc8a3ca95f830429aa72c485c8a273aa",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 21",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 1
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-gass-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "76b36c2c557af83a2599a0825ba1cb2f4141389975f6ca914dce473eebe2eff8",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 21",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 2
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-gass-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3991dc6fa30efc139365cc7e8c07c2678c5e65eb66ec683def32d24ecb96ad92",
+    "alt": "Sign and record GASS score",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 3
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-gass-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "273b35bc4973905f845950b3212b926d753b102aa6bde7c50f71402d64e9aef5",
+    "alt": "Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-gass-weight-award-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f73a306c596c237bcaeba103e9916b855c36fb34ee6a2311ae7b26911996ec0c",
+    "alt": "Item 22 awarded points Choose points 0 3",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-observations-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9edd0f0d2d1bcf8db036efb4d0b387d342d206f335904b31b8642f66a8f98d6a",
+    "alt": "Record measurement",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 1
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-observations-value-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bdecf3c154a62dd8fb069d679cc2232284485d78d053b8ab6a86e80794441e86",
+    "alt": "Weight (kg)",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 2
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-observations-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7677a2345f5f12d9131d91c4f075ba1bc7eacfd1ae3640aab29fc2a345e4ee7",
+    "alt": "Sign and save observation",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 3
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-observations-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "58e2e3968900edfcb30d72705b5ea75b0cc1fbd989ac902d4cce6c343e92e431",
+    "alt": "BMI 22.2 kg/m²",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 0
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-observations-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c0fb99c2b251036386dd9040c066d5b9ed5022f3e76f03fd434b0b40ca0cfb2d",
+    "alt": "Signed observation saved.",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 0
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-plans-domain-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "725ac4153219f00c22536cf77cb3a938040f60d700555d4effb12416d088e60a",
+    "alt": "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 1
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-plans-habit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fac9167548229ef98c4963424548d964a27abeccb2faab7c77e3262ca1d604c6",
+    "alt": "Specific habit",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 2
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-plans-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3694ac556481a6bd580b789a0556d250650ecada20addd47cfb86933edf4711c",
+    "alt": "Sign and share",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 3
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-plans-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "36f34282f0b8f242f7c57a7bb48e2f755ea7e3ab9a9637323a18cc25ca403731",
+    "alt": "Current shared plan · revision 1",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 0
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-plans-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1c54bd3e3e7fa78aa8c70c83fce845da9f562fe640f9c4f08a898114979df3e2",
+    "alt": "Lifestyle plan shared.",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 0
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-aims-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8040b0d4534e6ef629e702821f345cd85d470ea03708c0e8e70791d5411ff396",
+    "alt": "Synthetic reviewed AIMS form · form revision 1",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 1
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-aims-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8aa8510a0ccf84cd990c7f8ef65c63c4c8b0cf34b9b8fa908007054757997523",
+    "alt": "Movement item 1 Choose score 0 1 2 3 4",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 2
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-aims-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7654d0295d9e014baa08152c348833aa20b23c9a8fd21db2403fd0654a80f7da",
+    "alt": "Sign and record AIMS score",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 3
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-aims-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a4aebb0667e63645efe4d8b945c92ca224f5b5cc87bf5b8a724505162bed43c",
+    "alt": "Saved movement subtotal 7 / 28 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 0
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-gass-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "75e9352ef9ae08fb784e15b6b3c8ce69fc81fe974bf6a80d69c527265354bc93",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 21",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 1
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-gass-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "faf66c3ca1f8bcb38fd1acaddbcc0fee4cf1e5f52c94bd65504a1ffe494ef271",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 21",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 2
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-gass-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "96f8d4c6461ff11812671f61aa4fc8fad11a2d54023c09c2ca6db351f044e742",
+    "alt": "Sign and record GASS score",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 3
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-gass-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "27b3e3e12e0c16cf51d21d907448ab0013f5e58f0ad44e5b4052ef07ee048647",
+    "alt": "Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-gass-weight-award-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6147f8fa76bba2c7a1d3a961b151d4fbbf49e41a0c7f0966992dd13e75cc5082",
+    "alt": "Item 22 awarded points Choose points 0 3",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-observations-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9edd0f0d2d1bcf8db036efb4d0b387d342d206f335904b31b8642f66a8f98d6a",
+    "alt": "Record measurement",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 1
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-observations-value-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bdecf3c154a62dd8fb069d679cc2232284485d78d053b8ab6a86e80794441e86",
+    "alt": "Weight (kg)",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 2
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-observations-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7677a2345f5f12d9131d91c4f075ba1bc7eacfd1ae3640aab29fc2a345e4ee7",
+    "alt": "Sign and save observation",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 3
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-observations-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "58e2e3968900edfcb30d72705b5ea75b0cc1fbd989ac902d4cce6c343e92e431",
+    "alt": "BMI 22.2 kg/m²",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 0
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-observations-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c0fb99c2b251036386dd9040c066d5b9ed5022f3e76f03fd434b0b40ca0cfb2d",
+    "alt": "Signed observation saved.",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 0
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-plans-domain-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "725ac4153219f00c22536cf77cb3a938040f60d700555d4effb12416d088e60a",
+    "alt": "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 1
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-plans-habit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fac9167548229ef98c4963424548d964a27abeccb2faab7c77e3262ca1d604c6",
+    "alt": "Specific habit",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 2
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-plans-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3694ac556481a6bd580b789a0556d250650ecada20addd47cfb86933edf4711c",
+    "alt": "Sign and share",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 3
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-plans-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "36f34282f0b8f242f7c57a7bb48e2f755ea7e3ab9a9637323a18cc25ca403731",
+    "alt": "Current shared plan · revision 1",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 0
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-plans-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1c54bd3e3e7fa78aa8c70c83fce845da9f562fe640f9c4f08a898114979df3e2",
+    "alt": "Lifestyle plan shared.",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 0
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-aims-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8040b0d4534e6ef629e702821f345cd85d470ea03708c0e8e70791d5411ff396",
+    "alt": "Synthetic reviewed AIMS form · form revision 1",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 1
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-aims-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8aa8510a0ccf84cd990c7f8ef65c63c4c8b0cf34b9b8fa908007054757997523",
+    "alt": "Movement item 1 Choose score 0 1 2 3 4",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 2
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-aims-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7654d0295d9e014baa08152c348833aa20b23c9a8fd21db2403fd0654a80f7da",
+    "alt": "Sign and record AIMS score",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 3
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-aims-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a4aebb0667e63645efe4d8b945c92ca224f5b5cc87bf5b8a724505162bed43c",
+    "alt": "Saved movement subtotal 7 / 28 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign an AIMS score from the released form"
+    ],
+    "guide_steps": {
+      "Sign an AIMS score from the released form": 0
+    },
+    "guide_phases": {
+      "Sign an AIMS score from the released form": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "75e9352ef9ae08fb784e15b6b3c8ce69fc81fe974bf6a80d69c527265354bc93",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 21",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 1
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "faf66c3ca1f8bcb38fd1acaddbcc0fee4cf1e5f52c94bd65504a1ffe494ef271",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 21",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 2
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "96f8d4c6461ff11812671f61aa4fc8fad11a2d54023c09c2ca6db351f044e742",
+    "alt": "Sign and record GASS score",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 3
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "27b3e3e12e0c16cf51d21d907448ab0013f5e58f0ad44e5b4052ef07ee048647",
+    "alt": "Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-weight-award-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6147f8fa76bba2c7a1d3a961b151d4fbbf49e41a0c7f0966992dd13e75cc5082",
+    "alt": "Item 22 awarded points Choose points 0 3",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 21"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 21": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 21": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9a3d19cd9416528cbd9db0ff14d1c3b90e6ed4ee9f52f889319f1ecab4499010",
+    "alt": "Record measurement",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 1
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-value-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "46e73cb38b5a0b46eecca2b55fc7ea75164cd885e53bb4e2f16d65fbfceb113a",
+    "alt": "Weight (kg)",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 2
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ed9e9a58383f6f6b1824e933b3a5fca4985c8486163f75d6a1bd80a00519801e",
+    "alt": "Sign and save observation",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 3
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0807f97cbc4a94885845cc0b29d74d01d988d7c4ad2ccf748c649344d6180689",
+    "alt": "BMI 22.2 kg/m²",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback",
+      "Recognize when an appointment AIMS score needs a brand release",
+      "Recognize when an appointment GASS score needs a brand release"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 0,
+      "Recognize when an appointment AIMS score needs a brand release": 3,
+      "Recognize when an appointment GASS score needs a brand release": 3
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "result"
+      ],
+      "Recognize when an appointment AIMS score needs a brand release": [
+        "action"
+      ],
+      "Recognize when an appointment GASS score needs a brand release": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41a0bbe43d3a7e6d9dab0d2279863f9ad934c10659a2a653d6f75276393e9f6f",
+    "alt": "Signed observation saved.",
+    "guide_features": [
+      "Sign an appointment monitoring observation and verify its readback"
+    ],
+    "guide_steps": {
+      "Sign an appointment monitoring observation and verify its readback": 0
+    },
+    "guide_phases": {
+      "Sign an appointment monitoring observation and verify its readback": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-plans-domain-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00496940c47530c581d4eb43f5393e4c09199558ec1ffc3c1124e9e922808204",
+    "alt": "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 1
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-plans-habit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4551231320af8441661d34430b982d617e9409309f7f8de79122e1386dfc074f",
+    "alt": "Specific habit",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 2
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-plans-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "814817bc269476fc7441947a54f129011cf7b64bdfccd4e7c729a3bd7daa5cac",
+    "alt": "Sign and share",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 3
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-plans-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14db142ba91c5153408d2d66cbfa65656c38b43b8f585642be57aa9b950a866a",
+    "alt": "Current shared plan · revision 1",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 0
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-plans-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "124ed2468eb63819c20f3aeea4265028be3284bcd570e4ab3cecbd1f27b9e3cb",
+    "alt": "Lifestyle plan shared.",
+    "guide_features": [
+      "Sign and share a reviewed lifestyle plan from Session notes"
+    ],
+    "guide_steps": {
+      "Sign and share a reviewed lifestyle plan from Session notes": 0
+    },
+    "guide_phases": {
+      "Sign and share a reviewed lifestyle plan from Session notes": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-appointment-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c035ccda83ae85c23e7f062fc3b828412535009426b2f4d3ed179a87eb18a6fc",
+    "alt": "Session notes",
+    "guide_features": [
+      "Recognize when an appointment AIMS score needs a brand release",
+      "Recognize when an appointment GASS score needs a brand release"
+    ],
+    "guide_steps": {
+      "Recognize when an appointment AIMS score needs a brand release": 1,
+      "Recognize when an appointment GASS score needs a brand release": 1
+    },
+    "guide_phases": {
+      "Recognize when an appointment AIMS score needs a brand release": [
+        "entry"
+      ],
+      "Recognize when an appointment GASS score needs a brand release": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-aims-missing-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "612eb7234e5e7ebaab1b88602654ae0ea228b05f5bc517d5a655c3df9294ea6c",
+    "alt": "This brand needs a current AIMS-12 form and scoring release before new scores can be recorded.",
+    "guide_features": [
+      "Recognize when an appointment AIMS score needs a brand release"
+    ],
+    "guide_steps": {
+      "Recognize when an appointment AIMS score needs a brand release": 2
+    },
+    "guide_phases": {
+      "Recognize when an appointment AIMS score needs a brand release": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-gass-missing-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21abd17da93d278b686faf6bcc9205694fd2c6955f0dfccdd5605fb61b2abd7d",
+    "alt": "This brand needs a current GASS form and scoring release before new scores can be recorded.",
+    "guide_features": [
+      "Recognize when an appointment GASS score needs a brand release"
+    ],
+    "guide_steps": {
+      "Recognize when an appointment GASS score needs a brand release": 2
+    },
+    "guide_phases": {
+      "Recognize when an appointment GASS score needs a brand release": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-item20-gass-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "420402dbe5507e4ed520cfad8cbee04cbc8a3ca95f830429aa72c485c8a273aa",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 1
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-item20-gass-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df8ce8cf1b52e0cc6c93b59165a45ae54c5da4e95839743bf020a87ceff702b2",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 2
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-item20-gass-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3991dc6fa30efc139365cc7e8c07c2678c5e65eb66ec683def32d24ecb96ad92",
+    "alt": "Sign and record GASS score",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 3
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-item20-gass-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6d7e2e3b6ff54719558a1b3f297a702998435b5a5bda91a4e90446166b6ab47b",
+    "alt": "Saved total 23 / 63 · Form uses item 20 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-item20-gass-weight-award-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f73a306c596c237bcaeba103e9916b855c36fb34ee6a2311ae7b26911996ec0c",
+    "alt": "Item 22 awarded points Choose points 0 3",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-item20-gass-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "75e9352ef9ae08fb784e15b6b3c8ce69fc81fe974bf6a80d69c527265354bc93",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 1
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-item20-gass-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "341f5608feb7897be227e472ae3278312febbab3bc5c5b0ecba3419ba45b8c9e",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 2
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-item20-gass-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "96f8d4c6461ff11812671f61aa4fc8fad11a2d54023c09c2ca6db351f044e742",
+    "alt": "Sign and record GASS score",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 3
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-item20-gass-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4164186a9e11deb17c9cd988adc439c839164d85a6e433e6df700987966440a3",
+    "alt": "Saved total 23 / 63 · Form uses item 20 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-counselor-item20-gass-weight-award-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6147f8fa76bba2c7a1d3a961b151d4fbbf49e41a0c7f0966992dd13e75cc5082",
+    "alt": "Item 22 awarded points Choose points 0 3",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-item20-gass-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "75e9352ef9ae08fb784e15b6b3c8ce69fc81fe974bf6a80d69c527265354bc93",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 1
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-item20-gass-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "341f5608feb7897be227e472ae3278312febbab3bc5c5b0ecba3419ba45b8c9e",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 2
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-item20-gass-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "96f8d4c6461ff11812671f61aa4fc8fad11a2d54023c09c2ca6db351f044e742",
+    "alt": "Sign and record GASS score",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 3
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-item20-gass-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4164186a9e11deb17c9cd988adc439c839164d85a6e433e6df700987966440a3",
+    "alt": "Saved total 23 / 63 · Form uses item 20 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-coach-item20-gass-weight-award-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6147f8fa76bba2c7a1d3a961b151d4fbbf49e41a0c7f0966992dd13e75cc5082",
+    "alt": "Item 22 awarded points Choose points 0 3",
+    "guide_features": [
+      "Sign a GASS score from a released form that uses item 20"
+    ],
+    "guide_steps": {
+      "Sign a GASS score from a released form that uses item 20": 0
+    },
+    "guide_phases": {
+      "Sign a GASS score from a released form that uses item 20": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-confirmed-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7f1fde0c33bef886bf416015cb4cfcd3917903d986e3102d5c246467d746c842",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Recognize unavailable Session notes for a confirmed specialty appointment",
+      "Recognize unavailable Clinical history for a confirmed specialty appointment"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Session notes for a confirmed specialty appointment": 1,
+      "Recognize unavailable Clinical history for a confirmed specialty appointment": 1
+    },
+    "guide_phases": {
+      "Recognize unavailable Session notes for a confirmed specialty appointment": [
+        "entry"
+      ],
+      "Recognize unavailable Clinical history for a confirmed specialty appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-appointment-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize unavailable Session notes for a confirmed specialty appointment"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Session notes for a confirmed specialty appointment": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable Session notes for a confirmed specialty appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-appointment-back-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize unavailable Session notes for a confirmed specialty appointment"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Session notes for a confirmed specialty appointment": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable Session notes for a confirmed specialty appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-appointment-not-found-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab3a8e118fbf1c8d07e38d60a0ddd0bc4747c315d7223d98450d9195ebf5d08c",
+    "alt": "PAGE NOT FOUND",
+    "guide_features": [
+      "Recognize unavailable Session notes for a confirmed specialty appointment"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Session notes for a confirmed specialty appointment": 0
+    },
+    "guide_phases": {
+      "Recognize unavailable Session notes for a confirmed specialty appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize unavailable Clinical history for a confirmed specialty appointment"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinical history for a confirmed specialty appointment": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinical history for a confirmed specialty appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-history-back-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize unavailable Clinical history for a confirmed specialty appointment"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinical history for a confirmed specialty appointment": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinical history for a confirmed specialty appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-history-not-found-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab3a8e118fbf1c8d07e38d60a0ddd0bc4747c315d7223d98450d9195ebf5d08c",
+    "alt": "PAGE NOT FOUND",
+    "guide_features": [
+      "Recognize unavailable Clinical history for a confirmed specialty appointment"
+    ],
+    "guide_steps": {
+      "Recognize unavailable Clinical history for a confirmed specialty appointment": 0
+    },
+    "guide_phases": {
+      "Recognize unavailable Clinical history for a confirmed specialty appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

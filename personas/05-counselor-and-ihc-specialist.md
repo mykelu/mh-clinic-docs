@@ -76,6 +76,25 @@ The five-role check confirmed that a plan appears only after a case manager shar
 - Institutional counselor · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1768-ihc-professional-read-an-explicitly-shared-plan-and-your-coordination-task.md)
 - Institutional counselor · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1769-ihc-professional-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
 
+### Checked appointment monitoring and lifestyle plans
+
+Read back the signed observation or shared plan from the same appointment. Use only the reviewed instrument release available in the selected brand before recording a score.
+
+- Counselor · [Sign an appointment monitoring observation and verify its readback](../decks/persona-features/1789-counselor-sign-an-appointment-monitoring-observation-and-verify-its-readback.md)
+- Counselor · [Sign and share a reviewed lifestyle plan from Session notes](../decks/persona-features/1790-counselor-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md)
+- Counselor · [Sign an AIMS score from the released form](../decks/persona-features/1791-counselor-sign-an-aims-score-from-the-released-form.md)
+- Counselor · [Sign a GASS score from a released form that uses item 21](../decks/persona-features/1792-counselor-sign-a-gass-score-from-a-released-form-that-uses-item-21.md)
+- Coach · [Sign an appointment monitoring observation and verify its readback](../decks/persona-features/1793-coach-sign-an-appointment-monitoring-observation-and-verify-its-readback.md)
+- Coach · [Sign and share a reviewed lifestyle plan from Session notes](../decks/persona-features/1794-coach-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md)
+- Coach · [Sign an AIMS score from the released form](../decks/persona-features/1795-coach-sign-an-aims-score-from-the-released-form.md)
+- Coach · [Sign a GASS score from a released form that uses item 21](../decks/persona-features/1796-coach-sign-a-gass-score-from-a-released-form-that-uses-item-21.md)
+- Institutional counselor · [Sign an appointment monitoring observation and verify its readback](../decks/persona-features/1797-ihc-professional-sign-an-appointment-monitoring-observation-and-verify-its-readback.md)
+- Institutional counselor · [Sign and share a reviewed lifestyle plan from Session notes](../decks/persona-features/1798-ihc-professional-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md)
+- Institutional counselor · [Recognize when an appointment AIMS score needs a brand release](../decks/persona-features/1799-ihc-professional-recognize-when-an-appointment-aims-score-needs-a-brand-release.md)
+- Institutional counselor · [Recognize when an appointment GASS score needs a brand release](../decks/persona-features/1800-ihc-professional-recognize-when-an-appointment-gass-score-needs-a-brand-release.md)
+- Counselor · [Sign a GASS score from a released form that uses item 20](../decks/persona-features/1802-counselor-sign-a-gass-score-from-a-released-form-that-uses-item-20.md)
+- Coach · [Sign a GASS score from a released form that uses item 20](../decks/persona-features/1803-coach-sign-a-gass-score-from-a-released-form-that-uses-item-20.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

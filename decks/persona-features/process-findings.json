@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 193 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 154 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2311,6 +2311,56 @@
       "impact": "A sign-in message can send the already signed-in clinician back through authentication when the next person to contact may be the clinic coordinator.",
       "suggested_next_action": "Confirm the intended lifestyle medicine handoff for sponsored no-shows. Where the clinic can distinguish the cause, direct the clinician to the appropriate scope review.",
       "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-sponsored-no-show-handoff"
+    },
+    {
+      "id": "F-232",
+      "category": "A supervision request leaves its source note private by default",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The psychologist submitted a focused question and learning goal with source sharing inactive. The designated supervisor could open that request but the Read selected shared note revision button was disabled.",
+      "impact": "A supervisor may expect to read the note after assignment, or an author may avoid submitting a legitimate learning request because they think the note body will be shared.",
+      "suggested_next_action": "Make the difference between the question and the separately shared note revision visible before confirmation and in the recipient view.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-supervision-request-and-feedback"
+    },
+    {
+      "id": "F-233",
+      "category": "Supervisor feedback and the author’s acknowledgement are separate recorded changes",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The supervisor recorded Feedback issued on the exact request. The author opened a separate feedback review, confirmed acknowledgement, and saw Review completed actions as the next stage.",
+      "impact": "An issued or acknowledged response can be mistaken for a completed learning review.",
+      "suggested_next_action": "Show the expected next person and stage on the request after each confirmed change.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-supervision-request-and-feedback"
+    },
+    {
+      "id": "F-234",
+      "category": "A saved physical observation can coexist with unavailable brand scoring",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked institutional counselor signed and reopened the appointment observation. Both the AIMS and GASS sections said the selected brand needed a current form and scoring release before a new score could be recorded.",
+      "impact": "A clinician may treat a scoring message as a failed measurement save or expect a release from another brand to be available.",
+      "suggested_next_action": "Show the brand scoring readiness separately from the saved observation and point to the applicable release handoff.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-appointment-monitoring-and-lifestyle-plans"
+    },
+    {
+      "id": "F-235",
+      "category": "GASS selections depend on the item from the completed form",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked released GASS form used item 21, hid item 20, and displayed restricted awards for item 21 and the weight item. The recorded result included the selected form variant and revision.",
+      "impact": "Trying to enter the full frequency range on each item could stall a learner using only a general score-entry guide.",
+      "suggested_next_action": "Keep the applicable form variant visible and state that the interface shows only the awards allowed for each item.",
+      "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-appointment-monitoring-and-lifestyle-plans"
+    },
+    {
+      "id": "F-236",
+      "category": "A confirmed lifestyle appointment leaves ordinary note and history routes unavailable",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked lifestyle medicine account had a confirmed appointment in the schedule without a Session notes link. Direct appointment notes and clinical history entries both showed This page isn’t available, with the generic editing and signing actions absent.",
+      "impact": "A shared generic notes guide can send this clinician to a page that does not reveal which clinic workflow to use.",
+      "suggested_next_action": "Confirm the intended next workflow for this scope and identify it from the confirmed appointment when appropriate.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-lifestyle-appointment-and-history-access"
     }
   ]
 }

@@ -40825,6 +40825,627 @@
     "exported": true
   },
   {
+    "plan_key": "9ede0fa99744a338819f",
+    "id": "MHD-DCK-1779",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Find the supervision request form for the saved note",
+    "route": "/professional/supervision",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1779-psychologist-find-the-supervision-request-form-for-the-saved-note.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8e50943cf1b0fa9af09d",
+    "id": "MHD-DCK-1780",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Submit a reviewed supervision request with the note body private",
+    "route": "/professional/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1780-psychologist-submit-a-reviewed-supervision-request-with-the-note-body-private.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bb3e5de26640b58b4430",
+    "id": "MHD-DCK-1781",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Acknowledge the assigned supervisor’s feedback",
+    "route": "/professional/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1781-psychologist-acknowledge-the-assigned-supervisor-s-feedback.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7b2645dc06d74c5304da",
+    "id": "MHD-DCK-1782",
+    "persona": "clinical-supervisor",
+    "persona_name": "Clinical supervisor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open an assigned request when the source note is private",
+    "route": "/professional/supervision",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1782-clinical-supervisor-open-an-assigned-request-when-the-source-note-is-private.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "95937187e3d58536c431",
+    "id": "MHD-DCK-1783",
+    "persona": "clinical-supervisor",
+    "persona_name": "Clinical supervisor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Acknowledge and start review of an assigned supervision request",
+    "route": "/professional/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1783-clinical-supervisor-acknowledge-and-start-review-of-an-assigned-supervision-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a1eddcc72b5e94c9ef2f",
+    "id": "MHD-DCK-1784",
+    "persona": "clinical-supervisor",
+    "persona_name": "Clinical supervisor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Issue attributed feedback on the exact supervision request",
+    "route": "/professional/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1784-clinical-supervisor-issue-attributed-feedback-on-the-exact-supervision-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b08f01b01cb7e9a82754",
+    "id": "MHD-DCK-1785",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign an appointment monitoring observation and verify its readback",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1785-psychiatrist-sign-an-appointment-monitoring-observation-and-verify-its-readback.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "844419a0a12e28e6c0ef",
+    "id": "MHD-DCK-1786",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1786-psychiatrist-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b10c18917257c5c2bcf4",
+    "id": "MHD-DCK-1787",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign an AIMS score from the released form",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1787-psychiatrist-sign-an-aims-score-from-the-released-form.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9ab2b212d57527609151",
+    "id": "MHD-DCK-1788",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign a GASS score from a released form that uses item 21",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1788-psychiatrist-sign-a-gass-score-from-a-released-form-that-uses-item-21.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9e88b24999253b88ca71",
+    "id": "MHD-DCK-1789",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign an appointment monitoring observation and verify its readback",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1789-counselor-sign-an-appointment-monitoring-observation-and-verify-its-readback.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "404c04e1369ab94b85bf",
+    "id": "MHD-DCK-1790",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1790-counselor-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2f013a07a1715532daa6",
+    "id": "MHD-DCK-1791",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign an AIMS score from the released form",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1791-counselor-sign-an-aims-score-from-the-released-form.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4c262f04360687f9c8a0",
+    "id": "MHD-DCK-1792",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign a GASS score from a released form that uses item 21",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1792-counselor-sign-a-gass-score-from-a-released-form-that-uses-item-21.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c4f94bed2374b6110fef",
+    "id": "MHD-DCK-1793",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign an appointment monitoring observation and verify its readback",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1793-coach-sign-an-appointment-monitoring-observation-and-verify-its-readback.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c24b5498302edef445e0",
+    "id": "MHD-DCK-1794",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1794-coach-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2c2b7e7b17f9ee3a7462",
+    "id": "MHD-DCK-1795",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign an AIMS score from the released form",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1795-coach-sign-an-aims-score-from-the-released-form.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7ef2852d698fa6fd1bc3",
+    "id": "MHD-DCK-1796",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign a GASS score from a released form that uses item 21",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1796-coach-sign-a-gass-score-from-a-released-form-that-uses-item-21.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "27ab79b6180203011ef3",
+    "id": "MHD-DCK-1797",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign an appointment monitoring observation and verify its readback",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1797-ihc-professional-sign-an-appointment-monitoring-observation-and-verify-its-readback.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3de38ecb0568590de119",
+    "id": "MHD-DCK-1798",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1798-ihc-professional-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d603ab47a1139becb324",
+    "id": "MHD-DCK-1799",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize when an appointment AIMS score needs a brand release",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1799-ihc-professional-recognize-when-an-appointment-aims-score-needs-a-brand-release.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a8241e64bbdda025db61",
+    "id": "MHD-DCK-1800",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize when an appointment GASS score needs a brand release",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1800-ihc-professional-recognize-when-an-appointment-gass-score-needs-a-brand-release.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d1d8a873ec56735527db",
+    "id": "MHD-DCK-1801",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign a GASS score from a released form that uses item 20",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1801-psychiatrist-sign-a-gass-score-from-a-released-form-that-uses-item-20.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "db7867dd5f2021cf9ce8",
+    "id": "MHD-DCK-1802",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign a GASS score from a released form that uses item 20",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1802-counselor-sign-a-gass-score-from-a-released-form-that-uses-item-20.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cd5002879a473147f398",
+    "id": "MHD-DCK-1803",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign a GASS score from a released form that uses item 20",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1803-coach-sign-a-gass-score-from-a-released-form-that-uses-item-20.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "892f43c9068297674a02",
+    "id": "MHD-DCK-1804",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize unavailable Session notes for a confirmed specialty appointment",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1804-lifestyle-medicine-physician-recognize-unavailable-session-notes-for-a-confirmed-specialty-a.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2d965da99b48ff6e8666",
+    "id": "MHD-DCK-1805",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize unavailable Clinical history for a confirmed specialty appointment",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1805-lifestyle-medicine-physician-recognize-unavailable-clinical-history-for-a-confirmed-specialt.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -42308,330 +42929,6 @@
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Save certificate draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "41c5765abf42853d4e92",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and share — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e2129dbe18322b1be37e",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and share — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7a17634568b8d6be5fb5",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and share — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "363ea1c8ea5f76aac91a",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and save observation — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ea69e44dd83d6bfa0e57",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and save observation — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2eb7014b4141900be500",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and save observation — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5c1a42cb2364c0e23f70",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record AIMS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "91a4bf483009fdc1301c",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record AIMS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1331df0bd94e1de6b660",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record AIMS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4f5b3f86de38174fa873",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record GASS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "57cc2c4396e4bb2d24f0",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record GASS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "75c01d3a545ecaaf30b0",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record GASS score — Session notes",
     "route": "/professional/appointments/[appointmentId]/notes",
     "variant": "action",
     "content_review": "pending",
@@ -44209,218 +44506,6 @@
     "exported": false
   },
   {
-    "plan_key": "9772a975cc3d387ce397",
-    "id": null,
-    "persona": "clinical-supervisor",
-    "persona_name": "Clinical supervisor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Complete assigned supervision work",
-    "route": "/professional/supervision",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "075da9db5a5bfed07bcb",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Complete assigned supervision work",
-    "route": "/professional/supervision",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f25636762ec88eae4445",
-    "id": null,
-    "persona": "clinical-supervisor",
-    "persona_name": "Clinical supervisor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review supervision request — Complete assigned supervision work",
-    "route": "/professional/supervision",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "92ba410c011c09ddf6f9",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review supervision request — Complete assigned supervision work",
-    "route": "/professional/supervision",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d34397c962130ca7d5c0",
-    "id": null,
-    "persona": "clinical-supervisor",
-    "persona_name": "Clinical supervisor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Confirm reviewed supervision change — Complete assigned supervision work",
-    "route": "/professional/supervision",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "23159cab25a37d770c30",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Confirm reviewed supervision change — Complete assigned supervision work",
-    "route": "/professional/supervision",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "352115bab290613b8b43",
-    "id": null,
-    "persona": "clinical-supervisor",
-    "persona_name": "Clinical supervisor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review supervisor feedback — Complete assigned supervision work",
-    "route": "/professional/supervision",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "dde6c1ae885322003652",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review supervisor feedback — Complete assigned supervision work",
-    "route": "/professional/supervision",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "0cb2e9b79d71e47e059a",
     "id": null,
     "persona": "ihc-professional",
@@ -45016,114 +45101,6 @@
     "exported": false
   },
   {
-    "plan_key": "64b05ba0ab2223e9716f",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and share — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4c2b3b950363a608e7aa",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and save observation — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7865ed9f9825c05ad086",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record AIMS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d3807b45c96c0e89cbc1",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record GASS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "f334a058e7f9c0cf1826",
     "id": null,
     "persona": "coach",
@@ -45263,222 +45240,6 @@
     "area": "Professional and clinical work",
     "feature": "Record clinical review — Clinical history",
     "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "44ac651a1e07ab348322",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save certificate draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5b5cf87ec3e660bf69c5",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and share — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "97ccdd058c5263dafb6f",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and save observation — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b3b4d0dc257ed3421d39",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record AIMS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f8a5e81392736a6cef2a",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record GASS score — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "92538888df9230645b95",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2289069297f22e9bd4bd",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "30d42bdc2cd8e285665e",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -45718,195 +45479,6 @@
     "area": "Professional and clinical work",
     "feature": "Save participation record — Disclosure and follow-up",
     "route": "/professional/clients/[clientId]/follow-up",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "23dba5722639c7396ce4",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save document draft — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f793b13b271c38a5e26b",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f96157999481d52cf7f5",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e05d75af585e358e6b72",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save participation record — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b1ccb462ba7905244e68",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save draft — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "139f4b95b51ef918b53c",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save current changes — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f2bbabbe78da619cff36",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review MSE narrative — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

@@ -124,6 +124,13 @@ Staff handles the unexcused benefit decision. The checked neurologist, nutrition
 - Medical acupuncturist · [Review a sponsored specialty no-show and its chart entry](../decks/persona-features/1776-acupuncturist-review-a-sponsored-specialty-no-show-and-its-chart-entry.md)
 - Lifestyle medicine physician · [Recognize unavailable encounter access after a sponsored lifestyle medicine no-show](../decks/persona-features/1777-lifestyle-medicine-physician-recognize-unavailable-encounter-access-after-a-sponsored-lifest.md)
 
+### Checked lifestyle appointment and history access
+
+The checked confirmed specialty appointment had no separate current care assignment. The ordinary notes and clinical history links showed an unavailable page for that scope.
+
+- Lifestyle medicine physician · [Recognize unavailable Session notes for a confirmed specialty appointment](../decks/persona-features/1804-lifestyle-medicine-physician-recognize-unavailable-session-notes-for-a-confirmed-specialty-a.md)
+- Lifestyle medicine physician · [Recognize unavailable Clinical history for a confirmed specialty appointment](../decks/persona-features/1805-lifestyle-medicine-physician-recognize-unavailable-clinical-history-for-a-confirmed-specialt.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).

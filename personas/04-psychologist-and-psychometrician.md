@@ -118,6 +118,17 @@ Open My schedule with the verified professional account. Check the assigned visi
 - Psychologist · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1743-psychologist-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
 - Psychologist · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1744-psychologist-review-a-confirmed-teleconsult-in-my-schedule.md)
 
+### Checked supervision request and feedback
+
+Use the saved note’s exact supervision request and current assignment. The note body is private while source sharing stays inactive. The supervisor issues attributed feedback and the author acknowledges it as a separate reviewed change.
+
+- Psychologist · [Find the supervision request form for the saved note](../decks/persona-features/1779-psychologist-find-the-supervision-request-form-for-the-saved-note.md)
+- Psychologist · [Submit a reviewed supervision request with the note body private](../decks/persona-features/1780-psychologist-submit-a-reviewed-supervision-request-with-the-note-body-private.md)
+- Psychologist · [Acknowledge the assigned supervisor’s feedback](../decks/persona-features/1781-psychologist-acknowledge-the-assigned-supervisor-s-feedback.md)
+- Clinical supervisor · [Open an assigned request when the source note is private](../decks/persona-features/1782-clinical-supervisor-open-an-assigned-request-when-the-source-note-is-private.md)
+- Clinical supervisor · [Acknowledge and start review of an assigned supervision request](../decks/persona-features/1783-clinical-supervisor-acknowledge-and-start-review-of-an-assigned-supervision-request.md)
+- Clinical supervisor · [Issue attributed feedback on the exact supervision request](../decks/persona-features/1784-clinical-supervisor-issue-attributed-feedback-on-the-exact-supervision-request.md)
+
 ## 4. Compliance Guardrails (`RA 10029`)
 - An `RPm` account **cannot** unilaterally sign and release a final psychological diagnosis or evaluation report; the system enforces `RPsy` co-signature.
 - Test stimuli and raw item-level proprietary protocols are never exported in plain client summaries unless explicitly authorized.

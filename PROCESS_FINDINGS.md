@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,775 / 1,968 checked task paths (90.2%)**, 7,250 reviewed images and 193 pending Clinic candidates. Use the [1,775-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,802 / 1,956 checked task paths (92.1%)**, 7,366 reviewed images and 154 pending Clinic candidates. Use the [1,802-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -251,6 +251,11 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-229](#f-229) | A confirmed specialty appointment does not grant shared care plan access | Observed workflow · Verified in GCP QA | Medium |
 | [F-230](#f-230) | Specialty no-show has a coordinator decision and a separate clinical chart link | Observed workflow · Verified in GCP QA | Medium |
 | [F-231](#f-231) | The checked sponsored lifestyle encounter opens to an access alert | Observed workflow · Verified in GCP QA | Medium |
+| [F-232](#f-232) | A supervision request leaves its source note private by default | Observed workflow · Verified in GCP QA | Medium |
+| [F-233](#f-233) | Supervisor feedback and the author’s acknowledgement are separate recorded changes | Observed workflow · Verified in GCP QA | Medium |
+| [F-234](#f-234) | A saved physical observation can coexist with unavailable brand scoring | Observed workflow · Verified in GCP QA | Medium |
+| [F-235](#f-235) | GASS selections depend on the item from the completed form | Observed workflow · Verified in GCP QA | Low |
+| [F-236](#f-236) | A confirmed lifestyle appointment leaves ordinary note and history routes unavailable | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -474,7 +479,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 193 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 154 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3025,6 +3030,66 @@ Reader or process impact. A sign-in message can send the already signed-in clini
 Suggested next action. Confirm the intended lifestyle medicine handoff for sponsored no-shows. Where the clinic can distinguish the cause, direct the clinician to the appropriate scope review.
 
 [Reviewed screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-access-alert-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-staff-benefit-saved-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-sponsored-no-show-handoff).
+
+### F-232
+
+**A supervision request leaves its source note private by default** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The psychologist submitted a focused question and learning goal with source sharing inactive. The designated supervisor could open that request but the Read selected shared note revision button was disabled.
+
+Reader or process impact. A supervisor may expect to read the note after assignment, or an author may avoid submitting a legitimate learning request because they think the note body will be shared.
+
+Suggested next action. Make the difference between the question and the separately shared note revision visible before confirmation and in the recipient view.
+
+[Reviewed screenshot](assets/screenshots/short-guides/supervision-and-monitoring-author-submitted-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/supervision-and-monitoring-supervisor-read-disabled-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-supervision-request-and-feedback).
+
+### F-233
+
+**Supervisor feedback and the author’s acknowledgement are separate recorded changes** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The supervisor recorded Feedback issued on the exact request. The author opened a separate feedback review, confirmed acknowledgement, and saw Review completed actions as the next stage.
+
+Reader or process impact. An issued or acknowledged response can be mistaken for a completed learning review.
+
+Suggested next action. Show the expected next person and stage on the request after each confirmed change.
+
+[Reviewed screenshot](assets/screenshots/short-guides/supervision-and-monitoring-supervisor-feedback-issued-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/supervision-and-monitoring-author-completed-actions-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-supervision-request-and-feedback).
+
+### F-234
+
+**A saved physical observation can coexist with unavailable brand scoring** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked institutional counselor signed and reopened the appointment observation. Both the AIMS and GASS sections said the selected brand needed a current form and scoring release before a new score could be recorded.
+
+Reader or process impact. A clinician may treat a scoring message as a failed measurement save or expect a release from another brand to be available.
+
+Suggested next action. Show the brand scoring readiness separately from the saved observation and point to the applicable release handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-retained-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-aims-missing-release-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-appointment-monitoring-and-lifestyle-plans).
+
+### F-235
+
+**GASS selections depend on the item from the completed form** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked released GASS form used item 21, hid item 20, and displayed restricted awards for item 21 and the weight item. The recorded result included the selected form variant and revision.
+
+Reader or process impact. Trying to enter the full frequency range on each item could stall a learner using only a general score-entry guide.
+
+Suggested next action. Keep the applicable form variant visible and state that the interface shows only the awards allowed for each item.
+
+[Reviewed screenshot](assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-gass-choice-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-gass-weight-award-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-appointment-monitoring-and-lifestyle-plans).
+
+### F-236
+
+**A confirmed lifestyle appointment leaves ordinary note and history routes unavailable** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked lifestyle medicine account had a confirmed appointment in the schedule without a Session notes link. Direct appointment notes and clinical history entries both showed This page isn’t available, with the generic editing and signing actions absent.
+
+Reader or process impact. A shared generic notes guide can send this clinician to a page that does not reveal which clinic workflow to use.
+
+Suggested next action. Confirm the intended next workflow for this scope and identify it from the confirmed appointment when appropriate.
+
+[Reviewed screenshot](assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-confirmed-schedule-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-appointment-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-lifestyle-appointment-and-history-access).
 
 ## 4. Record findings during every remaining walkthrough
 

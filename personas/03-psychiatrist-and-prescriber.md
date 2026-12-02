@@ -100,6 +100,16 @@ Open Shared care plans from the selected client’s Clinical history. The case m
 - Psychiatrist · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1756-psychiatrist-read-an-explicitly-shared-plan-and-your-coordination-task.md)
 - Psychiatrist · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1757-psychiatrist-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
 
+### Checked appointment monitoring and lifestyle plans
+
+Work from the intended appointment. The measurement, the released score entry, and the shared lifestyle plan each have their own signing action and saved result.
+
+- Psychiatrist · [Sign an appointment monitoring observation and verify its readback](../decks/persona-features/1785-psychiatrist-sign-an-appointment-monitoring-observation-and-verify-its-readback.md)
+- Psychiatrist · [Sign and share a reviewed lifestyle plan from Session notes](../decks/persona-features/1786-psychiatrist-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md)
+- Psychiatrist · [Sign an AIMS score from the released form](../decks/persona-features/1787-psychiatrist-sign-an-aims-score-from-the-released-form.md)
+- Psychiatrist · [Sign a GASS score from a released form that uses item 21](../decks/persona-features/1788-psychiatrist-sign-a-gass-score-from-a-released-form-that-uses-item-21.md)
+- Psychiatrist · [Sign a GASS score from a released form that uses item 20](../decks/persona-features/1801-psychiatrist-sign-a-gass-score-from-a-released-form-that-uses-item-20.md)
+
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.
 - **Controlled Substances:** S2 license number and validity date are checked at signing time for regulated medications.

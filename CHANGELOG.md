@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Supervision, monitoring and lifestyle plan guides
+
+- Added 27 checked guides covering private supervision requests, attributed feedback, physical monitoring, lifestyle plans and role-specific access.
+- Coverage is 1,802 of 1,956 checked paths, with 154 pending. The findings register contains 236 entries.
+
 ## 2 December 2026: Shared care plan and sponsored no-show guides
 
 - Added 24 checked guides covering shared plan access and the sponsored no-show handoff between coordinators and specialty professionals.

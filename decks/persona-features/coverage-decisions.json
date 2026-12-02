@@ -17603,6 +17603,552 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "075da9db5a5bfed07bcb",
+          "route": "/professional/supervision",
+          "feature": "Complete assigned supervision work",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/supervision",
+        "feature": "Find the supervision request form for the saved note",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "92ba410c011c09ddf6f9",
+          "route": "/professional/supervision",
+          "feature": "Review supervision request — Complete assigned supervision work",
+          "variant": "action"
+        },
+        {
+          "plan_key": "23159cab25a37d770c30",
+          "route": "/professional/supervision",
+          "feature": "Confirm reviewed supervision change — Complete assigned supervision work",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/supervision",
+        "feature": "Submit a reviewed supervision request with the note body private",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dde6c1ae885322003652",
+          "route": "/professional/supervision",
+          "feature": "Review supervisor feedback — Complete assigned supervision work",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/supervision",
+        "feature": "Acknowledge the assigned supervisor’s feedback",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "clinical-supervisor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9772a975cc3d387ce397",
+          "route": "/professional/supervision",
+          "feature": "Complete assigned supervision work",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/supervision",
+        "feature": "Open an assigned request when the source note is private",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "clinical-supervisor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f25636762ec88eae4445",
+          "route": "/professional/supervision",
+          "feature": "Review supervision request — Complete assigned supervision work",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/supervision",
+        "feature": "Acknowledge and start review of an assigned supervision request",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "clinical-supervisor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "352115bab290613b8b43",
+          "route": "/professional/supervision",
+          "feature": "Review supervisor feedback — Complete assigned supervision work",
+          "variant": "action"
+        },
+        {
+          "plan_key": "d34397c962130ca7d5c0",
+          "route": "/professional/supervision",
+          "feature": "Confirm reviewed supervision change — Complete assigned supervision work",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/supervision",
+        "feature": "Issue attributed feedback on the exact supervision request",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "363ea1c8ea5f76aac91a",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and save observation — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign an appointment monitoring observation and verify its readback",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "41c5765abf42853d4e92",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and share — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5c1a42cb2364c0e23f70",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record AIMS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign an AIMS score from the released form",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4f5b3f86de38174fa873",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record GASS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign a GASS score from a released form that uses item 21",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ea69e44dd83d6bfa0e57",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and save observation — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign an appointment monitoring observation and verify its readback",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e2129dbe18322b1be37e",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and share — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "91a4bf483009fdc1301c",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record AIMS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign an AIMS score from the released form",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "57cc2c4396e4bb2d24f0",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record GASS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign a GASS score from a released form that uses item 21",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4c2b3b950363a608e7aa",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and save observation — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign an appointment monitoring observation and verify its readback",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "64b05ba0ab2223e9716f",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and share — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7865ed9f9825c05ad086",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record AIMS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign an AIMS score from the released form",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d3807b45c96c0e89cbc1",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record GASS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign a GASS score from a released form that uses item 21",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2eb7014b4141900be500",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and save observation — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign an appointment monitoring observation and verify its readback",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7a17634568b8d6be5fb5",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and share — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1331df0bd94e1de6b660",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record AIMS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Recognize when an appointment AIMS score needs a brand release",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "75c01d3a545ecaaf30b0",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record GASS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Recognize when an appointment GASS score needs a brand release",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "44ac651a1e07ab348322",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save certificate draft — Session notes",
+          "variant": "action"
+        },
+        {
+          "plan_key": "5b5cf87ec3e660bf69c5",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and share — Session notes",
+          "variant": "action"
+        },
+        {
+          "plan_key": "97ccdd058c5263dafb6f",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and save observation — Session notes",
+          "variant": "action"
+        },
+        {
+          "plan_key": "b3b4d0dc257ed3421d39",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record AIMS score — Session notes",
+          "variant": "action"
+        },
+        {
+          "plan_key": "f8a5e81392736a6cef2a",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record GASS score — Session notes",
+          "variant": "action"
+        },
+        {
+          "plan_key": "92538888df9230645b95",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save — Session notes",
+          "variant": "action"
+        },
+        {
+          "plan_key": "2289069297f22e9bd4bd",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save draft — Session notes",
+          "variant": "action"
+        },
+        {
+          "plan_key": "30d42bdc2cd8e285665e",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save current changes — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Recognize unavailable Session notes for a confirmed specialty appointment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "23dba5722639c7396ce4",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "f793b13b271c38a5e26b",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "f96157999481d52cf7f5",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "e05d75af585e358e6b72",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save participation record — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "b1ccb462ba7905244e68",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save draft — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "139f4b95b51ef918b53c",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save current changes — Clinical history",
+          "variant": "action"
+        },
+        {
+          "plan_key": "f2bbabbe78da619cff36",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Recognize unavailable Clinical history for a confirmed specialty appointment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

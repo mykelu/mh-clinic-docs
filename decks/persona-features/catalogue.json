@@ -195,6 +195,11 @@
       "Clinic finance officer",
       "personas/08-hmo-billing-and-finance-officer.md",
       "the selected Clinic appointment and your assigned finance responsibilities"
+    ],
+    "clinical-supervisor": [
+      "Clinical supervisor",
+      "personas/04-psychologist-and-psychometrician.md",
+      "your current reviewed supervision assignment"
     ]
   },
   "decks": [
@@ -81608,6 +81613,913 @@
         "Benefit decision",
         "Save benefit decision",
         "Unexcused. The sponsored visit was counted."
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1779",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/supervision",
+      "feature": "Find the supervision request form for the saved note",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical supervision for your saved note",
+        "Find Prepare a focused supervision request",
+        "Find Review supervision request"
+      ],
+      "steps": [
+        "Start from the exact psychology session note you authored and the clinic’s assigned supervision workflow.",
+        "Check the source revision and the available assigned supervisor before entering any private learning details.",
+        "The checked form showed a separate review action for the question, learning goal and selected recipient."
+      ],
+      "result": "The verified psychologist could open the exact saved note’s request form for the assigned supervisor.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist authored the saved session note and had a named supervisor.",
+      "ui_labels": [
+        "Clinical supervision",
+        "Prepare a focused supervision request",
+        "Review supervision request"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1780",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/supervision",
+      "feature": "Submit a reviewed supervision request with the note body private",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Complete Prepare a focused supervision request",
+        "Select Review supervision request",
+        "Select Confirm reviewed supervision change"
+      ],
+      "steps": [
+        "Choose the current assigned supervisor and enter the focused question, learning goal and requested discussion format. Leave the source-sharing checkbox clear for a private note body.",
+        "Check the reviewed recipient, exact source revision and recorded question.",
+        "Open the saved request and check Source share: not active."
+      ],
+      "result": "The checked request was submitted without sharing the note body. The recipient saw the question and learning goal.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist authored the saved session note and had a named supervisor.",
+      "ui_labels": [
+        "Prepare a focused supervision request",
+        "Review supervision request",
+        "Confirm reviewed supervision change",
+        "Source share: not active. Current assignment, qualification and MFA are checked on every source read."
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1781",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/supervision",
+      "feature": "Acknowledge the assigned supervisor’s feedback",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Author review of feedback",
+        "Enter your response and select Review feedback acknowledgement",
+        "Select Confirm reviewed supervision change"
+      ],
+      "steps": [
+        "Open the exact request from My supervision requests and review the feedback from its assigned supervisor.",
+        "Record the permitted acknowledgement or clarification. Review the intended change.",
+        "Reopen the status for the same request. Find Review completed actions for the next separate step."
+      ],
+      "result": "The checked acknowledgement persisted and advanced the request to the separate actions and learning review stage.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist authored the saved session note and had a named supervisor.",
+      "ui_labels": [
+        "Author review of feedback",
+        "Review feedback acknowledgement",
+        "Confirm reviewed supervision change",
+        "Review completed actions"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1782",
+      "revised": "2 December 2026",
+      "persona": "clinical-supervisor",
+      "persona_name": "Clinical supervisor",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your current reviewed supervision assignment",
+      "application": "Clinic",
+      "route": "/professional/supervision",
+      "feature": "Open an assigned request when the source note is private",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical supervision",
+        "Find the intended request in My supervision requests",
+        "Check Read selected shared note revision"
+      ],
+      "steps": [
+        "Use your verified account with the current designation.",
+        "Check the assignment and review the author’s question and learning goal.",
+        "The checked button stayed disabled while the author’s source share was inactive."
+      ],
+      "result": "The exact assigned supervisor saw the request. The note body stayed private.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist had a current reviewed supervisor designation and the exact request assignment.",
+      "ui_labels": [
+        "Clinical supervision",
+        "My supervision requests",
+        "Read selected shared note revision"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1783",
+      "revised": "2 December 2026",
+      "persona": "clinical-supervisor",
+      "persona_name": "Clinical supervisor",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your current reviewed supervision assignment",
+      "application": "Clinic",
+      "route": "/professional/supervision",
+      "feature": "Acknowledge and start review of an assigned supervision request",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the assigned request and select Review acknowledgement",
+        "Confirm the reviewed acknowledgement",
+        "Review the start of supervision and confirm"
+      ],
+      "steps": [
+        "Check the intended request before changing the stage.",
+        "Select Confirm reviewed supervision change and check that the request moves to the accepted stage.",
+        "Select Review start of supervision review. Confirm the reviewed change to move the request into review."
+      ],
+      "result": "The checked supervisor accepted the exact request and then moved it into review in a separate confirmed action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist had a current reviewed supervisor designation and the exact request assignment.",
+      "ui_labels": [
+        "Review acknowledgement",
+        "Confirm reviewed supervision change",
+        "Attributed supervisor feedback"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1784",
+      "revised": "2 December 2026",
+      "persona": "clinical-supervisor",
+      "persona_name": "Clinical supervisor",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your current reviewed supervision assignment",
+      "application": "Clinic",
+      "route": "/professional/supervision",
+      "feature": "Issue attributed feedback on the exact supervision request",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find Attributed supervisor feedback",
+        "Select Review supervisor feedback",
+        "Open Read feedback and request history"
+      ],
+      "steps": [
+        "Check the selected request and enter observations and the appropriate advice or learning references.",
+        "Check the request revision, then select Confirm reviewed supervision change.",
+        "Check for the retained Feedback issued event on the exact request."
+      ],
+      "result": "The exact request retained the attributed feedback event. The author could reopen it and acknowledge it separately.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist had a current reviewed supervisor designation and the exact request assignment.",
+      "ui_labels": [
+        "Attributed supervisor feedback",
+        "Review supervisor feedback",
+        "Confirm reviewed supervision change",
+        "Feedback issued · request revision 4"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1785",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign an appointment monitoring observation and verify its readback",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Physical health monitoring for the selected appointment",
+        "Enter the collected values",
+        "Select Sign and save observation"
+      ],
+      "steps": [
+        "Use the correct Session notes page. Select Record measurement.",
+        "Confirm the collection date and source. Enter the reviewed measurement values in the indicated units.",
+        "Review the values and complete the displayed signature. Reopen the observation to check the saved measurement and calculated BMI where applicable."
+      ],
+      "result": "The checked observation saved as revision 1 and the measurement and computed BMI remained visible after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Record measurement",
+        "Weight (kg)",
+        "Sign and save observation",
+        "BMI 22.2 kg/m²"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1786",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Lifestyle plans for the exact appointment",
+        "Enter the agreed plan details",
+        "Select Sign and share"
+      ],
+      "steps": [
+        "Check the intended patient and visit. Select the reviewed lifestyle domain.",
+        "Record the specific habit, frequency, duration and confidence fields shown by the form. Review the plan before sharing.",
+        "Complete the displayed signature and reopen the same appointment. Check Current shared plan and the revision."
+      ],
+      "result": "The checked lifestyle plan was shared and the current shared revision appeared again after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+        "Specific habit",
+        "Sign and share",
+        "Current shared plan · revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1787",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign an AIMS score from the released form",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the score entry under the saved observation",
+        "Enter the recorded items from the completed form",
+        "Select Sign and record AIMS score"
+      ],
+      "steps": [
+        "Open the AIMS score section for the exact observation and approved form release.",
+        "Check the released form and enter the reviewed movement, global and dental items.",
+        "Confirm the exact entry and complete the displayed signature. Check the saved score and form revision shown by the app."
+      ],
+      "result": "The checked AIMS score was recorded against the intended observation and form release. The saved subtotal or total and revision were visible.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Synthetic reviewed AIMS form · form revision 1",
+        "Movement item 1 Choose score 0 1 2 3 4",
+        "Sign and record AIMS score",
+        "Saved movement subtotal 7 / 28 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1788",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign a GASS score from a released form that uses item 21",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the score entry under the saved observation",
+        "Enter the recorded items from the completed form",
+        "Select Sign and record GASS score"
+      ],
+      "steps": [
+        "Open the GASS score section for the exact observation and approved form release.",
+        "Select Form uses item 21 when it matches the completed form. Enter every applicable recorded award.",
+        "Confirm the exact entry and complete the displayed signature. Check the saved score and form revision shown by the app."
+      ],
+      "result": "The checked GASS score was recorded against the intended observation and form release. The saved subtotal or total and revision were visible.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Applicable item on the completed form Choose the applicable item Form uses item 21",
+        "Sign and record GASS score",
+        "Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1789",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign an appointment monitoring observation and verify its readback",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Physical health monitoring for the selected appointment",
+        "Enter the collected values",
+        "Select Sign and save observation"
+      ],
+      "steps": [
+        "Use the correct Session notes page. Select Record measurement.",
+        "Confirm the collection date and source. Enter the reviewed measurement values in the indicated units.",
+        "Review the values and complete the displayed signature. Reopen the observation to check the saved measurement and calculated BMI where applicable."
+      ],
+      "result": "The checked observation saved as revision 1 and the measurement and computed BMI remained visible after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Record measurement",
+        "Weight (kg)",
+        "Sign and save observation",
+        "BMI 22.2 kg/m²"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1790",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Lifestyle plans for the exact appointment",
+        "Enter the agreed plan details",
+        "Select Sign and share"
+      ],
+      "steps": [
+        "Check the intended patient and visit. Select the reviewed lifestyle domain.",
+        "Record the specific habit, frequency, duration and confidence fields shown by the form. Review the plan before sharing.",
+        "Complete the displayed signature and reopen the same appointment. Check Current shared plan and the revision."
+      ],
+      "result": "The checked lifestyle plan was shared and the current shared revision appeared again after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+        "Specific habit",
+        "Sign and share",
+        "Current shared plan · revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1791",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign an AIMS score from the released form",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the score entry under the saved observation",
+        "Enter the recorded items from the completed form",
+        "Select Sign and record AIMS score"
+      ],
+      "steps": [
+        "Open the AIMS score section for the exact observation and approved form release.",
+        "Check the released form and enter the reviewed movement, global and dental items.",
+        "Confirm the exact entry and complete the displayed signature. Check the saved score and form revision shown by the app."
+      ],
+      "result": "The checked AIMS score was recorded against the intended observation and form release. The saved subtotal or total and revision were visible.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Synthetic reviewed AIMS form · form revision 1",
+        "Movement item 1 Choose score 0 1 2 3 4",
+        "Sign and record AIMS score",
+        "Saved movement subtotal 7 / 28 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1792",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign a GASS score from a released form that uses item 21",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the score entry under the saved observation",
+        "Enter the recorded items from the completed form",
+        "Select Sign and record GASS score"
+      ],
+      "steps": [
+        "Open the GASS score section for the exact observation and approved form release.",
+        "Select Form uses item 21 when it matches the completed form. Enter every applicable recorded award.",
+        "Confirm the exact entry and complete the displayed signature. Check the saved score and form revision shown by the app."
+      ],
+      "result": "The checked GASS score was recorded against the intended observation and form release. The saved subtotal or total and revision were visible.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Applicable item on the completed form Choose the applicable item Form uses item 21",
+        "Sign and record GASS score",
+        "Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1793",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign an appointment monitoring observation and verify its readback",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Physical health monitoring for the selected appointment",
+        "Enter the collected values",
+        "Select Sign and save observation"
+      ],
+      "steps": [
+        "Use the correct Session notes page. Select Record measurement.",
+        "Confirm the collection date and source. Enter the reviewed measurement values in the indicated units.",
+        "Review the values and complete the displayed signature. Reopen the observation to check the saved measurement and calculated BMI where applicable."
+      ],
+      "result": "The checked observation saved as revision 1 and the measurement and computed BMI remained visible after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Record measurement",
+        "Weight (kg)",
+        "Sign and save observation",
+        "BMI 22.2 kg/m²"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1794",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Lifestyle plans for the exact appointment",
+        "Enter the agreed plan details",
+        "Select Sign and share"
+      ],
+      "steps": [
+        "Check the intended patient and visit. Select the reviewed lifestyle domain.",
+        "Record the specific habit, frequency, duration and confidence fields shown by the form. Review the plan before sharing.",
+        "Complete the displayed signature and reopen the same appointment. Check Current shared plan and the revision."
+      ],
+      "result": "The checked lifestyle plan was shared and the current shared revision appeared again after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+        "Specific habit",
+        "Sign and share",
+        "Current shared plan · revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1795",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign an AIMS score from the released form",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the score entry under the saved observation",
+        "Enter the recorded items from the completed form",
+        "Select Sign and record AIMS score"
+      ],
+      "steps": [
+        "Open the AIMS score section for the exact observation and approved form release.",
+        "Check the released form and enter the reviewed movement, global and dental items.",
+        "Confirm the exact entry and complete the displayed signature. Check the saved score and form revision shown by the app."
+      ],
+      "result": "The checked AIMS score was recorded against the intended observation and form release. The saved subtotal or total and revision were visible.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Synthetic reviewed AIMS form · form revision 1",
+        "Movement item 1 Choose score 0 1 2 3 4",
+        "Sign and record AIMS score",
+        "Saved movement subtotal 7 / 28 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1796",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign a GASS score from a released form that uses item 21",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the score entry under the saved observation",
+        "Enter the recorded items from the completed form",
+        "Select Sign and record GASS score"
+      ],
+      "steps": [
+        "Open the GASS score section for the exact observation and approved form release.",
+        "Select Form uses item 21 when it matches the completed form. Enter every applicable recorded award.",
+        "Confirm the exact entry and complete the displayed signature. Check the saved score and form revision shown by the app."
+      ],
+      "result": "The checked GASS score was recorded against the intended observation and form release. The saved subtotal or total and revision were visible.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Applicable item on the completed form Choose the applicable item Form uses item 21",
+        "Sign and record GASS score",
+        "Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1797",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign an appointment monitoring observation and verify its readback",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Physical health monitoring for the selected appointment",
+        "Enter the collected values",
+        "Select Sign and save observation"
+      ],
+      "steps": [
+        "Use the correct Session notes page. Select Record measurement.",
+        "Confirm the collection date and source. Enter the reviewed measurement values in the indicated units.",
+        "Review the values and complete the displayed signature. Reopen the observation to check the saved measurement and calculated BMI where applicable."
+      ],
+      "result": "The checked observation saved as revision 1 and the measurement and computed BMI remained visible after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Record measurement",
+        "Weight (kg)",
+        "Sign and save observation",
+        "BMI 22.2 kg/m²"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1798",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and share a reviewed lifestyle plan from Session notes",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Lifestyle plans for the exact appointment",
+        "Enter the agreed plan details",
+        "Select Sign and share"
+      ],
+      "steps": [
+        "Check the intended patient and visit. Select the reviewed lifestyle domain.",
+        "Record the specific habit, frequency, duration and confidence fields shown by the form. Review the plan before sharing.",
+        "Complete the displayed signature and reopen the same appointment. Check Current shared plan and the revision."
+      ],
+      "result": "The checked lifestyle plan was shared and the current shared revision appeared again after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+        "Specific habit",
+        "Sign and share",
+        "Current shared plan · revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1799",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Recognize when an appointment AIMS score needs a brand release",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended saved monitoring observation",
+        "Check the form and scoring release message",
+        "Return to the saved observation"
+      ],
+      "steps": [
+        "Use the exact visit and observation revision in Physical health monitoring.",
+        "Open the AIMS score section. The checked brand required a current form and scoring release before accepting a new score.",
+        "Keep the collected observation. Use the clinic’s instrument governance handoff if a reviewed release was expected."
+      ],
+      "result": "The checked professional could open the observation. No Sign and record AIMS score action was available without the brand release.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Session notes",
+        "This brand needs a current AIMS-12 form and scoring release before new scores can be recorded.",
+        "BMI 22.2 kg/m²"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1800",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Recognize when an appointment GASS score needs a brand release",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended saved monitoring observation",
+        "Check the form and scoring release message",
+        "Return to the saved observation"
+      ],
+      "steps": [
+        "Use the exact visit and observation revision in Physical health monitoring.",
+        "Open the GASS score section. The checked brand required a current form and scoring release before accepting a new score.",
+        "Keep the collected observation. Use the clinic’s instrument governance handoff if a reviewed release was expected."
+      ],
+      "result": "The checked professional could open the observation. No Sign and record GASS score action was available without the brand release.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had the assigned visit, applicable scope, and a verified session.",
+      "ui_labels": [
+        "Session notes",
+        "This brand needs a current GASS form and scoring release before new scores can be recorded.",
+        "BMI 22.2 kg/m²"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1801",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign a GASS score from a released form that uses item 20",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open GASS for the saved monitoring observation",
+        "Select Form uses item 20",
+        "Select Sign and record GASS score"
+      ],
+      "steps": [
+        "Check the intended observation and approved form version. Use the item shown on the completed form.",
+        "Review the awarded points in each applicable item and the separate weight item.",
+        "Complete the displayed signature. Check the saved total, form choice and revision."
+      ],
+      "result": "The checked score was saved using Form uses item 20, with item 21 absent and the recorded total shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The selected brand had a reviewed GASS release for the applicable form variant.",
+      "ui_labels": [
+        "Applicable item on the completed form Choose the applicable item Form uses item 20",
+        "Sign and record GASS score",
+        "Saved total 23 / 63 · Form uses item 20 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1802",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign a GASS score from a released form that uses item 20",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open GASS for the saved monitoring observation",
+        "Select Form uses item 20",
+        "Select Sign and record GASS score"
+      ],
+      "steps": [
+        "Check the intended observation and approved form version. Use the item shown on the completed form.",
+        "Review the awarded points in each applicable item and the separate weight item.",
+        "Complete the displayed signature. Check the saved total, form choice and revision."
+      ],
+      "result": "The checked score was saved using Form uses item 20, with item 21 absent and the recorded total shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The selected brand had a reviewed GASS release for the applicable form variant.",
+      "ui_labels": [
+        "Applicable item on the completed form Choose the applicable item Form uses item 20",
+        "Sign and record GASS score",
+        "Saved total 23 / 63 · Form uses item 20 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1803",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign a GASS score from a released form that uses item 20",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open GASS for the saved monitoring observation",
+        "Select Form uses item 20",
+        "Select Sign and record GASS score"
+      ],
+      "steps": [
+        "Check the intended observation and approved form version. Use the item shown on the completed form.",
+        "Review the awarded points in each applicable item and the separate weight item.",
+        "Complete the displayed signature. Check the saved total, form choice and revision."
+      ],
+      "result": "The checked score was saved using Form uses item 20, with item 21 absent and the recorded total shown.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The selected brand had a reviewed GASS release for the applicable form variant.",
+      "ui_labels": [
+        "Applicable item on the completed form Choose the applicable item Form uses item 20",
+        "Sign and record GASS score",
+        "Saved total 23 / 63 · Form uses item 20 · score revision 1 · form revision 1"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1804",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Recognize unavailable Session notes for a confirmed specialty appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the intended appointment in My schedule",
+        "Read This page isn’t available",
+        "Select Go to home page"
+      ],
+      "steps": [
+        "The checked confirmed row was visible. Check the assigned appointment scope before continuing.",
+        "The checked Session notes link returned this message without showing an editing form.",
+        "Return to the professional workspace. Use the applicable specialty route or the clinic’s access handoff for the selected appointment."
+      ],
+      "result": "The checked Session notes route was unavailable for this specialty appointment scope. Its generic editing and signing controls were absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The exact reviewed lifestyle medicine physician had a confirmed specialty appointment with no separate current care assignment.",
+      "ui_labels": [
+        "Confirmed",
+        "This page isn’t available",
+        "Go to home page",
+        "PAGE NOT FOUND"
+      ]
+    },
+    {
+      "key": "supervision-and-monitoring-visual-guide-1805",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Recognize unavailable Clinical history for a confirmed specialty appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the intended appointment in My schedule",
+        "Read This page isn’t available",
+        "Select Go to home page"
+      ],
+      "steps": [
+        "The checked confirmed row was visible. Check the assigned appointment scope before continuing.",
+        "The checked Clinical history link returned this message without showing an editing form.",
+        "Return to the professional workspace. Use the applicable specialty route or the clinic’s access handoff for the selected appointment."
+      ],
+      "result": "The checked Clinical history route was unavailable for this specialty appointment scope. Its generic editing and signing controls were absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The exact reviewed lifestyle medicine physician had a confirmed specialty appointment with no separate current care assignment.",
+      "ui_labels": [
+        "Confirmed",
+        "This page isn’t available",
+        "Go to home page",
+        "PAGE NOT FOUND"
       ]
     }
   ],
