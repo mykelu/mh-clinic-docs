@@ -13663,6 +13663,82 @@
         "variant": "review"
       },
       "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "047a35d5678c1827fb06",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and request permission — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Sign and request permission to verify your issued certificate",
+        "variant": "action"
+      },
+      "reason": "The exact role independently issued the source certificate and completed the illustrated verification action."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "712807e6b45e0bde4b20",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and issue link — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Sign and issue a verification link for your issued certificate",
+        "variant": "action"
+      },
+      "reason": "The exact role independently issued the source certificate and completed the illustrated verification action."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "72846dc7fd0c22744cf6",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and request permission — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Sign and request permission to verify your issued certificate",
+        "variant": "action"
+      },
+      "reason": "The exact role independently issued the source certificate and completed the illustrated verification action."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "436236acfdac8604d9d9",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and issue link — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Sign and issue a verification link for your issued certificate",
+        "variant": "action"
+      },
+      "reason": "The exact role independently issued the source certificate and completed the illustrated verification action."
     }
   ]
 }

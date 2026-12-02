@@ -270,6 +270,21 @@ The checked issuer could open Certificate verification from the issued certifica
 - [Medical acupuncturist — Check access to another clinician’s certificate verification](../decks/persona-features/1464-acupuncturist-check-access-to-another-clinician-s-certificate-verification.md)
 - [Lifestyle medicine physician — Check access to another clinician’s certificate verification](../decks/persona-features/1465-lifestyle-medicine-physician-check-access-to-another-clinician-s-certificate-verification.md)
 
+### Checked independent certificate issuance and verification
+
+The checked Psychologist and Psychiatrist issued their own exact consultation certificate revisions after native signing verification. Both used the issued print view to open Certificate verification, requested the adult client’s permission and published a working verification link after permission was recorded.
+
+- [Psychologist — Review, sign and issue an appointment certificate](../decks/persona-features/1466-psychologist-review-sign-and-issue-an-appointment-certificate.md)
+- [Psychologist — Open your issued consultation certificate for printing](../decks/persona-features/1467-psychologist-open-your-issued-consultation-certificate-for-printing.md)
+- [Psychologist — Open Certificate verification for your issued certificate](../decks/persona-features/1468-psychologist-open-certificate-verification-for-your-issued-certificate.md)
+- [Psychologist — Sign and request permission to verify your issued certificate](../decks/persona-features/1469-psychologist-sign-and-request-permission-to-verify-your-issued-certificate.md)
+- [Psychologist — Sign and issue a verification link for your issued certificate](../decks/persona-features/1470-psychologist-sign-and-issue-a-verification-link-for-your-issued-certificate.md)
+- [Psychiatrist — Review, sign and issue an appointment certificate](../decks/persona-features/1471-psychiatrist-review-sign-and-issue-an-appointment-certificate.md)
+- [Psychiatrist — Open your issued consultation certificate for printing](../decks/persona-features/1472-psychiatrist-open-your-issued-consultation-certificate-for-printing.md)
+- [Psychiatrist — Open Certificate verification for your issued certificate](../decks/persona-features/1473-psychiatrist-open-certificate-verification-for-your-issued-certificate.md)
+- [Psychiatrist — Sign and request permission to verify your issued certificate](../decks/persona-features/1474-psychiatrist-sign-and-request-permission-to-verify-your-issued-certificate.md)
+- [Psychiatrist — Sign and issue a verification link for your issued certificate](../decks/persona-features/1475-psychiatrist-sign-and-issue-a-verification-link-for-your-issued-certificate.md)
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

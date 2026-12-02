@@ -33626,6 +33626,236 @@
     "exported": true
   },
   {
+    "plan_key": "b6fa12a43817f640b6fc",
+    "id": "MHD-DCK-1466",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review, sign and issue an appointment certificate",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1466-psychologist-review-sign-and-issue-an-appointment-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f500268e9ce76cabccda",
+    "id": "MHD-DCK-1467",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open your issued consultation certificate for printing",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1467-psychologist-open-your-issued-consultation-certificate-for-printing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c05fb5053ee3fd10d1f4",
+    "id": "MHD-DCK-1468",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Certificate verification for your issued certificate",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1468-psychologist-open-certificate-verification-for-your-issued-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "754a83abe4fa07a85035",
+    "id": "MHD-DCK-1469",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and request permission to verify your issued certificate",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1469-psychologist-sign-and-request-permission-to-verify-your-issued-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bc8c884c20c18c395b9b",
+    "id": "MHD-DCK-1470",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and issue a verification link for your issued certificate",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1470-psychologist-sign-and-issue-a-verification-link-for-your-issued-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "85990bdc8a192de12dc5",
+    "id": "MHD-DCK-1471",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review, sign and issue an appointment certificate",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1471-psychiatrist-review-sign-and-issue-an-appointment-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b748a1cccb2aa6e70b89",
+    "id": "MHD-DCK-1472",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open your issued consultation certificate for printing",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1472-psychiatrist-open-your-issued-consultation-certificate-for-printing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1a45aaec39587cc72d18",
+    "id": "MHD-DCK-1473",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Certificate verification for your issued certificate",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1473-psychiatrist-open-certificate-verification-for-your-issued-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2c339b6f15f3471ec8c9",
+    "id": "MHD-DCK-1474",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and request permission to verify your issued certificate",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1474-psychiatrist-sign-and-request-permission-to-verify-your-issued-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3c123989705191fca08b",
+    "id": "MHD-DCK-1475",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and issue a verification link for your issued certificate",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1475-psychiatrist-sign-and-issue-a-verification-link-for-your-issued-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -38407,60 +38637,6 @@
     "exported": false
   },
   {
-    "plan_key": "72846dc7fd0c22744cf6",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and request permission — Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "047a35d5678c1827fb06",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and request permission — Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "295c39c746d4a2e9350c",
     "id": null,
     "persona": "counselor",
@@ -38576,60 +38752,6 @@
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Sign and request permission — Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "436236acfdac8604d9d9",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and issue link — Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "712807e6b45e0bde4b20",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and issue link — Certificate verification",
     "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
     "variant": "action",
     "content_review": "pending",

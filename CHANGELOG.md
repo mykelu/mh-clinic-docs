@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Independent certificate issuance and verification
+
+- Added 10 guides showing appointment certificate issuance, printing, and verification for 2 independently issuing roles.
+- Coverage is 1,472 of 1,880 checked paths, with 408 pending. The findings register contains 149 entries.
+
 ## 2 December 2026: Certificate verification access for assigned clinicians
 
 - Added 8 guides showing certificate verification access for a certificate issued by another clinician for 8 roles.

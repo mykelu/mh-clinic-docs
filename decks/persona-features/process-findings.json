@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 412 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 408 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1471,6 +1471,26 @@
       "impact": "A clinician who can print another issuer’s certificate may have no on-page cue about whom to ask if someone needs permission to verify it.",
       "suggested_next_action": "Describe the separate issuer workflow beside the print guidance and explain how to contact the issuer through the approved care team process.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-access-for-assigned-professionals"
+    },
+    {
+      "id": "F-148",
+      "category": "Independent certificate draft confirmation refers to sharing",
+      "status": "Observed · Clinical Solutions and Engineering",
+      "priority": "Low",
+      "observed": "The checked Psychologist and Psychiatrist accounts saved an unsigned consultation certificate. The message said Draft saved. Open its exact revision before sharing. Each reopened draft offered Review certificate issuance and neither workflow required supervisor co-sign.",
+      "impact": "The confirmation suggests a sharing step that does not occur in the independent issuance workflow.",
+      "suggested_next_action": "Use a confirmation that tells independent issuers to reopen the exact revision before reviewing issuance. Keep sharing wording for drafts that require a named supervisor.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification"
+    },
+    {
+      "id": "F-149",
+      "category": "Full-width certificate status captures rendered with very small text",
+      "status": "Fixed in guide · Documentation",
+      "priority": "Low",
+      "observed": "The first Psychologist and Psychiatrist deck exports scaled the full-width signing and verification status screenshots to fit a slide. Short messages and the client permission window were hard to read.",
+      "impact": "Readers could miss the confirmation that issuance succeeded or the difference between awaiting permission and permission recorded.",
+      "suggested_next_action": "Use the focused capture of each complete status message. Check it in the browser and in the slide export before publishing.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification"
     }
   ]
 }

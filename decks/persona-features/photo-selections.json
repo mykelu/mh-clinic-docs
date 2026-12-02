@@ -180262,5 +180262,1051 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-opened-revision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "05a5b6ab5ebd03bbfdec17dbebe0b275f3d5615b841ce24896fb44b406e856ea",
+    "alt": "Opened synthetic consultation certificate, revision 1",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 1
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-separate-issue-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "965b575b397a4365d725befce0009e86c8176a91d87b9bc42c6f657555157bf1",
+    "alt": "Review certificate issuance",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 2
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-sign-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddc17f10c5ab289e6c5a3b469309e30b2850b3bc66b231698d88c717758b6db2",
+    "alt": "Sign and issue certificate",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 3
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-signed-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "66de02a927eb9e371d35495d8af5fd0d22054897117ba081868aa2cafdf3d75b",
+    "alt": "Certificate signed and issued.",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate",
+      "Open your issued consultation certificate for printing"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 0,
+      "Open your issued consultation certificate for printing": 1
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "result"
+      ],
+      "Open your issued consultation certificate for printing": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-review-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4bc617fd7a0ac43e2ad1ea3245fe0946230baf4377d19c6cc7a0cf88b43a4e21",
+    "alt": "Confirm that you reviewed this exact revision and are ready to sign and issue it",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-save-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef2e5a10650a86b091c58ede1790e631b8648fec327ff34252fb0036e1b5dfcc",
+    "alt": "Draft saved. Open its exact revision before sharing.",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82d6383a9362e0c3089c96984d0a60b873a6ca3706ed7e34bfc544a918f0e0bd",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open your issued consultation certificate for printing"
+    ],
+    "guide_steps": {
+      "Open your issued consultation certificate for printing": 2
+    },
+    "guide_phases": {
+      "Open your issued consultation certificate for printing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-printed-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print",
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e0d0eb999aa4999fee66347edbc4f881d604e10f371d2fde57e55a6b75e9a21d",
+    "alt": "Synthetic consultation certificate for training",
+    "guide_features": [
+      "Open your issued consultation certificate for printing",
+      "Open Certificate verification for your issued certificate"
+    ],
+    "guide_steps": {
+      "Open your issued consultation certificate for printing": 3,
+      "Open Certificate verification for your issued certificate": 1
+    },
+    "guide_phases": {
+      "Open your issued consultation certificate for printing": [
+        "action",
+        "result"
+      ],
+      "Open Certificate verification for your issued certificate": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-verification-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "930237625627fe5af0865c07f660030360d74bea20e0b7a68b3a6015fb1b0ea0",
+    "alt": "Certificate verification link on the issued certificate",
+    "guide_features": [
+      "Open Certificate verification for your issued certificate"
+    ],
+    "guide_steps": {
+      "Open Certificate verification for your issued certificate": 2
+    },
+    "guide_phases": {
+      "Open Certificate verification for your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-verification-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f59093c7c07a9fea857c5c2e799db33bc0c1e37366f168b79dd93c52dff3fed5",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Open Certificate verification for your issued certificate",
+      "Sign and request permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Open Certificate verification for your issued certificate": 3,
+      "Sign and request permission to verify your issued certificate": 1
+    },
+    "guide_phases": {
+      "Open Certificate verification for your issued certificate": [
+        "action",
+        "result"
+      ],
+      "Sign and request permission to verify your issued certificate": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-verification-request-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7ec275deb9f5676f1a6590f909dcd6fd80658ca3e1255b228acd5b8ce05e9abb",
+    "alt": "Sign and request permission",
+    "guide_features": [
+      "Sign and request permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and request permission to verify your issued certificate": 2
+    },
+    "guide_phases": {
+      "Sign and request permission to verify your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-awaiting-permission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b36fdd4940868bb400917dbe08b9549a009dd6fec8fd77b92a12e54184a9e46c",
+    "alt": "Awaiting client permission",
+    "guide_features": [
+      "Sign and request permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and request permission to verify your issued certificate": 3
+    },
+    "guide_phases": {
+      "Sign and request permission to verify your issued certificate": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-permission-request-stored-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8a015e7c4f4f1aacd41cf25140f6cbf2ee4f63658546471bacac658021469ee",
+    "alt": "Request available in the client portal.",
+    "guide_features": [
+      "Sign and request permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and request permission to verify your issued certificate": 0
+    },
+    "guide_phases": {
+      "Sign and request permission to verify your issued certificate": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-issuer-sees-permission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eb768079ade332947a763df4a48d8018c46eb8acf8c175a53a4279de8e32a758",
+    "alt": "Client permission recorded",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 1
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-issue-verification-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "495bbeb1181029b7d8ad2df0aa0605e97e95a1b300a33568e1a428729b9a908a",
+    "alt": "Sign and issue link",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 2
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-verification-link-issued-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3aa97925a2ab9d9477682877b29b8427ee078eb191670855eb00a51033d630af",
+    "alt": "Verification link available until the shown time",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 3
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-verified-issuance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "64b3d1aac112627593a9b1d7fa113bc1f48a15d5768d4f46504f4d4e5abdaad8",
+    "alt": "Valid issuance",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-adult-permission-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d8276913e38091f972e9ab24e79f04eee735f71b0310551a508f22c1b6c429b",
+    "alt": "Permission recorded in Certificate sharing",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-opened-revision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ce2216bab587ee1cde12f25912cbeb2a0e5ad1dbb2379210bc6cefcb65070081",
+    "alt": "Opened synthetic consultation certificate, revision 1",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 1
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-separate-issue-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "511758c16fbb5d2f381bb27190b1921712eca88524a900dff854851acc53203f",
+    "alt": "Review certificate issuance",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 2
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-sign-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0df6bae88cb2fa4d1aef74c72620668e0308458159b2b5b3056a78a81faf17d6",
+    "alt": "Sign and issue certificate",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 3
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-signed-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "95463684f24fdcd5ccc1cbacd6c8fdc85b88a4f44c2b8e38890aa42a87305396",
+    "alt": "Certificate signed and issued.",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate",
+      "Open your issued consultation certificate for printing"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 0,
+      "Open your issued consultation certificate for printing": 1
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "result"
+      ],
+      "Open your issued consultation certificate for printing": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-review-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0af3f11ea0197ad53d5de963768eb186925b3018026deafc6e65e1e372bed3dc",
+    "alt": "Confirm that you reviewed this exact revision and are ready to sign and issue it",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-save-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1fbcb126248cc423d451bfb84b48bb2095c9bab929900c06a739f2769cb4361e",
+    "alt": "Draft saved. Open its exact revision before sharing.",
+    "guide_features": [
+      "Review, sign and issue an appointment certificate"
+    ],
+    "guide_steps": {
+      "Review, sign and issue an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Review, sign and issue an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82d6383a9362e0c3089c96984d0a60b873a6ca3706ed7e34bfc544a918f0e0bd",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open your issued consultation certificate for printing"
+    ],
+    "guide_steps": {
+      "Open your issued consultation certificate for printing": 2
+    },
+    "guide_phases": {
+      "Open your issued consultation certificate for printing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-printed-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print",
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e0d0eb999aa4999fee66347edbc4f881d604e10f371d2fde57e55a6b75e9a21d",
+    "alt": "Synthetic consultation certificate for training",
+    "guide_features": [
+      "Open your issued consultation certificate for printing",
+      "Open Certificate verification for your issued certificate"
+    ],
+    "guide_steps": {
+      "Open your issued consultation certificate for printing": 3,
+      "Open Certificate verification for your issued certificate": 1
+    },
+    "guide_phases": {
+      "Open your issued consultation certificate for printing": [
+        "action",
+        "result"
+      ],
+      "Open Certificate verification for your issued certificate": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-verification-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "930237625627fe5af0865c07f660030360d74bea20e0b7a68b3a6015fb1b0ea0",
+    "alt": "Certificate verification link on the issued certificate",
+    "guide_features": [
+      "Open Certificate verification for your issued certificate"
+    ],
+    "guide_steps": {
+      "Open Certificate verification for your issued certificate": 2
+    },
+    "guide_phases": {
+      "Open Certificate verification for your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-verification-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f59093c7c07a9fea857c5c2e799db33bc0c1e37366f168b79dd93c52dff3fed5",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Open Certificate verification for your issued certificate",
+      "Sign and request permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Open Certificate verification for your issued certificate": 3,
+      "Sign and request permission to verify your issued certificate": 1
+    },
+    "guide_phases": {
+      "Open Certificate verification for your issued certificate": [
+        "action",
+        "result"
+      ],
+      "Sign and request permission to verify your issued certificate": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-verification-request-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7ec275deb9f5676f1a6590f909dcd6fd80658ca3e1255b228acd5b8ce05e9abb",
+    "alt": "Sign and request permission",
+    "guide_features": [
+      "Sign and request permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and request permission to verify your issued certificate": 2
+    },
+    "guide_phases": {
+      "Sign and request permission to verify your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-awaiting-permission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b36fdd4940868bb400917dbe08b9549a009dd6fec8fd77b92a12e54184a9e46c",
+    "alt": "Awaiting client permission",
+    "guide_features": [
+      "Sign and request permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and request permission to verify your issued certificate": 3
+    },
+    "guide_phases": {
+      "Sign and request permission to verify your issued certificate": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-permission-request-stored-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8a015e7c4f4f1aacd41cf25140f6cbf2ee4f63658546471bacac658021469ee",
+    "alt": "Request available in the client portal.",
+    "guide_features": [
+      "Sign and request permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and request permission to verify your issued certificate": 0
+    },
+    "guide_phases": {
+      "Sign and request permission to verify your issued certificate": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-issuer-sees-permission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eb768079ade332947a763df4a48d8018c46eb8acf8c175a53a4279de8e32a758",
+    "alt": "Client permission recorded",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 1
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-issue-verification-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "495bbeb1181029b7d8ad2df0aa0605e97e95a1b300a33568e1a428729b9a908a",
+    "alt": "Sign and issue link",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 2
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-verification-link-issued-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3aa97925a2ab9d9477682877b29b8427ee078eb191670855eb00a51033d630af",
+    "alt": "Verification link available until the shown time",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 3
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-verified-issuance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "64b3d1aac112627593a9b1d7fa113bc1f48a15d5768d4f46504f4d4e5abdaad8",
+    "alt": "Valid issuance",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychiatrist-adult-permission-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "consultation certificate issuance, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d8276913e38091f972e9ab24e79f04eee735f71b0310551a508f22c1b6c429b",
+    "alt": "Permission recorded in Certificate sharing",
+    "guide_features": [
+      "Sign and issue a verification link for your issued certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue a verification link for your issued certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue a verification link for your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

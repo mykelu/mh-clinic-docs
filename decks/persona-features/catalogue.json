@@ -70952,6 +70952,286 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You have a confirmed specialty visit. The issued certificate belongs to another clinician in the checked example."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1466",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Review, sign and issue an appointment certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Reopen the exact certificate revision",
+        "Select Review certificate issuance",
+        "Confirm and sign the certificate"
+      ],
+      "steps": [
+        "In Session notes, open your saved certificate and read the displayed revision.",
+        "Read the confirmation for the exact revision you intend to issue.",
+        "Enter your full account name, type SIGN, and select Sign and issue certificate."
+      ],
+      "result": "Certificate signed and issued appears for the checked revision.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You served the appointment, saved and reopened the exact consultation certificate draft, and have current signing verification."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1467",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open your issued consultation certificate for printing",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the certificate was issued",
+        "Open Print / Save as PDF",
+        "Confirm the certificate heading"
+      ],
+      "steps": [
+        "The signed appointment record shows Certificate signed and issued.",
+        "Go to the client’s Clinical history and select Print / Save as PDF for the issued certificate.",
+        "In the print view, confirm the selected certificate title."
+      ],
+      "result": "The checked certificate opened in its issued print view.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You signed and issued the consultation certificate for this client."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1468",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Open Certificate verification for your issued certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your issued certificate",
+        "Select Certificate verification",
+        "Find the Certificate verification heading"
+      ],
+      "steps": [
+        "Start at the issued certificate’s print view.",
+        "Open the Certificate verification link displayed for the issuer.",
+        "Check the workspace before preparing a request for client permission."
+      ],
+      "result": "Certificate verification opened for the checked issuer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You signed and issued the consultation certificate for this client."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1469",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Sign and request permission to verify your issued certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Certificate verification",
+        "Complete and sign the request",
+        "Check the request in Previous requests"
+      ],
+      "steps": [
+        "Open the verification workspace from your issued certificate’s print view.",
+        "Enter the intended recipient, purpose, full account name and REQUEST VERIFICATION. Select Sign and request permission.",
+        "The workspace shows Awaiting client permission for the intended recipient."
+      ],
+      "result": "The request is available in the client portal and is awaiting the client’s permission.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You issued this certificate and have current signing verification."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1470",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Sign and issue a verification link for your issued certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check client permission",
+        "Complete and sign the publication",
+        "Check the publication receipt"
+      ],
+      "steps": [
+        "Open Certificate verification and find Client permission recorded for the intended recipient.",
+        "Enter your full account name, type PUBLISH VERIFICATION, and select Sign and issue link.",
+        "Read the validity window. The checked verification page shows Valid issuance."
+      ],
+      "result": "The verification link was issued and opened to Valid issuance.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You issued this certificate and have current signing verification."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1471",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Review, sign and issue an appointment certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Reopen the exact certificate revision",
+        "Select Review certificate issuance",
+        "Confirm and sign the certificate"
+      ],
+      "steps": [
+        "In Session notes, open your saved certificate and read the displayed revision.",
+        "Read the confirmation for the exact revision you intend to issue.",
+        "Enter your full account name, type SIGN, and select Sign and issue certificate."
+      ],
+      "result": "Certificate signed and issued appears for the checked revision.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You served the appointment, saved and reopened the exact consultation certificate draft, and have current signing verification."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1472",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open your issued consultation certificate for printing",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Confirm the certificate was issued",
+        "Open Print / Save as PDF",
+        "Confirm the certificate heading"
+      ],
+      "steps": [
+        "The signed appointment record shows Certificate signed and issued.",
+        "Go to the client’s Clinical history and select Print / Save as PDF for the issued certificate.",
+        "In the print view, confirm the selected certificate title."
+      ],
+      "result": "The checked certificate opened in its issued print view.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You signed and issued the consultation certificate for this client."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1473",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Open Certificate verification for your issued certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your issued certificate",
+        "Select Certificate verification",
+        "Find the Certificate verification heading"
+      ],
+      "steps": [
+        "Start at the issued certificate’s print view.",
+        "Open the Certificate verification link displayed for the issuer.",
+        "Check the workspace before preparing a request for client permission."
+      ],
+      "result": "Certificate verification opened for the checked issuer.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You signed and issued the consultation certificate for this client."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1474",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Sign and request permission to verify your issued certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Certificate verification",
+        "Complete and sign the request",
+        "Check the request in Previous requests"
+      ],
+      "steps": [
+        "Open the verification workspace from your issued certificate’s print view.",
+        "Enter the intended recipient, purpose, full account name and REQUEST VERIFICATION. Select Sign and request permission.",
+        "The workspace shows Awaiting client permission for the intended recipient."
+      ],
+      "result": "The request is available in the client portal and is awaiting the client’s permission.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You issued this certificate and have current signing verification."
+    },
+    {
+      "key": "independent-issuer-certificate-verification-1475",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Sign and issue a verification link for your issued certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check client permission",
+        "Complete and sign the publication",
+        "Check the publication receipt"
+      ],
+      "steps": [
+        "Open Certificate verification and find Client permission recorded for the intended recipient.",
+        "Enter your full account name, type PUBLISH VERIFICATION, and select Sign and issue link.",
+        "Read the validity window. The checked verification page shows Valid issuance."
+      ],
+      "result": "The verification link was issued and opened to Valid issuance.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You issued this certificate and have current signing verification."
     }
   ],
   "revised": "2 December 2026"
