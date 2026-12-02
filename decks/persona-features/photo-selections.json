@@ -190487,5 +190487,691 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-portal-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ae9ff1a500073556796a14c65c0c7d4731161a83276fb250f5c2a7a20cb72e3",
+    "alt": "Guardian-assisted enrollment",
+    "guide_features": [
+      "Open Guardian-assisted enrollment for your clinic brand"
+    ],
+    "guide_steps": {
+      "Open Guardian-assisted enrollment for your clinic brand": 1
+    },
+    "guide_phases": {
+      "Open Guardian-assisted enrollment for your clinic brand": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-enrollment-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c977deceaa6e33f920d3996d53053c76a718066031736f116d2355c435bad631",
+    "alt": "Guardian-assisted enrollment",
+    "guide_features": [
+      "Open Guardian-assisted enrollment for your clinic brand"
+    ],
+    "guide_steps": {
+      "Open Guardian-assisted enrollment for your clinic brand": 2
+    },
+    "guide_phases": {
+      "Open Guardian-assisted enrollment for your clinic brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-case-queue-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9384ebf8167797795844a4862fc26e2726f351123ede3625ee74438b768e0cd4",
+    "alt": "Enrollment cases",
+    "guide_features": [
+      "Open Guardian-assisted enrollment for your clinic brand",
+      "Hand a held guardian case to an authorized reviewer"
+    ],
+    "guide_steps": {
+      "Open Guardian-assisted enrollment for your clinic brand": 3,
+      "Hand a held guardian case to an authorized reviewer": 1
+    },
+    "guide_phases": {
+      "Open Guardian-assisted enrollment for your clinic brand": [
+        "action",
+        "result"
+      ],
+      "Hand a held guardian case to an authorized reviewer": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-safe-contact-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8fed0be255f3aa378c14b2de8d7e64a352a262f2ea38fad5e5c3d56d0b937feb",
+    "alt": "Staff must check whether this contact is safe before using it. Crew sends no message from this form.",
+    "guide_features": [
+      "Open a child enrollment case at the front desk"
+    ],
+    "guide_steps": {
+      "Open a child enrollment case at the front desk": 1
+    },
+    "guide_phases": {
+      "Open a child enrollment case at the front desk": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-open-case-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "13eb823f9001793373e2cd8d5d5b49d19c3299d66aa26fab70ad9bed5f212ddb",
+    "alt": "Open enrollment case",
+    "guide_features": [
+      "Open a child enrollment case at the front desk"
+    ],
+    "guide_steps": {
+      "Open a child enrollment case at the front desk": 2
+    },
+    "guide_phases": {
+      "Open a child enrollment case at the front desk": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-awaiting-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "304fbc25a1a6e86dd788fdfd3e29caace3e331faa4f0838dc583dc418ce62303",
+    "alt": "Awaiting review",
+    "guide_features": [
+      "Open a child enrollment case at the front desk"
+    ],
+    "guide_steps": {
+      "Open a child enrollment case at the front desk": 3
+    },
+    "guide_phases": {
+      "Open a child enrollment case at the front desk": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-place-on-hold-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "06b315a9f7f2592c8d4bdac64371a2e89a3d33eeff63679c0326b6493b2f2ca0",
+    "alt": "Place on hold",
+    "guide_features": [
+      "Place a guardian enrollment case on hold"
+    ],
+    "guide_steps": {
+      "Place a guardian enrollment case on hold": 1
+    },
+    "guide_phases": {
+      "Place a guardian enrollment case on hold": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-hold-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6f1919d7098748a4731a7ab80aa8294dd7e0d5ef29be367d90138863132322cc",
+    "alt": "Place case on hold",
+    "guide_features": [
+      "Place a guardian enrollment case on hold"
+    ],
+    "guide_steps": {
+      "Place a guardian enrollment case on hold": 2
+    },
+    "guide_phases": {
+      "Place a guardian enrollment case on hold": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-confirm-case-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6d8cd60a0dae885be6e6d2ce94602dd988bc030931e2996a4cca0ef7f7314c2d",
+    "alt": "Confirm case action",
+    "guide_features": [
+      "Place a guardian enrollment case on hold"
+    ],
+    "guide_steps": {
+      "Place a guardian enrollment case on hold": 3
+    },
+    "guide_phases": {
+      "Place a guardian enrollment case on hold": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-retained-on-hold-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "79cf5dff6f9169dc9604d40af61300cc947110b3934b4cc8cd1eb8be22b451d2",
+    "alt": "On hold",
+    "guide_features": [
+      "Place a guardian enrollment case on hold",
+      "Hand a held guardian case to an authorized reviewer"
+    ],
+    "guide_steps": {
+      "Place a guardian enrollment case on hold": 0,
+      "Hand a held guardian case to an authorized reviewer": 3
+    },
+    "guide_phases": {
+      "Place a guardian enrollment case on hold": [
+        "result"
+      ],
+      "Hand a held guardian case to an authorized reviewer": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-on-hold-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "79cf5dff6f9169dc9604d40af61300cc947110b3934b4cc8cd1eb8be22b451d2",
+    "alt": "On hold",
+    "guide_features": [
+      "Place a guardian enrollment case on hold"
+    ],
+    "guide_steps": {
+      "Place a guardian enrollment case on hold": 0
+    },
+    "guide_phases": {
+      "Place a guardian enrollment case on hold": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-desk-held-case-actions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "782c2e9cf21ec64bf9a44f36a69fc0de2177de6deff21c75117f3ebaac00c3c2",
+    "alt": "Synthetic Family Desk Learner · · · On hold · · Recent case history (2 of 2)",
+    "guide_features": [
+      "Hand a held guardian case to an authorized reviewer"
+    ],
+    "guide_steps": {
+      "Hand a held guardian case to an authorized reviewer": 2
+    },
+    "guide_phases": {
+      "Hand a held guardian case to an authorized reviewer": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-review-authority-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "db8547f6c2594a91efe91c7e6609edb2589923530924b2a50a54f12ffd291946",
+    "alt": "Review authority",
+    "guide_features": [
+      "Review guardian authority for the exact enrollment case"
+    ],
+    "guide_steps": {
+      "Review guardian authority for the exact enrollment case": 1
+    },
+    "guide_phases": {
+      "Review guardian authority for the exact enrollment case": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-authority-review-checklist-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "91fdc16a7f3591403297f0fe0e5e4316bc3811e2531bf5f84429ccaef84d4002",
+    "alt": "The clinic checked adult identity, authority, restrictions and safe contact. This review does not record treatment consent.",
+    "guide_features": [
+      "Review guardian authority for the exact enrollment case"
+    ],
+    "guide_steps": {
+      "Review guardian authority for the exact enrollment case": 2
+    },
+    "guide_phases": {
+      "Review guardian authority for the exact enrollment case": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-authority-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8c114e26d30e64611e113ec1cfc469c2958802e3fe37e0a69b739416e154ce69",
+    "alt": "Authority review recorded",
+    "guide_features": [
+      "Review guardian authority for the exact enrollment case"
+    ],
+    "guide_steps": {
+      "Review guardian authority for the exact enrollment case": 3
+    },
+    "guide_phases": {
+      "Review guardian authority for the exact enrollment case": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-authority-review-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2949faae57bc591d07a08ed62f7e20d0da009f850d5b28b623c8bb15282bbe90",
+    "alt": "Review case action",
+    "guide_features": [
+      "Review guardian authority for the exact enrollment case"
+    ],
+    "guide_steps": {
+      "Review guardian authority for the exact enrollment case": 0
+    },
+    "guide_phases": {
+      "Review guardian authority for the exact enrollment case": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-guardian-evidence-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "333d7227b61ce766e2c4fb59d548986f19c693190b308a852ad1c062362fc33f",
+    "alt": "Guardian consent evidence",
+    "guide_features": [
+      "Link a reviewed guardian case to the child’s client record"
+    ],
+    "guide_steps": {
+      "Link a reviewed guardian case to the child’s client record": 1
+    },
+    "guide_phases": {
+      "Link a reviewed guardian case to the child’s client record": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-find-child-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dabe93fba32994ac066858f8b7f1a489050bd38dfbbaf586dc05dd2a050d1007",
+    "alt": "Find the child’s client record",
+    "guide_features": [
+      "Link a reviewed guardian case to the child’s client record"
+    ],
+    "guide_steps": {
+      "Link a reviewed guardian case to the child’s client record": 2
+    },
+    "guide_phases": {
+      "Link a reviewed guardian case to the child’s client record": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-link-reviewed-case-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0018249ef74971880bed3bee51c3838bd0a98747f85bb550f37843b9095f4af5",
+    "alt": "Link reviewed case",
+    "guide_features": [
+      "Link a reviewed guardian case to the child’s client record"
+    ],
+    "guide_steps": {
+      "Link a reviewed guardian case to the child’s client record": 3
+    },
+    "guide_phases": {
+      "Link a reviewed guardian case to the child’s client record": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-client-linked-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "89f2a83e4804af6fcc71505bb0edb0c75a34001c40652b2af355781992b2de4a",
+    "alt": "Client linked to the reviewed case.",
+    "guide_features": [
+      "Link a reviewed guardian case to the child’s client record"
+    ],
+    "guide_steps": {
+      "Link a reviewed guardian case to the child’s client record": 0
+    },
+    "guide_phases": {
+      "Link a reviewed guardian case to the child’s client record": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-consent-decision-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30e381dca03386cb2cb01b26dc7302abb311afbab9822f1e3009e7e302d0b616",
+    "alt": "Record a reviewed consent decision",
+    "guide_features": [
+      "Record and verify a declined guardian consent decision"
+    ],
+    "guide_steps": {
+      "Record and verify a declined guardian consent decision": 1
+    },
+    "guide_phases": {
+      "Record and verify a declined guardian consent decision": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-record-guardian-decision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef10c2067ba681ffb6161dd470c53d5eb645a09d4e4fb29042b45e3639999020",
+    "alt": "Record guardian decision",
+    "guide_features": [
+      "Record and verify a declined guardian consent decision"
+    ],
+    "guide_steps": {
+      "Record and verify a declined guardian consent decision": 2
+    },
+    "guide_phases": {
+      "Record and verify a declined guardian consent decision": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-retained-consent-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b3015cbbec8285d0ee8bc6d0d9af0efb5099bb031c70d6a96b30ac5d5846a922",
+    "alt": "External guardian consent · Declined · Revision 1",
+    "guide_features": [
+      "Record and verify a declined guardian consent decision"
+    ],
+    "guide_steps": {
+      "Record and verify a declined guardian consent decision": 3
+    },
+    "guide_phases": {
+      "Record and verify a declined guardian consent decision": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-consent-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/staff/guardian-enrollment"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1fe8aa03de664ee629deabb43653c63df326f1e52571c9f638402a4bdf98daf",
+    "alt": "Guardian consent decision recorded.",
+    "guide_features": [
+      "Record and verify a declined guardian consent decision"
+    ],
+    "guide_steps": {
+      "Record and verify a declined guardian consent decision": 0
+    },
+    "guide_phases": {
+      "Record and verify a declined guardian consent decision": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

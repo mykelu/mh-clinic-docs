@@ -36317,6 +36317,167 @@
     "exported": true
   },
   {
+    "plan_key": "b585fd5019642c3601bb",
+    "id": "MHD-DCK-1583",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Open Guardian-assisted enrollment for your clinic brand",
+    "route": "/staff/guardian-enrollment",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1583-coordinator-open-guardian-assisted-enrollment-for-your-clinic-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "523770ddff9c2b6e3b75",
+    "id": "MHD-DCK-1584",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Open a child enrollment case at the front desk",
+    "route": "/staff/guardian-enrollment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1584-coordinator-open-a-child-enrollment-case-at-the-front-desk.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8ee1a5fa62e985acfa22",
+    "id": "MHD-DCK-1585",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Place a guardian enrollment case on hold",
+    "route": "/staff/guardian-enrollment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1585-coordinator-place-a-guardian-enrollment-case-on-hold.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "00d6e0a1afe1edd7cfd9",
+    "id": "MHD-DCK-1586",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Hand a held guardian case to an authorized reviewer",
+    "route": "/staff/guardian-enrollment",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1586-coordinator-hand-a-held-guardian-case-to-an-authorized-reviewer.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6ea30ba1b9191a068bca",
+    "id": "MHD-DCK-1587",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Review guardian authority for the exact enrollment case",
+    "route": "/staff/guardian-enrollment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1587-company-administrator-review-guardian-authority-for-the-exact-enrollment-case.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0228df36c8ce6224a4a4",
+    "id": "MHD-DCK-1588",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Link a reviewed guardian case to the child’s client record",
+    "route": "/staff/guardian-enrollment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1588-company-administrator-link-a-reviewed-guardian-case-to-the-child-s-client-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "eda679d03f04dadb42ed",
+    "id": "MHD-DCK-1589",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Record and verify a declined guardian consent decision",
+    "route": "/staff/guardian-enrollment",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1589-company-administrator-record-and-verify-a-declined-guardian-consent-decision.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -42856,85 +43017,6 @@
     "area": "Clinic operations",
     "feature": "Save benefit decision — Attendance and service outcomes",
     "route": "/staff/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c0a113d78225499de7fb",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Guardian-assisted enrollment",
-    "route": "/staff/guardian-enrollment",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c5fd153c631665186627",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Confirm case action — Guardian-assisted enrollment",
-    "route": "/staff/guardian-enrollment",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e9d1fb279ce2852c0e75",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Record guardian decision — Guardian-assisted enrollment",
-    "route": "/staff/guardian-enrollment",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

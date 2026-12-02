@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1579 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1586 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -22107,6 +22107,104 @@
       "walkthrough_steps": "In Configuration and permissions, select Open roles and access guide. | Find the Parent or guardian card, which describes access for a specific minor’s record. | The checked card says that minor intake and acknowledgement use staff assistance.",
       "persona_guide": "manuals/11-configurations-and-reference.md",
       "deck": "decks/persona-features/1582-company-administrator-check-the-staff-assisted-status-for-guardian-access.md"
+    },
+    {
+      "key": "guardian-enrollment-staff-visual-guide-1583",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/staff/guardian-enrollment",
+      "feature": "Open Guardian-assisted enrollment for your clinic brand",
+      "variant": "review",
+      "observation_type": "Verified staff-assisted guardian enrollment workflow",
+      "recorded_context_and_limits": "You are signed in as the Front desk coordinator for the selected clinic brand.",
+      "checked_expected_result": "The checked workspace opened for the selected brand and showed the enrollment queue.",
+      "walkthrough_steps": "In Clients, choose Guardian-assisted enrollment. | On Guardian-assisted enrollment, confirm the clinic brand before opening a case. | Use Enrollment cases to review the current queue for the selected brand.",
+      "persona_guide": "personas/02-front-desk-coordinator.md",
+      "deck": "decks/persona-features/1583-coordinator-open-guardian-assisted-enrollment-for-your-clinic-brand.md"
+    },
+    {
+      "key": "guardian-enrollment-staff-visual-guide-1584",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/staff/guardian-enrollment",
+      "feature": "Open a child enrollment case at the front desk",
+      "variant": "action",
+      "observation_type": "Verified staff-assisted guardian enrollment workflow",
+      "recorded_context_and_limits": "You are signed in as the Front desk coordinator for the selected clinic brand.",
+      "checked_expected_result": "The new guardian case was waiting for staff authority review.",
+      "walkthrough_steps": "Enter the child’s information and record the adult’s name, reported relationship and phone separately. Follow the clinic’s safe-contact checks. | Review the exact child and adult details before selecting Open enrollment case. | Check the case in Enrollment cases. The example appears as Awaiting review.",
+      "persona_guide": "personas/02-front-desk-coordinator.md",
+      "deck": "decks/persona-features/1584-coordinator-open-a-child-enrollment-case-at-the-front-desk.md"
+    },
+    {
+      "key": "guardian-enrollment-staff-visual-guide-1585",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/staff/guardian-enrollment",
+      "feature": "Place a guardian enrollment case on hold",
+      "variant": "action",
+      "observation_type": "Verified staff-assisted guardian enrollment workflow",
+      "recorded_context_and_limits": "You are signed in as the Front desk coordinator for the selected clinic brand.",
+      "checked_expected_result": "The checked case remained On hold after the coordinator refreshed the page.",
+      "walkthrough_steps": "Find the exact enrollment case and select Place on hold. | Check the child and adult shown under Place case on hold before proceeding. | Confirm the hold. Reopen the workspace to check that the case remains On hold.",
+      "persona_guide": "personas/02-front-desk-coordinator.md",
+      "deck": "decks/persona-features/1585-coordinator-place-a-guardian-enrollment-case-on-hold.md"
+    },
+    {
+      "key": "guardian-enrollment-staff-visual-guide-1586",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/staff/guardian-enrollment",
+      "feature": "Hand a held guardian case to an authorized reviewer",
+      "variant": "review",
+      "observation_type": "Verified staff-assisted guardian enrollment workflow",
+      "recorded_context_and_limits": "You are signed in as the Front desk coordinator for the selected clinic brand.",
+      "checked_expected_result": "In the checked coordinator account, the held case remained visible while authority and guardian consent actions were unavailable.",
+      "walkthrough_steps": "On the brand’s enrollment queue, find the case you placed on hold. | The checked case remained On hold. It offered no Review authority or Guardian consent evidence action to this coordinator. | Hand the case to the authorized reviewer for the brand. Keep identity and consent evidence in the clinic’s approved process.",
+      "persona_guide": "personas/02-front-desk-coordinator.md",
+      "deck": "decks/persona-features/1586-coordinator-hand-a-held-guardian-case-to-an-authorized-reviewer.md"
+    },
+    {
+      "key": "guardian-enrollment-staff-visual-guide-1587",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/staff/guardian-enrollment",
+      "feature": "Review guardian authority for the exact enrollment case",
+      "variant": "action",
+      "observation_type": "Verified staff-assisted guardian enrollment workflow",
+      "recorded_context_and_limits": "You are signed in as the Company administrator authorized to review cases for the selected clinic brand.",
+      "checked_expected_result": "The checked case recorded the reviewed guardian authority as a separate step before consent.",
+      "walkthrough_steps": "Open the exact case in Guardian-assisted enrollment and select Review authority. | Follow the clinic’s process for checking identity, authority, restrictions and safe contact. Use an internal review reference. | Select Confirm case action after the review. Look for Authority review recorded.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1587-company-administrator-review-guardian-authority-for-the-exact-enrollment-case.md"
+    },
+    {
+      "key": "guardian-enrollment-staff-visual-guide-1588",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/staff/guardian-enrollment",
+      "feature": "Link a reviewed guardian case to the child’s client record",
+      "variant": "action",
+      "observation_type": "Verified staff-assisted guardian enrollment workflow",
+      "recorded_context_and_limits": "You are signed in as the Company administrator authorized to review cases for the selected clinic brand.",
+      "checked_expected_result": "The native workspace confirmed Client linked to the reviewed case.",
+      "walkthrough_steps": "After the authority review, open Guardian consent evidence on the exact case. | Under Find the child’s client record, search this brand and verify the match before selecting it. | Enter the reason, select Link reviewed case, and check the confirmation.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1588-company-administrator-link-a-reviewed-guardian-case-to-the-child-s-client-record.md"
+    },
+    {
+      "key": "guardian-enrollment-staff-visual-guide-1589",
+      "persona": "Company administrator",
+      "application": "Clinic",
+      "route": "/staff/guardian-enrollment",
+      "feature": "Record and verify a declined guardian consent decision",
+      "variant": "action",
+      "observation_type": "Verified staff-assisted guardian enrollment workflow",
+      "recorded_context_and_limits": "You are signed in as the Company administrator authorized to review cases for the selected clinic brand.",
+      "checked_expected_result": "The checked decline was recorded and its first revision remained visible after refresh.",
+      "walkthrough_steps": "In the linked case, locate Record a reviewed consent decision. | Select Declined for the consent document and provide its reference and the review reason. Select Record guardian decision. | Reopen Guardian consent evidence and read the saved decision. The fictional example shows External guardian consent, Declined, Revision 1.",
+      "persona_guide": "manuals/01-getting-started-and-mfa.md",
+      "deck": "decks/persona-features/1589-company-administrator-record-and-verify-a-declined-guardian-consent-decision.md"
     }
   ]
 }

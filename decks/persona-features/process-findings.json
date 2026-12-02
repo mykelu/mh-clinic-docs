@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 336 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 333 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1661,6 +1661,36 @@
       "impact": "The page offers the general home page. It gives the guardian no instructions for the clinic’s staff-assisted next step.",
       "suggested_next_action": "Give parents and guardians a clear route back to the clinic and explain the current staff-assisted process in onboarding. Keep feature outcomes and child records confidential.",
       "evidence": "personas/09-client-patient-and-guardian.md#checked-access-to-specific-features-in-the-guardian-portal"
+    },
+    {
+      "id": "F-167",
+      "category": "The held guardian case leaves the front desk without an on-screen reviewer handoff",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked Front desk coordinator opened a guardian case and placed it on hold. The held case showed its status and history. The Review authority and Guardian consent evidence actions were absent for this account. A separately checked Company administrator could review authority.",
+      "impact": "The desk can record that the case needs attention, but the held case gives no next reviewer or route for follow-up.",
+      "suggested_next_action": "Show or document how the desk hands a held case to the authorized reviewer for the same brand.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-guardian-enrollment-for-the-front-desk"
+    },
+    {
+      "id": "F-168",
+      "category": "The authority decision, child record link and consent decision are separate steps",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The authorized reviewer recorded authority, separately linked the child’s client record, and then recorded a reviewed Declined decision. The authority checklist explicitly separates treatment consent. The decision was visible at Revision 1 after the case was reopened.",
+      "impact": "Staff can stop after linking the child record and mistakenly assume the consent decision was recorded.",
+      "suggested_next_action": "Keep the three confirmations separate and show how to reopen the consent decision after recording it.",
+      "evidence": "manuals/01-getting-started-and-mfa.md#checked-authority-linking-and-consent-for-a-guardian-case"
+    },
+    {
+      "id": "F-169",
+      "category": "The full held case capture included an unnecessary fictional contact line",
+      "status": "Capture gap · Corrected in GCP QA",
+      "priority": "Low",
+      "observed": "The full training card capture included names and a fictional contact number above the case status. The reviewed export crops the card to its On hold status and history.",
+      "impact": "The contact line distracts from the handoff state and would be inappropriate on a general training screenshot.",
+      "suggested_next_action": "Capture only the status, actions and result needed for the guide. Visually check the final crop before publishing.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-guardian-enrollment-for-the-front-desk"
     }
   ]
 }

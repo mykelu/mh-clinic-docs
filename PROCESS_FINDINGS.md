@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,579 / 1,915 checked task paths (82.5%)**, 6,586 reviewed images and 336 pending Clinic candidates. Use the [1,579-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,586 / 1,919 checked task paths (82.6%)**, 6,610 reviewed images and 333 pending Clinic candidates. Use the [1,586-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -186,6 +186,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-164](#f-164) | Guardian authority review and linking the case leave the portal access step open | Documentation gap · Verified in GCP QA | Medium |
 | [F-165](#f-165) | The first preparation entry screenshot omitted the visible link text | Capture gap · Corrected in GCP QA | Low |
 | [F-166](#f-166) | Nine guardian feature pages show the same unavailable message | Observed workflow · Verified in GCP QA | Medium |
+| [F-167](#f-167) | The held guardian case leaves the front desk without an on-screen reviewer handoff | Observed workflow · Verified in GCP QA | Medium |
+| [F-168](#f-168) | The authority decision, child record link and consent decision are separate steps | Observed workflow · Verified in GCP QA | Low |
+| [F-169](#f-169) | The full held case capture included an unnecessary fictional contact line | Capture gap · Corrected in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -409,7 +412,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 336 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 333 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2180,6 +2183,42 @@ Reader or process impact. The page offers the general home page. It gives the gu
 Suggested next action. Give parents and guardians a clear route back to the clinic and explain the current staff-assisted process in onboarding. Keep feature outcomes and child records confidential.
 
 [Example guardian result](assets/screenshots/short-guides/guardian-feature-availability-unlinked-group-appointments-2026-12-02.png) · [Administrator reference](assets/screenshots/short-guides/guardian-feature-availability-guardian-card-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-access-to-specific-features-in-the-guardian-portal).
+
+### F-167
+
+**The held guardian case leaves the front desk without an on-screen reviewer handoff** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked Front desk coordinator opened a guardian case and placed it on hold. The held case showed its status and history. The Review authority and Guardian consent evidence actions were absent for this account. A separately checked Company administrator could review authority.
+
+Reader or process impact. The desk can record that the case needs attention, but the held case gives no next reviewer or route for follow-up.
+
+Suggested next action. Show or document how the desk hands a held case to the authorized reviewer for the same brand.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-enrollment-staff-desk-held-case-actions-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-review-authority-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-guardian-enrollment-for-the-front-desk).
+
+### F-168
+
+**The authority decision, child record link and consent decision are separate steps** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The authorized reviewer recorded authority, separately linked the child’s client record, and then recorded a reviewed Declined decision. The authority checklist explicitly separates treatment consent. The decision was visible at Revision 1 after the case was reopened.
+
+Reader or process impact. Staff can stop after linking the child record and mistakenly assume the consent decision was recorded.
+
+Suggested next action. Keep the three confirmations separate and show how to reopen the consent decision after recording it.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-authority-review-checklist-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-enrollment-staff-reviewer-retained-consent-2026-12-02.png) · [Evidence](manuals/01-getting-started-and-mfa.md#checked-authority-linking-and-consent-for-a-guardian-case).
+
+### F-169
+
+**The full held case capture included an unnecessary fictional contact line** · Capture gap · Corrected in GCP QA. Suggested priority Low.
+
+Observed. The full training card capture included names and a fictional contact number above the case status. The reviewed export crops the card to its On hold status and history.
+
+Reader or process impact. The contact line distracts from the handoff state and would be inappropriate on a general training screenshot.
+
+Suggested next action. Capture only the status, actions and result needed for the guide. Visually check the final crop before publishing.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-enrollment-staff-desk-held-case-actions-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-guardian-enrollment-for-the-front-desk).
 
 ## 4. Record findings during every remaining walkthrough
 

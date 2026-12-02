@@ -15094,6 +15094,63 @@
         "variant": "review"
       },
       "reason": "The native guardian walkthrough covers the named feature’s availability with verified authority and an unlinked portal account. The action candidates remain distinct."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c0a113d78225499de7fb",
+          "route": "/staff/guardian-enrollment",
+          "feature": "Guardian-assisted enrollment",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/guardian-enrollment",
+        "feature": "Open Guardian-assisted enrollment for your clinic brand",
+        "variant": "review"
+      },
+      "reason": "The exact coordinator completed this enrollment step or checked that an authorized reviewer is needed for the action."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c5fd153c631665186627",
+          "route": "/staff/guardian-enrollment",
+          "feature": "Confirm case action — Guardian-assisted enrollment",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/guardian-enrollment",
+        "feature": "Place a guardian enrollment case on hold",
+        "variant": "action"
+      },
+      "reason": "The exact coordinator completed this enrollment step or checked that an authorized reviewer is needed for the action."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e9d1fb279ce2852c0e75",
+          "route": "/staff/guardian-enrollment",
+          "feature": "Record guardian decision — Guardian-assisted enrollment",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/guardian-enrollment",
+        "feature": "Hand a held guardian case to an authorized reviewer",
+        "variant": "review"
+      },
+      "reason": "The exact coordinator completed this enrollment step or checked that an authorized reviewer is needed for the action."
     }
   ]
 }

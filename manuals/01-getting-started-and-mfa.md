@@ -22,7 +22,7 @@
 
 ![Guardian-assisted enrollment workspace recording child and parent or guardian details separately under MindWell.PH](../assets/screenshots/guardian-enrollment-form.png)
 
-*Synthetic operator-training capture, November 2026. Child and parent/guardian details are captured separately so staff can verify safe contact and authority before linking portal access.*
+*Synthetic operator-training capture, November 2026. Record child and adult details separately. Use the clinic’s safe-contact and authority review before linking the staff case to the child’s client record.*
 
 ### Checked professional invitations and brand activation
 
@@ -55,6 +55,14 @@ A new password user first completes the staff account invitation. Use the separa
 - Lifestyle medicine physician · [Find the invited-account sign-in on a professional invitation](../decks/persona-features/1547-lifestyle-medicine-physician-find-the-invited-account-sign-in-on-a-professional-invitation.md)
 - Lifestyle medicine physician · [Accept a pre-approved professional invitation after MFA](../decks/persona-features/1548-lifestyle-medicine-physician-accept-a-pre-approved-professional-invitation-after-mfa.md)
 - Lifestyle medicine physician · [Review the planned professional type and the staff workspace link](../decks/persona-features/1549-lifestyle-medicine-physician-review-the-planned-professional-type-and-the-staff-workspace-li.md)
+
+### Checked authority, linking and consent for a guardian case
+
+Review guardian authority for the exact case. In **Guardian consent evidence**, verify and link the child’s client record. Then record the reviewed consent decision. The checked administrator found the saved **Declined** decision after reopening the case.
+
+- Company administrator · [Review guardian authority for the exact enrollment case](../decks/persona-features/1587-company-administrator-review-guardian-authority-for-the-exact-enrollment-case.md)
+- Company administrator · [Link a reviewed guardian case to the child’s client record](../decks/persona-features/1588-company-administrator-link-a-reviewed-guardian-case-to-the-child-s-client-record.md)
+- Company administrator · [Record and verify a declined guardian consent decision](../decks/persona-features/1589-company-administrator-record-and-verify-a-declined-guardian-consent-decision.md)
 
 ## 2. Mandatory Multi-Factor Authentication (MFA)
 Privileged roles (**Company Administrator**, **Branch Administrator**, **Coordinator**, **Parent/Oversight Viewer**, **Platform Master Admin**) require MFA on every active session:

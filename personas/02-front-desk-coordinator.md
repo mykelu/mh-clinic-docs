@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Scheduling & HMO Operations](../manuals/02-scheduling-and-hmo-operations.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-02` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-02` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -74,6 +74,15 @@ The **Front Desk Coordinator** (`FRONT_DESK`) is the operational hub for patient
 ![HMO payer consultation hold showing temporary Manila time slot, expiry, and Release selected time action](../assets/screenshots/hmo-initial-time-held.png)
 
 *Synthetic payer-training capture, November 2026. A held time remains provisional until confirmed by clinic staff.*
+
+### Checked guardian enrollment for the front desk
+
+Open a guardian enrollment case in the selected brand and check the **Awaiting review** status. To pause work, use **Place on hold** and confirm the case action. Ask the authorized reviewer for the brand to handle authority and consent review.
+
+- Front desk coordinator · [Open Guardian-assisted enrollment for your clinic brand](../decks/persona-features/1583-coordinator-open-guardian-assisted-enrollment-for-your-clinic-brand.md)
+- Front desk coordinator · [Open a child enrollment case at the front desk](../decks/persona-features/1584-coordinator-open-a-child-enrollment-case-at-the-front-desk.md)
+- Front desk coordinator · [Place a guardian enrollment case on hold](../decks/persona-features/1585-coordinator-place-a-guardian-enrollment-case-on-hold.md)
+- Front desk coordinator · [Hand a held guardian case to an authorized reviewer](../decks/persona-features/1586-coordinator-hand-a-held-guardian-case-to-an-authorized-reviewer.md)
 
 ---
 
