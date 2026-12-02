@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 125 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 117 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2441,6 +2441,26 @@
       "impact": "A visible PDF can be mistaken for completion of structured intake or consent.",
       "suggested_next_action": "Keep each item’s status near the preparation handoff so counselors can tell which parts remain outstanding.",
       "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code"
+    },
+    {
+      "id": "F-245",
+      "category": "The coach is offered certificate issuance that the application refuses",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "For the exact served coaching appointment, the verified coach reopened an unsigned draft and saw Sign and issue certificate. The attempt displayed The current certificate review or signing scope is unavailable. The same draft remained unsigned after reload. A separately checked verified counselor issued an exact certificate and could request permission for its verification.",
+      "impact": "The coach can complete the review and signing inputs before learning the action is unavailable. The message gives no actionable reason.",
+      "suggested_next_action": "Align the visible issue control with the applicable role and practice rules. If an action remains unavailable, show the applicable reason and any permitted next step while retaining the saved draft.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes"
+    },
+    {
+      "id": "F-246",
+      "category": "Certificate permission field labels are difficult to separate from values",
+      "status": "Observed workflow and capture gap · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "In both issuer walkthroughs, the intended recipient label sat directly beside the entered value in the captured form. The first screenshots also showed only part of the longer synthetic values. Fresh GCP captures used shorter examples and show the full label and example value for both roles.",
+      "impact": "The screenshots can make the field label and the entered value look like a single string. An issuer may have difficulty reviewing longer recipient or purpose text before requesting permission.",
+      "suggested_next_action": "Use a clear visual gap between the field label and entered value. Check longer text and focus changes at the supported desktop and mobile widths.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes"
     }
   ]
 }

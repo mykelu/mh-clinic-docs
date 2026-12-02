@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,835 / 1,960 checked task paths (93.6%)**, 7,488 reviewed images and 125 pending Clinic candidates. Use the [1,835-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,846 / 1,963 checked task paths (94.0%)**, 7,539 reviewed images and 117 pending Clinic candidates. Use the [1,846-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -264,6 +264,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-242](#f-242) | Institutional profile save creates a snapshot for the selected visit | Observed workflow · Verified in GCP QA | Medium |
 | [F-243](#f-243) | The counselor must refresh the institutional intake attachment status | Observed workflow · Verified in GCP QA | Medium |
 | [F-244](#f-244) | Institutional intake has separate attachment and structured records | Observed workflow · Verified in GCP QA | Medium |
+| [F-245](#f-245) | The coach is offered certificate issuance that the application refuses | Observed workflow · Verified in GCP QA | Medium |
+| [F-246](#f-246) | Certificate permission field labels are difficult to separate from values | Observed workflow and capture gap · Verified in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -487,7 +489,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 125 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 117 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3194,6 +3196,30 @@ Reader or process impact. A visible PDF can be mistaken for completion of struct
 Suggested next action. Keep each item’s status near the preparation handoff so counselors can tell which parts remain outstanding.
 
 [Reviewed screenshot](assets/screenshots/short-guides/institutional-profile-files-and-code-intake-separate-record-message-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-profile-files-and-code-download-intake-pdf-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code).
+
+### F-245
+
+**The coach is offered certificate issuance that the application refuses** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. For the exact served coaching appointment, the verified coach reopened an unsigned draft and saw Sign and issue certificate. The attempt displayed The current certificate review or signing scope is unavailable. The same draft remained unsigned after reload. A separately checked verified counselor issued an exact certificate and could request permission for its verification.
+
+Reader or process impact. The coach can complete the review and signing inputs before learning the action is unavailable. The message gives no actionable reason.
+
+Suggested next action. Align the visible issue control with the applicable role and practice rules. If an action remains unavailable, show the applicable reason and any permitted next step while retaining the saved draft.
+
+[Reviewed screenshot](assets/screenshots/short-guides/counselor-coach-certificate-outcomes-coach-sign-certificate-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/counselor-coach-certificate-outcomes-coach-issuance-refusal-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes).
+
+### F-246
+
+**Certificate permission field labels are difficult to separate from values** · Observed workflow and capture gap · Verified in GCP QA. Suggested priority Low.
+
+Observed. In both issuer walkthroughs, the intended recipient label sat directly beside the entered value in the captured form. The first screenshots also showed only part of the longer synthetic values. Fresh GCP captures used shorter examples and show the full label and example value for both roles.
+
+Reader or process impact. The screenshots can make the field label and the entered value look like a single string. An issuer may have difficulty reviewing longer recipient or purpose text before requesting permission.
+
+Suggested next action. Use a clear visual gap between the field label and entered value. Check longer text and focus changes at the supported desktop and mobile widths.
+
+[Reviewed recipient field](assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-request-recipient-field-2026-12-02.png) · [Reviewed purpose field](assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-request-purpose-field-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-counselor-and-coach-certificate-outcomes).
 
 ## 4. Record findings during every remaining walkthrough
 

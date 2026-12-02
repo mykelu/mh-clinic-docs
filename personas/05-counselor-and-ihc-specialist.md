@@ -130,6 +130,22 @@ Open the exact institutional appointment. The profile saves a snapshot for that 
 - Institutional counselor · [Record the protected code for the served institutional visit](../decks/persona-features/1838-ihc-professional-record-the-protected-code-for-the-served-institutional-visit.md)
 - Institutional counselor · [Start and save a private institutional SOAP draft](../decks/persona-features/1511-ihc-professional-start-and-save-a-private-institutional-soap-draft.md)
 
+### Checked counselor and coach certificate outcomes
+
+In the checked served visit, the counselor and institutional counselor each issued a saved certificate, requested permission from the client and then issued a verification link. The verified coach saw a signing refusal and retained the same unsigned draft.
+
+- Counselor · [Sign and issue the saved appointment certificate](../decks/persona-features/1839-counselor-sign-and-issue-the-saved-appointment-certificate.md)
+- Counselor · [Open the issued appointment certificate for printing](../decks/persona-features/1840-counselor-open-the-issued-appointment-certificate-for-printing.md)
+- Counselor · [Request client permission to verify your issued certificate](../decks/persona-features/1841-counselor-request-client-permission-to-verify-your-issued-certificate.md)
+- Counselor · [Issue a certificate verification link after permission](../decks/persona-features/1842-counselor-issue-a-certificate-verification-link-after-permission.md)
+- Institutional counselor · [Save and reopen an unsigned institutional certificate draft](../decks/persona-features/1844-ihc-professional-save-and-reopen-an-unsigned-institutional-certificate-draft.md)
+- Institutional counselor · [Sign and issue the saved institutional certificate](../decks/persona-features/1845-ihc-professional-sign-and-issue-the-saved-institutional-certificate.md)
+- Institutional counselor · [Open the issued institutional certificate for printing](../decks/persona-features/1846-ihc-professional-open-the-issued-institutional-certificate-for-printing.md)
+- Institutional counselor · [Open verification for your issued institutional certificate](../decks/persona-features/1847-ihc-professional-open-verification-for-your-issued-institutional-certificate.md)
+- Institutional counselor · [Request client permission for institutional certificate verification](../decks/persona-features/1848-ihc-professional-request-client-permission-for-institutional-certificate-verification.md)
+- Institutional counselor · [Issue an institutional certificate verification link after permission](../decks/persona-features/1849-ihc-professional-issue-an-institutional-certificate-verification-link-after-permission.md)
+- Coach · [Check the outcome when certificate signing is refused](../decks/persona-features/1843-coach-check-the-outcome-when-certificate-signing-is-refused.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

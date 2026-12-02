@@ -216595,5 +216595,1462 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-certificate-panel-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b380555b6554e1c446a306cd06b3ecbf55b0de2a2a909a2f3e6b167660d62cbc",
+    "alt": "Consultation certificates",
+    "guide_features": [
+      "Sign and issue the saved appointment certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved appointment certificate": 1
+    },
+    "guide_phases": {
+      "Sign and issue the saved appointment certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-separate-issue-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "965b575b397a4365d725befce0009e86c8176a91d87b9bc42c6f657555157bf1",
+    "alt": "Review certificate issuance",
+    "guide_features": [
+      "Sign and issue the saved appointment certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved appointment certificate": 2
+    },
+    "guide_phases": {
+      "Sign and issue the saved appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-sign-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddc17f10c5ab289e6c5a3b469309e30b2850b3bc66b231698d88c717758b6db2",
+    "alt": "Sign and issue certificate",
+    "guide_features": [
+      "Sign and issue the saved appointment certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved appointment certificate": 3
+    },
+    "guide_phases": {
+      "Sign and issue the saved appointment certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-signed-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "207a9a7ffe7111d85a0dd76e28f3a84f98692c5a9f1fd0d3173f3e766287cae1",
+    "alt": "Certificate signed and issued.",
+    "guide_features": [
+      "Sign and issue the saved appointment certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved appointment certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue the saved appointment certificate": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-review-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "67f02fba0a39fc137abbc7c4dd357c2c6482c3e42c40e03754f97a21a2724292",
+    "alt": "Confirm that you reviewed this exact revision and are ready to sign and issue it.",
+    "guide_features": [
+      "Sign and issue the saved appointment certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved appointment certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue the saved appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-visit-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f9afc349354d522092315e699c6c415c55f353e433178434208c5c74c6afe9bb",
+    "alt": "Booking: confirmed · Current outcome: served",
+    "guide_features": [
+      "Sign and issue the saved appointment certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved appointment certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue the saved appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "095d997093d9968d6cc232ce91225055ea2279ee2b4c4c776c1b7afecc6404b2",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the issued appointment certificate for printing"
+    ],
+    "guide_steps": {
+      "Open the issued appointment certificate for printing": 1
+    },
+    "guide_phases": {
+      "Open the issued appointment certificate for printing": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-printed-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0fda1872c6669c66af598eff2e1ae6ac819b832a6cc7606b85d72171ff51b2ce",
+    "alt": "Synthetic consultation certificate for training",
+    "guide_features": [
+      "Open the issued appointment certificate for printing"
+    ],
+    "guide_steps": {
+      "Open the issued appointment certificate for printing": 2
+    },
+    "guide_phases": {
+      "Open the issued appointment certificate for printing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-verification-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "930237625627fe5af0865c07f660030360d74bea20e0b7a68b3a6015fb1b0ea0",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Open the issued appointment certificate for printing"
+    ],
+    "guide_steps": {
+      "Open the issued appointment certificate for printing": 3
+    },
+    "guide_phases": {
+      "Open the issued appointment certificate for printing": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-verification-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "61ebc64f5f52556e2bfc69470dd357723cfff6246c0bb36542765d91e54a6d2e",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Request client permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Request client permission to verify your issued certificate": 1
+    },
+    "guide_phases": {
+      "Request client permission to verify your issued certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-request-purpose-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "72317fa7d1edac649e465f664af8669284a47b20b7be5716a8ccf139940237e7",
+    "alt": "Purpose of verification",
+    "guide_features": [
+      "Request client permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Request client permission to verify your issued certificate": 2
+    },
+    "guide_phases": {
+      "Request client permission to verify your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-verification-request-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "05002fd81135bf3fd683091b420d5ff799020d990069af0021a7f641ae57fcc3",
+    "alt": "Sign and request permission",
+    "guide_features": [
+      "Request client permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Request client permission to verify your issued certificate": 3
+    },
+    "guide_phases": {
+      "Request client permission to verify your issued certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-permission-request-stored-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e04d2f6b060f1fa94e6d607f0029d547ab052579e38408c48b7639d67d0ce070",
+    "alt": "Request available in the client portal.",
+    "guide_features": [
+      "Request client permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Request client permission to verify your issued certificate": 0
+    },
+    "guide_phases": {
+      "Request client permission to verify your issued certificate": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-verification-request-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "44b3d5205e862e7ce89a49731df295578e1da51e4b37d979760fd50f5e5a7765",
+    "alt": "Request client permission",
+    "guide_features": [
+      "Request client permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Request client permission to verify your issued certificate": 0
+    },
+    "guide_phases": {
+      "Request client permission to verify your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-request-recipient-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b12ade31205affd55837c1ea8b7c51189253dbee901cdcdd30dbf7c440d903ba",
+    "alt": "Intended recipient",
+    "guide_features": [
+      "Request client permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Request client permission to verify your issued certificate": 0
+    },
+    "guide_phases": {
+      "Request client permission to verify your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-awaiting-permission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fca02f094012b7e4a7cc5267f9e9bf2538191d8cb4f9ab007806cb6b2bde3980",
+    "alt": "Awaiting client permission",
+    "guide_features": [
+      "Request client permission to verify your issued certificate"
+    ],
+    "guide_steps": {
+      "Request client permission to verify your issued certificate": 0
+    },
+    "guide_phases": {
+      "Request client permission to verify your issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-issuer-sees-permission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "571ea0e0aaea893caf1a5c9b2cc77a3f35f0a02eba07a9ce9611e914ac3ec2be",
+    "alt": "Client permission recorded",
+    "guide_features": [
+      "Issue a certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Issue a certificate verification link after permission": 1
+    },
+    "guide_phases": {
+      "Issue a certificate verification link after permission": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-issue-verification-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f44a8a28527605a753c486ca2432e27bd615eeaf95907fcceac90864fe02aad0",
+    "alt": "Sign and issue link",
+    "guide_features": [
+      "Issue a certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Issue a certificate verification link after permission": 2
+    },
+    "guide_phases": {
+      "Issue a certificate verification link after permission": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-verified-issuance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "482e2c44b8d51f84f48ffc39769aa153583c01ff7244a1c3d8f5c37b2acf6fa1",
+    "alt": "Valid issuance",
+    "guide_features": [
+      "Issue a certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Issue a certificate verification link after permission": 3
+    },
+    "guide_phases": {
+      "Issue a certificate verification link after permission": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-verification-link-issued-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0cca86f558edbb9f471b930d3d9ff8ed6df30b739d062f5fbf80539cf99032eb",
+    "alt": "Verification link available until the displayed time",
+    "guide_features": [
+      "Issue a certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Issue a certificate verification link after permission": 0
+    },
+    "guide_phases": {
+      "Issue a certificate verification link after permission": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-coach-certificate-panel-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b380555b6554e1c446a306cd06b3ecbf55b0de2a2a909a2f3e6b167660d62cbc",
+    "alt": "Consultation certificates",
+    "guide_features": [
+      "Check the outcome when certificate signing is refused"
+    ],
+    "guide_steps": {
+      "Check the outcome when certificate signing is refused": 1
+    },
+    "guide_phases": {
+      "Check the outcome when certificate signing is refused": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-coach-sign-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddc17f10c5ab289e6c5a3b469309e30b2850b3bc66b231698d88c717758b6db2",
+    "alt": "Sign and issue certificate",
+    "guide_features": [
+      "Check the outcome when certificate signing is refused"
+    ],
+    "guide_steps": {
+      "Check the outcome when certificate signing is refused": 2
+    },
+    "guide_phases": {
+      "Check the outcome when certificate signing is refused": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-coach-issuance-refusal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "79513bc444755a67e70e8600046fa03324df1720158fe8c9e792dc26a2ce06f8",
+    "alt": "The current certificate review or signing scope is unavailable.",
+    "guide_features": [
+      "Check the outcome when certificate signing is refused"
+    ],
+    "guide_steps": {
+      "Check the outcome when certificate signing is refused": 3
+    },
+    "guide_phases": {
+      "Check the outcome when certificate signing is refused": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-coach-unsigned-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "66face96b902d5fc85be3f41c64b141fa58e9d33282eced3f82024e96dff69d7",
+    "alt": "Open Synthetic consultation certificate for training, revision 1",
+    "guide_features": [
+      "Check the outcome when certificate signing is refused"
+    ],
+    "guide_steps": {
+      "Check the outcome when certificate signing is refused": 0
+    },
+    "guide_phases": {
+      "Check the outcome when certificate signing is refused": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-coach-review-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "67f02fba0a39fc137abbc7c4dd357c2c6482c3e42c40e03754f97a21a2724292",
+    "alt": "Confirm that you reviewed this exact revision and are ready to sign and issue it.",
+    "guide_features": [
+      "Check the outcome when certificate signing is refused"
+    ],
+    "guide_steps": {
+      "Check the outcome when certificate signing is refused": 0
+    },
+    "guide_phases": {
+      "Check the outcome when certificate signing is refused": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-coach-visit-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6c2817278815ed903634a7598c00ebea9d85c4ba6484ec851c17642ad1d8dfab",
+    "alt": "Booking: confirmed · Current outcome: served",
+    "guide_features": [
+      "Check the outcome when certificate signing is refused"
+    ],
+    "guide_steps": {
+      "Check the outcome when certificate signing is refused": 0
+    },
+    "guide_phases": {
+      "Check the outcome when certificate signing is refused": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-prepare-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5c833f40953d6b99ea120e779758d28425b817ffeb8c4838c717f7a574c262b4",
+    "alt": "Prepare a certificate draft",
+    "guide_features": [
+      "Save and reopen an unsigned institutional certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned institutional certificate draft": 1
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned institutional certificate draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-selected-certificate-type-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bfc074cdfd84110bfc63edea42d73be3883ebac81be16555ebfcfc7a2a9c8daa",
+    "alt": "Certificate type",
+    "guide_features": [
+      "Save and reopen an unsigned institutional certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned institutional certificate draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned institutional certificate draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-save-certificate-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8dc3003eeeed1c580a691c495956b92974ae03f0be4458074b8ae272585325d7",
+    "alt": "Save certificate draft",
+    "guide_features": [
+      "Save and reopen an unsigned institutional certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned institutional certificate draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned institutional certificate draft": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-draft-listed-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c599dfacf338f4e3ee370b54ca58c32e446f8741874d2e43a35b64d4414060c3",
+    "alt": "Open saved certificate draft, revision 1",
+    "guide_features": [
+      "Save and reopen an unsigned institutional certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned institutional certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned institutional certificate draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-save-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8f6b0fa1be90ef2c441c49be4d0bddb58ff49f907fa355d8557cf994440ef7e7",
+    "alt": "Draft saved. Open its exact revision before sharing.",
+    "guide_features": [
+      "Save and reopen an unsigned institutional certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned institutional certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned institutional certificate draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-certificate-panel-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e3f37b54734133ff4b336b51d205ed10788eb1506d59d3f73b89355a15c5ede4",
+    "alt": "Consultation certificates",
+    "guide_features": [
+      "Save and reopen an unsigned institutional certificate draft",
+      "Sign and issue the saved institutional certificate"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned institutional certificate draft": 0,
+      "Sign and issue the saved institutional certificate": 1
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned institutional certificate draft": [
+        "form"
+      ],
+      "Sign and issue the saved institutional certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-visit-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6638a43ba5bc1bb0fa2a376239b37e1d0fcb37fb30503e881bac6ecf1e85c290",
+    "alt": "Booking: confirmed · Current outcome: served",
+    "guide_features": [
+      "Save and reopen an unsigned institutional certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned institutional certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned institutional certificate draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-separate-issue-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "511758c16fbb5d2f381bb27190b1921712eca88524a900dff854851acc53203f",
+    "alt": "Review certificate issuance",
+    "guide_features": [
+      "Sign and issue the saved institutional certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved institutional certificate": 2
+    },
+    "guide_phases": {
+      "Sign and issue the saved institutional certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-sign-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0df6bae88cb2fa4d1aef74c72620668e0308458159b2b5b3056a78a81faf17d6",
+    "alt": "Sign and issue certificate",
+    "guide_features": [
+      "Sign and issue the saved institutional certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved institutional certificate": 3
+    },
+    "guide_phases": {
+      "Sign and issue the saved institutional certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-signed-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14d63e3fccf2d131cdce0b3d529bf86209a9775d2a150e50d97d9c83ac792eea",
+    "alt": "Certificate signed and issued.",
+    "guide_features": [
+      "Sign and issue the saved institutional certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved institutional certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue the saved institutional certificate": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-review-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "89152e459d300ae39983be1f6dc801ad3e646f32425de59651f18a78d0ba8e25",
+    "alt": "Confirm that you reviewed this exact revision and are ready to sign and issue it.",
+    "guide_features": [
+      "Sign and issue the saved institutional certificate"
+    ],
+    "guide_steps": {
+      "Sign and issue the saved institutional certificate": 0
+    },
+    "guide_phases": {
+      "Sign and issue the saved institutional certificate": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print",
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "095d997093d9968d6cc232ce91225055ea2279ee2b4c4c776c1b7afecc6404b2",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the issued institutional certificate for printing",
+      "Open verification for your issued institutional certificate"
+    ],
+    "guide_steps": {
+      "Open the issued institutional certificate for printing": 1,
+      "Open verification for your issued institutional certificate": 1
+    },
+    "guide_phases": {
+      "Open the issued institutional certificate for printing": [
+        "entry"
+      ],
+      "Open verification for your issued institutional certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-printed-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0fda1872c6669c66af598eff2e1ae6ac819b832a6cc7606b85d72171ff51b2ce",
+    "alt": "Synthetic consultation certificate for training",
+    "guide_features": [
+      "Open the issued institutional certificate for printing"
+    ],
+    "guide_steps": {
+      "Open the issued institutional certificate for printing": 2
+    },
+    "guide_phases": {
+      "Open the issued institutional certificate for printing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verification-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print",
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "930237625627fe5af0865c07f660030360d74bea20e0b7a68b3a6015fb1b0ea0",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Open the issued institutional certificate for printing",
+      "Open verification for your issued institutional certificate"
+    ],
+    "guide_steps": {
+      "Open the issued institutional certificate for printing": 3,
+      "Open verification for your issued institutional certificate": 2
+    },
+    "guide_phases": {
+      "Open the issued institutional certificate for printing": [
+        "action",
+        "result"
+      ],
+      "Open verification for your issued institutional certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verification-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "61ebc64f5f52556e2bfc69470dd357723cfff6246c0bb36542765d91e54a6d2e",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Open verification for your issued institutional certificate",
+      "Request client permission for institutional certificate verification"
+    ],
+    "guide_steps": {
+      "Open verification for your issued institutional certificate": 3,
+      "Request client permission for institutional certificate verification": 1
+    },
+    "guide_phases": {
+      "Open verification for your issued institutional certificate": [
+        "action"
+      ],
+      "Request client permission for institutional certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verification-request-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "44b3d5205e862e7ce89a49731df295578e1da51e4b37d979760fd50f5e5a7765",
+    "alt": "Request client permission",
+    "guide_features": [
+      "Open verification for your issued institutional certificate",
+      "Request client permission for institutional certificate verification"
+    ],
+    "guide_steps": {
+      "Open verification for your issued institutional certificate": 0,
+      "Request client permission for institutional certificate verification": 0
+    },
+    "guide_phases": {
+      "Open verification for your issued institutional certificate": [
+        "result"
+      ],
+      "Request client permission for institutional certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-request-purpose-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "72317fa7d1edac649e465f664af8669284a47b20b7be5716a8ccf139940237e7",
+    "alt": "Purpose of verification",
+    "guide_features": [
+      "Request client permission for institutional certificate verification"
+    ],
+    "guide_steps": {
+      "Request client permission for institutional certificate verification": 2
+    },
+    "guide_phases": {
+      "Request client permission for institutional certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verification-request-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "05002fd81135bf3fd683091b420d5ff799020d990069af0021a7f641ae57fcc3",
+    "alt": "Sign and request permission",
+    "guide_features": [
+      "Request client permission for institutional certificate verification"
+    ],
+    "guide_steps": {
+      "Request client permission for institutional certificate verification": 3
+    },
+    "guide_phases": {
+      "Request client permission for institutional certificate verification": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-permission-request-stored-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e04d2f6b060f1fa94e6d607f0029d547ab052579e38408c48b7639d67d0ce070",
+    "alt": "Request available in the client portal.",
+    "guide_features": [
+      "Request client permission for institutional certificate verification"
+    ],
+    "guide_steps": {
+      "Request client permission for institutional certificate verification": 0
+    },
+    "guide_phases": {
+      "Request client permission for institutional certificate verification": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-request-recipient-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b12ade31205affd55837c1ea8b7c51189253dbee901cdcdd30dbf7c440d903ba",
+    "alt": "Intended recipient",
+    "guide_features": [
+      "Request client permission for institutional certificate verification"
+    ],
+    "guide_steps": {
+      "Request client permission for institutional certificate verification": 0
+    },
+    "guide_phases": {
+      "Request client permission for institutional certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-awaiting-permission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fca02f094012b7e4a7cc5267f9e9bf2538191d8cb4f9ab007806cb6b2bde3980",
+    "alt": "Awaiting client permission",
+    "guide_features": [
+      "Request client permission for institutional certificate verification"
+    ],
+    "guide_steps": {
+      "Request client permission for institutional certificate verification": 0
+    },
+    "guide_phases": {
+      "Request client permission for institutional certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-issuer-sees-permission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "571ea0e0aaea893caf1a5c9b2cc77a3f35f0a02eba07a9ce9611e914ac3ec2be",
+    "alt": "Client permission recorded",
+    "guide_features": [
+      "Issue an institutional certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Issue an institutional certificate verification link after permission": 1
+    },
+    "guide_phases": {
+      "Issue an institutional certificate verification link after permission": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-issue-verification-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f44a8a28527605a753c486ca2432e27bd615eeaf95907fcceac90864fe02aad0",
+    "alt": "Sign and issue link",
+    "guide_features": [
+      "Issue an institutional certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Issue an institutional certificate verification link after permission": 2
+    },
+    "guide_phases": {
+      "Issue an institutional certificate verification link after permission": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verified-issuance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "482e2c44b8d51f84f48ffc39769aa153583c01ff7244a1c3d8f5c37b2acf6fa1",
+    "alt": "Valid issuance",
+    "guide_features": [
+      "Issue an institutional certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Issue an institutional certificate verification link after permission": 3
+    },
+    "guide_phases": {
+      "Issue an institutional certificate verification link after permission": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verification-link-issued-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0cca86f558edbb9f471b930d3d9ff8ed6df30b739d062f5fbf80539cf99032eb",
+    "alt": "Verification link available until the displayed time",
+    "guide_features": [
+      "Issue an institutional certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Issue an institutional certificate verification link after permission": 0
+    },
+    "guide_phases": {
+      "Issue an institutional certificate verification link after permission": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

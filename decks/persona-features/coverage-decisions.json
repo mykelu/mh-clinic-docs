@@ -18596,6 +18596,145 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "295c39c746d4a2e9350c",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and request permission — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Request client permission to verify your issued certificate",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0c672ff8d106c0303844",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and issue link — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Issue a certificate verification link after permission",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "074069c45359c827df77",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and request permission — Certificate verification",
+          "variant": "action"
+        },
+        {
+          "plan_key": "47b59d6fef31b4349dcc",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and issue link — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Check the outcome when certificate signing is refused",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "61b65d80f099f20e510d",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save certificate draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save and reopen an unsigned institutional certificate draft",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ec49a8fa7ec7f828ff7e",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Open verification for your issued institutional certificate",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "df6a75f73fd0c2729541",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and request permission — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Request client permission for institutional certificate verification",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c995b8bcfdada586d929",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and issue link — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Issue an institutional certificate verification link after permission",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

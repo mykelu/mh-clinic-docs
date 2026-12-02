@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Counselor and coach certificate signing outcomes
+
+- Added 11 checked certificate guides covering counselor and institutional counselor issuance, printing, permission and link issuance, plus the tested coach signing refusal.
+- Coverage is 1,846 of 1,963 checked paths, with 117 pending. The findings register contains 246 entries.
+
 ## 2 December 2026: Institutional profile, intake PDF and protected code
 
 - Added 7 checked guides for institutional profile review and save, three intake PDF availability states and the protected client code workspace.

@@ -83622,6 +83622,377 @@
         "Record client code",
         "Client code recorded."
       ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1839",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and issue the saved appointment certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Reopen your saved certificate in Consultation certificates",
+        "Select Review certificate issuance",
+        "Select Sign and issue certificate"
+      ],
+      "steps": [
+        "Check the exact served appointment and reopen the intended draft revision.",
+        "Review the content, appointment and exact revision before confirming.",
+        "Use the verified session, enter the required confirmation details and check the outcome."
+      ],
+      "result": "The checked counselor saw Certificate signed and issued. Clinical history offered the issued document after signing.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This was an assigned served visit where the checked counselor could issue their own certificate. Use a verified signing session.",
+      "ui_labels": [
+        "Consultation certificates",
+        "Review certificate issuance",
+        "Sign and issue certificate",
+        "Certificate signed and issued."
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1840",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open the issued appointment certificate for printing",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the intended issued document in Clinical history",
+        "Review the print view",
+        "Find Certificate verification if an external check is required"
+      ],
+      "steps": [
+        "Check the exact certificate and select Print / Save as PDF.",
+        "Confirm the certificate title and the exact record before printing or saving it under clinic policy.",
+        "Use the separate issuer verification action for an authorized external verification request."
+      ],
+      "result": "The counselor opened the print view for their issued certificate and saw the issuer’s Certificate verification link.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked counselor was the issuer of the exact certificate and had a verified signing session.",
+      "ui_labels": [
+        "Print / Save as PDF",
+        "Synthetic consultation certificate for training",
+        "Certificate verification"
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1841",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Request client permission to verify your issued certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Certificate verification for the exact issued document",
+        "Enter the intended recipient and verification purpose",
+        "Select Sign and request permission"
+      ],
+      "steps": [
+        "Confirm you are the issuer and have selected the intended record.",
+        "Under Request client permission, give the client enough information to make a decision.",
+        "Complete the displayed signature fields. Check that the request is available in the client portal."
+      ],
+      "result": "The client portal received the request. The issuer saw Awaiting client permission and link issuance was unavailable at that point.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked counselor was the issuer of the exact certificate and had a verified signing session.",
+      "ui_labels": [
+        "Certificate verification",
+        "Purpose of verification",
+        "Sign and request permission",
+        "Request available in the client portal."
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1842",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Issue a certificate verification link after permission",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Reopen the issuer verification workspace",
+        "Select Sign and issue link",
+        "Open the verification page and check the result"
+      ],
+      "steps": [
+        "Confirm that the intended recipient and purpose match the recorded client permission.",
+        "Complete the signing fields and check the displayed expiry after the link is issued.",
+        "Confirm that the recipient’s page shows Valid issuance for the intended certificate."
+      ],
+      "result": "The issuer saw an expiration. The separate verification page showed Valid issuance without the private certificate text.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked counselor was the issuer of the exact certificate and had a verified signing session.",
+      "ui_labels": [
+        "Client permission recorded",
+        "Sign and issue link",
+        "Valid issuance",
+        "Verification link available until the displayed time"
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1843",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the outcome when certificate signing is refused",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the saved draft for the served visit",
+        "Review the offered signing action",
+        "Read the signing refusal"
+      ],
+      "steps": [
+        "Check the exact appointment and existing draft revision in Consultation certificates.",
+        "In the checked example, the coach had a verified session and the workspace offered Sign and issue certificate.",
+        "When the workspace says the current certificate review or signing scope is unavailable, reopen the draft and confirm its status before proceeding."
+      ],
+      "result": "The checked coaching appointment still showed its unsigned draft after reload. The attempted signing produced no issued certificate for verification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This result applies to the checked exact coaching appointment, draft and verified session.",
+      "ui_labels": [
+        "Consultation certificates",
+        "Sign and issue certificate",
+        "The current certificate review or signing scope is unavailable.",
+        "Open Synthetic consultation certificate for training, revision 1"
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1844",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned institutional certificate draft",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Consultation certificates on the served institutional visit",
+        "Select the certificate type and enter the draft content",
+        "Select Save certificate draft"
+      ],
+      "steps": [
+        "Confirm the intended appointment and select Prepare a certificate draft.",
+        "Complete the appropriate title and text for the exact institutional appointment.",
+        "Reopen the exact revision and confirm that the draft was retained."
+      ],
+      "result": "The checked institutional counselor reopened revision 1 of the exact draft. The revision remained unsigned before the separate signing action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor had the exact assigned, served, no-charge institutional visit and a verified signing session.",
+      "ui_labels": [
+        "Prepare a certificate draft",
+        "Certificate type",
+        "Save certificate draft",
+        "Open saved certificate draft, revision 1"
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1845",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and issue the saved institutional certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Consultation certificates on the assigned visit",
+        "Select Review certificate issuance",
+        "Select Sign and issue certificate"
+      ],
+      "steps": [
+        "Confirm that the appointment is recorded as served and open the intended saved revision.",
+        "Check the exact document, version and appointment before confirming.",
+        "Complete the displayed signing fields using a verified session, then check the result."
+      ],
+      "result": "The checked institutional counselor saw Certificate signed and issued for the exact draft revision.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor had the exact assigned, served, no-charge institutional visit and a verified signing session.",
+      "ui_labels": [
+        "Consultation certificates",
+        "Review certificate issuance",
+        "Sign and issue certificate",
+        "Certificate signed and issued."
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1846",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open the issued institutional certificate for printing",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select Print / Save as PDF for the intended certificate",
+        "Review the issued print view",
+        "Find Certificate verification for an authorized request"
+      ],
+      "steps": [
+        "In Clinical history, locate the exact issued institutional certificate.",
+        "Verify the title and selected record, then print or save according to clinic policy.",
+        "When external verification is required, use the issuer’s separate verification workspace."
+      ],
+      "result": "The institutional counselor opened their issued print view and saw Certificate verification on the exact record.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor issued this exact institutional certificate and had a verified signing session.",
+      "ui_labels": [
+        "Print / Save as PDF",
+        "Synthetic consultation certificate for training",
+        "Certificate verification"
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1847",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Open verification for your issued institutional certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the exact issued institutional certificate",
+        "Select Certificate verification",
+        "Check the request workspace"
+      ],
+      "steps": [
+        "From Clinical history, open the issued print view for the intended record.",
+        "Use the verification link for the exact certificate that you issued.",
+        "Confirm that Certificate verification is open for the intended record before preparing a request."
+      ],
+      "result": "The checked institutional issuer opened the exact Certificate verification workspace and saw Request client permission.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor issued this exact institutional certificate and had a verified signing session.",
+      "ui_labels": [
+        "Print / Save as PDF",
+        "Certificate verification",
+        "Request client permission"
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1848",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Request client permission for institutional certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Certificate verification for your issued record",
+        "Enter the intended recipient and purpose",
+        "Select Sign and request permission"
+      ],
+      "steps": [
+        "Check the institution, client and exact issued certificate.",
+        "Give the client enough context to consider this particular verification request.",
+        "Complete the signing fields and check that the client portal received the request."
+      ],
+      "result": "The verification workspace confirmed the request was available in the client portal and showed Awaiting client permission.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor issued this exact institutional certificate and had a verified signing session.",
+      "ui_labels": [
+        "Certificate verification",
+        "Purpose of verification",
+        "Sign and request permission",
+        "Request available in the client portal."
+      ]
+    },
+    {
+      "key": "counselor-coach-certificate-outcomes-visual-guide-1849",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Issue an institutional certificate verification link after permission",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the recorded client permission",
+        "Select Sign and issue link",
+        "Open the verification page to verify the issue"
+      ],
+      "steps": [
+        "Open the exact certificate verification record and verify the approved recipient and purpose.",
+        "Complete the displayed signing fields and check the expiry time.",
+        "Confirm that the authorized recipient sees Valid issuance for the intended certificate."
+      ],
+      "result": "The checked institutional issuer received a link with an expiry. The verification page showed Valid issuance without the private certificate text.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor issued this exact institutional certificate and had a verified signing session.",
+      "ui_labels": [
+        "Client permission recorded",
+        "Sign and issue link",
+        "Valid issuance",
+        "Verification link available until the displayed time"
+      ]
     }
   ],
   "revised": "2 December 2026"
