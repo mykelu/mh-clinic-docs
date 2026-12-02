@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Certificate verification walkthrough findings
+
+- Added evidence for the permission and signing controls, the different withdrawal labels and the text clipped in the request fields.
+- The findings register now contains 139 entries.
+
 ## 2 December 2026: Signed appointment monitoring and lifestyle plans
 
 - Added 11 appointment guides for checked signatures and GASS form variations.

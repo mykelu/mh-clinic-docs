@@ -1361,6 +1361,36 @@
       "impact": "A guide would miss the choice that controls which awarded-points field appears.",
       "suggested_next_action": "Capture the applicable-item control and its resulting field for each covered GASS variation.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans"
+    },
+    {
+      "id": "F-137",
+      "category": "The issuer’s permission status shares a container with signing controls",
+      "status": "Corrected capture · Documentation",
+      "priority": "Low",
+      "observed": "The first attempt to capture Client permission recorded selected the whole request, including the nested signing controls. The capture check rejected that image. Focused captures show the client receipt and the issuer’s action separately.",
+      "impact": "A broad capture can include fields outside the instruction being illustrated.",
+      "suggested_next_action": "Use the focused receipt and action images. Consider presenting the permission status in its own visual element for easier reading and capture.",
+      "evidence": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-permission-saved-2026-12-02.png"
+    },
+    {
+      "id": "F-138",
+      "category": "Withdrawal uses different wording in the portal and on the verification page",
+      "status": "Observed · Solutions and Design",
+      "priority": "Medium",
+      "observed": "After the adult client chose Withdraw permission, their portal displayed Permission declined. The issuer saw Client declined permission. The previously valid external link displayed Verification permission was revoked.",
+      "impact": "The word declined can make a withdrawal look like a request that was refused from the start.",
+      "suggested_next_action": "Distinguish a declined request from withdrawal of recorded permission in the interface and the walkthroughs.",
+      "evidence": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-withdraw-saved-2026-12-02.png"
+    },
+    {
+      "id": "F-139",
+      "category": "The certificate request shows only part of longer recipient and purpose values before signing",
+      "status": "Observed · Design and Engineering",
+      "priority": "Medium",
+      "observed": "In the checked issuer form, Intended recipient showed only the start of the fictional recipient. Purpose of verification displayed the last two lines of the entered purpose. The saved request row displayed the complete text.",
+      "impact": "An issuer may need to move through a field to review everything the client will see before signing.",
+      "suggested_next_action": "Give the labels and fields separate space, and show the full recipient and purpose in a review step before signing.",
+      "evidence": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-recipient-2026-12-02.png"
     }
   ]
 }

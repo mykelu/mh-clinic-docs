@@ -156,6 +156,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-134](#f-134) | Some capture captions repeat the word Synthetic | Observed · Documentation and Engineering | Low |
 | [F-135](#f-135) | Two Session notes links lead to different views of MSE | Observed · Clinical Solutions and Design | Medium |
 | [F-136](#f-136) | The first GASS capture attempt missed the applicable-item controls | Corrected capture · Documentation | Low |
+| [F-137](#f-137) | The issuer’s permission status shares a container with signing controls | Corrected capture · Documentation | Low |
+| [F-138](#f-138) | Withdrawal uses different wording in the portal and on the verification page | Observed · Solutions and Design | Medium |
+| [F-139](#f-139) | The certificate request shows only part of longer recipient and purpose values before signing | Observed · Design and Engineering | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -1790,6 +1793,42 @@ Reader or process impact. A guide would miss the choice that controls which awar
 Suggested next action. Capture the applicable-item control and its resulting field for each covered GASS variation.
 
 [Item 21 captured choice](assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-choice-2026-12-02.png) · [Item 20 captured choice](assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item20-choice-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans).
+
+### F-137
+
+**The issuer’s permission status shares a container with signing controls** · Corrected capture · Documentation. Suggested priority Low.
+
+Observed. The first attempt to capture Client permission recorded selected the whole request, including the nested signing controls. The capture check rejected that image. Focused captures show the client receipt and the issuer’s action separately.
+
+Reader or process impact. A broad capture can include fields outside the instruction being illustrated.
+
+Suggested next action. Use the focused receipt and action images. Consider presenting the permission status in its own visual element for easier reading and capture.
+
+[Client permission receipt](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-permission-saved-2026-12-02.png) · [Issuer action](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-issue-link-button-2026-12-02.png).
+
+### F-138
+
+**Withdrawal uses different wording in the portal and on the verification page** · Observed · Solutions and Design. Suggested priority Medium.
+
+Observed. After the adult client chose Withdraw permission, their portal displayed Permission declined. The issuer saw Client declined permission. The previously valid external link displayed Verification permission was revoked.
+
+Reader or process impact. The word declined can make a withdrawal look like a request that was refused from the start.
+
+Suggested next action. Distinguish a declined request from withdrawal of recorded permission in the interface and the walkthroughs.
+
+[Withdraw permission](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-withdraw-2026-12-02.png) · [Client result](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-withdraw-saved-2026-12-02.png) · [Verification page](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-public-revoked-2026-12-02.png).
+
+### F-139
+
+**The certificate request shows only part of longer recipient and purpose values before signing** · Observed · Design and Engineering. Suggested priority Medium.
+
+Observed. In the checked issuer form, Intended recipient showed only the start of the fictional recipient. Purpose of verification displayed the last two lines of the entered purpose. The saved request row displayed the complete text.
+
+Reader or process impact. An issuer may need to move through a field to review everything the client will see before signing.
+
+Suggested next action. Give the labels and fields separate space, and show the full recipient and purpose in a review step before signing.
+
+[Recipient field](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-recipient-2026-12-02.png) · [Purpose field](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-purpose-2026-12-02.png) · [Saved request](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-pending-2026-12-02.png).
 
 ## 4. Record findings during every remaining walkthrough
 
