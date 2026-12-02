@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,405 / 1,866 checked task paths (75.3%)**, 6,069 reviewed images and 461 pending Clinic candidates. Use the [1,405-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,416 / 1,869 checked task paths (75.8%)**, 6,097 reviewed images and 453 pending Clinic candidates. Use the [1,416-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -155,6 +155,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-133](#f-133) | Appointment signing offers no MFA recovery link when a professional can open the form | Observed · Clinical Solutions and Engineering | Medium |
 | [F-134](#f-134) | Some capture captions repeat the word Synthetic | Observed · Documentation and Engineering | Low |
 | [F-135](#f-135) | Two Session notes links lead to different views of MSE | Observed · Clinical Solutions and Design | Medium |
+| [F-136](#f-136) | The first GASS capture attempt missed the applicable-item controls | Corrected capture · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -378,7 +379,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 461 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 453 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1746,13 +1747,13 @@ Suggested next action. Keep each label and selector in the same layout cell. Rec
 
 **Appointment signing offers no MFA recovery link when a professional can open the form** · Observed · Clinical Solutions and Engineering. Suggested priority Medium.
 
-Observed. In synthetic QA, six ordinary professional accounts without enrolled MFA could fill out a monitoring observation and 5 of those accounts could fill out a lifestyle plan. The signed submits were declined. Both messages mentioned recent MFA and included no direct action link. Reload showed no saved observation or shared plan in the checked cases.
+Observed. In synthetic QA, six ordinary professional accounts without enrolled MFA could fill out a monitoring observation and a lifestyle plan. The signed submits were declined. Both messages mentioned recent MFA and included no direct action link. Reload showed no saved observation or shared plan in the checked cases. The checked Psychologist and Psychotherapist accounts with recent verified MFA successfully signed both forms.
 
 Reader or process impact. A professional can complete the form and reach submission before learning that a recent MFA check is required. The message provides no direct way to continue.
 
 Suggested next action. Show the signing prerequisite before the professional fills the form. Confirm the supported MFA setup or verification route for each eligible professional and offer that action where appropriate.
 
-[Observation signing message](assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-psychologist-observations-mfa-message-2026-12-02.png) · [Lifestyle plan signing message](assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-psychologist-plans-mfa-message-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa).
+[Observation signing message](assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-psychologist-observations-mfa-message-2026-12-02.png) · [Lifestyle plan signing message](assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-psychologist-plans-mfa-message-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa) · [Signed outcomes](manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans).
 
 ### F-134
 
@@ -1777,6 +1778,18 @@ Reader or process impact. Professionals starting from the client history may nee
 Suggested next action. Name the two destinations clearly in documentation. Consider an authorized appointment shortcut or explanation in Clinical history for professionals who look for MSE there.
 
 [Client history link](assets/screenshots/short-guides/professional-history-documents-and-mse-entry-shared-mse-history-entry-2026-12-02.png) · [Appointment entry](assets/screenshots/short-guides/professional-history-documents-and-mse-entry-shared-mse-appointment-tool-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-unsigned-document-drafts-and-mse-entry).
+
+### F-136
+
+**The first GASS capture attempt missed the applicable-item controls** · Corrected capture · Documentation. Suggested priority Low.
+
+Observed. The first GASS capture attempt stopped at the form release text and produced no usable step image. In the later completed walkthrough, the capture targeted the visible Applicable item on the completed form control and showed the selected item and saved revisions.
+
+Reader or process impact. A guide would miss the choice that controls which awarded-points field appears.
+
+Suggested next action. Capture the applicable-item control and its resulting field for each covered GASS variation.
+
+[Item 21 captured choice](assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-choice-2026-12-02.png) · [Item 20 captured choice](assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item20-choice-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Signed appointment monitoring and lifestyle plans
+
+- Added 11 appointment guides for checked signatures and GASS form variations.
+- Updated the recent MFA finding to include verified signing results.
+- Coverage is 1,416 of 1,869 checked paths, with 453 pending.
+
 ## 2 December 2026: Clinical history document drafts and the appointment MSE entry
 
 - Added 12 guides for retained unsigned drafts and locating MSE from a scheduled visit.

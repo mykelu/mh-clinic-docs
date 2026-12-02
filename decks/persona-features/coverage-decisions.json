@@ -12836,6 +12836,158 @@
         "variant": "review"
       },
       "reason": "The route review follows the history Session notes shortcut and locates the guided entry on the actual assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "88b80eaf919d7dd9166d",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and save observation — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and save a monitoring observation",
+        "variant": "action"
+      },
+      "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "28189187cdf45c9f75b8",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record AIMS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and record an AIMS score from an external form",
+        "variant": "action"
+      },
+      "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8385ab8764e6323c3ae0",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and share — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and share a lifestyle plan",
+        "variant": "action"
+      },
+      "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4e8f25a121fa047c8458",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record GASS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Record a GASS score when the form uses item 21",
+        "variant": "action"
+      },
+      "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8f87c28ea9cd23953b5a",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and save observation — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and save a monitoring observation",
+        "variant": "action"
+      },
+      "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "057cccdc12b4fb4e4e5e",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record AIMS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and record an AIMS score from an external form",
+        "variant": "action"
+      },
+      "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bf22235956eb2f1707ad",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and share — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Sign and share a lifestyle plan",
+        "variant": "action"
+      },
+      "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8083aa436209d4b56c4d",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Sign and record GASS score — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Record a GASS score when the form uses item 21",
+        "variant": "action"
+      },
+      "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
     }
   ]
 }

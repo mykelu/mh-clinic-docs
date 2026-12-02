@@ -69283,6 +69283,382 @@
         "Mental Status Examination (MSE)",
         "Draft wording preview"
       ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1409",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and save a monitoring observation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Physical health monitoring",
+        "Enter the collection details",
+        "Sign and save observation"
+      ],
+      "steps": [
+        "In Session notes, expand Physical health monitoring and select Record measurement.",
+        "Provide the collection date and source. Use the fictional measurements in this example.",
+        "Enter your exact account name and the displayed confirmation, then select Sign and save observation."
+      ],
+      "result": "After reload, Observation history displayed the saved entry and the calculated BMI for the fictional inputs.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example.",
+      "ui_labels": [
+        "Physical health monitoring",
+        "Record measurement",
+        "Collection date",
+        "Measurement source",
+        "Sign and save observation",
+        "Observation history"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1410",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and record an AIMS score from an external form",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open AIMS score from an external form",
+        "Enter the recorded scores",
+        "Sign and record AIMS score"
+      ],
+      "steps": [
+        "In the observation’s history entry, open AIMS score from an external form and confirm the form revision.",
+        "Enter the item values from the authorized completed form.",
+        "Enter your exact account name and the displayed confirmation, then select Sign and record AIMS score."
+      ],
+      "result": "The observation displayed the saved movement subtotal and the score and form revisions.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example. Use a saved observation for this visit and a current released form.",
+      "ui_labels": [
+        "AIMS score from an external form",
+        "Movement item 1",
+        "Sign and record AIMS score"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1411",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and share a lifestyle plan",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the lifestyle domain",
+        "Complete the plan fields",
+        "Sign and share"
+      ],
+      "steps": [
+        "Expand Lifestyle plans and select the relevant domain for this assignment.",
+        "Enter a fictional agreed habit, frequency, duration and confidence in the training example.",
+        "Enter your account name and the displayed confirmation, select Sign and share, then reopen the section."
+      ],
+      "result": "The professional workspace showed Current shared plan · revision 1 after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example.",
+      "ui_labels": [
+        "Lifestyle plans",
+        "Lifestyle domain",
+        "Specific habit",
+        "Sign and share"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1412",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Record a GASS score when the form uses item 21",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Form uses item 21",
+        "Enter awarded points",
+        "Sign and record GASS score"
+      ],
+      "steps": [
+        "In GASS score from an external form, choose Form uses item 21 under Applicable item on the completed form.",
+        "Use the completed form to enter the common items, item 21 and the final item.",
+        "Enter your account name and the displayed confirmation. Select Sign and record GASS score."
+      ],
+      "result": "The saved result displayed Form uses item 21, the total and score revision 1.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example. Open the saved observation and use a current released GASS form.",
+      "ui_labels": [
+        "GASS score from an external form",
+        "Applicable item on the completed form",
+        "Form uses item 21",
+        "Sign and record GASS score"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1413",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save a new GASS score revision when the form uses item 20",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Form uses item 20",
+        "Enter awarded points for the new revision",
+        "Sign and record GASS score"
+      ],
+      "steps": [
+        "Open the current score from the saved observation and choose Form uses item 20 for the completed form.",
+        "Enter the common items, item 20 and the final item from the completed form.",
+        "Enter your account name and the displayed confirmation. Select Sign and record GASS score."
+      ],
+      "result": "The saved result displayed Form uses item 20, the updated total and score revision 2.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example. Use the same saved observation and a current released form that supports item 20.",
+      "ui_labels": [
+        "GASS score from an external form",
+        "Applicable item on the completed form",
+        "Form uses item 20",
+        "Sign and record GASS score"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1414",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and save a monitoring observation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Physical health monitoring",
+        "Enter the collection details",
+        "Sign and save observation"
+      ],
+      "steps": [
+        "In Session notes, expand Physical health monitoring and select Record measurement.",
+        "Provide the collection date and source. Use the fictional measurements in this example.",
+        "Enter your exact account name and the displayed confirmation, then select Sign and save observation."
+      ],
+      "result": "After reload, Observation history displayed the saved entry and the calculated BMI for the fictional inputs.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example.",
+      "ui_labels": [
+        "Physical health monitoring",
+        "Record measurement",
+        "Collection date",
+        "Measurement source",
+        "Sign and save observation",
+        "Observation history"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1415",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and record an AIMS score from an external form",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open AIMS score from an external form",
+        "Enter the recorded scores",
+        "Sign and record AIMS score"
+      ],
+      "steps": [
+        "In the observation’s history entry, open AIMS score from an external form and confirm the form revision.",
+        "Enter the item values from the authorized completed form.",
+        "Enter your exact account name and the displayed confirmation, then select Sign and record AIMS score."
+      ],
+      "result": "The observation displayed the saved movement subtotal and the score and form revisions.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example. Use a saved observation for this visit and a current released form.",
+      "ui_labels": [
+        "AIMS score from an external form",
+        "Movement item 1",
+        "Sign and record AIMS score"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1416",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Sign and share a lifestyle plan",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the lifestyle domain",
+        "Complete the plan fields",
+        "Sign and share"
+      ],
+      "steps": [
+        "Expand Lifestyle plans and select the relevant domain for this assignment.",
+        "Enter a fictional agreed habit, frequency, duration and confidence in the training example.",
+        "Enter your account name and the displayed confirmation, select Sign and share, then reopen the section."
+      ],
+      "result": "The professional workspace showed Current shared plan · revision 1 after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example.",
+      "ui_labels": [
+        "Lifestyle plans",
+        "Lifestyle domain",
+        "Specific habit",
+        "Sign and share"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1417",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Record a GASS score when the form uses item 21",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Form uses item 21",
+        "Enter awarded points",
+        "Sign and record GASS score"
+      ],
+      "steps": [
+        "In GASS score from an external form, choose Form uses item 21 under Applicable item on the completed form.",
+        "Use the completed form to enter the common items, item 21 and the final item.",
+        "Enter your account name and the displayed confirmation. Select Sign and record GASS score."
+      ],
+      "result": "The saved result displayed Form uses item 21, the total and score revision 1.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example. Open the saved observation and use a current released GASS form.",
+      "ui_labels": [
+        "GASS score from an external form",
+        "Applicable item on the completed form",
+        "Form uses item 21",
+        "Sign and record GASS score"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1418",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save a new GASS score revision when the form uses item 20",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose Form uses item 20",
+        "Enter awarded points for the new revision",
+        "Sign and record GASS score"
+      ],
+      "steps": [
+        "Open the current score from the saved observation and choose Form uses item 20 for the completed form.",
+        "Enter the common items, item 20 and the final item from the completed form.",
+        "Enter your account name and the displayed confirmation. Select Sign and record GASS score."
+      ],
+      "result": "The saved result displayed Form uses item 20, the updated total and score revision 2.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example. Use the same saved observation and a current released form that supports item 20.",
+      "ui_labels": [
+        "GASS score from an external form",
+        "Applicable item on the completed form",
+        "Form uses item 20",
+        "Sign and record GASS score"
+      ]
+    },
+    {
+      "key": "appointment-monitoring-verified-mfa-1419",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement when signing a lifestyle plan",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Lifestyle plans",
+        "Enter a fictional habit",
+        "Read the signing result"
+      ],
+      "steps": [
+        "Expand Lifestyle plans and choose the domain for the example.",
+        "Complete the habit details for the synthetic training example.",
+        "Select Sign and share and review the message about the account name and recent MFA."
+      ],
+      "result": "The plan could not be signed. After reload, the habit was empty and no shared plan revision was displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Session notes for an authorized assigned visit. This synthetic example uses an ordinary professional account without an enrolled MFA factor.",
+      "ui_labels": [
+        "Lifestyle plans",
+        "Lifestyle domain",
+        "Specific habit",
+        "Sign and share"
+      ]
     }
   ],
   "revised": "2 December 2026"

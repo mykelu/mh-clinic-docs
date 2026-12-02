@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 461 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 453 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1327,7 +1327,7 @@
       "category": "Appointment signing offers no MFA recovery link when a professional can open the form",
       "status": "Observed · Clinical Solutions and Engineering",
       "priority": "Medium",
-      "observed": "In synthetic QA, six ordinary professional accounts without enrolled MFA could fill out a monitoring observation and 5 of those accounts could fill out a lifestyle plan. The signed submits were declined. Both messages mentioned recent MFA and included no direct action link. Reload showed no saved observation or shared plan in the checked cases.",
+      "observed": "In synthetic QA, six ordinary professional accounts without enrolled MFA could fill out a monitoring observation and a lifestyle plan. The signed submits were declined. Both messages mentioned recent MFA and included no direct action link. Reload showed no saved observation or shared plan in the checked cases. The checked Psychologist and Psychotherapist accounts with recent verified MFA successfully signed both forms.",
       "impact": "A professional can complete the form and reach submission before learning that a recent MFA check is required. The message provides no direct way to continue.",
       "suggested_next_action": "Show the signing prerequisite before the professional fills the form. Confirm the supported MFA setup or verification route for each eligible professional and offer that action where appropriate.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa"
@@ -1351,6 +1351,16 @@
       "impact": "Professionals starting from the client history may need to return to My schedule to locate the correct encounter and its MSE tools.",
       "suggested_next_action": "Name the two destinations clearly in documentation. Consider an authorized appointment shortcut or explanation in Clinical history for professionals who look for MSE there.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-unsigned-document-drafts-and-mse-entry"
+    },
+    {
+      "id": "F-136",
+      "category": "The first GASS capture attempt missed the applicable-item controls",
+      "status": "Corrected capture · Documentation",
+      "priority": "Low",
+      "observed": "The first GASS capture attempt stopped at the form release text and produced no usable step image. In the later completed walkthrough, the capture targeted the visible Applicable item on the completed form control and showed the selected item and saved revisions.",
+      "impact": "A guide would miss the choice that controls which awarded-points field appears.",
+      "suggested_next_action": "Capture the applicable-item control and its resulting field for each covered GASS variation.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-signed-monitoring-and-lifestyle-plans"
     }
   ]
 }

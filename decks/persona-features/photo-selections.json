@@ -175492,5 +175492,705 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-observations-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9edd0f0d2d1bcf8db036efb4d0b387d342d206f335904b31b8642f66a8f98d6a",
+    "alt": "Record measurement",
+    "guide_features": [
+      "Sign and save a monitoring observation"
+    ],
+    "guide_steps": {
+      "Sign and save a monitoring observation": 1
+    },
+    "guide_phases": {
+      "Sign and save a monitoring observation": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-observations-value-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b26b31631df5c2e248b05ab38c9b13f4a9c09d15ce0ebd6ecc34da4c1990a2fe",
+    "alt": "Weight field with a fictional training value",
+    "guide_features": [
+      "Sign and save a monitoring observation"
+    ],
+    "guide_steps": {
+      "Sign and save a monitoring observation": 2
+    },
+    "guide_phases": {
+      "Sign and save a monitoring observation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-observations-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "525888a9ca4eaee6b20244bd0f5ac0bb2540075ef74b8f2557fce4c429320d2e",
+    "alt": "Sign and save observation",
+    "guide_features": [
+      "Sign and save a monitoring observation"
+    ],
+    "guide_steps": {
+      "Sign and save a monitoring observation": 3
+    },
+    "guide_phases": {
+      "Sign and save a monitoring observation": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-observations-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a5e65d7170e5dcde20fc838dace726a0a48ccf5a3a3707747de0ff0507bae0d0",
+    "alt": "BMI 22.2 kg/m²",
+    "guide_features": [
+      "Sign and save a monitoring observation"
+    ],
+    "guide_steps": {
+      "Sign and save a monitoring observation": 0
+    },
+    "guide_phases": {
+      "Sign and save a monitoring observation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-observations-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bcb841ad9ab123c238da319cea9255cd2cfe6d1d0a6f1cdea1b13ee7c95cfdd7",
+    "alt": "Signed observation saved.",
+    "guide_features": [
+      "Sign and save a monitoring observation"
+    ],
+    "guide_steps": {
+      "Sign and save a monitoring observation": 0
+    },
+    "guide_phases": {
+      "Sign and save a monitoring observation": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-aims-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65ebf90fe6f2b8121d1d95e3b4fd77f296d111f58ba5a304219c03adca3caeae",
+    "alt": "Synthetic reviewed AIMS form · form revision 1",
+    "guide_features": [
+      "Sign and record an AIMS score from an external form"
+    ],
+    "guide_steps": {
+      "Sign and record an AIMS score from an external form": 1
+    },
+    "guide_phases": {
+      "Sign and record an AIMS score from an external form": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-aims-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8aa8510a0ccf84cd990c7f8ef65c63c4c8b0cf34b9b8fa908007054757997523",
+    "alt": "Movement item 1 Choose score 0 1 2 3 4",
+    "guide_features": [
+      "Sign and record an AIMS score from an external form"
+    ],
+    "guide_steps": {
+      "Sign and record an AIMS score from an external form": 2
+    },
+    "guide_phases": {
+      "Sign and record an AIMS score from an external form": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-aims-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8488b268f182d61a43576ef320376b580fb676e8f25695e3538ac0ecfaa6633",
+    "alt": "Sign and record AIMS score",
+    "guide_features": [
+      "Sign and record an AIMS score from an external form"
+    ],
+    "guide_steps": {
+      "Sign and record an AIMS score from an external form": 3
+    },
+    "guide_phases": {
+      "Sign and record an AIMS score from an external form": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-aims-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "01086a1e008336c95002e8e77df9e2b2ce7631dd521a85c82dd830c37eed352a",
+    "alt": "Saved movement subtotal 7 / 28 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Sign and record an AIMS score from an external form"
+    ],
+    "guide_steps": {
+      "Sign and record an AIMS score from an external form": 0
+    },
+    "guide_phases": {
+      "Sign and record an AIMS score from an external form": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-plans-domain-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "431fa4935cda340c9cf14c51de214eb4aa4aa72137e57c4269982118a08eacbd",
+    "alt": "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+    "guide_features": [
+      "Sign and share a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Sign and share a lifestyle plan": 1
+    },
+    "guide_phases": {
+      "Sign and share a lifestyle plan": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-plans-habit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "336d66d4af46baf8687e82bfa2787ed8a4e9c741e4022d484d02dd3a0d067836",
+    "alt": "Specific habit field with fictional training text",
+    "guide_features": [
+      "Sign and share a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Sign and share a lifestyle plan": 2
+    },
+    "guide_phases": {
+      "Sign and share a lifestyle plan": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-plans-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "16ac997a8f54403463a69bfe93123d492f006cd792d5e365a01255db7aefa8fe",
+    "alt": "Sign and share",
+    "guide_features": [
+      "Sign and share a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Sign and share a lifestyle plan": 3
+    },
+    "guide_phases": {
+      "Sign and share a lifestyle plan": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-plans-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "de50bc5af4d1f3a616c341301f37142bea5ad04629beb639d9ac68c3b516ee73",
+    "alt": "Current shared plan · revision 1",
+    "guide_features": [
+      "Sign and share a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Sign and share a lifestyle plan": 0
+    },
+    "guide_phases": {
+      "Sign and share a lifestyle plan": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-plans-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6dadf2d55b4cbc7f86e0dde16dbbd3bacbf97a2ed9a82acac75ad5a288b072f2",
+    "alt": "Lifestyle plan shared.",
+    "guide_features": [
+      "Sign and share a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Sign and share a lifestyle plan": 0
+    },
+    "guide_phases": {
+      "Sign and share a lifestyle plan": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "76b36c2c557af83a2599a0825ba1cb2f4141389975f6ca914dce473eebe2eff8",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20 Form uses item 21",
+    "guide_features": [
+      "Record a GASS score when the form uses item 21"
+    ],
+    "guide_steps": {
+      "Record a GASS score when the form uses item 21": 1
+    },
+    "guide_phases": {
+      "Record a GASS score when the form uses item 21": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-score-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b4e0f08fdd844c82f502345a2922fbf192de5aa2a69db46bace2e00ce02f923b",
+    "alt": "Item 21 awarded points Choose points 0 3",
+    "guide_features": [
+      "Record a GASS score when the form uses item 21"
+    ],
+    "guide_steps": {
+      "Record a GASS score when the form uses item 21": 2
+    },
+    "guide_phases": {
+      "Record a GASS score when the form uses item 21": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2562c93c87b56dd05802553630c6e7602675987a93fdf47eadee0a2bba356f9a",
+    "alt": "Sign and record GASS score",
+    "guide_features": [
+      "Record a GASS score when the form uses item 21"
+    ],
+    "guide_steps": {
+      "Record a GASS score when the form uses item 21": 3
+    },
+    "guide_phases": {
+      "Record a GASS score when the form uses item 21": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c720fd4363f55d5fea890ffe04ece01d578afd9239e33e74df5675b498fb11a2",
+    "alt": "Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1",
+    "guide_features": [
+      "Record a GASS score when the form uses item 21"
+    ],
+    "guide_steps": {
+      "Record a GASS score when the form uses item 21": 0
+    },
+    "guide_phases": {
+      "Record a GASS score when the form uses item 21": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-choose-applicable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "detail",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "420402dbe5507e4ed520cfad8cbee04cbc8a3ca95f830429aa72c485c8a273aa",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20 Form uses item 21",
+    "guide_features": [
+      "Record a GASS score when the form uses item 21"
+    ],
+    "guide_steps": {
+      "Record a GASS score when the form uses item 21": 0
+    },
+    "guide_phases": {
+      "Record a GASS score when the form uses item 21": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item20-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "entry",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ea8f83aaf73e09e368df986cf171886b9324ab9ae26d3c521eeb2a3ebf48ee8e",
+    "alt": "Applicable item on the completed form Choose the applicable item Form uses item 20 Form uses item 21",
+    "guide_features": [
+      "Save a new GASS score revision when the form uses item 20"
+    ],
+    "guide_steps": {
+      "Save a new GASS score revision when the form uses item 20": 1
+    },
+    "guide_phases": {
+      "Save a new GASS score revision when the form uses item 20": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item20-score-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "form",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5f3ded713082540ab40fd87d5233eac0f6e391c02eae17353924612915c58822",
+    "alt": "Item 20 awarded points Choose points 0 1 2 3",
+    "guide_features": [
+      "Save a new GASS score revision when the form uses item 20"
+    ],
+    "guide_steps": {
+      "Save a new GASS score revision when the form uses item 20": 2
+    },
+    "guide_phases": {
+      "Save a new GASS score revision when the form uses item 20": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item20-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "action",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3b66d9fe915573668fb2b72c332d1f8389cd1c7685302c06b9ce5b83f6c01fa",
+    "alt": "Sign and record GASS score",
+    "guide_features": [
+      "Save a new GASS score revision when the form uses item 20"
+    ],
+    "guide_steps": {
+      "Save a new GASS score revision when the form uses item 20": 3
+    },
+    "guide_phases": {
+      "Save a new GASS score revision when the form uses item 20": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item20-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "psychologist",
+    "shared": true,
+    "phase": "result",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aed1987e2f50d7b53213f2dee9c671339161e99af0eb9bfea51f3ef1a66bd4c5",
+    "alt": "Saved total 23 / 63 · Form uses item 20 · score revision 2 · form revision 1",
+    "guide_features": [
+      "Save a new GASS score revision when the form uses item 20"
+    ],
+    "guide_steps": {
+      "Save a new GASS score revision when the form uses item 20": 0
+    },
+    "guide_phases": {
+      "Save a new GASS score revision when the form uses item 20": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-coach-plans-domain-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "431fa4935cda340c9cf14c51de214eb4aa4aa72137e57c4269982118a08eacbd",
+    "alt": "Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits",
+    "guide_features": [
+      "Check the MFA requirement when signing a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement when signing a lifestyle plan": 1
+    },
+    "guide_phases": {
+      "Check the MFA requirement when signing a lifestyle plan": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-coach-plans-habit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b58e8d5715530c0cbf4b4f595f145c9ab733c67909be24388eef1238f0332877",
+    "alt": "Specific habit field with fictional training text",
+    "guide_features": [
+      "Check the MFA requirement when signing a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement when signing a lifestyle plan": 2
+    },
+    "guide_phases": {
+      "Check the MFA requirement when signing a lifestyle plan": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-coach-plans-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6df106080c2f4707d5e8fb012fa5a77ca953619e32a44cb21ad1572f098d9b6a",
+    "alt": "Sign and share",
+    "guide_features": [
+      "Check the MFA requirement when signing a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement when signing a lifestyle plan": 3
+    },
+    "guide_phases": {
+      "Check the MFA requirement when signing a lifestyle plan": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-coach-plans-mfa-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "211a6d0c5dc0f099a27e97095d9f235d4e000b04b07b92ae284ccfd72e02a83a",
+    "alt": "The plan could not be signed. Check your account name and recent MFA.",
+    "guide_features": [
+      "Check the MFA requirement when signing a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement when signing a lifestyle plan": 0
+    },
+    "guide_phases": {
+      "Check the MFA requirement when signing a lifestyle plan": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-coach-plans-unchanged-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "persona": "coach",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "professional workspace, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "73d2b6b08b1ff425b4a586ab8d75ce90a6c298aedcfd02ad3fab7aadd2d44cc0",
+    "alt": "Empty Specific habit field after reopening the visit",
+    "guide_features": [
+      "Check the MFA requirement when signing a lifestyle plan"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement when signing a lifestyle plan": 0
+    },
+    "guide_phases": {
+      "Check the MFA requirement when signing a lifestyle plan": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
   }
 ]

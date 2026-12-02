@@ -1,0 +1,79 @@
+# Record a GASS score when the form uses item 21 — Psychologist
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
+>
+> **Doc ID:** `MHD-DCK-1412` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 2 December 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
+
+[HTML presentation](formats/1412-psychologist-record-a-gass-score-when-the-form-uses-item-21.html) · [PDF](formats/1412-psychologist-record-a-gass-score-when-the-form-uses-item-21.pdf) · [PowerPoint](formats/1412-psychologist-record-a-gass-score-when-the-form-uses-item-21.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Record a GASS score when the form uses item 21
+
+Use this short guide as psychologist.
+
+Open Session notes for your assigned visit with recent verified MFA. Use fictional values in the training example. Open the saved observation and use a current released GASS form.
+
+![Applicable item on the completed form Choose the applicable item Form uses item 20 Form uses item 21](../../assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-choice-2026-12-02.png)
+
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 2: 1. Choose Form uses item 21
+
+In **GASS score from an external form**, choose **Form uses item 21** under **Applicable item on the completed form**.
+
+![Applicable item on the completed form Choose the applicable item Form uses item 20 Form uses item 21](../../assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-choice-2026-12-02.png)
+
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 3: 2. Enter awarded points
+
+Use the completed form to enter the common items, item 21 and the final item.
+
+![Item 21 awarded points Choose points 0 3](../../assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-score-2026-12-02.png)
+
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 4: 3. Sign and record GASS score
+
+Enter your account name and the displayed confirmation. Select **Sign and record GASS score**.
+
+![Sign and record GASS score](../../assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-sign-2026-12-02.png)
+
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 5: Check the result
+
+The saved result displayed **Form uses item 21**, the total and score revision 1.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1](../../assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-retained-2026-12-02.png)
+
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Slide 6: Continue from here
+
+You have followed record a gass score when the form uses item 21 in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Applicable item on the completed form Choose the applicable item Form uses item 20 Form uses item 21](../../assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item21-choice-2026-12-02.png)
+
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/03-clinical-workflows-and-prescribing.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md) →
