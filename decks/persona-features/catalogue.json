@@ -73304,6 +73304,230 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "Your clinic sent a professional access invitation for your intended brand. This example shows an invitation the clinic approved before you accepted it."
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1550",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find Presenting concern category",
+        "Choose the documented broad category",
+        "Save the category and check the confirmation"
+      ],
+      "steps": [
+        "Open the assigned sponsored visit and find Presenting concern category.",
+        "Use the category that matches what was recorded for this client. The screenshot uses a fictional choice.",
+        "Select Save concern category. Check Presenting concern category saved. and verify the selection when you reopen the visit."
+      ],
+      "result": "The checked category was saved on the assigned visit and remained selected after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1551",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest",
+        "Read the attendance outcome",
+        "Find the professional concern control"
+      ],
+      "steps": [
+        "Go to Consultations to attest for the assigned sponsored visit.",
+        "For the checked visit, Booking was confirmed and Current outcome showed no show.",
+        "The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision."
+      ],
+      "result": "The professional page had no benefit decision control. The authorized staff operator saved the decision for the same visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1552",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find Presenting concern category",
+        "Choose the documented broad category",
+        "Save the category and check the confirmation"
+      ],
+      "steps": [
+        "Open the assigned sponsored visit and find Presenting concern category.",
+        "Use the category that matches what was recorded for this client. The screenshot uses a fictional choice.",
+        "Select Save concern category. Check Presenting concern category saved. and verify the selection when you reopen the visit."
+      ],
+      "result": "The checked category was saved on the assigned visit and remained selected after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1553",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest",
+        "Read the attendance outcome",
+        "Find the professional concern control"
+      ],
+      "steps": [
+        "Go to Consultations to attest for the assigned sponsored visit.",
+        "For the checked visit, Booking was confirmed and Current outcome showed no show.",
+        "The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision."
+      ],
+      "result": "The professional page had no benefit decision control. The authorized staff operator saved the decision for the same visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1554",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find Presenting concern category",
+        "Choose the documented broad category",
+        "Save the category and check the confirmation"
+      ],
+      "steps": [
+        "Open the assigned sponsored visit and find Presenting concern category.",
+        "Use the category that matches what was recorded for this client. The screenshot uses a fictional choice.",
+        "Select Save concern category. Check Presenting concern category saved. and verify the selection when you reopen the visit."
+      ],
+      "result": "The checked category was saved on the assigned visit and remained selected after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1555",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest",
+        "Read the attendance outcome",
+        "Find the professional concern control"
+      ],
+      "steps": [
+        "Go to Consultations to attest for the assigned sponsored visit.",
+        "For the checked visit, Booking was confirmed and Current outcome showed no show.",
+        "The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision."
+      ],
+      "result": "The professional page had no benefit decision control. The authorized staff operator saved the decision for the same visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1556",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find Presenting concern category",
+        "Choose the documented broad category",
+        "Save the category and check the confirmation"
+      ],
+      "steps": [
+        "Open the assigned sponsored visit and find Presenting concern category.",
+        "Use the category that matches what was recorded for this client. The screenshot uses a fictional choice.",
+        "Select Save concern category. Check Presenting concern category saved. and verify the selection when you reopen the visit."
+      ],
+      "result": "The checked category was saved on the assigned visit and remained selected after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1557",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest",
+        "Read the attendance outcome",
+        "Find the professional concern control"
+      ],
+      "steps": [
+        "Go to Consultations to attest for the assigned sponsored visit.",
+        "For the checked visit, Booking was confirmed and Current outcome showed no show.",
+        "The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision."
+      ],
+      "result": "The professional page had no benefit decision control. The authorized staff operator saved the decision for the same visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome."
     }
   ],
   "revised": "2 December 2026"

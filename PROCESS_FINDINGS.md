@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,546 / 1,911 checked task paths (80.9%)**, 6,491 reviewed images and 365 pending Clinic candidates. Use the [1,546-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,554 / 1,911 checked task paths (81.3%)**, 6,523 reviewed images and 357 pending Clinic candidates. Use the [1,554-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -402,7 +402,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 365 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 357 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1038,7 +1038,7 @@ Suggested next action. Confirm whether reviewed Lifestyle medicine appointments 
 
 **Professional task inventory lists a staff benefit action** · Observed · Engineering and Documentation. Suggested priority Medium.
 
-Observed. The source-derived task list showed Save benefit decision under ten professional personas. In the checked sponsored no-show, the assigned Psychotherapist saw no benefit decision control. The authorized staff operator saved the decision in Sponsored benefit review for the same visit.
+Observed. The source-derived task list showed Save benefit decision under ten professional personas. In the checked sponsored no-show, the assigned Psychotherapist saw no benefit decision control. The authorized staff operator saved the decision in Sponsored benefit review for the same visit. Separate GCP walkthroughs reproduced the staff-only boundary for Psychiatrist, Psychologist, Counselor and Coach.
 
 Reader or process impact. A guide generated from the shared label alone could send a professional to a control that does not appear in their workspace.
 
@@ -1050,7 +1050,7 @@ Suggested next action. Keep staff-only actions attached to the staff audience wh
 
 **A presenting concern can be saved after a sponsored no-show** · Observed · Solutions decision requested. Suggested priority Medium.
 
-Observed. In the synthetic sponsored visit, Current outcome showed no show and the assigned Psychotherapist could select and save a broad presenting concern category. The saved category remained after reload.
+Observed. In the synthetic sponsored visit, Current outcome showed no show and the assigned Psychotherapist could select and save a broad presenting concern category. The saved category remained after reload. Separate GCP walkthroughs reproduced the no-show category save and reload for Psychiatrist, Psychologist, Counselor and Coach.
 
 Reader or process impact. A reader may infer that a saved category describes an attended consultation. The form describes aggregate sponsor reporting and does not explain how a no-show category is used.
 

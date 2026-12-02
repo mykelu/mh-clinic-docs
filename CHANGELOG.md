@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Sponsored encounter actions by profession
+
+- Added 8 guides for sponsored encounter actions across 4 professional personas. Updated findings F-072 and F-073 with the checked outcomes.
+- Coverage is 1,554 of 1,911 checked paths, with 357 pending. The findings register contains 159 entries.
+
 ## 2 December 2026: Pre-approved professional invitations
 
 - Added 27 guides for pre-approved invitations across 9 professional personas.

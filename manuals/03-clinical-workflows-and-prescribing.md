@@ -68,6 +68,17 @@ On the same synthetic sponsored visit, the authorized staff operator recorded th
 - [Save a presenting concern category for a sponsored visit](../decks/persona-features/1083-psychotherapist-save-a-presenting-concern-category-for-a-sponsored-visit.md)
 - [Record an unexcused sponsored no-show decision](../decks/persona-features/1084-company-administrator-record-an-unexcused-sponsored-no-show-decision.md)
 
+Additional checked accounts covered Psychiatrist, Psychologist, Counselor and Coach. Each professional could save the broad concern and reopen it on the synthetic sponsored no-show. In the matching staff workspace, an authorized staff operator saved the benefit decision for that visit.
+
+- Psychiatrist · [Save a presenting concern category for a sponsored visit](../decks/persona-features/1550-psychiatrist-save-a-presenting-concern-category-for-a-sponsored-visit.md)
+- Psychiatrist · [Check who records a sponsored benefit decision](../decks/persona-features/1551-psychiatrist-check-who-records-a-sponsored-benefit-decision.md)
+- Psychologist · [Save a presenting concern category for a sponsored visit](../decks/persona-features/1552-psychologist-save-a-presenting-concern-category-for-a-sponsored-visit.md)
+- Psychologist · [Check who records a sponsored benefit decision](../decks/persona-features/1553-psychologist-check-who-records-a-sponsored-benefit-decision.md)
+- Counselor · [Save a presenting concern category for a sponsored visit](../decks/persona-features/1554-counselor-save-a-presenting-concern-category-for-a-sponsored-visit.md)
+- Counselor · [Check who records a sponsored benefit decision](../decks/persona-features/1555-counselor-check-who-records-a-sponsored-benefit-decision.md)
+- Coach · [Save a presenting concern category for a sponsored visit](../decks/persona-features/1556-coach-save-a-presenting-concern-category-for-a-sponsored-visit.md)
+- Coach · [Check who records a sponsored benefit decision](../decks/persona-features/1557-coach-check-who-records-a-sponsored-benefit-decision.md)
+
 [Process findings](../PROCESS_FINDINGS.md#f-072).
 
 ### Reviewing a note draft conflict

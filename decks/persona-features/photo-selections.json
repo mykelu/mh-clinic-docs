@@ -187633,5 +187633,925 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychiatrist-professional-concern-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "102965d61f35fc00aa9ddf7d2ad24526ee5230cfbb18d84378722abd04183bba",
+    "alt": "Presenting concern category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit",
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 1,
+      "Check who records a sponsored benefit decision": 3
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "entry"
+      ],
+      "Check who records a sponsored benefit decision": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychiatrist-professional-concern-selected-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2627c5c4c51297b12baf6c3dbd449acb185c5cd23950bd725ff3f5dd73484eb0",
+    "alt": "Presenting concern with Sleep selected",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 2
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychiatrist-professional-concern-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c98bc4e35b6224ff1a933ca6d56b4eb09c4285123a5a521d34bb5b5140f877c3",
+    "alt": "Save concern category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 3
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychiatrist-professional-concern-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "da8bebfb10120e49333f4736ec8b305083bd1491b637fb24a7f367fc7e014848",
+    "alt": "Presenting concern category saved.",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychiatrist-professional-concern-before-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e7230c632c16e3a861d53f3732a248a4ebf3d93f122ebf932db35a14c898b0c1",
+    "alt": "Presenting concern before choosing a category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychiatrist-professional-concern-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3c4f5c4fa0639a405ebbc1469ee0b02a25d8f98f7c392b3de810f3f53ef7651f",
+    "alt": "Presenting concern with Sleep retained after returning",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychiatrist-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Check who records a sponsored benefit decision": 1
+    },
+    "guide_phases": {
+      "Check who records a sponsored benefit decision": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychiatrist-professional-no-show-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e074fe3811c670b7e618e09fd472bca34a3acca521469ca8c76ba7b4bbada505",
+    "alt": "Booking: confirmed · Current outcome: no show",
+    "guide_features": [
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Check who records a sponsored benefit decision": 2
+    },
+    "guide_phases": {
+      "Check who records a sponsored benefit decision": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "102965d61f35fc00aa9ddf7d2ad24526ee5230cfbb18d84378722abd04183bba",
+    "alt": "Presenting concern category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit",
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 1,
+      "Check who records a sponsored benefit decision": 3
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "entry"
+      ],
+      "Check who records a sponsored benefit decision": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-selected-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2627c5c4c51297b12baf6c3dbd449acb185c5cd23950bd725ff3f5dd73484eb0",
+    "alt": "Presenting concern with Sleep selected",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 2
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c98bc4e35b6224ff1a933ca6d56b4eb09c4285123a5a521d34bb5b5140f877c3",
+    "alt": "Save concern category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 3
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "da8bebfb10120e49333f4736ec8b305083bd1491b637fb24a7f367fc7e014848",
+    "alt": "Presenting concern category saved.",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-before-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e7230c632c16e3a861d53f3732a248a4ebf3d93f122ebf932db35a14c898b0c1",
+    "alt": "Presenting concern before choosing a category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3c4f5c4fa0639a405ebbc1469ee0b02a25d8f98f7c392b3de810f3f53ef7651f",
+    "alt": "Presenting concern with Sleep retained after returning",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Check who records a sponsored benefit decision": 1
+    },
+    "guide_phases": {
+      "Check who records a sponsored benefit decision": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-no-show-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e074fe3811c670b7e618e09fd472bca34a3acca521469ca8c76ba7b4bbada505",
+    "alt": "Booking: confirmed · Current outcome: no show",
+    "guide_features": [
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Check who records a sponsored benefit decision": 2
+    },
+    "guide_phases": {
+      "Check who records a sponsored benefit decision": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-counselor-professional-concern-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "102965d61f35fc00aa9ddf7d2ad24526ee5230cfbb18d84378722abd04183bba",
+    "alt": "Presenting concern category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit",
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 1,
+      "Check who records a sponsored benefit decision": 3
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "entry"
+      ],
+      "Check who records a sponsored benefit decision": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-counselor-professional-concern-selected-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2627c5c4c51297b12baf6c3dbd449acb185c5cd23950bd725ff3f5dd73484eb0",
+    "alt": "Presenting concern with Sleep selected",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 2
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-counselor-professional-concern-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c98bc4e35b6224ff1a933ca6d56b4eb09c4285123a5a521d34bb5b5140f877c3",
+    "alt": "Save concern category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 3
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-counselor-professional-concern-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "da8bebfb10120e49333f4736ec8b305083bd1491b637fb24a7f367fc7e014848",
+    "alt": "Presenting concern category saved.",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-counselor-professional-concern-before-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e7230c632c16e3a861d53f3732a248a4ebf3d93f122ebf932db35a14c898b0c1",
+    "alt": "Presenting concern before choosing a category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-counselor-professional-concern-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3c4f5c4fa0639a405ebbc1469ee0b02a25d8f98f7c392b3de810f3f53ef7651f",
+    "alt": "Presenting concern with Sleep retained after returning",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-counselor-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Check who records a sponsored benefit decision": 1
+    },
+    "guide_phases": {
+      "Check who records a sponsored benefit decision": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-counselor-professional-no-show-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b9e41ae4851568e5b3b88360977faf94c3fb20fa39572e4c22ab89967a0bc8d9",
+    "alt": "Booking: confirmed · Current outcome: no show",
+    "guide_features": [
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Check who records a sponsored benefit decision": 2
+    },
+    "guide_phases": {
+      "Check who records a sponsored benefit decision": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "102965d61f35fc00aa9ddf7d2ad24526ee5230cfbb18d84378722abd04183bba",
+    "alt": "Presenting concern category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit",
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 1,
+      "Check who records a sponsored benefit decision": 3
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "entry"
+      ],
+      "Check who records a sponsored benefit decision": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-selected-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2627c5c4c51297b12baf6c3dbd449acb185c5cd23950bd725ff3f5dd73484eb0",
+    "alt": "Presenting concern with Sleep selected",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 2
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c98bc4e35b6224ff1a933ca6d56b4eb09c4285123a5a521d34bb5b5140f877c3",
+    "alt": "Save concern category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 3
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "da8bebfb10120e49333f4736ec8b305083bd1491b637fb24a7f367fc7e014848",
+    "alt": "Presenting concern category saved.",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-before-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e7230c632c16e3a861d53f3732a248a4ebf3d93f122ebf932db35a14c898b0c1",
+    "alt": "Presenting concern before choosing a category",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-reloaded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3c4f5c4fa0639a405ebbc1469ee0b02a25d8f98f7c392b3de810f3f53ef7651f",
+    "alt": "Presenting concern with Sleep retained after returning",
+    "guide_features": [
+      "Save a presenting concern category for a sponsored visit"
+    ],
+    "guide_steps": {
+      "Save a presenting concern category for a sponsored visit": 0
+    },
+    "guide_phases": {
+      "Save a presenting concern category for a sponsored visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Check who records a sponsored benefit decision": 1
+    },
+    "guide_phases": {
+      "Check who records a sponsored benefit decision": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-no-show-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Sponsored encounter workflow, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b9e41ae4851568e5b3b88360977faf94c3fb20fa39572e4c22ab89967a0bc8d9",
+    "alt": "Booking: confirmed · Current outcome: no show",
+    "guide_features": [
+      "Check who records a sponsored benefit decision"
+    ],
+    "guide_steps": {
+      "Check who records a sponsored benefit decision": 2
+    },
+    "guide_phases": {
+      "Check who records a sponsored benefit decision": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

@@ -14543,6 +14543,158 @@
         "variant": "action"
       },
       "reason": "The actor with this planned professional type accepted the exact pre-approved invitation after native password sign-in and the required MFA, activating its original brand grant."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e344f4c574e722051b5b",
+          "route": "/professional/encounters",
+          "feature": "Save concern category — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Save a presenting concern category for a sponsored visit",
+        "variant": "action"
+      },
+      "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f9160336329eb96ce507",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Check who records a sponsored benefit decision",
+        "variant": "review"
+      },
+      "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "725ded9f2be4f9aba930",
+          "route": "/professional/encounters",
+          "feature": "Save concern category — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Save a presenting concern category for a sponsored visit",
+        "variant": "action"
+      },
+      "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3a3821587f4b0acaea85",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Check who records a sponsored benefit decision",
+        "variant": "review"
+      },
+      "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8c8ebc9a9a976138e04a",
+          "route": "/professional/encounters",
+          "feature": "Save concern category — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Save a presenting concern category for a sponsored visit",
+        "variant": "action"
+      },
+      "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a34518e3a114d6169e52",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Check who records a sponsored benefit decision",
+        "variant": "review"
+      },
+      "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b8d00cf096c1bbd480f2",
+          "route": "/professional/encounters",
+          "feature": "Save concern category — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Save a presenting concern category for a sponsored visit",
+        "variant": "action"
+      },
+      "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1f4affb68f0a96788a62",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Check who records a sponsored benefit decision",
+        "variant": "review"
+      },
+      "reason": "The exact assigned professional opened the synthetic sponsored no-show. The photographed outcome establishes the professional concern action or the absence of the staff benefit action, as described by the target guide."
     }
   ]
 }

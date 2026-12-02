@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1546 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1554 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -21645,6 +21645,118 @@
       "walkthrough_steps": "After acceptance, check the confirmation for the pre-approved brand. | Find Planned types and confirm the role the clinic entered. The page says credential verification has its own result. | Find Open your authorized staff workspace to continue.",
       "persona_guide": "manuals/01-getting-started-and-mfa.md",
       "deck": "decks/persona-features/1549-lifestyle-medicine-physician-review-the-planned-professional-type-and-the-staff-workspace-li.md"
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1550",
+      "persona": "Psychiatrist",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "variant": "action",
+      "observation_type": "Verified sponsored encounter action and role boundaries",
+      "recorded_context_and_limits": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome.",
+      "checked_expected_result": "The checked category was saved on the assigned visit and remained selected after reload.",
+      "walkthrough_steps": "Open the assigned sponsored visit and find Presenting concern category. | Use the category that matches what was recorded for this client. The screenshot uses a fictional choice. | Select Save concern category. Check Presenting concern category saved. and verify the selection when you reopen the visit.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1550-psychiatrist-save-a-presenting-concern-category-for-a-sponsored-visit.md"
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1551",
+      "persona": "Psychiatrist",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "variant": "review",
+      "observation_type": "Verified sponsored encounter action and role boundaries",
+      "recorded_context_and_limits": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome.",
+      "checked_expected_result": "The professional page had no benefit decision control. The authorized staff operator saved the decision for the same visit.",
+      "walkthrough_steps": "Go to Consultations to attest for the assigned sponsored visit. | For the checked visit, Booking was confirmed and Current outcome showed no show. | The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1551-psychiatrist-check-who-records-a-sponsored-benefit-decision.md"
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1552",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "variant": "action",
+      "observation_type": "Verified sponsored encounter action and role boundaries",
+      "recorded_context_and_limits": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome.",
+      "checked_expected_result": "The checked category was saved on the assigned visit and remained selected after reload.",
+      "walkthrough_steps": "Open the assigned sponsored visit and find Presenting concern category. | Use the category that matches what was recorded for this client. The screenshot uses a fictional choice. | Select Save concern category. Check Presenting concern category saved. and verify the selection when you reopen the visit.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1552-psychologist-save-a-presenting-concern-category-for-a-sponsored-visit.md"
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1553",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "variant": "review",
+      "observation_type": "Verified sponsored encounter action and role boundaries",
+      "recorded_context_and_limits": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome.",
+      "checked_expected_result": "The professional page had no benefit decision control. The authorized staff operator saved the decision for the same visit.",
+      "walkthrough_steps": "Go to Consultations to attest for the assigned sponsored visit. | For the checked visit, Booking was confirmed and Current outcome showed no show. | The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1553-psychologist-check-who-records-a-sponsored-benefit-decision.md"
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1554",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "variant": "action",
+      "observation_type": "Verified sponsored encounter action and role boundaries",
+      "recorded_context_and_limits": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome.",
+      "checked_expected_result": "The checked category was saved on the assigned visit and remained selected after reload.",
+      "walkthrough_steps": "Open the assigned sponsored visit and find Presenting concern category. | Use the category that matches what was recorded for this client. The screenshot uses a fictional choice. | Select Save concern category. Check Presenting concern category saved. and verify the selection when you reopen the visit.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1554-counselor-save-a-presenting-concern-category-for-a-sponsored-visit.md"
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1555",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "variant": "review",
+      "observation_type": "Verified sponsored encounter action and role boundaries",
+      "recorded_context_and_limits": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome.",
+      "checked_expected_result": "The professional page had no benefit decision control. The authorized staff operator saved the decision for the same visit.",
+      "walkthrough_steps": "Go to Consultations to attest for the assigned sponsored visit. | For the checked visit, Booking was confirmed and Current outcome showed no show. | The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1555-counselor-check-who-records-a-sponsored-benefit-decision.md"
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1556",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Save a presenting concern category for a sponsored visit",
+      "variant": "action",
+      "observation_type": "Verified sponsored encounter action and role boundaries",
+      "recorded_context_and_limits": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome.",
+      "checked_expected_result": "The checked category was saved on the assigned visit and remained selected after reload.",
+      "walkthrough_steps": "Open the assigned sponsored visit and find Presenting concern category. | Use the category that matches what was recorded for this client. The screenshot uses a fictional choice. | Select Save concern category. Check Presenting concern category saved. and verify the selection when you reopen the visit.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1556-coach-save-a-presenting-concern-category-for-a-sponsored-visit.md"
+    },
+    {
+      "key": "sponsored-encounter-visual-guide-1557",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check who records a sponsored benefit decision",
+      "variant": "review",
+      "observation_type": "Verified sponsored encounter action and role boundaries",
+      "recorded_context_and_limits": "You are the assigned professional for a sponsored visit. The checked visit shows the no-show outcome.",
+      "checked_expected_result": "The professional page had no benefit decision control. The authorized staff operator saved the decision for the same visit.",
+      "walkthrough_steps": "Go to Consultations to attest for the assigned sponsored visit. | For the checked visit, Booking was confirmed and Current outcome showed no show. | The professional workspace offered Presenting concern category. Use your clinic’s authorized staff process for a sponsored benefit decision.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1557-coach-check-who-records-a-sponsored-benefit-decision.md"
     }
   ]
 }
