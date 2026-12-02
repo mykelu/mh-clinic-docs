@@ -8,7 +8,7 @@ Dates are in Philippine Time (PHT).
 
 ## 2 December 2026: Institutional, specialty and statutory workflows
 
-- Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit \`9a5f8b5cafd93a66407f138eeafdc467fcc868c1\`.
+- Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `9a5f8b5cafd93a66407f138eeafdc467fcc868c1`.
 - Added 10 checked guides for institutional intake preparation, specialty reports, nutrition medication rule governance, and statutory sale evidence.
 - Coverage is 1,921 of 1,972 checked paths, with 51 pending. The findings register contains 278 entries.
 
