@@ -33074,6 +33074,190 @@
     "exported": true
   },
   {
+    "plan_key": "c72d1f8ffc5c1b20e254",
+    "id": "MHD-DCK-1442",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check medication reconciliation access for an issued prescription",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1442-psychologist-check-medication-reconciliation-access-for-an-issued-prescription.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "664adff9b89bb6defb9b",
+    "id": "MHD-DCK-1443",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the issued prescription for printing",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1443-psychologist-open-the-issued-prescription-for-printing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a2ba398440c36e9fdbe2",
+    "id": "MHD-DCK-1444",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check medication reconciliation access for an issued prescription",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1444-psychotherapist-check-medication-reconciliation-access-for-an-issued-prescription.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "14cea5bc36418297d66f",
+    "id": "MHD-DCK-1445",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the issued prescription for printing",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1445-psychotherapist-open-the-issued-prescription-for-printing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d74651321e6feee8d23e",
+    "id": "MHD-DCK-1446",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check medication reconciliation access for an issued prescription",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1446-counselor-check-medication-reconciliation-access-for-an-issued-prescription.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4502fdfe3a4bd65b7947",
+    "id": "MHD-DCK-1447",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the issued prescription for printing",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1447-counselor-open-the-issued-prescription-for-printing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "65fbef88cae09c7cb8a3",
+    "id": "MHD-DCK-1448",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check medication reconciliation access for an issued prescription",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1448-coach-check-medication-reconciliation-access-for-an-issued-prescription.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8e7f3bf2f15bed63cf0d",
+    "id": "MHD-DCK-1449",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the issued prescription for printing",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1449-coach-open-the-issued-prescription-for-printing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -37753,56 +37937,6 @@
     "exported": false
   },
   {
-    "plan_key": "c05cd383993005c11450",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "767949a1b97e3896a1ef",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "a558a5906b2431f067eb",
     "id": null,
     "persona": "ihc-professional",
@@ -37891,60 +38025,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "079bbfafe8e66ce0de3b",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record medication status — Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "99b8386248794825ff89",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record medication status — Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -38053,56 +38133,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a7002e40b13e4a69cd6d",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Prescription",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "63ac8f32e0b8777f2a01",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Prescription",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -42751,83 +42781,6 @@
     "exported": false
   },
   {
-    "plan_key": "09b16ba57fc126aa8dc2",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "cee6f4b492d2251ac1ce",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record medication status — Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e4c147ee4a70fd2c8bc2",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Prescription",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "3bc4e7aa199d89ed4b04",
     "id": null,
     "persona": "psychotherapist",
@@ -43184,83 +43137,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b5bc51138d856dfa13fa",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "754e1bdc77b7d80111e8",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and record medication status — Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5f40819af8459ffe8ea1",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Prescription",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

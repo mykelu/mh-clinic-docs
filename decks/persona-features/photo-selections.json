@@ -178262,5 +178262,597 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "093fd106c1ae976b331e6f9b8fa0f858dfb0b8bd5ff2a95ab7b641d5ba41153f",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription",
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 1,
+      "Open the issued prescription for printing": 1
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "entry"
+      ],
+      "Open the issued prescription for printing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e636e2c94499dee754f2f139259e9e35d81268a5bc3082cc096a8799471b76",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 2
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 3
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-print-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82d6383a9362e0c3089c96984d0a60b873a6ca3706ed7e34bfc544a918f0e0bd",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Open the issued prescription for printing": 2
+    },
+    "guide_phases": {
+      "Open the issued prescription for printing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c6f82344de4975810c50937dc866241391d032b4f16764392e561cfee07c0a6",
+    "alt": "Prescription",
+    "guide_features": [
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Open the issued prescription for printing": 3
+    },
+    "guide_phases": {
+      "Open the issued prescription for printing": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "093fd106c1ae976b331e6f9b8fa0f858dfb0b8bd5ff2a95ab7b641d5ba41153f",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription",
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 1,
+      "Open the issued prescription for printing": 1
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "entry"
+      ],
+      "Open the issued prescription for printing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e636e2c94499dee754f2f139259e9e35d81268a5bc3082cc096a8799471b76",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 2
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 3
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-print-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82d6383a9362e0c3089c96984d0a60b873a6ca3706ed7e34bfc544a918f0e0bd",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Open the issued prescription for printing": 2
+    },
+    "guide_phases": {
+      "Open the issued prescription for printing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c6f82344de4975810c50937dc866241391d032b4f16764392e561cfee07c0a6",
+    "alt": "Prescription",
+    "guide_features": [
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Open the issued prescription for printing": 3
+    },
+    "guide_phases": {
+      "Open the issued prescription for printing": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-counselor-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "093fd106c1ae976b331e6f9b8fa0f858dfb0b8bd5ff2a95ab7b641d5ba41153f",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription",
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 1,
+      "Open the issued prescription for printing": 1
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "entry"
+      ],
+      "Open the issued prescription for printing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-counselor-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e636e2c94499dee754f2f139259e9e35d81268a5bc3082cc096a8799471b76",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 2
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-counselor-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 3
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-counselor-print-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82d6383a9362e0c3089c96984d0a60b873a6ca3706ed7e34bfc544a918f0e0bd",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Open the issued prescription for printing": 2
+    },
+    "guide_phases": {
+      "Open the issued prescription for printing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-counselor-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c6f82344de4975810c50937dc866241391d032b4f16764392e561cfee07c0a6",
+    "alt": "Prescription",
+    "guide_features": [
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Open the issued prescription for printing": 3
+    },
+    "guide_phases": {
+      "Open the issued prescription for printing": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-coach-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "093fd106c1ae976b331e6f9b8fa0f858dfb0b8bd5ff2a95ab7b641d5ba41153f",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription",
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 1,
+      "Open the issued prescription for printing": 1
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "entry"
+      ],
+      "Open the issued prescription for printing": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-coach-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e636e2c94499dee754f2f139259e9e35d81268a5bc3082cc096a8799471b76",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 2
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-coach-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access for an issued prescription"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access for an issued prescription": 3
+    },
+    "guide_phases": {
+      "Check medication reconciliation access for an issued prescription": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-coach-print-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82d6383a9362e0c3089c96984d0a60b873a6ca3706ed7e34bfc544a918f0e0bd",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Open the issued prescription for printing": 2
+    },
+    "guide_phases": {
+      "Open the issued prescription for printing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-coach-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned prescription access walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c6f82344de4975810c50937dc866241391d032b4f16764392e561cfee07c0a6",
+    "alt": "Prescription",
+    "guide_features": [
+      "Open the issued prescription for printing"
+    ],
+    "guide_steps": {
+      "Open the issued prescription for printing": 3
+    },
+    "guide_phases": {
+      "Open the issued prescription for printing": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

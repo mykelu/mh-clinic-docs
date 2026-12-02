@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Issued prescription access by role
+
+- Added 8 guides showing issued prescription print and medication reconciliation access for 4 roles.
+- Coverage is 1,446 of 1,878 checked paths, with 432 pending. The findings register contains 145 entries.
+
 ## 2 December 2026: Prescription review and medication status guides
 
 - Added 7 psychiatrist guides with native synthetic evidence.

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,438 / 1,882 checked task paths (76.4%)**, 6,169 reviewed images and 444 pending Clinic candidates. Use the [1,438-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,446 / 1,878 checked task paths (77.0%)**, 6,189 reviewed images and 432 pending Clinic candidates. Use the [1,446-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -164,6 +164,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-142](#f-142) | Expired certificate sharing requests disappear from the client list | Observed · Solutions and Design | Low |
 | [F-143](#f-143) | Prescription review clears fields when signing MFA is missing | Observed · Clinical Solutions and Engineering | Medium |
 | [F-144](#f-144) | The first prescription review captures missed part of the action and its confirmation | Corrected capture · Documentation | Low |
+| [F-145](#f-145) | Issued prescription printing and medication reconciliation have different access requirements | Verified role boundary · Clinical Solutions and Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -387,7 +388,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 444 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 432 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1894,6 +1895,18 @@ Reader or process impact. The first images could leave readers unsure which acti
 Suggested next action. Check the rendered screenshot after the review refresh and capture the visible action and confirmation separately.
 
 [Complete review control](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-record-2026-12-02.png) · [Saved review message](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-recorded-2026-12-02.png).
+
+### F-145
+
+**Issued prescription printing and medication reconciliation have different access requirements** · Verified role boundary · Clinical Solutions and Documentation. Suggested priority Low.
+
+Observed. The checked Psychologist, Psychotherapist, Counselor and Coach accounts could open the issued prescription for printing. Medication reconciliation was absent from the document actions and the checked page showed This page isn’t available.
+
+Reader or process impact. A reader who can print the issued prescription may still need an authorized prescriber to record medication status.
+
+Suggested next action. Describe the two access paths beside the document actions and identify who can reconcile medication status.
+
+[Print action](assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-print-link-2026-12-02.png) · [Unavailable reconciliation](assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-medication-result-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-issued-prescription-and-medication-reconciliation-access).
 
 ## 4. Record findings during every remaining walkthrough
 

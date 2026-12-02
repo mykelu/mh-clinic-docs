@@ -231,6 +231,19 @@ The qualified psychiatrist could read the exact structured draft before completi
 - [Update a medication line to Confirmed stopped](../decks/persona-features/1440-psychiatrist-update-a-medication-line-to-confirmed-stopped.md)
 - [Record Use unknown on a medication line](../decks/persona-features/1441-psychiatrist-record-use-unknown-on-a-medication-line.md)
 
+### Checked issued prescription and medication reconciliation access
+
+An assigned professional may be able to open the issued prescription in a read-only print view. Recording medication status requires the reconciliation workspace and appropriate prescriber access.
+
+- [Psychologist — Check medication reconciliation access for an issued prescription](../decks/persona-features/1442-psychologist-check-medication-reconciliation-access-for-an-issued-prescription.md)
+- [Psychologist — Open the issued prescription for printing](../decks/persona-features/1443-psychologist-open-the-issued-prescription-for-printing.md)
+- [Psychotherapist — Check medication reconciliation access for an issued prescription](../decks/persona-features/1444-psychotherapist-check-medication-reconciliation-access-for-an-issued-prescription.md)
+- [Psychotherapist — Open the issued prescription for printing](../decks/persona-features/1445-psychotherapist-open-the-issued-prescription-for-printing.md)
+- [Counselor — Check medication reconciliation access for an issued prescription](../decks/persona-features/1446-counselor-check-medication-reconciliation-access-for-an-issued-prescription.md)
+- [Counselor — Open the issued prescription for printing](../decks/persona-features/1447-counselor-open-the-issued-prescription-for-printing.md)
+- [Coach — Check medication reconciliation access for an issued prescription](../decks/persona-features/1448-coach-check-medication-reconciliation-access-for-an-issued-prescription.md)
+- [Coach — Open the issued prescription for printing](../decks/persona-features/1449-coach-open-the-issued-prescription-for-printing.md)
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 444 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 432 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1441,6 +1441,16 @@
       "impact": "The first images could leave readers unsure which action was used and what confirmed that the review saved.",
       "suggested_next_action": "Check the rendered screenshot after the review refresh and capture the visible action and confirmation separately.",
       "evidence": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-recorded-2026-12-02.png"
+    },
+    {
+      "id": "F-145",
+      "category": "Issued prescription printing and medication reconciliation have different access requirements",
+      "status": "Verified role boundary · Clinical Solutions and Documentation",
+      "priority": "Low",
+      "observed": "The checked Psychologist, Psychotherapist, Counselor and Coach accounts could open the issued prescription for printing. Medication reconciliation was absent from the document actions and the checked page showed This page isn’t available.",
+      "impact": "A reader who can print the issued prescription may still need an authorized prescriber to record medication status.",
+      "suggested_next_action": "Describe the two access paths beside the document actions and identify who can reconcile medication status.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-issued-prescription-and-medication-reconciliation-access"
     }
   ]
 }

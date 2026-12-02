@@ -13159,6 +13159,182 @@
         "variant": "action"
       },
       "reason": "The assigned psychiatrist exercised this exact path in the synthetic workflow."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c05cd383993005c11450",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "079bbfafe8e66ce0de3b",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Check medication reconciliation access for an issued prescription",
+        "variant": "review"
+      },
+      "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a7002e40b13e4a69cd6d",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Open the issued prescription for printing",
+        "variant": "review"
+      },
+      "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "09b16ba57fc126aa8dc2",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "cee6f4b492d2251ac1ce",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Check medication reconciliation access for an issued prescription",
+        "variant": "review"
+      },
+      "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e4c147ee4a70fd2c8bc2",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Open the issued prescription for printing",
+        "variant": "review"
+      },
+      "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "767949a1b97e3896a1ef",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "99b8386248794825ff89",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Check medication reconciliation access for an issued prescription",
+        "variant": "review"
+      },
+      "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "63ac8f32e0b8777f2a01",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Open the issued prescription for printing",
+        "variant": "review"
+      },
+      "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b5bc51138d856dfa13fa",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "754e1bdc77b7d80111e8",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Check medication reconciliation access for an issued prescription",
+        "variant": "review"
+      },
+      "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5f40819af8459ffe8ea1",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Open the issued prescription for printing",
+        "variant": "review"
+      },
+      "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
     }
   ]
 }

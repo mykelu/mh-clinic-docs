@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1438 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1446 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -20133,6 +20133,118 @@
       "walkthrough_steps": "Open Reconcile medication status for the exact medication line. | Choose Use unknown and record the source and reason supporting the entry. | Enter your account name and the requested confirmation. Select Sign and record medication status.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1441-psychiatrist-record-use-unknown-on-a-medication-line.md"
+    },
+    {
+      "key": "prescription-reconciliation-access-1442",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access for an issued prescription",
+      "variant": "review",
+      "observation_type": "Verified issued prescription access",
+      "recorded_context_and_limits": "You have care access to a client whose issued prescription is in Clinical history.",
+      "checked_expected_result": "Medication reconciliation was unavailable in this checked role and account state. Recording medication status was unavailable.",
+      "walkthrough_steps": "Open the assigned client’s Clinical history. | Review the issued document’s actions under Document signatures and issuance. | The checked account did not have the Medication reconciliation action. The checked page showed This page isn’t available.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1442-psychologist-check-medication-reconciliation-access-for-an-issued-prescription.md"
+    },
+    {
+      "key": "prescription-reconciliation-access-1443",
+      "persona": "Psychologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open the issued prescription for printing",
+      "variant": "review",
+      "observation_type": "Verified issued prescription access",
+      "recorded_context_and_limits": "You have care access to a client whose issued prescription is in Clinical history.",
+      "checked_expected_result": "The selected issued prescription opened for printing. The print view is read-only.",
+      "walkthrough_steps": "Open the assigned client’s Clinical history and find the issued document. | Use Print / Save as PDF for the issued prescription. | The issued prescription opens in the print view.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1443-psychologist-open-the-issued-prescription-for-printing.md"
+    },
+    {
+      "key": "prescription-reconciliation-access-1444",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access for an issued prescription",
+      "variant": "review",
+      "observation_type": "Verified issued prescription access",
+      "recorded_context_and_limits": "You have care access to a client whose issued prescription is in Clinical history.",
+      "checked_expected_result": "Medication reconciliation was unavailable in this checked role and account state. Recording medication status was unavailable.",
+      "walkthrough_steps": "Open the assigned client’s Clinical history. | Review the issued document’s actions under Document signatures and issuance. | The checked account did not have the Medication reconciliation action. The checked page showed This page isn’t available.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1444-psychotherapist-check-medication-reconciliation-access-for-an-issued-prescription.md"
+    },
+    {
+      "key": "prescription-reconciliation-access-1445",
+      "persona": "Psychotherapist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open the issued prescription for printing",
+      "variant": "review",
+      "observation_type": "Verified issued prescription access",
+      "recorded_context_and_limits": "You have care access to a client whose issued prescription is in Clinical history.",
+      "checked_expected_result": "The selected issued prescription opened for printing. The print view is read-only.",
+      "walkthrough_steps": "Open the assigned client’s Clinical history and find the issued document. | Use Print / Save as PDF for the issued prescription. | The issued prescription opens in the print view.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1445-psychotherapist-open-the-issued-prescription-for-printing.md"
+    },
+    {
+      "key": "prescription-reconciliation-access-1446",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access for an issued prescription",
+      "variant": "review",
+      "observation_type": "Verified issued prescription access",
+      "recorded_context_and_limits": "You have care access to a client whose issued prescription is in Clinical history.",
+      "checked_expected_result": "Medication reconciliation was unavailable in this checked role and account state. Recording medication status was unavailable.",
+      "walkthrough_steps": "Open the assigned client’s Clinical history. | Review the issued document’s actions under Document signatures and issuance. | The checked account did not have the Medication reconciliation action. The checked page showed This page isn’t available.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1446-counselor-check-medication-reconciliation-access-for-an-issued-prescription.md"
+    },
+    {
+      "key": "prescription-reconciliation-access-1447",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open the issued prescription for printing",
+      "variant": "review",
+      "observation_type": "Verified issued prescription access",
+      "recorded_context_and_limits": "You have care access to a client whose issued prescription is in Clinical history.",
+      "checked_expected_result": "The selected issued prescription opened for printing. The print view is read-only.",
+      "walkthrough_steps": "Open the assigned client’s Clinical history and find the issued document. | Use Print / Save as PDF for the issued prescription. | The issued prescription opens in the print view.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1447-counselor-open-the-issued-prescription-for-printing.md"
+    },
+    {
+      "key": "prescription-reconciliation-access-1448",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access for an issued prescription",
+      "variant": "review",
+      "observation_type": "Verified issued prescription access",
+      "recorded_context_and_limits": "You have care access to a client whose issued prescription is in Clinical history.",
+      "checked_expected_result": "Medication reconciliation was unavailable in this checked role and account state. Recording medication status was unavailable.",
+      "walkthrough_steps": "Open the assigned client’s Clinical history. | Review the issued document’s actions under Document signatures and issuance. | The checked account did not have the Medication reconciliation action. The checked page showed This page isn’t available.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1448-coach-check-medication-reconciliation-access-for-an-issued-prescription.md"
+    },
+    {
+      "key": "prescription-reconciliation-access-1449",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open the issued prescription for printing",
+      "variant": "review",
+      "observation_type": "Verified issued prescription access",
+      "recorded_context_and_limits": "You have care access to a client whose issued prescription is in Clinical history.",
+      "checked_expected_result": "The selected issued prescription opened for printing. The print view is read-only.",
+      "walkthrough_steps": "Open the assigned client’s Clinical history and find the issued document. | Use Print / Save as PDF for the issued prescription. | The issued prescription opens in the print view.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1449-coach-open-the-issued-prescription-for-printing.md"
     }
   ]
 }
