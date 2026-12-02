@@ -85291,6 +85291,277 @@
         "Synthetic brand directory clinic",
         "Synthetic administrator draft welcome"
       ]
+    },
+    {
+      "key": "signed-clinical-administration-visual-guide-1889",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/self-pay-plans",
+      "feature": "Sign the reviewed anonymous helpline issuer approval",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Anonymous helpline issuer",
+        "Select Review an issuer key",
+        "Select Sign and save"
+      ],
+      "steps": [
+        "Select the intended brand on Self-pay plans. Confirm the current approval status.",
+        "Use the public key fingerprint supplied through the clinic’s review process. Enter the review reason and complete the displayed signature fields.",
+        "Verify the recorded approval and revision in the same brand."
+      ],
+      "result": "The checked review recorded an approval at revision 1. The same revision remained visible after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the exact brand and the authorized company administrator account. Confirm that the Anonymous helpline issuer section is available for the brand.",
+      "ui_labels": [
+        "Approval disabled · revision 0",
+        "Review an issuer key",
+        "Sign and save",
+        "Approval recorded · revision 1"
+      ]
+    },
+    {
+      "key": "signed-clinical-administration-visual-guide-1890",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/self-pay-plans",
+      "feature": "Sign the decision to disable anonymous helpline issuer approval",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Confirm the currently recorded approval",
+        "Select Review disabling approval",
+        "Select Sign and save"
+      ],
+      "steps": [
+        "Open the issuer section for the intended brand. Compare the displayed revision with the reviewed decision.",
+        "Enter the reason and complete the signature and confirmation fields for the disabling decision.",
+        "Reopen the brand and confirm the disabled status and new revision."
+      ],
+      "result": "The checked brand showed Approval disabled at revision 2 after reload. The earlier fingerprint was absent from the current issuer view.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the exact brand and the authorized company administrator account. Confirm that the Anonymous helpline issuer section is available for the brand.",
+      "ui_labels": [
+        "Approval recorded · revision 1",
+        "Review disabling approval",
+        "Sign and save",
+        "Approval disabled · revision 2"
+      ]
+    },
+    {
+      "key": "signed-clinical-administration-visual-guide-1891",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/document-signers",
+      "feature": "Grant case-manager prescription draft encoding support for one brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prescription encoding support",
+        "Read the encoding scope",
+        "Select Grant prescription encoding support"
+      ],
+      "steps": [
+        "Confirm the brand and the eligible account you intend to designate.",
+        "Check that the work is limited to drafts for psychiatrist review. Enter the reason for the designation.",
+        "Check the saved message and reopen the current list to verify the exact account and brand."
+      ],
+      "result": "The checked administrator saved the encoding designation. The current list retained the change after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the exact brand and the intended eligible account. Review current encoding support before changing it.",
+      "ui_labels": [
+        "Prescription encoding support",
+        "Coordinators and explicitly designated case managers may help encode prescription drafts. Encoding support never grants authority to prescribe or sign, and does not grant access to intake, assessment answers or session notes. Only a psychiatrist can sign a prescription.",
+        "Grant prescription encoding support",
+        "Case-manager prescription encoding support granted."
+      ]
+    },
+    {
+      "key": "signed-clinical-administration-visual-guide-1892",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/document-signers",
+      "feature": "Revoke case-manager prescription draft encoding support for one brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the current designation",
+        "Enter the reason for revocation",
+        "Select Revoke encoding support"
+      ],
+      "steps": [
+        "Open Prescription encoding support and find the intended account and brand.",
+        "The revocation action becomes available when the reason meets the form requirement.",
+        "Read the saved message. After reload, check the same account and brand for the revoked state."
+      ],
+      "result": "The checked designation was revoked. The same listing showed Restore encoding support after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the exact brand and the intended eligible account. Review current encoding support before changing it.",
+      "ui_labels": [
+        "Prescription encoding support",
+        "Revoke encoding support",
+        "Restore encoding support"
+      ]
+    },
+    {
+      "key": "signed-clinical-administration-visual-guide-1893",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/safety-followup-reviewers",
+      "feature": "Review and save a clinical follow-up reviewer designation",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Clinical follow-up reviewers",
+        "Select Review designation change",
+        "Confirm and save the reviewer designation"
+      ],
+      "steps": [
+        "Choose the brand and professional. Check eligibility and the current designation.",
+        "Select the designation checkbox, enter the qualification and training references, and enter the reason. Check the draft before saving.",
+        "Confirm the reviewed references. Select Save reviewer designation and verify the recorded version."
+      ],
+      "result": "The checked reviewer showed Active at version 1 after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the exact clinic brand and a verified professional. The clinical follow-up designation and access to an individual client are separate.",
+      "ui_labels": [
+        "Clinical follow-up reviewers",
+        "Review designation change",
+        "Save reviewer designation",
+        "Recorded designation: Active · Version 1"
+      ]
+    },
+    {
+      "key": "signed-clinical-administration-visual-guide-1894",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/safety-followup-reviewers",
+      "feature": "Review and save revocation of a clinical follow-up reviewer designation",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the active version",
+        "Review the revocation",
+        "Confirm revocation and save"
+      ],
+      "steps": [
+        "Open the intended brand and professional. Confirm the current designation.",
+        "Clear the designation checkbox, enter the reason and select Review designation change.",
+        "Confirm the reviewed change and select Save reviewer designation. Reopen the same professional to check the version."
+      ],
+      "result": "The checked reviewer showed Not active at version 2 after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Choose the exact clinic brand and a verified professional. The clinical follow-up designation and access to an individual client are separate.",
+      "ui_labels": [
+        "Recorded designation: Active · Version 1",
+        "Review before saving",
+        "Save reviewer designation",
+        "Recorded designation: Not active · Version 2"
+      ]
+    },
+    {
+      "key": "signed-clinical-administration-visual-guide-1895",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/prescription-drafts",
+      "feature": "Save an unsigned prescription text draft for psychiatrist review",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Load the intended client drafts",
+        "Select Prepare prescription draft",
+        "Select Save prescription draft"
+      ],
+      "steps": [
+        "In the encoding workspace, enter the client record ID and select Load client drafts.",
+        "Enter the title and prepared text in the New prescription draft form.",
+        "Read the save message. Reload the intended client and verify the Unsigned draft revision."
+      ],
+      "result": "The checked coordinator reopened the exact unsigned draft at revision 1. It had not been signed or issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the client record ID from the intended clinic brand and a coordinator account with access to that record. Enter only the prepared information for psychiatrist review.",
+      "ui_labels": [
+        "Prescription draft encoding",
+        "Prepare prescription draft",
+        "Save prescription draft",
+        "Unsigned draft · revision 1"
+      ]
+    },
+    {
+      "key": "signed-clinical-administration-visual-guide-1896",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/prescription-drafts",
+      "feature": "Save a structured prescription draft for psychiatrist review",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prepare structured prescription",
+        "Select Search formulary",
+        "Select Save structured draft"
+      ],
+      "steps": [
+        "Load the exact client drafts. Open the separate structured editor.",
+        "Search for the prepared item. Add the intended available result and enter the details from the prepared request.",
+        "Reopen the exact client draft. Use Open structured draft to verify the saved record for review."
+      ],
+      "result": "The checked coordinator reopened the saved structured draft after reload. The workspace exposed the structured editor without the plain-text edit action for that draft.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the client record ID from the intended clinic brand and a coordinator account with access to that record. Enter only the prepared information for psychiatrist review.",
+      "ui_labels": [
+        "Prepare structured prescription",
+        "Search formulary",
+        "Save structured draft",
+        "Open structured draft"
+      ]
     }
   ],
   "revised": "2 December 2026"

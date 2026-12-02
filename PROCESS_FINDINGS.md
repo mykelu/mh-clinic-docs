@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,885 / 1,969 checked task paths (95.7%)**, 7,674 reviewed images and 84 pending Clinic candidates. Use the [1,885-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,893 / 1,972 checked task paths (96.0%)**, 7,714 reviewed images and 79 pending Clinic candidates. Use the [1,893-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -281,6 +281,10 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-259](#f-259) | The brand directory can appear in both a draft preview and a published page | Observed workflow · Verified in GCP QA | Low |
 | [F-260](#f-260) | The signed-out home page and public brand directory use separate entries | Observed workflow · Verified in GCP QA | Low |
 | [F-261](#f-261) | The voucher receipt needed a second screenshot after reload | Capture finding · Verified in GCP QA | Low |
+| [F-262](#f-262) | The same Sign and save label records opposite issuer decisions | Observed workflow · Verified in GCP QA | Medium |
+| [F-263](#f-263) | The encoding revocation reason lives above the current-designations list | Observed workflow · Verified in GCP QA | Medium |
+| [F-264](#f-264) | A reviewer designation and access to the individual client are separate | Observed workflow · Verified in GCP QA | Medium |
+| [F-265](#f-265) | Plain-text and structured prescription drafts reopen through different controls | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -504,7 +508,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 84 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 79 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3415,6 +3419,54 @@ Reader or process impact. A screenshot of the neighboring panel would send the r
 Suggested next action. When capturing a message after reload, compare the screenshot pixels with the expected visible label before using the image as proof.
 
 [Reviewed screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-interrupted-receipt-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-applied-after-reload-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access).
+
+### F-262
+
+**The same Sign and save label records opposite issuer decisions** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. In the checked Self-pay plans brand, separate review forms recorded approval and then disabled it. Both had Sign and save. The persisted revision and approval text identified each result.
+
+Reader or process impact. An administrator using a generic save instruction can miss which issuer decision is currently selected.
+
+Suggested next action. Show the named decision and its specific revision on the final confirmation and readback.
+
+[Reviewed screenshot](assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-approve-retained-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-disable-retained-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration).
+
+### F-263
+
+**The encoding revocation reason lives above the current-designations list** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked Revoke encoding support button was visible after reload and disabled until a reason was entered in the form above the list. Saving and reopening then exposed Restore encoding support.
+
+Reader or process impact. An administrator can reach the right account row and have no clear cue about where to supply the reason.
+
+Suggested next action. Put a reason field beside the selected designation or link the disabled action to the shared field.
+
+[Reviewed screenshot](assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-grant-readback-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-revoke-readback-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration).
+
+### F-264
+
+**A reviewer designation and access to the individual client are separate** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked administrator saved the new reviewer designation and then revoked it. Reload showed each exact version. The workspace states that review and closure also require existing access to the client.
+
+Reader or process impact. A nominated professional can still need the clinic’s separate client-access handoff before working on an individual case.
+
+Suggested next action. Keep the separate client-access requirement visible at reviewer handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-client-scope-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-designate-retained-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration).
+
+### F-265
+
+**Plain-text and structured prescription drafts reopen through different controls** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked coordinator reopened an unsigned text draft. The structured draft reopened through Open structured draft and did not expose the plain-text edit control for that record.
+
+Reader or process impact. A coordinator can look for the same edit action on both records and miss the saved structured draft.
+
+Suggested next action. Give each row an explicit draft type beside its edit or open action and preserve the unsigned status.
+
+[Reviewed screenshot](assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-readback-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-structured-readback-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-unsigned-prescription-drafts).
 
 ## 4. Record findings during every remaining walkthrough
 

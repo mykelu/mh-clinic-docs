@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 84 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 79 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2611,6 +2611,46 @@
       "impact": "A screenshot of the neighboring panel would send the reader looking for the voucher result in the wrong place.",
       "suggested_next_action": "When capturing a message after reload, compare the screenshot pixels with the expected visible label before using the image as proof.",
       "evidence": "personas/09-client-patient-and-guardian.md#checked-sponsor-benefits-and-guardian-portal-access"
+    },
+    {
+      "id": "F-262",
+      "category": "The same Sign and save label records opposite issuer decisions",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "In the checked Self-pay plans brand, separate review forms recorded approval and then disabled it. Both had Sign and save. The persisted revision and approval text identified each result.",
+      "impact": "An administrator using a generic save instruction can miss which issuer decision is currently selected.",
+      "suggested_next_action": "Show the named decision and its specific revision on the final confirmation and readback.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration"
+    },
+    {
+      "id": "F-263",
+      "category": "The encoding revocation reason lives above the current-designations list",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked Revoke encoding support button was visible after reload and disabled until a reason was entered in the form above the list. Saving and reopening then exposed Restore encoding support.",
+      "impact": "An administrator can reach the right account row and have no clear cue about where to supply the reason.",
+      "suggested_next_action": "Put a reason field beside the selected designation or link the disabled action to the shared field.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration"
+    },
+    {
+      "id": "F-264",
+      "category": "A reviewer designation and access to the individual client are separate",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked administrator saved the new reviewer designation and then revoked it. Reload showed each exact version. The workspace states that review and closure also require existing access to the client.",
+      "impact": "A nominated professional can still need the clinic’s separate client-access handoff before working on an individual case.",
+      "suggested_next_action": "Keep the separate client-access requirement visible at reviewer handoff.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-issuer-and-clinical-administration"
+    },
+    {
+      "id": "F-265",
+      "category": "Plain-text and structured prescription drafts reopen through different controls",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked coordinator reopened an unsigned text draft. The structured draft reopened through Open structured draft and did not expose the plain-text edit control for that record.",
+      "impact": "A coordinator can look for the same edit action on both records and miss the saved structured draft.",
+      "suggested_next_action": "Give each row an explicit draft type beside its edit or open action and preserve the unsigned status.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-unsigned-prescription-drafts"
     }
   ]
 }

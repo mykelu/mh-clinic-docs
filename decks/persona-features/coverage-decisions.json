@@ -19336,6 +19336,101 @@
         "variant": "review"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "64ed2c8d1e215c637b20",
+          "route": "/admin/configuration/self-pay-plans",
+          "feature": "Sign and save — Self-pay plans",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/self-pay-plans",
+        "feature": "Sign the reviewed anonymous helpline issuer approval",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "72c9d27a133f467b9bfd",
+          "route": "/admin/document-signers",
+          "feature": "Grant prescription encoding support — Prescription encoding support",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/document-signers",
+        "feature": "Grant case-manager prescription draft encoding support for one brand",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1cf8f0b084bb040be9f5",
+          "route": "/admin/safety-followup-reviewers",
+          "feature": "Save reviewer designation — Clinical follow-up reviewers",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/safety-followup-reviewers",
+        "feature": "Review and save a clinical follow-up reviewer designation",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "efc83ed17bf179c1d862",
+          "route": "/staff/prescription-drafts",
+          "feature": "Save prescription draft — Prescription draft encoding",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/prescription-drafts",
+        "feature": "Save an unsigned prescription text draft for psychiatrist review",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f6552242dc55d8e58fd5",
+          "route": "/staff/prescription-drafts",
+          "feature": "Save structured draft — Prescription draft encoding",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/prescription-drafts",
+        "feature": "Save a structured prescription draft for psychiatrist review",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

@@ -221993,5 +221993,1145 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-disabled-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "guide_routes": [
+      "/admin/configuration/self-pay-plans"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0896cfcee5e479f064b99f249c8c51247185dc56e0da3067a7723f9a8f09d89a",
+    "alt": "Approval disabled · revision 0",
+    "guide_features": [
+      "Sign the reviewed anonymous helpline issuer approval"
+    ],
+    "guide_steps": {
+      "Sign the reviewed anonymous helpline issuer approval": 1
+    },
+    "guide_phases": {
+      "Sign the reviewed anonymous helpline issuer approval": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-approve-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "guide_routes": [
+      "/admin/configuration/self-pay-plans"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "980603385c8249cf239aed38a0534bd45f24d8c05a5aeef2125e61ec9b90187b",
+    "alt": "Review an issuer key",
+    "guide_features": [
+      "Sign the reviewed anonymous helpline issuer approval"
+    ],
+    "guide_steps": {
+      "Sign the reviewed anonymous helpline issuer approval": 2
+    },
+    "guide_phases": {
+      "Sign the reviewed anonymous helpline issuer approval": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-approve-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "guide_routes": [
+      "/admin/configuration/self-pay-plans"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bace6e5137a853487724e7a92369721f91e54c3d17d0d91f59002bb3f93709cf",
+    "alt": "Sign and save",
+    "guide_features": [
+      "Sign the reviewed anonymous helpline issuer approval"
+    ],
+    "guide_steps": {
+      "Sign the reviewed anonymous helpline issuer approval": 3
+    },
+    "guide_phases": {
+      "Sign the reviewed anonymous helpline issuer approval": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-approve-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "guide_routes": [
+      "/admin/configuration/self-pay-plans"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "877555589077ab2005e53c90f34b1281da5bf3653dc856668ffba58a7a950b45",
+    "alt": "Approval recorded · revision 1",
+    "guide_features": [
+      "Sign the reviewed anonymous helpline issuer approval",
+      "Sign the decision to disable anonymous helpline issuer approval"
+    ],
+    "guide_steps": {
+      "Sign the reviewed anonymous helpline issuer approval": 0,
+      "Sign the decision to disable anonymous helpline issuer approval": 1
+    },
+    "guide_phases": {
+      "Sign the reviewed anonymous helpline issuer approval": [
+        "result"
+      ],
+      "Sign the decision to disable anonymous helpline issuer approval": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-disable-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "guide_routes": [
+      "/admin/configuration/self-pay-plans"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "acb25eab5142fb16b78696e64007f2ba5d9eeda6596e8826d6ebfc876b97e0d4",
+    "alt": "Review disabling approval",
+    "guide_features": [
+      "Sign the decision to disable anonymous helpline issuer approval"
+    ],
+    "guide_steps": {
+      "Sign the decision to disable anonymous helpline issuer approval": 2
+    },
+    "guide_phases": {
+      "Sign the decision to disable anonymous helpline issuer approval": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-disable-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "guide_routes": [
+      "/admin/configuration/self-pay-plans"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bace6e5137a853487724e7a92369721f91e54c3d17d0d91f59002bb3f93709cf",
+    "alt": "Sign and save",
+    "guide_features": [
+      "Sign the decision to disable anonymous helpline issuer approval"
+    ],
+    "guide_steps": {
+      "Sign the decision to disable anonymous helpline issuer approval": 3
+    },
+    "guide_phases": {
+      "Sign the decision to disable anonymous helpline issuer approval": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-issuer-disable-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/self-pay-plans",
+    "guide_routes": [
+      "/admin/configuration/self-pay-plans"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6c93492929cbabf22c03e8bd14c491ccc59ebce3f5604eb521994ccbe3c0daf7",
+    "alt": "Approval disabled · revision 2",
+    "guide_features": [
+      "Sign the decision to disable anonymous helpline issuer approval"
+    ],
+    "guide_steps": {
+      "Sign the decision to disable anonymous helpline issuer approval": 0
+    },
+    "guide_phases": {
+      "Sign the decision to disable anonymous helpline issuer approval": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ea06fb8b3213b2f067167ec8c7578697f9d548b81b9cf6379dc115a30aed81b4",
+    "alt": "Prescription encoding support",
+    "guide_features": [
+      "Grant case-manager prescription draft encoding support for one brand",
+      "Revoke case-manager prescription draft encoding support for one brand"
+    ],
+    "guide_steps": {
+      "Grant case-manager prescription draft encoding support for one brand": 1,
+      "Revoke case-manager prescription draft encoding support for one brand": 1
+    },
+    "guide_phases": {
+      "Grant case-manager prescription draft encoding support for one brand": [
+        "entry"
+      ],
+      "Revoke case-manager prescription draft encoding support for one brand": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "15ae716752c144f54b608be18e98e3802a07986e67a83d7fc5ccebd17b29a6dd",
+    "alt": "Coordinators and explicitly designated case managers may help encode prescription drafts. Encoding support never grants authority to prescribe or sign, and does not grant access to intake, assessment answers or session notes. Only a psychiatrist can sign a prescription.",
+    "guide_features": [
+      "Grant case-manager prescription draft encoding support for one brand"
+    ],
+    "guide_steps": {
+      "Grant case-manager prescription draft encoding support for one brand": 2
+    },
+    "guide_phases": {
+      "Grant case-manager prescription draft encoding support for one brand": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-grant-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6919fbff6a2aebcf7bce59eab09d1e777bff333b4aa63f913bb52ff3d0863547",
+    "alt": "Grant prescription encoding support",
+    "guide_features": [
+      "Grant case-manager prescription draft encoding support for one brand"
+    ],
+    "guide_steps": {
+      "Grant case-manager prescription draft encoding support for one brand": 3
+    },
+    "guide_phases": {
+      "Grant case-manager prescription draft encoding support for one brand": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-granted-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9996fc847a70ca9ddeff0e452ca4da8fb41aceba6bc603148fdecd08ec3e4ca4",
+    "alt": "Case-manager prescription encoding support granted.",
+    "guide_features": [
+      "Grant case-manager prescription draft encoding support for one brand"
+    ],
+    "guide_steps": {
+      "Grant case-manager prescription draft encoding support for one brand": 0
+    },
+    "guide_phases": {
+      "Grant case-manager prescription draft encoding support for one brand": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-grant-readback-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "011d4a4b28ece12d00722a286037ff3551ece8c4a0383c49b8bf9c8af6f50492",
+    "alt": "Revoke encoding support",
+    "guide_features": [
+      "Grant case-manager prescription draft encoding support for one brand",
+      "Revoke case-manager prescription draft encoding support for one brand"
+    ],
+    "guide_steps": {
+      "Grant case-manager prescription draft encoding support for one brand": 0,
+      "Revoke case-manager prescription draft encoding support for one brand": 2
+    },
+    "guide_phases": {
+      "Grant case-manager prescription draft encoding support for one brand": [
+        "form"
+      ],
+      "Revoke case-manager prescription draft encoding support for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-revoke-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7b7f5e1535b667c52a4762659fcba012abab63793f347a0aa2c4d0e91d81a479",
+    "alt": "Revoke encoding support",
+    "guide_features": [
+      "Revoke case-manager prescription draft encoding support for one brand"
+    ],
+    "guide_steps": {
+      "Revoke case-manager prescription draft encoding support for one brand": 3
+    },
+    "guide_phases": {
+      "Revoke case-manager prescription draft encoding support for one brand": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-revoke-readback-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "13422e2965c456b8589c2c84572aec216ec3db7666cf09a62ebe18788a36e833",
+    "alt": "Restore encoding support",
+    "guide_features": [
+      "Revoke case-manager prescription draft encoding support for one brand"
+    ],
+    "guide_steps": {
+      "Revoke case-manager prescription draft encoding support for one brand": 0
+    },
+    "guide_phases": {
+      "Revoke case-manager prescription draft encoding support for one brand": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-designation-revoked-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/document-signers",
+    "guide_routes": [
+      "/admin/document-signers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "19e4244cb3c66e915054135d9a223b289264247342030b77c034771f0e780b58",
+    "alt": "Case-manager prescription encoding support revoked.",
+    "guide_features": [
+      "Revoke case-manager prescription draft encoding support for one brand"
+    ],
+    "guide_steps": {
+      "Revoke case-manager prescription draft encoding support for one brand": 0
+    },
+    "guide_phases": {
+      "Revoke case-manager prescription draft encoding support for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f05e9ca6db6696bcf21c30983a00f19588ffba6d30d84c489e4198f07d7277a7",
+    "alt": "Clinical follow-up reviewers",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 1
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-designate-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "84ea73ff81b15659f989622a3fbe54620b3f4836aff17210d7923234c2993261",
+    "alt": "Review designation change",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 2
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-designate-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8d7b62d38f97f08145b1bbeb278d6f002558c58f8669a773a125e977a51ba9bd",
+    "alt": "Save reviewer designation",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 3
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-designate-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e90f98e9385796b9b60a123cf263111c736524ecbfc59058e861fb199c5ded69",
+    "alt": "Recorded designation: Active · Version 1",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation",
+      "Review and save revocation of a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 0,
+      "Review and save revocation of a clinical follow-up reviewer designation": 1
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "result"
+      ],
+      "Review and save revocation of a clinical follow-up reviewer designation": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-eligible-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7e1e4d6709dec64dabc82664f169552b6459cad9a56d1f72724fa4e5a4e8fe1c",
+    "alt": "Current professional eligibility: Verified and active in this brand.",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 0
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-client-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d61549cfb9362998295fd45f5d5b000c3bee2d412ced0c35b410e9f619038825",
+    "alt": "Review and closure also require the professional’s existing client access. A designation alone does not make a client’s record visible.",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 0
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-inactive-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a270d8551377575ba828029d044129507dbc2e44629ddb4946af56037e089f81",
+    "alt": "Recorded designation: Not active · Version 0",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 0
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-designate-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c32b1c75d812df29838bb22f124d1d245853bf7f15cdbecdfd427ba96bf7a453",
+    "alt": "Review before saving",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 0
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-designate-receipt-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c2e0d38386f5739985f1f0bd65e01bd41436ba7b61d5b64916ca3e11947e6069",
+    "alt": "Reviewer designation saved as version 1.",
+    "guide_features": [
+      "Review and save a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical follow-up reviewer designation": 0
+    },
+    "guide_phases": {
+      "Review and save a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-revoke-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c32b1c75d812df29838bb22f124d1d245853bf7f15cdbecdfd427ba96bf7a453",
+    "alt": "Review before saving",
+    "guide_features": [
+      "Review and save revocation of a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save revocation of a clinical follow-up reviewer designation": 2
+    },
+    "guide_phases": {
+      "Review and save revocation of a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-revoke-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9269675274966de5d004e8cd9ea540f3b1d04b613a3421ad56786b4a93e98b0",
+    "alt": "Save reviewer designation",
+    "guide_features": [
+      "Review and save revocation of a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save revocation of a clinical follow-up reviewer designation": 3
+    },
+    "guide_phases": {
+      "Review and save revocation of a clinical follow-up reviewer designation": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-revoke-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6b2c5a356e7d7c401b894722d0b2ba3b54040140843a5bc1becb74df389c6736",
+    "alt": "Recorded designation: Not active · Version 2",
+    "guide_features": [
+      "Review and save revocation of a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save revocation of a clinical follow-up reviewer designation": 0
+    },
+    "guide_phases": {
+      "Review and save revocation of a clinical follow-up reviewer designation": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-revoke-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "84ea73ff81b15659f989622a3fbe54620b3f4836aff17210d7923234c2993261",
+    "alt": "Review designation change",
+    "guide_features": [
+      "Review and save revocation of a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save revocation of a clinical follow-up reviewer designation": 0
+    },
+    "guide_phases": {
+      "Review and save revocation of a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-company-administrator-reviewer-revoke-receipt-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/safety-followup-reviewers",
+    "guide_routes": [
+      "/admin/safety-followup-reviewers"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7359496ba22f69036123f8fe4d33f58e2cd284d235d9849d6a5f11a62294e205",
+    "alt": "Reviewer designation saved as version 2.",
+    "guide_features": [
+      "Review and save revocation of a clinical follow-up reviewer designation"
+    ],
+    "guide_steps": {
+      "Review and save revocation of a clinical follow-up reviewer designation": 0
+    },
+    "guide_phases": {
+      "Review and save revocation of a clinical follow-up reviewer designation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "99cff21095c17f610acbeab59197fc65a750b2ed1f04969bb648621743f1e5bc",
+    "alt": "Prescription draft encoding",
+    "guide_features": [
+      "Save an unsigned prescription text draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save an unsigned prescription text draft for psychiatrist review": 1
+    },
+    "guide_phases": {
+      "Save an unsigned prescription text draft for psychiatrist review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dccf5afd6f2f4504d21f4fd8411ff9b990a44baa13d14c21577a9cef38942900",
+    "alt": "Prepare prescription draft",
+    "guide_features": [
+      "Save an unsigned prescription text draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save an unsigned prescription text draft for psychiatrist review": 2
+    },
+    "guide_phases": {
+      "Save an unsigned prescription text draft for psychiatrist review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9cb1bb8f91eed75ead224ca25063305f491e6b56fc2f5ddb9f63537162114d87",
+    "alt": "Save prescription draft",
+    "guide_features": [
+      "Save an unsigned prescription text draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save an unsigned prescription text draft for psychiatrist review": 3
+    },
+    "guide_phases": {
+      "Save an unsigned prescription text draft for psychiatrist review": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-readback-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "845969fd72c06d0af36d901ec07e304fa6aab3428b1285bf21245856f83bc164",
+    "alt": "Unsigned draft · revision 1",
+    "guide_features": [
+      "Save an unsigned prescription text draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save an unsigned prescription text draft for psychiatrist review": 0
+    },
+    "guide_phases": {
+      "Save an unsigned prescription text draft for psychiatrist review": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "18fcc2ea9a2d0321bdf45895361cd436f44a9247518320b41c1b9b8bb6ca884a",
+    "alt": "New prescription draft",
+    "guide_features": [
+      "Save an unsigned prescription text draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save an unsigned prescription text draft for psychiatrist review": 0
+    },
+    "guide_phases": {
+      "Save an unsigned prescription text draft for psychiatrist review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "976c20c19ee5c831e25f358826d7ef3442bc9283c2809a01c64e0bb3d4a397c4",
+    "alt": "Prescription draft saved for psychiatrist review. It has not been signed or issued.",
+    "guide_features": [
+      "Save an unsigned prescription text draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save an unsigned prescription text draft for psychiatrist review": 0
+    },
+    "guide_phases": {
+      "Save an unsigned prescription text draft for psychiatrist review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-structured-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "70eb54df33cd4a9e059cb92ab007ca571e3d5fbc89e3cead6088a1d0f15aada2",
+    "alt": "Prepare structured prescription",
+    "guide_features": [
+      "Save a structured prescription draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save a structured prescription draft for psychiatrist review": 1
+    },
+    "guide_phases": {
+      "Save a structured prescription draft for psychiatrist review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-structured-search-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "138084926b06899d8b34c38256b2212a61a1df0812a6dd3578d104c24b8a606f",
+    "alt": "Search formulary",
+    "guide_features": [
+      "Save a structured prescription draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save a structured prescription draft for psychiatrist review": 2
+    },
+    "guide_phases": {
+      "Save a structured prescription draft for psychiatrist review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-structured-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "19b6e1fe76b84ccf91fe2949ae36fff68b0de3e807b6c12ee257b54bd43ae917",
+    "alt": "Save structured draft",
+    "guide_features": [
+      "Save a structured prescription draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save a structured prescription draft for psychiatrist review": 3
+    },
+    "guide_phases": {
+      "Save a structured prescription draft for psychiatrist review": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-structured-readback-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e55b0b39a12e050e7871a04fc56f9821c3262d0049bdb0f4b81dba2c605550cf",
+    "alt": "Open structured draft",
+    "guide_features": [
+      "Save a structured prescription draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save a structured prescription draft for psychiatrist review": 0
+    },
+    "guide_phases": {
+      "Save a structured prescription draft for psychiatrist review": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-structured-add-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/prescription-drafts",
+    "guide_routes": [
+      "/staff/prescription-drafts"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c9f9acfaca659baee99d0cc2af56eb0a2d8673e29694e231dcd568d4baafbb6d",
+    "alt": "Add Synthetic training item",
+    "guide_features": [
+      "Save a structured prescription draft for psychiatrist review"
+    ],
+    "guide_steps": {
+      "Save a structured prescription draft for psychiatrist review": 0
+    },
+    "guide_phases": {
+      "Save a structured prescription draft for psychiatrist review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

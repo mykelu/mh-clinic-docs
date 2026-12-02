@@ -43355,6 +43355,190 @@
     "exported": true
   },
   {
+    "plan_key": "b686166f5ab3fac1de3e",
+    "id": "MHD-DCK-1889",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Sign the reviewed anonymous helpline issuer approval",
+    "route": "/admin/configuration/self-pay-plans",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1889-company-administrator-sign-the-reviewed-anonymous-helpline-issuer-approval.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "61c9dca6ca64040cf7a4",
+    "id": "MHD-DCK-1890",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Sign the decision to disable anonymous helpline issuer approval",
+    "route": "/admin/configuration/self-pay-plans",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1890-company-administrator-sign-the-decision-to-disable-anonymous-helpline-issuer-approval.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8bc1840619b66f6b98fd",
+    "id": "MHD-DCK-1891",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Grant case-manager prescription draft encoding support for one brand",
+    "route": "/admin/document-signers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1891-company-administrator-grant-case-manager-prescription-draft-encoding-support-for-one-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "12892fadb102346d1145",
+    "id": "MHD-DCK-1892",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Revoke case-manager prescription draft encoding support for one brand",
+    "route": "/admin/document-signers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1892-company-administrator-revoke-case-manager-prescription-draft-encoding-support-for-one-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d795a0e02bef53a763ae",
+    "id": "MHD-DCK-1893",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review and save a clinical follow-up reviewer designation",
+    "route": "/admin/safety-followup-reviewers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/1893-company-administrator-review-and-save-a-clinical-follow-up-reviewer-designation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "44771c2a929e35b34a3c",
+    "id": "MHD-DCK-1894",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review and save revocation of a clinical follow-up reviewer designation",
+    "route": "/admin/safety-followup-reviewers",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1894-company-administrator-review-and-save-revocation-of-a-clinical-follow-up-reviewer-designatio.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2133b031d5c26e3237c3",
+    "id": "MHD-DCK-1895",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Save an unsigned prescription text draft for psychiatrist review",
+    "route": "/staff/prescription-drafts",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1895-coordinator-save-an-unsigned-prescription-text-draft-for-psychiatrist-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "798012e1269c9b339341",
+    "id": "MHD-DCK-1896",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Save a structured prescription draft for psychiatrist review",
+    "route": "/staff/prescription-drafts",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1896-coordinator-save-a-structured-prescription-draft-for-psychiatrist-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -43490,33 +43674,6 @@
     "exported": false
   },
   {
-    "plan_key": "64ed2c8d1e215c637b20",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Sign and save — Self-pay plans",
-    "route": "/admin/configuration/self-pay-plans",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "4ec184608e445d365e51",
     "id": null,
     "persona": "company-administrator",
@@ -43552,33 +43709,6 @@
     "area": "Administration and configuration",
     "feature": "Review mapping — Connected workspace access",
     "route": "/admin/connected-workspaces",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "72c9d27a133f467b9bfd",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Grant prescription encoding support — Prescription encoding support",
-    "route": "/admin/document-signers",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -43768,33 +43898,6 @@
     "area": "Administration and configuration",
     "feature": "Save pending setup version — Assessment response policy and team",
     "route": "/admin/risk-response",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1cf8f0b084bb040be9f5",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save reviewer designation — Clinical follow-up reviewers",
-    "route": "/admin/safety-followup-reviewers",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -45289,60 +45392,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "efc83ed17bf179c1d862",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save prescription draft — Prescription draft encoding",
-    "route": "/staff/prescription-drafts",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f6552242dc55d8e58fd5",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save structured draft — Prescription draft encoding",
-    "route": "/staff/prescription-drafts",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

@@ -143,6 +143,17 @@ Confirm the draft preview label and the intended directory entries before public
 
 - Company administrator · [Check the brand directory in the administrator draft preview](../decks/persona-features/1888-company-administrator-check-the-brand-directory-in-the-administrator-draft-preview.md)
 
+### Checked issuer and clinical administration
+
+Confirm the intended brand and current revision. Use the separate reviewed changes for anonymous helpline issuer decisions and prescription encoding support. A clinical follow-up reviewer designation requires a separate review and recorded version.
+
+- Company administrator · [Sign the reviewed anonymous helpline issuer approval](../decks/persona-features/1889-company-administrator-sign-the-reviewed-anonymous-helpline-issuer-approval.md)
+- Company administrator · [Sign the decision to disable anonymous helpline issuer approval](../decks/persona-features/1890-company-administrator-sign-the-decision-to-disable-anonymous-helpline-issuer-approval.md)
+- Company administrator · [Grant case-manager prescription draft encoding support for one brand](../decks/persona-features/1891-company-administrator-grant-case-manager-prescription-draft-encoding-support-for-one-brand.md)
+- Company administrator · [Revoke case-manager prescription draft encoding support for one brand](../decks/persona-features/1892-company-administrator-revoke-case-manager-prescription-draft-encoding-support-for-one-brand.md)
+- Company administrator · [Review and save a clinical follow-up reviewer designation](../decks/persona-features/1893-company-administrator-review-and-save-a-clinical-follow-up-reviewer-designation.md)
+- Company administrator · [Review and save revocation of a clinical follow-up reviewer designation](../decks/persona-features/1894-company-administrator-review-and-save-revocation-of-a-clinical-follow-up-reviewer-designatio.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

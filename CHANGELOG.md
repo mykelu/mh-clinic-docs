@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Clinical administration and prescription drafts
+
+- Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `be58e71a97297fbcdcd5d78bc10ecb7b15badea9`.
+- Added 8 checked guides for signed issuer decisions and prescription encoding support, clinical follow-up reviewers, and unsigned coordinator drafts.
+- Coverage is 1,893 of 1,972 checked paths, with 79 pending. The findings register contains 265 entries.
+
 ## 2 December 2026: Client benefits, guardian access and public clinic entries
 
 - Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `8f539d3b9bf36a10e01ea25432bb97fed7be8572`.

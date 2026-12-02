@@ -149,6 +149,13 @@ Open a guardian enrollment case in the selected brand and check the **Awaiting r
 
 ---
 
+### Checked unsigned prescription drafts
+
+Use the exact client record ID and the editor for your draft type. Reopen the saved draft and check its unsigned status for psychiatrist review.
+
+- Front desk coordinator · [Save an unsigned prescription text draft for psychiatrist review](../decks/persona-features/1895-coordinator-save-an-unsigned-prescription-text-draft-for-psychiatrist-review.md)
+- Front desk coordinator · [Save a structured prescription draft for psychiatrist review](../decks/persona-features/1896-coordinator-save-a-structured-prescription-draft-for-psychiatrist-review.md)
+
 ## 4. Do's and Don'ts at Reception
 
 | Do | Don't |
