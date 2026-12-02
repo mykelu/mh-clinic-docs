@@ -184227,5 +184227,419 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-page-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c035ccda83ae85c23e7f062fc3b828412535009426b2f4d3ed179a87eb18a6fc",
+    "alt": "Session notes",
+    "guide_features": [
+      "Open and review the assigned institutional session note",
+      "Start and save a private institutional SOAP draft"
+    ],
+    "guide_steps": {
+      "Open and review the assigned institutional session note": 1,
+      "Start and save a private institutional SOAP draft": 1
+    },
+    "guide_phases": {
+      "Open and review the assigned institutional session note": [
+        "entry"
+      ],
+      "Start and save a private institutional SOAP draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-subjective-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6660a423903cd7d35c8bc2032a18a92df723974961c030b9fed56adb8752868c",
+    "alt": "Subjective What the client reports and their priorities.",
+    "guide_features": [
+      "Open and review the assigned institutional session note",
+      "Start and save a private institutional SOAP draft"
+    ],
+    "guide_steps": {
+      "Open and review the assigned institutional session note": 2,
+      "Start and save a private institutional SOAP draft": 2
+    },
+    "guide_phases": {
+      "Open and review the assigned institutional session note": [
+        "form"
+      ],
+      "Start and save a private institutional SOAP draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-save-current-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "83fdf289c0e657a54ada72095b2ff3d78b7eace694d4a696e31843a056e77d94",
+    "alt": "Save current draft",
+    "guide_features": [
+      "Open and review the assigned institutional session note",
+      "Start and save a private institutional SOAP draft"
+    ],
+    "guide_steps": {
+      "Open and review the assigned institutional session note": 3,
+      "Start and save a private institutional SOAP draft": 3
+    },
+    "guide_phases": {
+      "Open and review the assigned institutional session note": [
+        "action",
+        "result"
+      ],
+      "Start and save a private institutional SOAP draft": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-continue-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "974e5b3d9ee0bf5ecb80db02be0311bca539d5a89cccdb431f1a6bf24156e756",
+    "alt": "Continue draft",
+    "guide_features": [
+      "Start and save a private institutional SOAP draft",
+      "Save and reopen changes to an institutional session note draft"
+    ],
+    "guide_steps": {
+      "Start and save a private institutional SOAP draft": 0,
+      "Save and reopen changes to an institutional session note draft": 1
+    },
+    "guide_phases": {
+      "Start and save a private institutional SOAP draft": [
+        "result"
+      ],
+      "Save and reopen changes to an institutional session note draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-open-five-ps-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21525eb8ac88e9662729d366a9d682fad2ba29f3500c39fc5b8c3e59adeea68f",
+    "alt": "5Ps",
+    "guide_features": [
+      "Switch between SOAP and 5Ps in an institutional draft"
+    ],
+    "guide_steps": {
+      "Switch between SOAP and 5Ps in an institutional draft": 1
+    },
+    "guide_phases": {
+      "Switch between SOAP and 5Ps in an institutional draft": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-presenting-problem-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "53f801f32d6b70af0082ee4c652406a145ba3d975fa979ecda6b9dbf18bdf970",
+    "alt": "Presenting problem",
+    "guide_features": [
+      "Switch between SOAP and 5Ps in an institutional draft"
+    ],
+    "guide_steps": {
+      "Switch between SOAP and 5Ps in an institutional draft": 2
+    },
+    "guide_phases": {
+      "Switch between SOAP and 5Ps in an institutional draft": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-return-soap-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "98e545a862a6c2c139559ce1189c2f637a4101a38d51393764f3aee43e87a135",
+    "alt": "SOAP",
+    "guide_features": [
+      "Switch between SOAP and 5Ps in an institutional draft"
+    ],
+    "guide_steps": {
+      "Switch between SOAP and 5Ps in an institutional draft": 3
+    },
+    "guide_phases": {
+      "Switch between SOAP and 5Ps in an institutional draft": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-save-current-changes-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f761769701eca825c764eb94171e668ef89516fc5866226e4fd5cac1efb7d1a6",
+    "alt": "Save current changes",
+    "guide_features": [
+      "Save and reopen changes to an institutional session note draft"
+    ],
+    "guide_steps": {
+      "Save and reopen changes to an institutional session note draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen changes to an institutional session note draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-save-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d7045f9f685345a30a4db00711daf315172a848b668572d5232e4785b192d17f",
+    "alt": "Saved.",
+    "guide_features": [
+      "Save and reopen changes to an institutional session note draft"
+    ],
+    "guide_steps": {
+      "Save and reopen changes to an institutional session note draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen changes to an institutional session note draft": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-continue-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2d3d2d466c47cb68cc5cabdddb29da40a31a01ba0f555180cddbd45fabc81482",
+    "alt": "Continue draft",
+    "guide_features": [
+      "Save and reopen changes to an institutional session note draft"
+    ],
+    "guide_steps": {
+      "Save and reopen changes to an institutional session note draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen changes to an institutional session note draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-safety-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "775a931139c2d00237c73b5425b3bd627c3362f94fa8bfb19270e5af085b4179",
+    "alt": "Safety review Select if applicable No imminent risk identified Concern identified Unable to assess",
+    "guide_features": [
+      "Find the ethics and safety fields before finalizing an institutional note"
+    ],
+    "guide_steps": {
+      "Find the ethics and safety fields before finalizing an institutional note": 1
+    },
+    "guide_phases": {
+      "Find the ethics and safety fields before finalizing an institutional note": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-confidentiality-limits-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "18732842b6c46f2ab96bd5059f60b96478256507dfdae705f74e3453cfafeb09",
+    "alt": "Confidentiality limits Select if applicable Limits reviewed Limits not reviewed",
+    "guide_features": [
+      "Find the ethics and safety fields before finalizing an institutional note"
+    ],
+    "guide_steps": {
+      "Find the ethics and safety fields before finalizing an institutional note": 2
+    },
+    "guide_phases": {
+      "Find the ethics and safety fields before finalizing an institutional note": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-consent-for-session-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "39deb68964f8e2bacb45753c6348e3f522f0eb412d1b234f69ba394bb0537859",
+    "alt": "Consent for this session Select if applicable Consent obtained Consent not obtained",
+    "guide_features": [
+      "Find the ethics and safety fields before finalizing an institutional note"
+    ],
+    "guide_steps": {
+      "Find the ethics and safety fields before finalizing an institutional note": 3
+    },
+    "guide_phases": {
+      "Find the ethics and safety fields before finalizing an institutional note": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-session-note-save-verified-frames-disabled-finalize-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor appointment draft, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e935b34a27c82af2a2877d667199463b2358054812bfc393bcbf6ef677b1a522",
+    "alt": "Finalize and lock",
+    "guide_features": [
+      "Find the ethics and safety fields before finalizing an institutional note"
+    ],
+    "guide_steps": {
+      "Find the ethics and safety fields before finalizing an institutional note": 0
+    },
+    "guide_phases": {
+      "Find the ethics and safety fields before finalizing an institutional note": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

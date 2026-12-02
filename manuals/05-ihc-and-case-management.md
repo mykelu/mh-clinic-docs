@@ -67,6 +67,16 @@ The checked Company administrator previewed a synthetic .ics file with one exact
 ## 4. `SOAP <-> 5Ps` Formulation & 27-Subtopic Taxonomy
 - Inside `MHCLINIC-SOAP/3`, IHC clinicians can switch between `SOAP` and `5Ps` (`Presenting`, `Predisposing`, `Precipitating`, `Perpetuating`, `Protective`), tag up to **27 presenting-issue subtopics**, set `reintegrationStatus` (`ongoing`, `recovered_and_reintegrated`, `referred`), and log `referralTarget`.
 
+### Checked institutional session note drafts
+
+Open Session notes for the assigned visit. Save current draft creates the checked draft. After reopening it, the checked counselor could switch between SOAP and 5Ps without clearing either entry. Save current changes retained the edit in the second draft version. The Ethics and safety review section contains Safety review, Confidentiality limits, and Consent for this session. Finalize and lock stayed disabled with the three fields blank in the checked draft. The three fields display Select if applicable. For this institutional note, the app requires a recorded choice in each field before it can finalize the note.
+
+- [Open and review the assigned institutional session note](../decks/persona-features/1510-ihc-professional-open-and-review-the-assigned-institutional-session-note.md)
+- [Start and save a private institutional SOAP draft](../decks/persona-features/1511-ihc-professional-start-and-save-a-private-institutional-soap-draft.md)
+- [Switch between SOAP and 5Ps in an institutional draft](../decks/persona-features/1512-ihc-professional-switch-between-soap-and-5ps-in-an-institutional-draft.md)
+- [Save and reopen changes to an institutional session note draft](../decks/persona-features/1513-ihc-professional-save-and-reopen-changes-to-an-institutional-session-note-draft.md)
+- [Find the ethics and safety fields before finalizing an institutional note](../decks/persona-features/1514-ihc-professional-find-the-ethics-and-safety-fields-before-finalizing-an-institutional-note.md)
+
 ## 5. Longitudinal Case Management (`MDT` Hub — `/case-manager/episodes`)
 - Coordinates multidisciplinary care plans, hardship assignment milestones (`pre_assessment`, `pre_travel_briefing`, `assignment_check_in`, `post_assignment_assessment`), and care-gap reviews (`R09`).
 

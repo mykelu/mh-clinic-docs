@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,506 / 1,890 checked task paths (79.7%)**, 6,373 reviewed images and 384 pending Clinic candidates. Use the [1,506-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,511 / 1,893 checked task paths (79.8%)**, 6,387 reviewed images and 382 pending Clinic candidates. Use the [1,511-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -175,6 +175,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-153](#f-153) | Calendar preview counts unresolved events without identifying them in the summary | Observed · Institutional Solutions and Documentation | Low |
 | [F-154](#f-154) | Earlier calendar manual conflated previewing and applying links | Fixed in guide · Documentation | Low |
 | [F-155](#f-155) | The first walk-in capture stopped before the desk screen was checked | Observed during capture · Documentation QA | Low |
+| [F-156](#f-156) | The IHC formulation manual omitted draft save and the ethics fields | Documentation gap · Verified in GCP QA | Medium |
+| [F-157](#f-157) | Sticky save controls covered parts of the first note screenshots | Observed during capture · Documentation QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -398,7 +400,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 384 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 382 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2037,6 +2039,30 @@ Reader or process impact. The first capture alone could not establish whether th
 Suggested next action. Keep the verified desk and handoff screenshots together. During capture checks, wait for the expected desk page before deciding whether entry failed.
 
 [Desk entry](assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-entry-2026-12-02.png) · [Verified desk](assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-heading-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-ihc-today-and-walk-in-desk).
+
+### F-156
+
+**The IHC formulation manual omitted draft save and the ethics fields** · Documentation gap · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The earlier formulation instructions named SOAP and 5Ps. In the checked assigned visit, saving creates or updates a draft, and Finalize and lock stayed disabled while Safety review, Confidentiality limits, and Consent for this session were blank. Each field displayed Select if applicable. The checked app version requires all three selections before it can finalize this type of note.
+
+Reader or process impact. An assigned counselor may be able to save the formulation but need help finding the review controls before finalizing.
+
+Suggested next action. Use the verified steps for saving and returning to the draft. Evaluate adding an explanation beside Finalize and lock that points to the review fields when the control is disabled.
+
+[Finalize and lock](assets/screenshots/short-guides/institutional-session-note-save-verified-frames-disabled-finalize-2026-12-02.png) · [Safety review](assets/screenshots/short-guides/institutional-session-note-save-verified-frames-safety-review-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts).
+
+### F-157
+
+**Sticky save controls covered parts of the first note screenshots** · Observed during capture · Documentation QA. Suggested priority Low.
+
+Observed. Initial captures covered the SOAP text area, the 5Ps text area, the Continue draft heading, and parts of the review fields with the sticky save bar or page header. The controls were visible in the recapture after each target was centered and checked for an overlay.
+
+Reader or process impact. A reader could have confused the sticky save controls with the field described in the instructions.
+
+Suggested next action. Center the target, check for overlays and review the actual image before publishing an appointment note screenshot.
+
+[Unobstructed 5Ps field](assets/screenshots/short-guides/institutional-session-note-save-verified-frames-presenting-problem-2026-12-02.png) · [Unobstructed SOAP field](assets/screenshots/short-guides/institutional-session-note-save-verified-frames-subjective-field-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts).
 
 ## 4. Record findings during every remaining walkthrough
 

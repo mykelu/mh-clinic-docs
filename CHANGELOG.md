@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Institutional session note drafts
+
+- Added five guides for institutional session notes, including SOAP and 5Ps, draft saves and the ethics fields.
+- Coverage is 1,511 of 1,893 checked paths, with 382 pending. The findings register contains 157 entries.
+
 ## 2 December 2026: IHC Today and walk-in desk guides
 
 - Added five guides for assigned IHC visits, walk-in desk search and the scoped appointments handoff.

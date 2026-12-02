@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 384 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 382 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1551,6 +1551,26 @@
       "impact": "The first capture alone could not establish whether the desk was available or show the next user step.",
       "suggested_next_action": "Keep the verified desk and handoff screenshots together. During capture checks, wait for the expected desk page before deciding whether entry failed.",
       "evidence": "manuals/05-ihc-and-case-management.md#checked-ihc-today-and-walk-in-desk"
+    },
+    {
+      "id": "F-156",
+      "category": "The IHC formulation manual omitted draft save and the ethics fields",
+      "status": "Documentation gap · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The earlier formulation instructions named SOAP and 5Ps. In the checked assigned visit, saving creates or updates a draft, and Finalize and lock stayed disabled while Safety review, Confidentiality limits, and Consent for this session were blank. Each field displayed Select if applicable. The checked app version requires all three selections before it can finalize this type of note.",
+      "impact": "An assigned counselor may be able to save the formulation but need help finding the review controls before finalizing.",
+      "suggested_next_action": "Use the verified steps for saving and returning to the draft. Evaluate adding an explanation beside Finalize and lock that points to the review fields when the control is disabled.",
+      "evidence": "manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts"
+    },
+    {
+      "id": "F-157",
+      "category": "Sticky save controls covered parts of the first note screenshots",
+      "status": "Observed during capture · Documentation QA",
+      "priority": "Low",
+      "observed": "Initial captures covered the SOAP text area, the 5Ps text area, the Continue draft heading, and parts of the review fields with the sticky save bar or page header. The controls were visible in the recapture after each target was centered and checked for an overlay.",
+      "impact": "A reader could have confused the sticky save controls with the field described in the instructions.",
+      "suggested_next_action": "Center the target, check for overlays and review the actual image before publishing an appointment note screenshot.",
+      "evidence": "manuals/05-ihc-and-case-management.md#checked-institutional-session-note-drafts"
     }
   ]
 }

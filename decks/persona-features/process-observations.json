@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1506 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1511 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -21085,6 +21085,76 @@
       "walkthrough_steps": "Open the desk and confirm your institutional brand. | Search using the client name, mobile or email. | The checked search showed No clients found in this brand. Confirm the selected brand and client details before searching again.",
       "persona_guide": "manuals/05-ihc-and-case-management.md",
       "deck": "decks/persona-features/1509-coordinator-check-an-empty-result-at-ihc-walk-in-desk.md"
+    },
+    {
+      "key": "institutional-session-note-visual-guide-1510",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Open and review the assigned institutional session note",
+      "variant": "review",
+      "observation_type": "Verified institutional session-note draft workflow",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor. Open the exact appointment from IHC Today or My schedule.",
+      "checked_expected_result": "The assigned appointment exposed Session notes, the SOAP fields and the new draft control.",
+      "walkthrough_steps": "Open session notes on the assigned institutional visit and check the page title. | Find Subjective in the appointment draft. Read the current field before editing. | For a new note, the appointment draft toolbar shows Save current draft.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1510-ihc-professional-open-and-review-the-assigned-institutional-session-note.md"
+    },
+    {
+      "key": "institutional-session-note-visual-guide-1511",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Start and save a private institutional SOAP draft",
+      "variant": "action",
+      "observation_type": "Verified institutional session-note draft workflow",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor. Open the exact appointment from IHC Today or My schedule.",
+      "checked_expected_result": "Continue draft appeared after the checked note was saved to the assigned appointment.",
+      "walkthrough_steps": "Check you opened the intended institutional appointment. | Use the appropriate field for the information you are recording. The guide shows a fictional Subjective entry. | Use Save current draft and check that Continue draft appears.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1511-ihc-professional-start-and-save-a-private-institutional-soap-draft.md"
+    },
+    {
+      "key": "institutional-session-note-visual-guide-1512",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Switch between SOAP and 5Ps in an institutional draft",
+      "variant": "action",
+      "observation_type": "Verified institutional session-note draft workflow",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor. Open the exact appointment from IHC Today or My schedule.",
+      "checked_expected_result": "The checked draft retained the SOAP text and the 5Ps entry when switching formats.",
+      "walkthrough_steps": "In Continue draft, select 5Ps. | Use the matching formulation field. The screenshot shows a fictional example. | Select SOAP and review the prior Subjective text. Reopen 5Ps to check the formulation before saving.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1512-ihc-professional-switch-between-soap-and-5ps-in-an-institutional-draft.md"
+    },
+    {
+      "key": "institutional-session-note-visual-guide-1513",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen changes to an institutional session note draft",
+      "variant": "action",
+      "observation_type": "Verified institutional session-note draft workflow",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor. Open the exact appointment from IHC Today or My schedule.",
+      "checked_expected_result": "After reload, the checked draft retained the 5Ps entry in its second version.",
+      "walkthrough_steps": "Open the existing draft in Session notes on the same appointment. | Check the edited field and select Save current changes in the appointment toolbar. | Check the confirmation, then reopen the appointment and review the saved draft.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1513-ihc-professional-save-and-reopen-changes-to-an-institutional-session-note-draft.md"
+    },
+    {
+      "key": "institutional-session-note-visual-guide-1514",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Find the ethics and safety fields before finalizing an institutional note",
+      "variant": "review",
+      "observation_type": "Verified institutional session-note draft workflow",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor. Open the exact appointment from IHC Today or My schedule.",
+      "checked_expected_result": "Finalize and lock stayed disabled when the checked draft had none of the three review selections.",
+      "walkthrough_steps": "In the draft editor, look for Safety review under Ethics and safety review. | Review the Confidentiality limits field in the same section. | Review the Consent for this session field. The guide leaves all selections blank and keeps the note as a draft.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1514-ihc-professional-find-the-ethics-and-safety-fields-before-finalizing-an-institutional-note.md"
     }
   ]
 }

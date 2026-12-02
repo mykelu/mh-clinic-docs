@@ -14182,6 +14182,44 @@
         "variant": "review"
       },
       "reason": "The exact role used the illustrated institutional workspace and reached the observed result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ce7535f9e219331dd496",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Session notes",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Open and review the assigned institutional session note",
+        "variant": "review"
+      },
+      "reason": "The assigned counselor used the illustrated exact appointment and reached the observed result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6f8ca19eb33c9f9751d5",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save current changes — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save and reopen changes to an institutional session note draft",
+        "variant": "action"
+      },
+      "reason": "The assigned counselor used the illustrated exact appointment and reached the observed result."
     }
   ]
 }
