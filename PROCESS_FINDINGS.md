@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,393 / 1,866 checked task paths (74.7%)**, 6,048 reviewed images and 473 pending Clinic candidates. Use the [1,393-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,405 / 1,866 checked task paths (75.3%)**, 6,069 reviewed images and 461 pending Clinic candidates. Use the [1,405-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -153,6 +153,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-131](#f-131) | Self-pay discount stays editable under two fallback settings that discard its value | Observed · Solutions and Design | Medium |
 | [F-132](#f-132) | Sponsor terms labels sit in different grid cells from their selectors | Observed · Design and Engineering | Medium |
 | [F-133](#f-133) | Appointment signing offers no MFA recovery link when a professional can open the form | Observed · Clinical Solutions and Engineering | Medium |
+| [F-134](#f-134) | Some capture captions repeat the word Synthetic | Observed · Documentation and Engineering | Low |
+| [F-135](#f-135) | Two Session notes links lead to different views of MSE | Observed · Clinical Solutions and Design | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -376,7 +378,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 473 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 461 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -940,13 +942,13 @@ Suggested next action. Verify the complete passkey sign-in and Case episodes ent
 
 **Generated summary can read awkwardly for action titles** · Observed · Engineering and documentation. Suggested priority Low.
 
-Observed. The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence. The Company administrator’s care pathway submission guide repeats the pattern with You have followed submit a validated care pathway for independent review.
+Observed. The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence. The Company administrator’s care pathway submission guide repeats the pattern with You have followed submit a validated care pathway for independent review. Deck 1386 repeats the pattern in You have followed check the mfa requirement and lowercases MFA in the generated sentence.
 
 Reader or process impact. The summary is harder to read even when the task instructions are clear.
 
 Suggested next action. During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.
 
-[Evidence](decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here) · [Care pathway submission summary](decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md#slide-6-continue-from-here).
+[Evidence](decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here) · [Care pathway submission summary](decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md#slide-6-continue-from-here) · [Monitoring summary](decks/persona-features/1386-psychologist-check-the-mfa-requirement-when-signing-a-monitoring-observation.md#slide-6-continue-from-here).
 
 ### F-067
 
@@ -1588,13 +1590,13 @@ Suggested next action. Mark the field required when the selected outcome needs c
 
 **One capture showed a participation row in place of the save confirmation** · Excluded from the checked decks · Documentation. Suggested priority Low.
 
-Observed. The psychologist’s partial-outcome image contained Partially participated even though the capture receipt identified the confirmation message. The independently checked history and other correctly pictured confirmation captures were available.
+Observed. The psychologist’s partial-outcome image contained Partially participated even though the capture receipt identified the confirmation message. The independently checked history and other correctly pictured confirmation captures were available. A later Psychiatrist MSE capture clipped the preview label below the title. The walkthrough uses a reviewed shared frame for the same title and preview state independently observed in all six roles.
 
 Reader or process impact. A capture receipt alone would have let an incorrectly labeled image appear in the guide.
 
 Suggested next action. Keep visual comparison in the capture review and check the confirmation after the form finishes updating.
 
-[Reviewed confirmation](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-record-saved-2026-12-02.png) · [Retained partial outcome](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-history-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context).
+[Reviewed confirmation](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-record-saved-2026-12-02.png) · [Retained partial outcome](assets/screenshots/short-guides/professional-client-follow-up-participation-alternatives-shared-partial-history-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context) · [MSE capture follow-up](#f-135).
 
 ### F-121
 
@@ -1751,6 +1753,30 @@ Reader or process impact. A professional can complete the form and reach submiss
 Suggested next action. Show the signing prerequisite before the professional fills the form. Confirm the supported MFA setup or verification route for each eligible professional and offer that action where appropriate.
 
 [Observation signing message](assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-psychologist-observations-mfa-message-2026-12-02.png) · [Lifestyle plan signing message](assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-psychologist-plans-mfa-message-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa).
+
+### F-134
+
+**Some capture captions repeat the word Synthetic** · Observed · Documentation and Engineering. Suggested priority Low.
+
+Observed. The captions in deck 1370 read Synthetic synthetic professional workspace. The template adds Synthetic before a caption description that already starts with the same word.
+
+Reader or process impact. The repeated label distracts from the capture context and makes some captions harder to scan.
+
+Suggested next action. Keep the synthetic label once in the shared caption template and check existing exported captions during the library review.
+
+[Evidence](decks/persona-features/1370-psychologist-start-a-new-session-note-draft-from-the-appointment.md#slide-1-start-a-new-session-note-draft-from-the-appointment).
+
+### F-135
+
+**Two Session notes links lead to different views of MSE** · Observed · Clinical Solutions and Design. Suggested priority Medium.
+
+Observed. For 6 checked professional roles, the Session notes link in Clinical history moved to the client notes section. The Session notes link on the assigned visit opened the appointment workspace, which displayed Mental Status Examination (MSE). The checked empty client notes section offered no MSE control.
+
+Reader or process impact. Professionals starting from the client history may need to return to My schedule to locate the correct encounter and its MSE tools.
+
+Suggested next action. Name the two destinations clearly in documentation. Consider an authorized appointment shortcut or explanation in Clinical history for professionals who look for MSE there.
+
+[Client history link](assets/screenshots/short-guides/professional-history-documents-and-mse-entry-shared-mse-history-entry-2026-12-02.png) · [Appointment entry](assets/screenshots/short-guides/professional-history-documents-and-mse-entry-shared-mse-appointment-tool-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-unsigned-document-drafts-and-mse-entry).
 
 ## 4. Record findings during every remaining walkthrough
 

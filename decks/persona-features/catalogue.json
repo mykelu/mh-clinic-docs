@@ -68857,6 +68857,432 @@
         "Sign and share",
         "The plan could not be signed. Check your account name and recent MFA."
       ]
+    },
+    {
+      "key": "history-document-and-mse-1397",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save an unsigned consultation certificate draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prescriptions and certificates",
+        "Choose Certificate of consultation",
+        "Save document draft"
+      ],
+      "steps": [
+        "In Clinical history, select Prescriptions and certificates. In the section, select Prepare document draft.",
+        "Select Certificate of consultation, then enter the fictional title and draft text.",
+        "Select Save document draft and reload Clinical history to verify the saved version."
+      ],
+      "result": "The consultation certificate appeared as Draft after reload. The saved version was unsigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Clinical history. Use fictional text in the training example.",
+      "ui_labels": [
+        "Prescriptions and certificates",
+        "Prescriptions, clearances and certificates",
+        "Prepare document draft",
+        "Certificate of consultation",
+        "Save document draft",
+        "Draft"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1398",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Find the appointment MSE entry from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes in Clinical history",
+        "Open Session notes for the visit",
+        "Locate the MSE section"
+      ],
+      "steps": [
+        "Select Session notes in the client history navigation to check the section on the same page.",
+        "Return to My schedule. In the assigned visit, select Session notes.",
+        "In the visit’s Session notes, find Mental Status Examination (MSE)."
+      ],
+      "result": "The visit displayed Mental Status Examination (MSE) and Draft wording preview. The client history showed the Session notes list.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start in Clinical history for your assigned client. Use the scheduled visit for this example.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Session notes",
+        "Mental Status Examination (MSE)",
+        "Draft wording preview"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1399",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save an unsigned consultation certificate draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prescriptions and certificates",
+        "Choose Certificate of consultation",
+        "Save document draft"
+      ],
+      "steps": [
+        "In Clinical history, select Prescriptions and certificates. In the section, select Prepare document draft.",
+        "Select Certificate of consultation, then enter the fictional title and draft text.",
+        "Select Save document draft and reload Clinical history to verify the saved version."
+      ],
+      "result": "The consultation certificate appeared as Draft after reload. The saved version was unsigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Clinical history. Use fictional text in the training example.",
+      "ui_labels": [
+        "Prescriptions and certificates",
+        "Prescriptions, clearances and certificates",
+        "Prepare document draft",
+        "Certificate of consultation",
+        "Save document draft",
+        "Draft"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1400",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Find the appointment MSE entry from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes in Clinical history",
+        "Open Session notes for the visit",
+        "Locate the MSE section"
+      ],
+      "steps": [
+        "Select Session notes in the client history navigation to check the section on the same page.",
+        "Return to My schedule. In the assigned visit, select Session notes.",
+        "In the visit’s Session notes, find Mental Status Examination (MSE)."
+      ],
+      "result": "The visit displayed Mental Status Examination (MSE) and Draft wording preview. The client history showed the Session notes list.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start in Clinical history for your assigned client. Use the scheduled visit for this example.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Session notes",
+        "Mental Status Examination (MSE)",
+        "Draft wording preview"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1401",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save an unsigned consultation certificate draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prescriptions and certificates",
+        "Choose Certificate of consultation",
+        "Save document draft"
+      ],
+      "steps": [
+        "In Clinical history, select Prescriptions and certificates. In the section, select Prepare document draft.",
+        "Select Certificate of consultation, then enter the fictional title and draft text.",
+        "Select Save document draft and reload Clinical history to verify the saved version."
+      ],
+      "result": "The consultation certificate appeared as Draft after reload. The saved version was unsigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Clinical history. Use fictional text in the training example.",
+      "ui_labels": [
+        "Prescriptions and certificates",
+        "Prescriptions, clearances and certificates",
+        "Prepare document draft",
+        "Certificate of consultation",
+        "Save document draft",
+        "Draft"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1402",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Find the appointment MSE entry from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes in Clinical history",
+        "Open Session notes for the visit",
+        "Locate the MSE section"
+      ],
+      "steps": [
+        "Select Session notes in the client history navigation to check the section on the same page.",
+        "Return to My schedule. In the assigned visit, select Session notes.",
+        "In the visit’s Session notes, find Mental Status Examination (MSE)."
+      ],
+      "result": "The visit displayed Mental Status Examination (MSE) and Draft wording preview. The client history showed the Session notes list.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start in Clinical history for your assigned client. Use the scheduled visit for this example.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Session notes",
+        "Mental Status Examination (MSE)",
+        "Draft wording preview"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1403",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save an unsigned consultation certificate draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prescriptions and certificates",
+        "Choose Certificate of consultation",
+        "Save document draft"
+      ],
+      "steps": [
+        "In Clinical history, select Prescriptions and certificates. In the section, select Prepare document draft.",
+        "Select Certificate of consultation, then enter the fictional title and draft text.",
+        "Select Save document draft and reload Clinical history to verify the saved version."
+      ],
+      "result": "The consultation certificate appeared as Draft after reload. The saved version was unsigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Clinical history. Use fictional text in the training example.",
+      "ui_labels": [
+        "Prescriptions and certificates",
+        "Prescriptions, clearances and certificates",
+        "Prepare document draft",
+        "Certificate of consultation",
+        "Save document draft",
+        "Draft"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1404",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Find the appointment MSE entry from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes in Clinical history",
+        "Open Session notes for the visit",
+        "Locate the MSE section"
+      ],
+      "steps": [
+        "Select Session notes in the client history navigation to check the section on the same page.",
+        "Return to My schedule. In the assigned visit, select Session notes.",
+        "In the visit’s Session notes, find Mental Status Examination (MSE)."
+      ],
+      "result": "The visit displayed Mental Status Examination (MSE) and Draft wording preview. The client history showed the Session notes list.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start in Clinical history for your assigned client. Use the scheduled visit for this example.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Session notes",
+        "Mental Status Examination (MSE)",
+        "Draft wording preview"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1405",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save an unsigned consultation certificate draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prescriptions and certificates",
+        "Choose Certificate of consultation",
+        "Save document draft"
+      ],
+      "steps": [
+        "In Clinical history, select Prescriptions and certificates. In the section, select Prepare document draft.",
+        "Select Certificate of consultation, then enter the fictional title and draft text.",
+        "Select Save document draft and reload Clinical history to verify the saved version."
+      ],
+      "result": "The consultation certificate appeared as Draft after reload. The saved version was unsigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Clinical history. Use fictional text in the training example.",
+      "ui_labels": [
+        "Prescriptions and certificates",
+        "Prescriptions, clearances and certificates",
+        "Prepare document draft",
+        "Certificate of consultation",
+        "Save document draft",
+        "Draft"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1406",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Find the appointment MSE entry from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes in Clinical history",
+        "Open Session notes for the visit",
+        "Locate the MSE section"
+      ],
+      "steps": [
+        "Select Session notes in the client history navigation to check the section on the same page.",
+        "Return to My schedule. In the assigned visit, select Session notes.",
+        "In the visit’s Session notes, find Mental Status Examination (MSE)."
+      ],
+      "result": "The visit displayed Mental Status Examination (MSE) and Draft wording preview. The client history showed the Session notes list.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start in Clinical history for your assigned client. Use the scheduled visit for this example.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Session notes",
+        "Mental Status Examination (MSE)",
+        "Draft wording preview"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1407",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Save an unsigned consultation certificate draft in Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prescriptions and certificates",
+        "Choose Certificate of consultation",
+        "Save document draft"
+      ],
+      "steps": [
+        "In Clinical history, select Prescriptions and certificates. In the section, select Prepare document draft.",
+        "Select Certificate of consultation, then enter the fictional title and draft text.",
+        "Select Save document draft and reload Clinical history to verify the saved version."
+      ],
+      "result": "The consultation certificate appeared as Draft after reload. The saved version was unsigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the assigned client’s Clinical history. Use fictional text in the training example.",
+      "ui_labels": [
+        "Prescriptions and certificates",
+        "Prescriptions, clearances and certificates",
+        "Prepare document draft",
+        "Certificate of consultation",
+        "Save document draft",
+        "Draft"
+      ]
+    },
+    {
+      "key": "history-document-and-mse-1408",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Find the appointment MSE entry from Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes in Clinical history",
+        "Open Session notes for the visit",
+        "Locate the MSE section"
+      ],
+      "steps": [
+        "Select Session notes in the client history navigation to check the section on the same page.",
+        "Return to My schedule. In the assigned visit, select Session notes.",
+        "In the visit’s Session notes, find Mental Status Examination (MSE)."
+      ],
+      "result": "The visit displayed Mental Status Examination (MSE) and Draft wording preview. The client history showed the Session notes list.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Start in Clinical history for your assigned client. Use the scheduled visit for this example.",
+      "ui_labels": [
+        "Clinical history",
+        "My schedule",
+        "Session notes",
+        "Mental Status Examination (MSE)",
+        "Draft wording preview"
+      ]
     }
   ],
   "revised": "2 December 2026"

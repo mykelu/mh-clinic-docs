@@ -12608,6 +12608,234 @@
         "variant": "action"
       },
       "reason": "The native workflow checked the named sponsor configuration and its retained result. Other program settings remain separate."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7edd6f7ee98a5e4cae64",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save an unsigned consultation certificate draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The client history action saves an unsigned consultation certificate draft and verifies the visible state after reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a718e31cd53f49de8d06",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find the appointment MSE entry from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The route review follows the history Session notes shortcut and locates the guided entry on the actual assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cc19f056267853932704",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save an unsigned consultation certificate draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The client history action saves an unsigned consultation certificate draft and verifies the visible state after reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "47440a84c0ad58e67f5e",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find the appointment MSE entry from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The route review follows the history Session notes shortcut and locates the guided entry on the actual assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b0e3dbb943d182b07908",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save an unsigned consultation certificate draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The client history action saves an unsigned consultation certificate draft and verifies the visible state after reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "07210ee4893412c57075",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find the appointment MSE entry from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The route review follows the history Session notes shortcut and locates the guided entry on the actual assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8ba6b6d61547547e99dd",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save an unsigned consultation certificate draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The client history action saves an unsigned consultation certificate draft and verifies the visible state after reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1a59ebe64e84bc9a6db1",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find the appointment MSE entry from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The route review follows the history Session notes shortcut and locates the guided entry on the actual assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "46e8e1c488eaedd6b637",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save an unsigned consultation certificate draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The client history action saves an unsigned consultation certificate draft and verifies the visible state after reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f1eb9dc66dd9f8aa7a4b",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find the appointment MSE entry from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The route review follows the history Session notes shortcut and locates the guided entry on the actual assigned appointment."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a80c0513df050d2656d2",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Save document draft — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Save an unsigned consultation certificate draft in Clinical history",
+        "variant": "action"
+      },
+      "reason": "The client history action saves an unsigned consultation certificate draft and verifies the visible state after reload."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "217dbc8b208cd6990245",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Review MSE narrative — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Find the appointment MSE entry from Clinical history",
+        "variant": "review"
+      },
+      "reason": "The route review follows the history Session notes shortcut and locates the guided entry on the actual assigned appointment."
     }
   ]
 }

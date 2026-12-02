@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 473 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 461 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -657,7 +657,7 @@
       "category": "Generated summary can read awkwardly for action titles",
       "status": "Observed · Engineering and documentation",
       "priority": "Low",
-      "observed": "The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence. The Company administrator’s care pathway submission guide repeats the pattern with You have followed submit a validated care pathway for independent review.",
+      "observed": "The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence. The Company administrator’s care pathway submission guide repeats the pattern with You have followed submit a validated care pathway for independent review. Deck 1386 repeats the pattern in You have followed check the mfa requirement and lowercases MFA in the generated sentence.",
       "impact": "The summary is harder to read even when the task instructions are clear.",
       "suggested_next_action": "During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.",
       "evidence": "decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here"
@@ -1197,7 +1197,7 @@
       "category": "One capture showed a participation row in place of the save confirmation",
       "status": "Excluded from the checked decks · Documentation",
       "priority": "Low",
-      "observed": "The psychologist’s partial-outcome image contained Partially participated even though the capture receipt identified the confirmation message. The independently checked history and other correctly pictured confirmation captures were available.",
+      "observed": "The psychologist’s partial-outcome image contained Partially participated even though the capture receipt identified the confirmation message. The independently checked history and other correctly pictured confirmation captures were available. A later Psychiatrist MSE capture clipped the preview label below the title. The walkthrough uses a reviewed shared frame for the same title and preview state independently observed in all six roles.",
       "impact": "A capture receipt alone would have let an incorrectly labeled image appear in the guide.",
       "suggested_next_action": "Keep visual comparison in the capture review and check the confirmation after the form finishes updating.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-participation-variants-and-required-context"
@@ -1331,6 +1331,26 @@
       "impact": "A professional can complete the form and reach submission before learning that a recent MFA check is required. The message provides no direct way to continue.",
       "suggested_next_action": "Show the signing prerequisite before the professional fills the form. Confirm the supported MFA setup or verification route for each eligible professional and offer that action where appropriate.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-signing-without-recent-mfa"
+    },
+    {
+      "id": "F-134",
+      "category": "Some capture captions repeat the word Synthetic",
+      "status": "Observed · Documentation and Engineering",
+      "priority": "Low",
+      "observed": "The captions in deck 1370 read Synthetic synthetic professional workspace. The template adds Synthetic before a caption description that already starts with the same word.",
+      "impact": "The repeated label distracts from the capture context and makes some captions harder to scan.",
+      "suggested_next_action": "Keep the synthetic label once in the shared caption template and check existing exported captions during the library review.",
+      "evidence": "decks/persona-features/1370-psychologist-start-a-new-session-note-draft-from-the-appointment.md#slide-1-start-a-new-session-note-draft-from-the-appointment"
+    },
+    {
+      "id": "F-135",
+      "category": "Two Session notes links lead to different views of MSE",
+      "status": "Observed · Clinical Solutions and Design",
+      "priority": "Medium",
+      "observed": "For 6 checked professional roles, the Session notes link in Clinical history moved to the client notes section. The Session notes link on the assigned visit opened the appointment workspace, which displayed Mental Status Examination (MSE). The checked empty client notes section offered no MSE control.",
+      "impact": "Professionals starting from the client history may need to return to My schedule to locate the correct encounter and its MSE tools.",
+      "suggested_next_action": "Name the two destinations clearly in documentation. Consider an authorized appointment shortcut or explanation in Clinical history for professionals who look for MSE there.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-unsigned-document-drafts-and-mse-entry"
     }
   ]
 }

@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Clinical history document drafts and the appointment MSE entry
+
+- Added 12 guides for retained unsigned drafts and locating MSE from a scheduled visit.
+- Recorded new findings from the entry routes and previous rendered captions.
+- Coverage is 1,405 of 1,866 checked paths, with 461 pending.
+
 ## 2 December 2026: Appointment signing without recent MFA
 
 - Added 11 guides for blocked observation and lifestyle plan signatures, with unchanged records after reload.
