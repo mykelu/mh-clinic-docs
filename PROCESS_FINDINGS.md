@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,853 / 1,962 checked task paths (94.4%)**, 7,564 reviewed images and 109 pending Clinic candidates. Use the [1,853-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,864 / 1,962 checked task paths (95.0%)**, 7,627 reviewed images and 98 pending Clinic candidates. Use the [1,864-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -270,6 +270,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-248](#f-248) | Pausing recording authority leaves the exact external record in history | Observed workflow · Verified in GCP QA | Medium |
 | [F-249](#f-249) | Controlled authorization saves with a generic acknowledgement | Observed workflow · Verified in GCP QA | Medium |
 | [F-250](#f-250) | The controlled authority screenshot initially omitted the selected checkbox | Capture gap · Corrected in GCP QA | Low |
+| [F-251](#f-251) | The appointment tracking button changes with the action | Observed workflow · Verified in GCP QA | Medium |
+| [F-252](#f-252) | The appointment tracking confirmation omits the notification status | Observed workflow · Verified in GCP QA | Medium |
+| [F-253](#f-253) | A generic Clinical history action implies prescription review for roles without that capability | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -493,7 +496,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 109 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 98 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3272,6 +3275,42 @@ Reader or process impact. An administrator needs the checkbox and its label toge
 Suggested next action. Capture both parts of the control together when refreshing the guide.
 
 [Selected checkbox](assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-enabled-2026-12-02.png) · [Unselected checkbox](assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-toggle-paused-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-controlled-prescription-authority-and-external-records).
+
+### F-251
+
+**The appointment tracking button changes with the action** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The source-derived coverage listed a generic Save in Session notes. Six checked role paths opened Safety follow-up for this client and recorded the concern with Save record disclosure or professional concern. That action wrote to the appointment’s clinical tracking history.
+
+Reader or process impact. A reader following a generic Save instruction can choose the session note draft action or miss the separate tracking workspace.
+
+Suggested next action. Name the tracking action in the guide and use a shorter, specific button label in the product if the current text causes confusion.
+
+[Reviewed screenshot](assets/screenshots/short-guides/appointment-safety-tracking-coach-tracking-entry-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/appointment-safety-tracking-coach-record-concern-action-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking).
+
+### F-252
+
+**The appointment tracking confirmation omits the notification status** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. All six checked roles saw Clinical tracking saved for this appointment. The workspace explained that it is for tracking only and sends no automatic alert or handoff. The checked saves created no notification job.
+
+Reader or process impact. A reader who sees only the save confirmation may assume that the concern was communicated.
+
+Suggested next action. Consider showing the no-notification status beside the appointment confirmation, consistent with the separate client-history tracking confirmation.
+
+[Reviewed screenshot](assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-tracking-only-copy-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-tracking-saved-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking).
+
+### F-253
+
+**A generic Clinical history action implies prescription review for roles without that capability** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The source-derived coverage listed Record clinical review under five professional roles. The checked exact accounts with current care opened Clinical history, where Document signatures and issuance explained that prescriptions require a psychiatrist. The prepared structured prescription offered no review recording action to these accounts.
+
+Reader or process impact. A reader may treat the generic action label as permission to review a prescription, or search a separate clinical workflow for the same wording.
+
+Suggested next action. Label the action as structured prescription review in training and keep the authorized psychiatrist handoff close to the applicable prescription workflow.
+
+[Reviewed screenshot](assets/screenshots/short-guides/appointment-safety-tracking-counselor-document-signatures-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/appointment-safety-tracking-counselor-psychiatrist-requirement-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking).
 
 ## 4. Record findings during every remaining walkthrough
 

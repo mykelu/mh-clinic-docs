@@ -42619,6 +42619,259 @@
     "exported": true
   },
   {
+    "plan_key": "568de97776cb511a8785",
+    "id": "MHD-DCK-1857",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a clinical tracking concern for the assigned appointment",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1857-psychiatrist-record-a-clinical-tracking-concern-for-the-assigned-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b94eda1996fb00fb936f",
+    "id": "MHD-DCK-1858",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a clinical tracking concern for the assigned appointment",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1858-psychologist-record-a-clinical-tracking-concern-for-the-assigned-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b3ae86ec147a5e9177a1",
+    "id": "MHD-DCK-1859",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a clinical tracking concern for the assigned appointment",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1859-psychotherapist-record-a-clinical-tracking-concern-for-the-assigned-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "28ce5398dea592278b53",
+    "id": "MHD-DCK-1860",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a clinical tracking concern for the assigned appointment",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1860-counselor-record-a-clinical-tracking-concern-for-the-assigned-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "17b8be03fab6a38ae2a9",
+    "id": "MHD-DCK-1861",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a clinical tracking concern for the assigned appointment",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1861-coach-record-a-clinical-tracking-concern-for-the-assigned-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "875bdfabf64e26154ead",
+    "id": "MHD-DCK-1862",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record a clinical tracking concern for the assigned appointment",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 8,
+    "file": "decks/persona-features/1862-ihc-professional-record-a-clinical-tracking-concern-for-the-assigned-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b4c10312288c74c971cf",
+    "id": "MHD-DCK-1863",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check who can record a structured prescription review",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1863-psychologist-check-who-can-record-a-structured-prescription-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "baa0ed0b451f7a89704b",
+    "id": "MHD-DCK-1864",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check who can record a structured prescription review",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1864-psychotherapist-check-who-can-record-a-structured-prescription-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3a5d3593b17a5b52d37d",
+    "id": "MHD-DCK-1865",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check who can record a structured prescription review",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1865-counselor-check-who-can-record-a-structured-prescription-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "db00a101c7e79e4d6826",
+    "id": "MHD-DCK-1866",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check who can record a structured prescription review",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1866-coach-check-who-can-record-a-structured-prescription-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e1ebd994e977025319ef",
+    "id": "MHD-DCK-1867",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check who can record a structured prescription review",
+    "route": "/professional/clients/[clientId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1867-ihc-professional-check-who-can-record-a-structured-prescription-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -43802,114 +44055,6 @@
     "exported": false
   },
   {
-    "plan_key": "825bd2b12667998ac597",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "84737f924a53a1d9c2ef",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b3d2f678c8e1918b572b",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "23e9a247e8edc420cd3d",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "db1b2f6d8e2bca7b34a9",
     "id": null,
     "persona": "dietitian",
@@ -44473,87 +44618,6 @@
     "area": "Professional and clinical work",
     "feature": "Sign and issue link — Certificate verification",
     "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "467de9f663df745fcd25",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c7657fc7c57552f20026",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e8c1f12ac08dd7bbd3e0",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -45235,114 +45299,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "00b168d574bfefb6f29d",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3bc4e7aa199d89ed4b04",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f334a058e7f9c0cf1826",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1b4660453490cc33c33d",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record clinical review — Clinical history",
-    "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

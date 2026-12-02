@@ -18861,6 +18861,215 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "825bd2b12667998ac597",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Record a clinical tracking concern for the assigned appointment",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "84737f924a53a1d9c2ef",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Record a clinical tracking concern for the assigned appointment",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "00b168d574bfefb6f29d",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Record a clinical tracking concern for the assigned appointment",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b3d2f678c8e1918b572b",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Record a clinical tracking concern for the assigned appointment",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f334a058e7f9c0cf1826",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Record a clinical tracking concern for the assigned appointment",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "23e9a247e8edc420cd3d",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Record a clinical tracking concern for the assigned appointment",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "467de9f663df745fcd25",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Check who can record a structured prescription review",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3bc4e7aa199d89ed4b04",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Check who can record a structured prescription review",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c7657fc7c57552f20026",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Check who can record a structured prescription review",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1b4660453490cc33c33d",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Check who can record a structured prescription review",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e8c1f12ac08dd7bbd3e0",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Check who can record a structured prescription review",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

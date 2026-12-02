@@ -144,6 +144,13 @@ Check the intended couples roster and your care assignment for both participants
 - Psychologist · [Sign the couples group chart after the served attestation](../decks/persona-features/1822-psychologist-sign-the-couples-group-chart-after-the-served-attestation.md)
 - Psychologist · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1823-psychologist-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
 
+### Checked appointment safety tracking
+
+Open Safety follow-up for this client from the exact appointment. Verify the saved entry in the tracking history. Use your clinic’s separate communication procedure when required. The Clinical history guides also show which checked roles can locate the prescription requirement.
+
+- Psychologist · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1858-psychologist-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
+- Psychologist · [Check who can record a structured prescription review](../decks/persona-features/1863-psychologist-check-who-can-record-a-structured-prescription-review.md)
+
 ## 4. Compliance Guardrails (`RA 10029`)
 - An `RPm` account **cannot** unilaterally sign and release a final psychological diagnosis or evaluation report; the system enforces `RPsy` co-signature.
 - Test stimuli and raw item-level proprietary protocols are never exported in plain client summaries unless explicitly authorized.

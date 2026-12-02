@@ -132,6 +132,12 @@ Check the exact brand and clinical scope before recording evidence from an alrea
 - Psychiatrist · [Record evidence of an already-issued external controlled prescription](../decks/persona-features/1851-psychiatrist-record-evidence-of-an-already-issued-external-controlled-prescription.md)
 - Psychiatrist · [Check external form history after recording authority is paused](../decks/persona-features/1852-psychiatrist-check-external-form-history-after-recording-authority-is-paused.md)
 
+### Checked appointment safety tracking
+
+Open Safety follow-up for this client from the exact appointment. Verify the saved entry in the tracking history. Use your clinic’s separate communication procedure when required. The Clinical history guides also show which checked roles can locate the prescription requirement.
+
+- Psychiatrist · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1857-psychiatrist-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
+
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.
 - **Controlled Substances:** S2 license number and validity date are checked at signing time for regulated medications.

@@ -340,6 +340,13 @@ The checked Counselor and Coach could save and reopen an unsigned appointment ce
 - [Counselor — Follow the certificate signing MFA link when setup does not open](../decks/persona-features/1482-counselor-follow-the-certificate-signing-mfa-link-when-setup-does-not-open.md)
 - [Coach — Follow the certificate signing MFA link when setup does not open](../decks/persona-features/1483-coach-follow-the-certificate-signing-mfa-link-when-setup-does-not-open.md)
 
+### Checked appointment safety tracking
+
+Open Safety follow-up for this client from the exact appointment. Verify the saved entry in the tracking history. Use your clinic’s separate communication procedure when required. The Clinical history guides also show which checked roles can locate the prescription requirement.
+
+- Psychotherapist · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1859-psychotherapist-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
+- Psychotherapist · [Check who can record a structured prescription review](../decks/persona-features/1864-psychotherapist-check-who-can-record-a-structured-prescription-review.md)
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

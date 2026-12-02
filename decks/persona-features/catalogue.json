@@ -84226,6 +84226,375 @@
         "Save controlled authorization",
         "Prescription authority recorded."
       ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1857",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Record a clinical tracking concern for the assigned appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety follow-up for this client",
+        "Check the tracking action and current role message",
+        "Select Save record disclosure or professional concern"
+      ],
+      "steps": [
+        "Open the intended appointment’s Session notes. Expand Safety follow-up for this client.",
+        "Choose Record disclosure or professional concern. Check the source and complete the fields for the intended visit under your clinic’s procedure.",
+        "Check that the application confirms the save for this appointment. Reopen the same tracking workspace and verify the saved item."
+      ],
+      "result": "The checked concern appeared in the same appointment’s tracking history after reload. The application did not send a notification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional was assigned to the exact visit and did not have an active clinical reviewer designation.",
+      "ui_labels": [
+        "Safety follow-up for this client",
+        "Tracking action · Record disclosure or professional concern",
+        "Save record disclosure or professional concern",
+        "Synthetic appointment tracking example"
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1858",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Record a clinical tracking concern for the assigned appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety follow-up for this client",
+        "Check the tracking action and current role message",
+        "Select Save record disclosure or professional concern"
+      ],
+      "steps": [
+        "Open the intended appointment’s Session notes. Expand Safety follow-up for this client.",
+        "Choose Record disclosure or professional concern. Check the source and complete the fields for the intended visit under your clinic’s procedure.",
+        "Check that the application confirms the save for this appointment. Reopen the same tracking workspace and verify the saved item."
+      ],
+      "result": "The checked concern appeared in the same appointment’s tracking history after reload. The application did not send a notification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional was assigned to the exact visit and did not have an active clinical reviewer designation.",
+      "ui_labels": [
+        "Safety follow-up for this client",
+        "Tracking action · Record disclosure or professional concern",
+        "Save record disclosure or professional concern",
+        "Synthetic appointment tracking example"
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1859",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Record a clinical tracking concern for the assigned appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety follow-up for this client",
+        "Check the tracking action and current role message",
+        "Select Save record disclosure or professional concern"
+      ],
+      "steps": [
+        "Open the intended appointment’s Session notes. Expand Safety follow-up for this client.",
+        "Choose Record disclosure or professional concern. Check the source and complete the fields for the intended visit under your clinic’s procedure.",
+        "Check that the application confirms the save for this appointment. Reopen the same tracking workspace and verify the saved item."
+      ],
+      "result": "The checked concern appeared in the same appointment’s tracking history after reload. The application did not send a notification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional was assigned to the exact visit and did not have an active clinical reviewer designation.",
+      "ui_labels": [
+        "Safety follow-up for this client",
+        "Tracking action · Record disclosure or professional concern",
+        "Save record disclosure or professional concern",
+        "Synthetic appointment tracking example"
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1860",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Record a clinical tracking concern for the assigned appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety follow-up for this client",
+        "Check the tracking action and current role message",
+        "Select Save record disclosure or professional concern"
+      ],
+      "steps": [
+        "Open the intended appointment’s Session notes. Expand Safety follow-up for this client.",
+        "Choose Record disclosure or professional concern. Check the source and complete the fields for the intended visit under your clinic’s procedure.",
+        "Check that the application confirms the save for this appointment. Reopen the same tracking workspace and verify the saved item."
+      ],
+      "result": "The checked concern appeared in the same appointment’s tracking history after reload. The application did not send a notification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional was assigned to the exact visit and did not have an active clinical reviewer designation.",
+      "ui_labels": [
+        "Safety follow-up for this client",
+        "Tracking action · Record disclosure or professional concern",
+        "Save record disclosure or professional concern",
+        "Synthetic appointment tracking example"
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1861",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Record a clinical tracking concern for the assigned appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety follow-up for this client",
+        "Check the tracking action and current role message",
+        "Select Save record disclosure or professional concern"
+      ],
+      "steps": [
+        "Open the intended appointment’s Session notes. Expand Safety follow-up for this client.",
+        "Choose Record disclosure or professional concern. Check the source and complete the fields for the intended visit under your clinic’s procedure.",
+        "Check that the application confirms the save for this appointment. Reopen the same tracking workspace and verify the saved item."
+      ],
+      "result": "The checked concern appeared in the same appointment’s tracking history after reload. The application did not send a notification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional was assigned to the exact visit and did not have an active clinical reviewer designation.",
+      "ui_labels": [
+        "Safety follow-up for this client",
+        "Tracking action · Record disclosure or professional concern",
+        "Save record disclosure or professional concern",
+        "Synthetic appointment tracking example"
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1862",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Record a clinical tracking concern for the assigned appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Safety follow-up for this client",
+        "Check the tracking action and current role message",
+        "Select Save record disclosure or professional concern"
+      ],
+      "steps": [
+        "Open the intended appointment’s Session notes. Expand Safety follow-up for this client.",
+        "Choose Record disclosure or professional concern. Check the source and complete the fields for the intended visit under your clinic’s procedure.",
+        "Check that the application confirms the save for this appointment. Reopen the same tracking workspace and verify the saved item."
+      ],
+      "result": "The checked concern appeared in the same appointment’s tracking history after reload. The application did not send a notification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional was assigned to the exact visit and did not have an active clinical reviewer designation.",
+      "ui_labels": [
+        "Safety follow-up for this client",
+        "Tracking action · Record disclosure or professional concern",
+        "Save record disclosure or professional concern",
+        "Synthetic appointment tracking example"
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1863",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Check who can record a structured prescription review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history for the client assigned to you",
+        "Open the Document signatures and issuance section",
+        "Read the prescription requirement"
+      ],
+      "steps": [
+        "Check that you are working in the intended assigned client record.",
+        "Check the available actions for the intended record.",
+        "If the prescription review is required, route the prepared draft using your clinic’s authorized psychiatrist handoff."
+      ],
+      "result": "The checked account could open Clinical history. The exact prepared prescription draft offered no clinical review recording action to this account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had current client care. The office had prepared a separate structured prescription draft for the same client.",
+      "ui_labels": [
+        "Clinical history",
+        "Document signatures and issuance",
+        "Electronic signatures record the authenticated signer, exact version and signing time. Psychiatrists, psychologists, psychotherapists and counselors may sign independently. Optional acknowledgements never hold up issuance. Prescriptions require a psychiatrist."
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1864",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Check who can record a structured prescription review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history for the client assigned to you",
+        "Open the Document signatures and issuance section",
+        "Read the prescription requirement"
+      ],
+      "steps": [
+        "Check that you are working in the intended assigned client record.",
+        "Check the available actions for the intended record.",
+        "If the prescription review is required, route the prepared draft using your clinic’s authorized psychiatrist handoff."
+      ],
+      "result": "The checked account could open Clinical history. The exact prepared prescription draft offered no clinical review recording action to this account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had current client care. The office had prepared a separate structured prescription draft for the same client.",
+      "ui_labels": [
+        "Clinical history",
+        "Document signatures and issuance",
+        "Electronic signatures record the authenticated signer, exact version and signing time. Psychiatrists, psychologists, psychotherapists and counselors may sign independently. Optional acknowledgements never hold up issuance. Prescriptions require a psychiatrist."
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1865",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Check who can record a structured prescription review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history for the client assigned to you",
+        "Open the Document signatures and issuance section",
+        "Read the prescription requirement"
+      ],
+      "steps": [
+        "Check that you are working in the intended assigned client record.",
+        "Check the available actions for the intended record.",
+        "If the prescription review is required, route the prepared draft using your clinic’s authorized psychiatrist handoff."
+      ],
+      "result": "The checked account could open Clinical history. The exact prepared prescription draft offered no clinical review recording action to this account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had current client care. The office had prepared a separate structured prescription draft for the same client.",
+      "ui_labels": [
+        "Clinical history",
+        "Document signatures and issuance",
+        "Electronic signatures record the authenticated signer, exact version and signing time. Psychiatrists, psychologists, psychotherapists and counselors may sign independently. Optional acknowledgements never hold up issuance. Prescriptions require a psychiatrist."
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1866",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Check who can record a structured prescription review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history for the client assigned to you",
+        "Open the Document signatures and issuance section",
+        "Read the prescription requirement"
+      ],
+      "steps": [
+        "Check that you are working in the intended assigned client record.",
+        "Check the available actions for the intended record.",
+        "If the prescription review is required, route the prepared draft using your clinic’s authorized psychiatrist handoff."
+      ],
+      "result": "The checked account could open Clinical history. The exact prepared prescription draft offered no clinical review recording action to this account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had current client care. The office had prepared a separate structured prescription draft for the same client.",
+      "ui_labels": [
+        "Clinical history",
+        "Document signatures and issuance",
+        "Electronic signatures record the authenticated signer, exact version and signing time. Psychiatrists, psychologists, psychotherapists and counselors may sign independently. Optional acknowledgements never hold up issuance. Prescriptions require a psychiatrist."
+      ]
+    },
+    {
+      "key": "appointment-safety-tracking-visual-guide-1867",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Check who can record a structured prescription review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history for the client assigned to you",
+        "Open the Document signatures and issuance section",
+        "Read the prescription requirement"
+      ],
+      "steps": [
+        "Check that you are working in the intended assigned client record.",
+        "Check the available actions for the intended record.",
+        "If the prescription review is required, route the prepared draft using your clinic’s authorized psychiatrist handoff."
+      ],
+      "result": "The checked account could open Clinical history. The exact prepared prescription draft offered no clinical review recording action to this account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional had current client care. The office had prepared a separate structured prescription draft for the same client.",
+      "ui_labels": [
+        "Clinical history",
+        "Document signatures and issuance",
+        "Electronic signatures record the authenticated signer, exact version and signing time. Psychiatrists, psychologists, psychotherapists and counselors may sign independently. Optional acknowledgements never hold up issuance. Prescriptions require a psychiatrist."
+      ]
     }
   ],
   "revised": "2 December 2026"

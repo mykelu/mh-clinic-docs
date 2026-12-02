@@ -146,6 +146,17 @@ In the checked served visit, the counselor and institutional counselor each issu
 - Institutional counselor · [Issue an institutional certificate verification link after permission](../decks/persona-features/1849-ihc-professional-issue-an-institutional-certificate-verification-link-after-permission.md)
 - Coach · [Check the outcome when certificate signing is refused](../decks/persona-features/1843-coach-check-the-outcome-when-certificate-signing-is-refused.md)
 
+### Checked appointment safety tracking
+
+Open Safety follow-up for this client from the exact appointment. Verify the saved entry in the tracking history. Use your clinic’s separate communication procedure when required. The Clinical history guides also show which checked roles can locate the prescription requirement.
+
+- Counselor · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1860-counselor-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
+- Counselor · [Check who can record a structured prescription review](../decks/persona-features/1865-counselor-check-who-can-record-a-structured-prescription-review.md)
+- Coach · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1861-coach-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
+- Coach · [Check who can record a structured prescription review](../decks/persona-features/1866-coach-check-who-can-record-a-structured-prescription-review.md)
+- Institutional counselor · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1862-ihc-professional-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
+- Institutional counselor · [Check who can record a structured prescription review](../decks/persona-features/1867-ihc-professional-check-who-can-record-a-structured-prescription-review.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

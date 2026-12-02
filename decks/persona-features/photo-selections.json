@@ -218761,5 +218761,1774 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-tracking-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "697ec314802b747d26ba7b91e1d11f928fe0a3c3ab7657457e6e4abe6d3096bd",
+    "alt": "Safety follow-up for this client",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 1
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-selected-tracking-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a7bd87e621b236e07fae941c0d6219a5258c64f507a8460001e534f4f95ba28",
+    "alt": "Tracking action · Record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 2
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-record-concern-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3bdb3d3dfb987482bf2179375d3fb504425b3a78de0196b56e396cbe88937e60",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 3
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-tracking-history-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "03c4c4c0e0c2c4964043c6fd55826b1ccbfb30dde6c8ecc44430a5d5a25d5fbd",
+    "alt": "Synthetic appointment tracking example",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-tracking-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "790ede25d858dc75bd8690e0686ae10b7bf62e010a4a35a51b37f7900430797b",
+    "alt": "Disclosure tracking and clinical follow-up",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-tracking-only-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f677dec493692ea7fc9dd2f100e1376c17bf37b2829fb42c29d45ef360353fcb",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-reviewer-designation-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14b5fad26842d415c1b99333ec36e280b2c046d6af178079bc1b21f2a92f133e",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychiatrist-tracking-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b17638478bf5e2de50b9b247e8d28704962f503be9f9a304a431686648f4f4dc",
+    "alt": "Clinical tracking saved for this appointment.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "697ec314802b747d26ba7b91e1d11f928fe0a3c3ab7657457e6e4abe6d3096bd",
+    "alt": "Safety follow-up for this client",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 1
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-selected-tracking-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a7bd87e621b236e07fae941c0d6219a5258c64f507a8460001e534f4f95ba28",
+    "alt": "Tracking action · Record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 2
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-record-concern-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3bdb3d3dfb987482bf2179375d3fb504425b3a78de0196b56e396cbe88937e60",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 3
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-history-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "03c4c4c0e0c2c4964043c6fd55826b1ccbfb30dde6c8ecc44430a5d5a25d5fbd",
+    "alt": "Synthetic appointment tracking example",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "790ede25d858dc75bd8690e0686ae10b7bf62e010a4a35a51b37f7900430797b",
+    "alt": "Disclosure tracking and clinical follow-up",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-only-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f677dec493692ea7fc9dd2f100e1376c17bf37b2829fb42c29d45ef360353fcb",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-reviewer-designation-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14b5fad26842d415c1b99333ec36e280b2c046d6af178079bc1b21f2a92f133e",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b17638478bf5e2de50b9b247e8d28704962f503be9f9a304a431686648f4f4dc",
+    "alt": "Clinical tracking saved for this appointment.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-tracking-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "697ec314802b747d26ba7b91e1d11f928fe0a3c3ab7657457e6e4abe6d3096bd",
+    "alt": "Safety follow-up for this client",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 1
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-selected-tracking-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a7bd87e621b236e07fae941c0d6219a5258c64f507a8460001e534f4f95ba28",
+    "alt": "Tracking action · Record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 2
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-record-concern-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3bdb3d3dfb987482bf2179375d3fb504425b3a78de0196b56e396cbe88937e60",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 3
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-tracking-history-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "03c4c4c0e0c2c4964043c6fd55826b1ccbfb30dde6c8ecc44430a5d5a25d5fbd",
+    "alt": "Synthetic appointment tracking example",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-tracking-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "790ede25d858dc75bd8690e0686ae10b7bf62e010a4a35a51b37f7900430797b",
+    "alt": "Disclosure tracking and clinical follow-up",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-tracking-only-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f677dec493692ea7fc9dd2f100e1376c17bf37b2829fb42c29d45ef360353fcb",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-reviewer-designation-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14b5fad26842d415c1b99333ec36e280b2c046d6af178079bc1b21f2a92f133e",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-tracking-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b17638478bf5e2de50b9b247e8d28704962f503be9f9a304a431686648f4f4dc",
+    "alt": "Clinical tracking saved for this appointment.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-tracking-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "697ec314802b747d26ba7b91e1d11f928fe0a3c3ab7657457e6e4abe6d3096bd",
+    "alt": "Safety follow-up for this client",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 1
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-selected-tracking-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a7bd87e621b236e07fae941c0d6219a5258c64f507a8460001e534f4f95ba28",
+    "alt": "Tracking action · Record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 2
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-record-concern-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3bdb3d3dfb987482bf2179375d3fb504425b3a78de0196b56e396cbe88937e60",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 3
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-tracking-history-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "03c4c4c0e0c2c4964043c6fd55826b1ccbfb30dde6c8ecc44430a5d5a25d5fbd",
+    "alt": "Synthetic appointment tracking example",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-tracking-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "790ede25d858dc75bd8690e0686ae10b7bf62e010a4a35a51b37f7900430797b",
+    "alt": "Disclosure tracking and clinical follow-up",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-tracking-only-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f677dec493692ea7fc9dd2f100e1376c17bf37b2829fb42c29d45ef360353fcb",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-reviewer-designation-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14b5fad26842d415c1b99333ec36e280b2c046d6af178079bc1b21f2a92f133e",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-tracking-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b17638478bf5e2de50b9b247e8d28704962f503be9f9a304a431686648f4f4dc",
+    "alt": "Clinical tracking saved for this appointment.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-tracking-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "697ec314802b747d26ba7b91e1d11f928fe0a3c3ab7657457e6e4abe6d3096bd",
+    "alt": "Safety follow-up for this client",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 1
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-selected-tracking-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a7bd87e621b236e07fae941c0d6219a5258c64f507a8460001e534f4f95ba28",
+    "alt": "Tracking action · Record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 2
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-record-concern-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3bdb3d3dfb987482bf2179375d3fb504425b3a78de0196b56e396cbe88937e60",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 3
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-tracking-history-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "03c4c4c0e0c2c4964043c6fd55826b1ccbfb30dde6c8ecc44430a5d5a25d5fbd",
+    "alt": "Synthetic appointment tracking example",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-tracking-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "790ede25d858dc75bd8690e0686ae10b7bf62e010a4a35a51b37f7900430797b",
+    "alt": "Disclosure tracking and clinical follow-up",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-tracking-only-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f677dec493692ea7fc9dd2f100e1376c17bf37b2829fb42c29d45ef360353fcb",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-reviewer-designation-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "14b5fad26842d415c1b99333ec36e280b2c046d6af178079bc1b21f2a92f133e",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-tracking-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b17638478bf5e2de50b9b247e8d28704962f503be9f9a304a431686648f4f4dc",
+    "alt": "Clinical tracking saved for this appointment.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-tracking-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d0339032f9f9692e0fd54311912ceabcf5f5b8bc92652bc8e91dabf52a1c7038",
+    "alt": "Safety follow-up for this client",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 1
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-selected-tracking-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "463bd761141fa7321fa2820e28f715a291ad1a143a244fb135ef43fc0b4ea60c",
+    "alt": "Tracking action · Record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 2
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-record-concern-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cf602bf445230de00ab88823e4cb7af7071c71fd372f3c97171a8c22f59f8b1d",
+    "alt": "Save record disclosure or professional concern",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 3
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-tracking-history-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2b20c7943aa6d711c8c02b1bc82db04ca14c1359a768c578eaf1b56ddad9bfce",
+    "alt": "Synthetic appointment tracking example",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-tracking-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "790ede25d858dc75bd8690e0686ae10b7bf62e010a4a35a51b37f7900430797b",
+    "alt": "Disclosure tracking and clinical follow-up",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-tracking-only-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae98b1bf60e6b9a1169ae485a9bd843c187193d6b555fb2136e25ae483935ad9",
+    "alt": "Use your clinic emergency procedure when immediate action is needed. This is tracking only: no automatic alert, email, WhatsApp message or external handoff is sent. The licensed safety-plan form is not included.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-reviewer-designation-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e0d685c3b4c2620b3dd7d0d0a7bca22b8187c03f83ce587e37e2d57dc23a8d8",
+    "alt": "Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-tracking-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6e1e101b3179cb494471c120ac99e68b14722ff2082cbccfbfff6e294e13a432",
+    "alt": "Clinical tracking saved for this appointment.",
+    "guide_features": [
+      "Record a clinical tracking concern for the assigned appointment"
+    ],
+    "guide_steps": {
+      "Record a clinical tracking concern for the assigned appointment": 0
+    },
+    "guide_phases": {
+      "Record a clinical tracking concern for the assigned appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-clinical-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 1
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-document-signatures-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dec0f9165622f6e8e2e73668eb6bfac3774e9590130576a07f862b99c2830fa",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 2
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychologist-psychiatrist-requirement-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a803c330e1da95e7367696c77d1ae66ae9233e70838a773e193caa6259b1630",
+    "alt": "Prescriptions require a psychiatrist.",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 3
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-clinical-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 1
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-document-signatures-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dec0f9165622f6e8e2e73668eb6bfac3774e9590130576a07f862b99c2830fa",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 2
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-psychotherapist-psychiatrist-requirement-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a803c330e1da95e7367696c77d1ae66ae9233e70838a773e193caa6259b1630",
+    "alt": "Prescriptions require a psychiatrist.",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 3
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-clinical-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 1
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-document-signatures-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dec0f9165622f6e8e2e73668eb6bfac3774e9590130576a07f862b99c2830fa",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 2
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-counselor-psychiatrist-requirement-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a803c330e1da95e7367696c77d1ae66ae9233e70838a773e193caa6259b1630",
+    "alt": "Prescriptions require a psychiatrist.",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 3
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-clinical-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 1
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-document-signatures-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dec0f9165622f6e8e2e73668eb6bfac3774e9590130576a07f862b99c2830fa",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 2
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-coach-psychiatrist-requirement-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a803c330e1da95e7367696c77d1ae66ae9233e70838a773e193caa6259b1630",
+    "alt": "Prescriptions require a psychiatrist.",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 3
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-clinical-history-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 1
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-document-signatures-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dec0f9165622f6e8e2e73668eb6bfac3774e9590130576a07f862b99c2830fa",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 2
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/appointment-safety-tracking-ihc-professional-psychiatrist-requirement-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a803c330e1da95e7367696c77d1ae66ae9233e70838a773e193caa6259b1630",
+    "alt": "Prescriptions require a psychiatrist.",
+    "guide_features": [
+      "Check who can record a structured prescription review"
+    ],
+    "guide_steps": {
+      "Check who can record a structured prescription review": 3
+    },
+    "guide_phases": {
+      "Check who can record a structured prescription review": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

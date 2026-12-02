@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Appointment safety tracking and prescription review scope
+
+- Added 11 checked guides for separate appointment tracking and structured prescription review availability.
+- Coverage is 1,864 of 1,962 checked paths, with 98 pending. The findings register contains 253 entries.
+
 ## 2 December 2026: Controlled prescription authority and external records
 
 - Added 7 checked guides for controlled records, specialty access messages and separate authority changes.

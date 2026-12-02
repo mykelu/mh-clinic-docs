@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 109 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 98 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2501,6 +2501,36 @@
       "impact": "An administrator needs the checkbox and its label together to distinguish the two authority states in a visual guide.",
       "suggested_next_action": "Capture both parts of the control together when refreshing the guide.",
       "evidence": "personas/01-company-and-branch-administrator.md#checked-controlled-prescription-authority-and-external-records"
+    },
+    {
+      "id": "F-251",
+      "category": "The appointment tracking button changes with the action",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The source-derived coverage listed a generic Save in Session notes. Six checked role paths opened Safety follow-up for this client and recorded the concern with Save record disclosure or professional concern. That action wrote to the appointment’s clinical tracking history.",
+      "impact": "A reader following a generic Save instruction can choose the session note draft action or miss the separate tracking workspace.",
+      "suggested_next_action": "Name the tracking action in the guide and use a shorter, specific button label in the product if the current text causes confusion.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking"
+    },
+    {
+      "id": "F-252",
+      "category": "The appointment tracking confirmation omits the notification status",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "All six checked roles saw Clinical tracking saved for this appointment. The workspace explained that it is for tracking only and sends no automatic alert or handoff. The checked saves created no notification job.",
+      "impact": "A reader who sees only the save confirmation may assume that the concern was communicated.",
+      "suggested_next_action": "Consider showing the no-notification status beside the appointment confirmation, consistent with the separate client-history tracking confirmation.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking"
+    },
+    {
+      "id": "F-253",
+      "category": "A generic Clinical history action implies prescription review for roles without that capability",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The source-derived coverage listed Record clinical review under five professional roles. The checked exact accounts with current care opened Clinical history, where Document signatures and issuance explained that prescriptions require a psychiatrist. The prepared structured prescription offered no review recording action to these accounts.",
+      "impact": "A reader may treat the generic action label as permission to review a prescription, or search a separate clinical workflow for the same wording.",
+      "suggested_next_action": "Label the action as structured prescription review in training and keep the authorized psychiatrist handoff close to the applicable prescription workflow.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-appointment-safety-tracking"
     }
   ]
 }
