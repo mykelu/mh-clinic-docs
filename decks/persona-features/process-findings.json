@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 453 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 449 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1377,7 +1377,7 @@
       "category": "Withdrawal uses different wording in the portal and on the verification page",
       "status": "Observed · Solutions and Design",
       "priority": "Medium",
-      "observed": "After the adult client chose Withdraw permission, their portal displayed Permission declined. The issuer saw Client declined permission. The previously valid external link displayed Verification permission was revoked.",
+      "observed": "After the adult client chose Withdraw permission, their portal displayed Permission declined. The issuer saw Client declined permission. The previously valid external link displayed Verification permission was revoked. A separate first-time refusal also displayed Permission declined in the portal and Client declined permission for the issuer.",
       "impact": "The word declined can make a withdrawal look like a request that was refused from the start.",
       "suggested_next_action": "Distinguish a declined request from withdrawal of recorded permission in the interface and the walkthroughs.",
       "evidence": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-withdraw-saved-2026-12-02.png"
@@ -1391,6 +1391,26 @@
       "impact": "An issuer may need to move through a field to review everything the client will see before signing.",
       "suggested_next_action": "Give the labels and fields separate space, and show the full recipient and purpose in a review step before signing.",
       "evidence": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-recipient-2026-12-02.png"
+    },
+    {
+      "id": "F-140",
+      "category": "Certificate status captures lost readability at slide scale",
+      "status": "Corrected capture · Documentation",
+      "priority": "Low",
+      "observed": "An initial full-width capture placed the revoked notice in a 0.140-inch-high image on the editable deck. A focused browser capture retained the same complete status text.",
+      "impact": "A reviewer could read the status in the original image but had to zoom in the slide.",
+      "suggested_next_action": "Capture the bounds of the status text directly and keep its exact wording in selectable slide text.",
+      "evidence": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-revoked-2026-12-02.png"
+    },
+    {
+      "id": "F-141",
+      "category": "Issued certificate links lose their copy and open controls after reload",
+      "status": "Observed · Solutions and Design",
+      "priority": "Medium",
+      "observed": "The issue result told the issuer to copy the link before leaving and confirmed that the link was copied. After reload, the request still showed Verification link issued. The copy, verification page and QR printout controls were absent.",
+      "impact": "An issuer who leaves before copying the link has no recovery action on the issued request row.",
+      "suggested_next_action": "Keep the copy-before-leaving instruction prominent and explain the authorized next step on the issued row when the link was never retained.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status"
     }
   ]
 }

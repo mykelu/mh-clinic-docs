@@ -197,6 +197,20 @@ The signed examples used assigned visits and recent verified MFA. The form and s
 - Record a GASS score when the form uses item 21 · [Psychologist](../decks/persona-features/1412-psychologist-record-a-gass-score-when-the-form-uses-item-21.md) · [Psychotherapist](../decks/persona-features/1417-psychotherapist-record-a-gass-score-when-the-form-uses-item-21.md).
 - Save a new GASS score revision when the form uses item 20 · [Psychologist](../decks/persona-features/1413-psychologist-save-a-new-gass-score-revision-when-the-form-uses-item-20.md) · [Psychotherapist](../decks/persona-features/1418-psychotherapist-save-a-new-gass-score-revision-when-the-form-uses-item-20.md).
 
+### Checked certificate verification permission and link status
+
+The issuer first requests permission. After the client allows verification, the issuer can sign and issue a link. Copy the issued link before leaving the result. The issue record remains visible after reload, and the copy and QR printout controls are available on the original issue result. A recipient can check the recorded issuance. The public proof directs readers to the clinic for questions about the contents.
+
+- [Open Certificate verification from the issued certificate](../decks/persona-features/1420-psychotherapist-open-certificate-verification-from-the-issued-certificate.md)
+- [Sign and request client permission to verify a certificate](../decks/persona-features/1421-psychotherapist-sign-and-request-client-permission-to-verify-a-certificate.md)
+- [Sign and issue a certificate verification link after permission](../decks/persona-features/1422-psychotherapist-sign-and-issue-a-certificate-verification-link-after-permission.md)
+- [Check the recorded issuance of a certificate](../decks/persona-features/1425-external-certificate-verifier-check-the-recorded-issuance-of-a-certificate.md)
+- [Recognize a certificate verification link with revoked permission](../decks/persona-features/1426-external-certificate-verifier-recognize-a-certificate-verification-link-with-revoked-permiss.md)
+- [Copy a newly issued certificate verification link](../decks/persona-features/1429-psychotherapist-copy-a-newly-issued-certificate-verification-link.md)
+- [Open the issued certificate print view with a verification QR](../decks/persona-features/1430-psychotherapist-open-the-issued-certificate-print-view-with-a-verification-qr.md)
+
+The [adult client walkthroughs](../personas/09-client-patient-and-guardian.md#checked-certificate-sharing-for-an-adult-client) show allowing and withdrawing verification permission.
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

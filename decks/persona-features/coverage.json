@@ -32568,6 +32568,259 @@
     "exported": true
   },
   {
+    "plan_key": "2c554646ede028466a67",
+    "id": "MHD-DCK-1420",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open Certificate verification from the issued certificate",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1420-psychotherapist-open-certificate-verification-from-the-issued-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f6f29e320615f51cacbe",
+    "id": "MHD-DCK-1421",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and request client permission to verify a certificate",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1421-psychotherapist-sign-and-request-client-permission-to-verify-a-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "111832347f8105821bfe",
+    "id": "MHD-DCK-1422",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign and issue a certificate verification link after permission",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1422-psychotherapist-sign-and-issue-a-certificate-verification-link-after-permission.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "eb4edb1efc0e7c653832",
+    "id": "MHD-DCK-1423",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Allow verification of an issued certificate in your client portal",
+    "route": "/client/[brand]/certificate-verifications",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1423-adult-client-allow-verification-of-an-issued-certificate-in-your-client-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e19fbb9b7e26a35d81f9",
+    "id": "MHD-DCK-1424",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and public self-service",
+    "feature": "Withdraw certificate verification permission in your client portal",
+    "route": "/client/[brand]/certificate-verifications",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1424-adult-client-withdraw-certificate-verification-permission-in-your-client-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f0eb1a44a229b9a35c4a",
+    "id": "MHD-DCK-1425",
+    "persona": "external-certificate-verifier",
+    "persona_name": "External certificate verifier",
+    "application": "Clinic",
+    "area": "Client and public self-service",
+    "feature": "Check the recorded issuance of a certificate",
+    "route": "/verify/document/[token]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1425-external-certificate-verifier-check-the-recorded-issuance-of-a-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "20bae230e20e700d1dcc",
+    "id": "MHD-DCK-1426",
+    "persona": "external-certificate-verifier",
+    "persona_name": "External certificate verifier",
+    "application": "Clinic",
+    "area": "Client and public self-service",
+    "feature": "Recognize a certificate verification link with revoked permission",
+    "route": "/verify/document/[token]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1426-external-certificate-verifier-recognize-a-certificate-verification-link-with-revoked-permiss.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d8839a256a5c8e938066",
+    "id": "MHD-DCK-1427",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and public self-service",
+    "feature": "Decline a certificate verification request",
+    "route": "/client/[brand]/certificate-verifications",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1427-adult-client-decline-a-certificate-verification-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9e736146fe7b8f87a4ab",
+    "id": "MHD-DCK-1428",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and public self-service",
+    "feature": "Allow certificate verification after declining the request",
+    "route": "/client/[brand]/certificate-verifications",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1428-adult-client-allow-certificate-verification-after-declining-the-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "74560986675343cf35a1",
+    "id": "MHD-DCK-1429",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Copy a newly issued certificate verification link",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1429-psychotherapist-copy-a-newly-issued-certificate-verification-link.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e979f13da3dc7c6dfd5b",
+    "id": "MHD-DCK-1430",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the issued certificate print view with a verification QR",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1430-psychotherapist-open-the-issued-certificate-print-view-with-a-verification-qr.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -34371,31 +34624,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0a20e43e6f05487abc23",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Certificate sharing",
-    "route": "/client/[brand]/certificate-verifications",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -42464,85 +42692,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4d4cab1f95e4491effe2",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a8774e115f3fd84d7867",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and request permission — Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f5dc2df536a44be612ce",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and issue link — Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

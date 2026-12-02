@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Certificate verification permission and link status
+
+- Added eleven guides for the issuer, adult client and external verifier, including decline, reconsideration, link copy and the QR print view.
+- Recorded which link controls disappear after reload and improved the readability of status screenshots. The findings register contains 141 entries.
+- Coverage is 1,427 of 1,876 checked paths, with 449 pending.
+
 ## 2 December 2026: Certificate verification walkthrough findings
 
 - Added evidence for the permission and signing controls, the different withdrawal labels and the text clipped in the request fields.

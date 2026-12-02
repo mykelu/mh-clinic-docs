@@ -12988,6 +12988,82 @@
         "variant": "action"
       },
       "reason": "This authorized appointment walkthrough checks the visible success and read-back state for this account and form."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4d4cab1f95e4491effe2",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Open Certificate verification from the issued certificate",
+        "variant": "review"
+      },
+      "reason": "The native walkthrough checks the issued certificate and this exact permission or verification outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a8774e115f3fd84d7867",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and request permission — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Sign and request client permission to verify a certificate",
+        "variant": "action"
+      },
+      "reason": "The native walkthrough checks the issued certificate and this exact permission or verification outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f5dc2df536a44be612ce",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and issue link — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Sign and issue a certificate verification link after permission",
+        "variant": "action"
+      },
+      "reason": "The native walkthrough checks the issued certificate and this exact permission or verification outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0a20e43e6f05487abc23",
+          "route": "/client/[brand]/certificate-verifications",
+          "feature": "Certificate sharing",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/certificate-verifications",
+        "feature": "Allow verification of an issued certificate in your client portal",
+        "variant": "review"
+      },
+      "reason": "The native walkthrough checks the issued certificate and this exact permission or verification outcome."
     }
   ]
 }

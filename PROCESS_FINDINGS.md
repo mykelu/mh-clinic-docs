@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,416 / 1,869 checked task paths (75.8%)**, 6,097 reviewed images and 453 pending Clinic candidates. Use the [1,416-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,427 / 1,876 checked task paths (76.1%)**, 6,132 reviewed images and 449 pending Clinic candidates. Use the [1,427-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -159,6 +159,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-137](#f-137) | The issuer’s permission status shares a container with signing controls | Corrected capture · Documentation | Low |
 | [F-138](#f-138) | Withdrawal uses different wording in the portal and on the verification page | Observed · Solutions and Design | Medium |
 | [F-139](#f-139) | The certificate request shows only part of longer recipient and purpose values before signing | Observed · Design and Engineering | Medium |
+| [F-140](#f-140) | Certificate status captures lost readability at slide scale | Corrected capture · Documentation | Low |
+| [F-141](#f-141) | Issued certificate links lose their copy and open controls after reload | Observed · Solutions and Design | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -382,7 +384,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 453 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 449 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1804,19 +1806,19 @@ Reader or process impact. A broad capture can include fields outside the instruc
 
 Suggested next action. Use the focused receipt and action images. Consider presenting the permission status in its own visual element for easier reading and capture.
 
-[Client permission receipt](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-permission-saved-2026-12-02.png) · [Issuer action](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-issue-link-button-2026-12-02.png).
+[Client permission receipt](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-permission-saved-2026-12-02.png) · [Issuer action](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-issue-link-button-2026-12-02.png) · [Certificate issuer walkthrough](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status).
 
 ### F-138
 
 **Withdrawal uses different wording in the portal and on the verification page** · Observed · Solutions and Design. Suggested priority Medium.
 
-Observed. After the adult client chose Withdraw permission, their portal displayed Permission declined. The issuer saw Client declined permission. The previously valid external link displayed Verification permission was revoked.
+Observed. After the adult client chose Withdraw permission, their portal displayed Permission declined. The issuer saw Client declined permission. The previously valid external link displayed Verification permission was revoked. A separate first-time refusal also displayed Permission declined in the portal and Client declined permission for the issuer.
 
 Reader or process impact. The word declined can make a withdrawal look like a request that was refused from the start.
 
 Suggested next action. Distinguish a declined request from withdrawal of recorded permission in the interface and the walkthroughs.
 
-[Withdraw permission](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-withdraw-2026-12-02.png) · [Client result](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-withdraw-saved-2026-12-02.png) · [Verification page](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-public-revoked-2026-12-02.png).
+[Withdraw permission](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-withdraw-2026-12-02.png) · [Client result](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-client-withdraw-saved-2026-12-02.png) · [Verification page](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-public-revoked-2026-12-02.png) · [Certificate sharing walkthrough](personas/09-client-patient-and-guardian.md#checked-certificate-sharing-for-an-adult-client).
 
 ### F-139
 
@@ -1828,7 +1830,31 @@ Reader or process impact. An issuer may need to move through a field to review e
 
 Suggested next action. Give the labels and fields separate space, and show the full recipient and purpose in a review step before signing.
 
-[Recipient field](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-recipient-2026-12-02.png) · [Purpose field](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-purpose-2026-12-02.png) · [Saved request](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-pending-2026-12-02.png).
+[Recipient field](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-recipient-2026-12-02.png) · [Purpose field](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-purpose-2026-12-02.png) · [Saved request](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-request-pending-2026-12-02.png) · [Certificate request walkthrough](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status).
+
+### F-140
+
+**Certificate status captures lost readability at slide scale** · Corrected capture · Documentation. Suggested priority Low.
+
+Observed. An initial full-width capture placed the revoked notice in a 0.140-inch-high image on the editable deck. A focused browser capture retained the same complete status text.
+
+Reader or process impact. A reviewer could read the status in the original image but had to zoom in the slide.
+
+Suggested next action. Capture the bounds of the status text directly and keep its exact wording in selectable slide text.
+
+[Earlier full-width notice](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-visible-public-revoked-2026-12-02.png) · [Evidence](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-revoked-2026-12-02.png).
+
+### F-141
+
+**Issued certificate links lose their copy and open controls after reload** · Observed · Solutions and Design. Suggested priority Medium.
+
+Observed. The issue result told the issuer to copy the link before leaving and confirmed that the link was copied. After reload, the request still showed Verification link issued. The copy, verification page and QR printout controls were absent.
+
+Reader or process impact. An issuer who leaves before copying the link has no recovery action on the issued request row.
+
+Suggested next action. Keep the copy-before-leaving instruction prominent and explain the authorized next step on the issued row when the link was never retained.
+
+[Copy-before-leaving instruction](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-copy-warning-2026-12-02.png) · [Clipboard confirmation](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-copy-confirmed-2026-12-02.png) · [Reloaded result](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-author-issued-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status).
 
 ## 4. Record findings during every remaining walkthrough
 

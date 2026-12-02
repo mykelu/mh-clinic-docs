@@ -180,6 +180,11 @@
       "Invited staff member",
       "personas/63-invited-staff-password-entry.md",
       "the exact invited account and clinic team invitation"
+    ],
+    "external-certificate-verifier": [
+      "External certificate verifier",
+      "manuals/03-clinical-workflows-and-prescribing.md",
+      "the verification status link the certificate issuer shared with you"
     ]
   },
   "decks": [
@@ -69659,6 +69664,314 @@
         "Specific habit",
         "Sign and share"
       ]
+    },
+    {
+      "key": "certificate-verification-lifecycle-1420",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Open Certificate verification from the issued certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the issued certificate",
+        "Select Certificate verification",
+        "Review Previous requests"
+      ],
+      "steps": [
+        "Open the authorized certificate print view for your client.",
+        "Use Certificate verification to open the issuer workspace.",
+        "Check Previous requests for the certificate’s current permission state."
+      ],
+      "result": "Certificate verification opened for the issued revision. Previous requests was empty before the first request.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an issued certificate for your assigned client. Signing actions require recent verified MFA."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1421",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Sign and request client permission to verify a certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the intended recipient",
+        "Explain the purpose",
+        "Sign and request permission"
+      ],
+      "steps": [
+        "Under Request client permission, enter the recipient for this request.",
+        "Enter the verification purpose so the client can review the request.",
+        "Enter your full account name and the displayed signing confirmation, then select Sign and request permission."
+      ],
+      "result": "Previous requests showed Awaiting client permission with the full recipient and purpose. The input fields can show only part of the text while you type.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an issued certificate for your assigned client. Signing actions require recent verified MFA."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1422",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Sign and issue a certificate verification link after permission",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Issue verification link",
+        "Sign and issue link",
+        "Check the availability window"
+      ],
+      "steps": [
+        "Find Issue verification link for the request with recorded client permission.",
+        "Enter your full account name and the displayed confirmation and select Sign and issue link.",
+        "Review the displayed availability time in Manila time before sharing the link through the intended channel."
+      ],
+      "result": "After reload the request displayed Verification link issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an issued certificate for your assigned client. Signing actions require recent verified MFA. Open the request after Client permission recorded appears."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1423",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/certificate-verifications",
+      "feature": "Allow verification of an issued certificate in your client portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Certificate sharing",
+        "Read the verification purpose",
+        "Select Allow verification"
+      ],
+      "steps": [
+        "In your client portal, open Certificate sharing to find the request.",
+        "Check who requested verification and the reason.",
+        "Choose Allow verification when you agree to the stated request."
+      ],
+      "result": "The portal displayed Permission recorded. The issuer could then issue a verification link for that request.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Certificate sharing in your own linked client portal. Read the intended recipient and purpose for the request."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1424",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/certificate-verifications",
+      "feature": "Withdraw certificate verification permission in your client portal",
+      "area": "Client and public self-service",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the existing permission",
+        "Select Withdraw permission",
+        "Read the portal confirmation"
+      ],
+      "steps": [
+        "Find the certificate record with Permission recorded.",
+        "Use Withdraw permission for the request whose permission you want to end.",
+        "Review the updated Permission declined message."
+      ],
+      "result": "The portal displayed Permission declined. Opening the issued verification link again showed that permission was revoked.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Certificate sharing in your own linked client portal. Read the intended recipient and purpose for the request. Open the request whose permission you previously granted."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1425",
+      "revised": "2 December 2026",
+      "persona": "external-certificate-verifier",
+      "persona_name": "External certificate verifier",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "the verification status link the certificate issuer shared with you",
+      "application": "Clinic",
+      "route": "/verify/document/[token]",
+      "feature": "Check the recorded issuance of a certificate",
+      "area": "Client and public self-service",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the verification page",
+        "Check Valid issuance",
+        "Review the issuer and date"
+      ],
+      "steps": [
+        "Open the link and check the Certificate verification page.",
+        "Read the displayed issuance status.",
+        "Review the visible certificate type, issuer, profession and issue date."
+      ],
+      "result": "The page displayed Valid issuance and its limits. For the contents of a copy, follow the clinic’s verification instructions.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the certificate verification link provided by the issuer through your authorized process."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1426",
+      "revised": "2 December 2026",
+      "persona": "external-certificate-verifier",
+      "persona_name": "External certificate verifier",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "the verification status link the certificate issuer shared with you",
+      "application": "Clinic",
+      "route": "/verify/document/[token]",
+      "feature": "Recognize a certificate verification link with revoked permission",
+      "area": "Client and public self-service",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the existing verification link",
+        "Read the permission status",
+        "Check the visible outcome"
+      ],
+      "steps": [
+        "Open the provided link and identify the Certificate verification page.",
+        "Read Verification permission was revoked.",
+        "The verification page now displays the revoked status. Use your authorized process if verification is still needed."
+      ],
+      "result": "The page displayed that permission was revoked. Issuance details were absent in the checked result.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the certificate verification link provided by the issuer through your authorized process."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1427",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/certificate-verifications",
+      "feature": "Decline a certificate verification request",
+      "area": "Client and public self-service",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Certificate sharing",
+        "Choose Decline permission",
+        "Check Permission declined"
+      ],
+      "steps": [
+        "Open Certificate sharing and locate the pending request.",
+        "Select Decline permission for the request you do not want to authorize.",
+        "Check the message alongside the same request."
+      ],
+      "result": "The portal displayed Permission declined. The issuer could not issue a verification link for that request while it was declined.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Certificate sharing in your own linked client portal. Read the intended recipient and purpose for the request."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1428",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/certificate-verifications",
+      "feature": "Allow certificate verification after declining the request",
+      "area": "Client and public self-service",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the declined request",
+        "Choose Allow verification",
+        "Check Permission recorded"
+      ],
+      "steps": [
+        "Find the request that displays Permission declined.",
+        "If you agree to the same recipient and purpose, select Allow verification.",
+        "Check the recorded decision alongside the same request."
+      ],
+      "result": "The decision changed to Permission recorded. The issuer could sign and issue a link.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use Certificate sharing in your own linked client portal. Read the intended recipient and purpose for the request."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1429",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Copy a newly issued certificate verification link",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the sharing instruction",
+        "Select Copy verification link",
+        "Look for the copy confirmation"
+      ],
+      "steps": [
+        "After issuing the link, read the instruction to copy it before leaving.",
+        "Copy the link for the intended recipient while the issue result is open.",
+        "Check for Verification link copied. Share the link through the intended channel."
+      ],
+      "result": "The browser copied the link. After reload the request showed Verification link issued and the copy control was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an issued certificate for your assigned client. Signing actions require recent verified MFA."
+    },
+    {
+      "key": "certificate-verification-lifecycle-1430",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open the issued certificate print view with a verification QR",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the verification link window",
+        "Select Open issued printout with QR",
+        "Find the certificate print control"
+      ],
+      "steps": [
+        "Confirm the publication is available before opening the issued printout.",
+        "Open the authorized print view from the publication result.",
+        "Use Print certificate with verification QR when you are ready to print."
+      ],
+      "result": "The checked print layout retained the verification QR and omitted the browser controls. The guide shows the control as a focused capture.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use an issued certificate for your assigned client. Signing actions require recent verified MFA."
     }
   ],
   "revised": "2 December 2026"

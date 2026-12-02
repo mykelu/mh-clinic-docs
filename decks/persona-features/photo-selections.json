@@ -176192,5 +176192,1021 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issued-certificate-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "96eb4632a7395ea299fa26f6c02b2ec1968ece684c44062944a342f71510b2bf",
+    "alt": "Synthetic supervised certificate for exact browser visit",
+    "guide_features": [
+      "Open Certificate verification from the issued certificate"
+    ],
+    "guide_steps": {
+      "Open Certificate verification from the issued certificate": 1
+    },
+    "guide_phases": {
+      "Open Certificate verification from the issued certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issued-certificate-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "930237625627fe5af0865c07f660030360d74bea20e0b7a68b3a6015fb1b0ea0",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Open Certificate verification from the issued certificate"
+    ],
+    "guide_steps": {
+      "Open Certificate verification from the issued certificate": 2
+    },
+    "guide_phases": {
+      "Open Certificate verification from the issued certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eefa5943088aaa25588e7fd27ea38c1f54da18633c453f19ccfe6fc56d1d2eab",
+    "alt": "No requests for this certificate.",
+    "guide_features": [
+      "Open Certificate verification from the issued certificate"
+    ],
+    "guide_steps": {
+      "Open Certificate verification from the issued certificate": 3
+    },
+    "guide_phases": {
+      "Open Certificate verification from the issued certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-verification-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d1a5a114f23e59664c442d3a99dbcbfe70222aeec7e83260b14fe4807c82bb81",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Open Certificate verification from the issued certificate"
+    ],
+    "guide_steps": {
+      "Open Certificate verification from the issued certificate": 0
+    },
+    "guide_phases": {
+      "Open Certificate verification from the issued certificate": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-recipient-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6064ee925cb565a7f92d3ced3d52d675c9cb403bb9a9568c0a9cb8cb839ba2f2",
+    "alt": "Intended recipient field with a fictional training recipient",
+    "guide_features": [
+      "Sign and request client permission to verify a certificate"
+    ],
+    "guide_steps": {
+      "Sign and request client permission to verify a certificate": 1
+    },
+    "guide_phases": {
+      "Sign and request client permission to verify a certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f21dcdb6ef2c840efcad7ab83475e335ce87a4fe05b469916f349f8ba3908c2c",
+    "alt": "Purpose of verification field with fictional training text",
+    "guide_features": [
+      "Sign and request client permission to verify a certificate"
+    ],
+    "guide_steps": {
+      "Sign and request client permission to verify a certificate": 2
+    },
+    "guide_phases": {
+      "Sign and request client permission to verify a certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-submit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5ced55f6ad2e528eec79a35a1e0f32803bfc3afdfed8735241ca3e31ada21f44",
+    "alt": "Sign and request permission",
+    "guide_features": [
+      "Sign and request client permission to verify a certificate"
+    ],
+    "guide_steps": {
+      "Sign and request client permission to verify a certificate": 3
+    },
+    "guide_phases": {
+      "Sign and request client permission to verify a certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-pending-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e6f45ea7018f913a3b285e06d9713442ce8dd549dd66d0d634fdd572d8383965",
+    "alt": "Synthetic verification recipient · Awaiting client permission Verify attendance for the requested synthetic program Permission window ends Dec 9, 2026, 10:52 AM Manila time",
+    "guide_features": [
+      "Sign and request client permission to verify a certificate"
+    ],
+    "guide_steps": {
+      "Sign and request client permission to verify a certificate": 0
+    },
+    "guide_phases": {
+      "Sign and request client permission to verify a certificate": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-publication-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0b7690d69ecf8809b6c9dccf9edfca94af35d50dc5746ab7e73f9c1a79c3be5f",
+    "alt": "Issue verification link",
+    "guide_features": [
+      "Sign and issue a certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Sign and issue a certificate verification link after permission": 1
+    },
+    "guide_phases": {
+      "Sign and issue a certificate verification link after permission": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issue-link-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "899e533e7a1e0aeb32cf0cad0b85b820113a88ffb0409bec8739f55f90b45b0f",
+    "alt": "Sign and issue link",
+    "guide_features": [
+      "Sign and issue a certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Sign and issue a certificate verification link after permission": 2
+    },
+    "guide_phases": {
+      "Sign and issue a certificate verification link after permission": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-publication-window-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print",
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a92795ebaf5b19cce4c6cae94d430acb0bf2877a981c5573fa2cab16077a1450",
+    "alt": "Verification link available until Dec 9, 2026, 10:52 AM Manila time.",
+    "guide_features": [
+      "Sign and issue a certificate verification link after permission",
+      "Open the issued certificate print view with a verification QR"
+    ],
+    "guide_steps": {
+      "Sign and issue a certificate verification link after permission": 3,
+      "Open the issued certificate print view with a verification QR": 1
+    },
+    "guide_phases": {
+      "Sign and issue a certificate verification link after permission": [
+        "action"
+      ],
+      "Open the issued certificate print view with a verification QR": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-author-issued-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a1e21fddd12e2ae364f07e3c0225a9435adb56b946f3a522b7e223e17b9502a6",
+    "alt": "Verification link issued.",
+    "guide_features": [
+      "Sign and issue a certificate verification link after permission",
+      "Copy a newly issued certificate verification link"
+    ],
+    "guide_steps": {
+      "Sign and issue a certificate verification link after permission": 0,
+      "Copy a newly issued certificate verification link": 0
+    },
+    "guide_phases": {
+      "Sign and issue a certificate verification link after permission": [
+        "result"
+      ],
+      "Copy a newly issued certificate verification link": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-initial-decline-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9759cb68a21ccc9cef204902a4a144b09db7f2b9f23a687619590cb2a04606c2",
+    "alt": "Synthetic verification recipient · Client declined permission Verify attendance for the requested synthetic program Permission window ends Dec 9, 2026, 10:52 AM Manila time",
+    "guide_features": [
+      "Sign and issue a certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Sign and issue a certificate verification link after permission": 0
+    },
+    "guide_phases": {
+      "Sign and issue a certificate verification link after permission": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-author-withdraw-observed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9759cb68a21ccc9cef204902a4a144b09db7f2b9f23a687619590cb2a04606c2",
+    "alt": "Synthetic verification recipient · Client declined permission Verify attendance for the requested synthetic program Permission window ends Dec 9, 2026, 10:52 AM Manila time",
+    "guide_features": [
+      "Sign and issue a certificate verification link after permission"
+    ],
+    "guide_steps": {
+      "Sign and issue a certificate verification link after permission": 0
+    },
+    "guide_phases": {
+      "Sign and issue a certificate verification link after permission": [
+        "detail"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-sharing-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bc9565a6d157c1072c826e22a3d52e820edb3777b5f9202b0bda84c29afa0d89",
+    "alt": "Certificate sharing",
+    "guide_features": [
+      "Allow verification of an issued certificate in your client portal",
+      "Decline a certificate verification request"
+    ],
+    "guide_steps": {
+      "Allow verification of an issued certificate in your client portal": 1,
+      "Decline a certificate verification request": 1
+    },
+    "guide_phases": {
+      "Allow verification of an issued certificate in your client portal": [
+        "entry"
+      ],
+      "Decline a certificate verification request": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eaebcc4b4bf6d8cb17750158448a11c4ec566e511df17147843cead9d4c5c8b8",
+    "alt": "Verify attendance for the requested synthetic program",
+    "guide_features": [
+      "Allow verification of an issued certificate in your client portal"
+    ],
+    "guide_steps": {
+      "Allow verification of an issued certificate in your client portal": 2
+    },
+    "guide_phases": {
+      "Allow verification of an issued certificate in your client portal": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-allow-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e6c810023aef7fe11422b1ba80cf28ae2b09ddea78884e0ce29683446a94c97",
+    "alt": "Allow verification",
+    "guide_features": [
+      "Allow verification of an issued certificate in your client portal"
+    ],
+    "guide_steps": {
+      "Allow verification of an issued certificate in your client portal": 3
+    },
+    "guide_phases": {
+      "Allow verification of an issued certificate in your client portal": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-permission-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d8276913e38091f972e9ab24e79f04eee735f71b0310551a508f22c1b6c429b",
+    "alt": "Permission recorded",
+    "guide_features": [
+      "Allow verification of an issued certificate in your client portal",
+      "Withdraw certificate verification permission in your client portal",
+      "Allow certificate verification after declining the request"
+    ],
+    "guide_steps": {
+      "Allow verification of an issued certificate in your client portal": 0,
+      "Withdraw certificate verification permission in your client portal": 1,
+      "Allow certificate verification after declining the request": 3
+    },
+    "guide_phases": {
+      "Allow verification of an issued certificate in your client portal": [
+        "result"
+      ],
+      "Withdraw certificate verification permission in your client portal": [
+        "entry"
+      ],
+      "Allow certificate verification after declining the request": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-withdraw-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d166ca19a2a565a15208101df187d0e6e5cac7be3deb5a135913f3fb789a753d",
+    "alt": "Withdraw permission",
+    "guide_features": [
+      "Withdraw certificate verification permission in your client portal"
+    ],
+    "guide_steps": {
+      "Withdraw certificate verification permission in your client portal": 2
+    },
+    "guide_phases": {
+      "Withdraw certificate verification permission in your client portal": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-withdraw-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f6f5776573f7089cf81180db3e1f9296122699ba2ae6126a51b3d203be858e50",
+    "alt": "Permission declined",
+    "guide_features": [
+      "Withdraw certificate verification permission in your client portal"
+    ],
+    "guide_steps": {
+      "Withdraw certificate verification permission in your client portal": 3
+    },
+    "guide_phases": {
+      "Withdraw certificate verification permission in your client portal": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-page-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00e256aa02cfb42fa2cd182facfd4fcbf2e12a4f3e053356ea4ba78d48017fc1",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Check the recorded issuance of a certificate"
+    ],
+    "guide_steps": {
+      "Check the recorded issuance of a certificate": 1
+    },
+    "guide_phases": {
+      "Check the recorded issuance of a certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-valid-issuance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab823f1f7bcfe19e97a68126504b88297b12184af602403a31673d64ea8053dd",
+    "alt": "Valid issuance",
+    "guide_features": [
+      "Check the recorded issuance of a certificate"
+    ],
+    "guide_steps": {
+      "Check the recorded issuance of a certificate": 2
+    },
+    "guide_phases": {
+      "Check the recorded issuance of a certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-issuance-fields-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e80ea7503f820116a8983d9604814d62e38b087cb0268b1295cac4d5e4fc52",
+    "alt": "Fictional certificate type, issuing account, profession and issue date",
+    "guide_features": [
+      "Check the recorded issuance of a certificate"
+    ],
+    "guide_steps": {
+      "Check the recorded issuance of a certificate": 3
+    },
+    "guide_phases": {
+      "Check the recorded issuance of a certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6c7ced702d239ff642c864d17edde445614855c0f7e9581e14744368fd2a2242",
+    "alt": "This page confirms the recorded issuance. Contact the clinic to verify the contents of a copy.",
+    "guide_features": [
+      "Check the recorded issuance of a certificate"
+    ],
+    "guide_steps": {
+      "Check the recorded issuance of a certificate": 0
+    },
+    "guide_phases": {
+      "Check the recorded issuance of a certificate": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-revoked-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00e256aa02cfb42fa2cd182facfd4fcbf2e12a4f3e053356ea4ba78d48017fc1",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Recognize a certificate verification link with revoked permission"
+    ],
+    "guide_steps": {
+      "Recognize a certificate verification link with revoked permission": 1
+    },
+    "guide_phases": {
+      "Recognize a certificate verification link with revoked permission": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-revoked-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cbf5794b21315419305b097bcb232675c7a78cb8100cb41f63faf1e8f4b2126c",
+    "alt": "Verification permission was revoked.",
+    "guide_features": [
+      "Recognize a certificate verification link with revoked permission"
+    ],
+    "guide_steps": {
+      "Recognize a certificate verification link with revoked permission": 2
+    },
+    "guide_phases": {
+      "Recognize a certificate verification link with revoked permission": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-revoked-page-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8ba5214dabbde7d9f642992ce409c6b3d6a189b72f519cdbed85ef35b3514df3",
+    "alt": "Certificate verification Verification permission was revoked.",
+    "guide_features": [
+      "Recognize a certificate verification link with revoked permission"
+    ],
+    "guide_steps": {
+      "Recognize a certificate verification link with revoked permission": 3
+    },
+    "guide_phases": {
+      "Recognize a certificate verification link with revoked permission": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-decline-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e497ddfd3b2daccf975cb945568e2374b77b8c6c2911700975fe1b8f23701f73",
+    "alt": "Decline permission",
+    "guide_features": [
+      "Decline a certificate verification request"
+    ],
+    "guide_steps": {
+      "Decline a certificate verification request": 2
+    },
+    "guide_phases": {
+      "Decline a certificate verification request": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-declined-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f6f5776573f7089cf81180db3e1f9296122699ba2ae6126a51b3d203be858e50",
+    "alt": "Permission declined",
+    "guide_features": [
+      "Decline a certificate verification request",
+      "Allow certificate verification after declining the request"
+    ],
+    "guide_steps": {
+      "Decline a certificate verification request": 3,
+      "Allow certificate verification after declining the request": 1
+    },
+    "guide_phases": {
+      "Decline a certificate verification request": [
+        "action",
+        "result"
+      ],
+      "Allow certificate verification after declining the request": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-allow-after-decline-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/certificate-verifications",
+    "guide_routes": [
+      "/client/[brand]/certificate-verifications"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0e6c810023aef7fe11422b1ba80cf28ae2b09ddea78884e0ce29683446a94c97",
+    "alt": "Allow verification",
+    "guide_features": [
+      "Allow certificate verification after declining the request"
+    ],
+    "guide_steps": {
+      "Allow certificate verification after declining the request": 2
+    },
+    "guide_phases": {
+      "Allow certificate verification after declining the request": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-copy-warning-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e83a4915d239ad5f776d1581ea667b4fd1a2d87e8e2300660e3f2166a9d57343",
+    "alt": "Copy the link before leaving and share it with the intended recipient.",
+    "guide_features": [
+      "Copy a newly issued certificate verification link"
+    ],
+    "guide_steps": {
+      "Copy a newly issued certificate verification link": 1
+    },
+    "guide_phases": {
+      "Copy a newly issued certificate verification link": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-copy-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c0ebc564bd9258d9739ac2fca62a0efdd6bbdeedbe387d0145af372f2aab0111",
+    "alt": "Copy verification link",
+    "guide_features": [
+      "Copy a newly issued certificate verification link"
+    ],
+    "guide_steps": {
+      "Copy a newly issued certificate verification link": 2
+    },
+    "guide_phases": {
+      "Copy a newly issued certificate verification link": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-copy-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1738ad03e4c5039d0caa827a0db4ab751b2efb39eb9923763381918c192ced07",
+    "alt": "Verification link copied.",
+    "guide_features": [
+      "Copy a newly issued certificate verification link"
+    ],
+    "guide_steps": {
+      "Copy a newly issued certificate verification link": 3
+    },
+    "guide_phases": {
+      "Copy a newly issued certificate verification link": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-open-printout-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "96bae3b548d4e6273fd4a965ef77814f45f16db69b81c07fa6afb01c4076a7dd",
+    "alt": "Open issued printout with QR",
+    "guide_features": [
+      "Open the issued certificate print view with a verification QR"
+    ],
+    "guide_steps": {
+      "Open the issued certificate print view with a verification QR": 2
+    },
+    "guide_phases": {
+      "Open the issued certificate print view with a verification QR": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-print-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa98305c544853279244bec3d3c147a609381414f51ff5591ab8cd9d19b71cc1",
+    "alt": "Print certificate with verification QR",
+    "guide_features": [
+      "Open the issued certificate print view with a verification QR"
+    ],
+    "guide_steps": {
+      "Open the issued certificate print view with a verification QR": 3
+    },
+    "guide_phases": {
+      "Open the issued certificate print view with a verification QR": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

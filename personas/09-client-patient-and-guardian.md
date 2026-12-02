@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Getting Started & MFA](../manuals/01-getting-started-and-mfa.md) · [Helpline & Learning Hub](../manuals/07-helpline-learning-hub-and-ai-coordinator.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-09` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-09` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -32,6 +32,15 @@ The **Client, Patient & Authorized Guardian** (`PATIENT` / `GUARDIAN`) accesses 
 ### 2.3 Access Prescriptions, MedCerts & Lifestyle Plans (`/client/[brand]/certificate-verifications`, `/client/[brand]/lifestyle-rx`)
 - Download signed **RA 6675 Electronic Prescriptions** and **QR-Verified Medical Certificates**.
 - Follow daily **6-Pillar Lifestyle Rx** habits (sleep, nutrition, movement, mindfulness) and log check-ins.
+
+#### Checked certificate sharing for an adult client
+
+Open Certificate sharing to read the requested recipient and purpose. Decline the request if you do not agree. You can reconsider while Allow verification is available. A recorded permission allows the issuer to issue a verification link. After you withdraw permission, the portal displays Permission declined and the link reports that verification permission was revoked.
+
+- [Allow verification of an issued certificate in your client portal](../decks/persona-features/1423-adult-client-allow-verification-of-an-issued-certificate-in-your-client-portal.md)
+- [Withdraw certificate verification permission in your client portal](../decks/persona-features/1424-adult-client-withdraw-certificate-verification-permission-in-your-client-portal.md)
+- [Decline a certificate verification request](../decks/persona-features/1427-adult-client-decline-a-certificate-verification-request.md)
+- [Allow certificate verification after declining the request](../decks/persona-features/1428-adult-client-allow-certificate-verification-after-declining-the-request.md)
 
 ### 2.4 Guardian / Proxy Access Rules
 - Parents or legal guardians linked via verified **Guardian Relationship** can manage scheduling, consents, and pediatric/guardian assessments for minors.
