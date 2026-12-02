@@ -16189,6 +16189,139 @@
         "variant": "action"
       },
       "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "69f08fe471810d0940c9",
+          "route": "/admin/configuration",
+          "feature": "Review change — Configuration and permissions",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration",
+        "feature": "Review and save a scoped billing policy override draft",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "02c38e4e99ebbaa6d220",
+          "route": "/admin/professional-schedules",
+          "feature": "Preview date range — Professional assignments",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/professional-schedules",
+        "feature": "Preview planned professional hours for a specific date range",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6b52d15653e33f541cdd",
+          "route": "/admin/professional-schedules",
+          "feature": "Publish ready hours — Professional assignments",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/professional-schedules",
+        "feature": "Publish ready professional hours after previewing the dates",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e30e8542696dd2716ef2",
+          "route": "/admin/professionals",
+          "feature": "Save reviewed biography — Professional profiles",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/professionals",
+        "feature": "Save a reviewed private professional biography",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c3f0523a97686421a8d1",
+          "route": "/staff/appointments",
+          "feature": "Run booking checks — Appointments",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/appointments",
+        "feature": "Run booking checks and find the staff-assisted guardian path",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "42ef3f66cb3341e43c80",
+          "route": "/staff/inquiries",
+          "feature": "Save inquiry — Inquiries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/inquiries",
+        "feature": "Save a new inquiry and check its follow-up owner",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2309dc7f743a581e6581",
+          "route": "/staff/inquiries",
+          "feature": "Save — Inquiries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/inquiries",
+        "feature": "Save a follow-up status and due date on an inquiry",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
     }
   ]
 }

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,669 / 1,946 checked task paths (85.8%)**, 6,905 reviewed images and 277 pending Clinic candidates. Use the [1,669-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,678 / 1,948 checked task paths (86.1%)**, 6,937 reviewed images and 270 pending Clinic candidates. Use the [1,678-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -212,6 +212,11 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-190](#f-190) | A tight crop of the specialty draft save hid the action behind its status text | Capture issue · Corrected | Low |
 | [F-191](#f-191) | The adult record download and the administrator trust pack use different actions | Observed workflow · Verified in GCP QA | Medium |
 | [F-192](#f-192) | To clear a brand age range, empty both fields and save | Observed workflow · Verified in GCP QA | Low |
+| [F-193](#f-193) | A policy review can save a draft before any publication | Observed workflow · Verified in GCP QA | Medium |
+| [F-194](#f-194) | A date-range preview and published professional hours have separate results | Observed workflow · Verified in GCP QA | Medium |
+| [F-195](#f-195) | The professional sees biography review status while the administrator keeps the reviewed text | Observed workflow · Verified in GCP QA | Low |
+| [F-196](#f-196) | Booking diagnostics can direct the front desk to staff-assisted guardian enrollment | Observed workflow · Verified in GCP QA | Medium |
+| [F-197](#f-197) | Inquiries has separate actions for creating the inquiry and updating its status | Observed workflow · Verified in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -435,7 +440,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 277 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 270 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2518,6 +2523,66 @@ Reader or process impact. An administrator may leave one age filled or overlook 
 Suggested next action. Make the clear action and resulting Unspecified state easy to find beside the saved range.
 
 [Reviewed screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-clear-guidance-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-feedback-and-specialty-records-age-range-cleared-reloaded-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-professional-age-ranges-and-record-exports).
+
+### F-193
+
+**A policy review can save a draft before any publication** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. For the checked Billing operating mode update, Review change displayed Save override draft. Confirm change saved the reviewed change as a draft.
+
+Reader or process impact. The generic Confirm change action can be mistaken for publishing the change to the brand.
+
+Suggested next action. Keep the draft state visible after confirmation and make the later publication action easy to identify.
+
+[Reviewed screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-override-draft-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-confirm-draft-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-booking-policy-dated-hours-and-biography).
+
+### F-194
+
+**A date-range preview and published professional hours have separate results** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked administrator previewed one ready planned window, then separately entered a publication reason and published it. The dated roster included that window afterward.
+
+Reader or process impact. A team may tell clients that the hours are bookable as soon as the preview says ready.
+
+Suggested next action. Distinguish ready to publish from published in the schedule and the readiness handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-schedule-preview-ready-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-schedule-published-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-booking-policy-dated-hours-and-biography).
+
+### F-195
+
+**The professional sees biography review status while the administrator keeps the reviewed text** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked administrator saved a reviewed private biography. The linked professional saw Professional biography · Reviewed after reloading the setup checklist.
+
+Reader or process impact. A professional may expect the status to open the saved biography and need a clear contact for corrections.
+
+Suggested next action. Explain where the reviewed text is maintained and who can resolve a professional’s update request.
+
+[Reviewed screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-admin-biography-saved-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-professional-reviewed-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-professional-biography-status).
+
+### F-196
+
+**Booking diagnostics can direct the front desk to staff-assisted guardian enrollment** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The exact coordinator checked a synthetic minor with the client portal booking channel. The result displayed Use the staff-assisted guardian workflow for a minor and a link that kept the exact branch. The diagnostic created no appointment.
+
+Reader or process impact. If staff read the diagnostic as a booking attempt, they may overlook the task that must happen first.
+
+Suggested next action. Keep the guardian handoff and the current branch visible next to the diagnostic result.
+
+[Reviewed screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-guardian-result-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-guardian-link-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-booking-diagnostics-and-guardian-handoff).
+
+### F-197
+
+**Inquiries has separate actions for creating the inquiry and updating its status** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. Save inquiry created one inquiry and set its creator as the follow-up owner. The separate Save in the row retained the changed follow-up status and date. With no changes, the same row displayed No status changes to save.
+
+Reader or process impact. A new coordinator can confuse saving the inquiry with scheduling a follow-up and miss the date.
+
+Suggested next action. Label the row action with the status or date it changes and make the current follow-up owner easy to find.
+
+[Reviewed screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-inquiry-saved-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-follow-up-due-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-booking-diagnostics-and-guardian-handoff).
 
 ## 4. Record findings during every remaining walkthrough
 

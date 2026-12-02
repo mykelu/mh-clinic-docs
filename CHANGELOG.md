@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Booking diagnostics, dated hours and profile review
+
+- Added 9 checked guides for booking diagnostics, the policy draft, dated hours and the private biography review and inquiry follow-up.
+- Coverage is 1,678 of 1,948 checked paths, with 270 pending. The findings register contains 197 entries.
+
 ## 2 December 2026: Institutional feedback and clinical record tasks
 
 - Added 16 checked guides. The guides cover optional feedback, specialty records, the adult request and the administrator’s separate exports and accepted age range.

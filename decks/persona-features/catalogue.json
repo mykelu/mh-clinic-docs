@@ -77979,6 +77979,384 @@
         "Save changes",
         "Version 2: Draft"
       ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1673",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration",
+      "feature": "Review and save a scoped billing policy override draft",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Policy registry",
+        "Open Review change",
+        "Confirm the reviewed draft"
+      ],
+      "steps": [
+        "In Configuration and permissions, open Policy registry. Check the selected company and brand before choosing a policy.",
+        "Choose Billing operating mode. Enter the authorized change and reason, then select Review change.",
+        "Check Save override draft and use Confirm change if the proposed draft matches what the clinic requested."
+      ],
+      "result": "The checked change was saved as a scoped draft. Publishing the policy is a separate action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked account could review Company administrator configuration for this synthetic brand.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1674",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/professional-schedules",
+      "feature": "Preview planned professional hours for a specific date range",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Professional assignments",
+        "Enter the first and last date",
+        "Review the readiness result"
+      ],
+      "steps": [
+        "Select the intended professional and planned hours. Open Preview planned hours for specific dates.",
+        "Enter the intended First date and Last date. Select Preview date range to check the selected window.",
+        "Check how many planned windows are ready. The checked preview showed one ready window."
+      ],
+      "result": "The checked preview reported 1 of 1 planned windows are ready and offered Publish ready hours separately.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are working in the administration workspace for a professional with planned hours.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1675",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/professional-schedules",
+      "feature": "Publish ready professional hours after previewing the dates",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check the previewed dates",
+        "Enter a publication reason and publish",
+        "Check the publication receipt"
+      ],
+      "steps": [
+        "Open the intended plan and confirm the previewed dates and the count of ready windows.",
+        "Complete Publication reason, then select Publish ready hours for the intended professional and scope.",
+        "Look for the Published confirmation and review the professional’s booking readiness or dated roster."
+      ],
+      "result": "The checked publication created the expected dated availability. The professional profile showed 6/6 configured booking checks passed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are working in the administration workspace and have previewed the exact ready hours.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1676",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/professionals",
+      "feature": "Save a reviewed private professional biography",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Professional profiles",
+        "Enter the reviewed background",
+        "Select Save reviewed biography"
+      ],
+      "steps": [
+        "Find the intended professional in Professional profiles. Open Private professional biography.",
+        "Fill Biography text and Review or clearance reason using the clinic’s reviewed material.",
+        "Check the intended professional and wording, select Save reviewed biography, then confirm the result."
+      ],
+      "result": "The checked administrator saved the reviewed biography for the exact training professional. The clinician could see the reviewed status.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator reviewing the exact profile. The checked account and profile were in a synthetic training branch.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1677",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Find the reviewed biography status in your professional setup",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Open Getting started and readiness",
+        "Check Professional biography · Reviewed"
+      ],
+      "steps": [
+        "Sign in to your professional workspace and open My schedule.",
+        "Find and expand Getting started and readiness in the professional workspace.",
+        "Check the biography status. Ask the administrator if you need to discuss the stored review."
+      ],
+      "result": "The checked psychologist could see the reviewed status. The private biography text stayed in the administrator workspace.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the signed-in professional whose administrator reviewed the profile in the checked synthetic branch.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1678",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/appointments",
+      "feature": "Run booking checks and find the staff-assisted guardian path",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Why can’t I book?",
+        "Enter the sample booking facts and run the checks",
+        "Read the guardian handoff"
+      ],
+      "steps": [
+        "Open Appointments for the intended branch and select Why can’t I book? in Booking diagnostics.",
+        "Check the service, booking channel, date and age when known. Select Run booking checks.",
+        "When the result says Use the staff-assisted guardian workflow for a minor, use the linked guidance for this branch."
+      ],
+      "result": "The checked coordinator saw eight diagnostic gates and a link to the guardian workflow. The diagnostic did not create an appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the branch. The checked example used a synthetic minor and the client portal booking channel.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1679",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/inquiries",
+      "feature": "Save a new inquiry and check its follow-up owner",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open New inquiry",
+        "Record the contact and source",
+        "Select Save inquiry"
+      ],
+      "steps": [
+        "Open Inquiries for the intended brand. Find New inquiry and confirm the selected brand.",
+        "Enter the inquiry name and a mobile number or email, then choose the source. Record only operational information needed for follow-up.",
+        "Review the details, select Save inquiry, and read the confirmation about the follow-up owner."
+      ],
+      "result": "One new inquiry was saved in the checked brand. Its creator was the follow-up owner.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1680",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/inquiries",
+      "feature": "Save a follow-up status and due date on an inquiry",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the exact inquiry in the selected brand",
+        "Choose Follow-up and set the date",
+        "Check the result after reopening"
+      ],
+      "steps": [
+        "In Inquiries, locate the existing entry and check the scope and current status before editing.",
+        "Choose Follow-up, enter the intended next follow-up date, and use Save in that row.",
+        "Check Inquiry status updated. Reopen the same branch and inquiry to verify the due date shown in the row."
+      ],
+      "result": "The checked inquiry retained the follow-up status and exact due date after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand. The inquiry is already saved.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
+    },
+    {
+      "key": "booking-diagnostics-and-readiness-visual-guide-1681",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/inquiries",
+      "feature": "Recognize an unchanged inquiry status save",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the existing inquiry",
+        "Check Save in the inquiry row",
+        "Read No status changes to save"
+      ],
+      "steps": [
+        "Open Inquiries for the correct clinic brand and locate the exact entry.",
+        "Use the row’s Save action for status and date updates. The checked example used it while the original values remained selected.",
+        "If No status changes to save appears, review the exact status and date before repeating the action."
+      ],
+      "result": "The unchanged selection remained in the original status.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand. The inquiry is already saved and its status and due date are unchanged.",
+      "ui_labels": [
+        "Policy registry",
+        "Review change",
+        "Save override draft",
+        "Confirm change",
+        "Preview date range",
+        "Publish ready hours",
+        "Private professional biography",
+        "Save reviewed biography",
+        "Professional biography · Reviewed",
+        "Why can’t I book?",
+        "Run booking checks",
+        "Use the staff-assisted guardian workflow for a minor."
+      ]
     }
   ],
   "revised": "2 December 2026"

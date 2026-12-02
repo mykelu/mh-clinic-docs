@@ -97,6 +97,15 @@ Choose the professional and brand before updating **Accepted ages by brand**. In
 - Company administrator · [Save a professional’s accepted age range for one brand](../decks/persona-features/1671-company-administrator-save-a-professional-s-accepted-age-range-for-one-brand.md)
 - Company administrator · [Clear a professional’s saved age range for one brand](../decks/persona-features/1672-company-administrator-clear-a-professional-s-saved-age-range-for-one-brand.md)
 
+### Checked booking policy, dated hours and biography
+
+Check the company and brand before saving a policy draft. In Professional assignments, preview dates before publishing ready hours. In Professional profiles, save the reviewed biography for the exact professional.
+
+- Company administrator · [Review and save a scoped billing policy override draft](../decks/persona-features/1673-company-administrator-review-and-save-a-scoped-billing-policy-override-draft.md)
+- Company administrator · [Preview planned professional hours for a specific date range](../decks/persona-features/1674-company-administrator-preview-planned-professional-hours-for-a-specific-date-range.md)
+- Company administrator · [Publish ready professional hours after previewing the dates](../decks/persona-features/1675-company-administrator-publish-ready-professional-hours-after-previewing-the-dates.md)
+- Company administrator · [Save a reviewed private professional biography](../decks/persona-features/1676-company-administrator-save-a-reviewed-private-professional-biography.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

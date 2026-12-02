@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 277 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 270 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1921,6 +1921,56 @@
       "impact": "An administrator may leave one age filled or overlook the need to save after clearing the entries.",
       "suggested_next_action": "Make the clear action and resulting Unspecified state easy to find beside the saved range.",
       "evidence": "personas/01-company-and-branch-administrator.md#checked-professional-age-ranges-and-record-exports"
+    },
+    {
+      "id": "F-193",
+      "category": "A policy review can save a draft before any publication",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "For the checked Billing operating mode update, Review change displayed Save override draft. Confirm change saved the reviewed change as a draft.",
+      "impact": "The generic Confirm change action can be mistaken for publishing the change to the brand.",
+      "suggested_next_action": "Keep the draft state visible after confirmation and make the later publication action easy to identify.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-booking-policy-dated-hours-and-biography"
+    },
+    {
+      "id": "F-194",
+      "category": "A date-range preview and published professional hours have separate results",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked administrator previewed one ready planned window, then separately entered a publication reason and published it. The dated roster included that window afterward.",
+      "impact": "A team may tell clients that the hours are bookable as soon as the preview says ready.",
+      "suggested_next_action": "Distinguish ready to publish from published in the schedule and the readiness handoff.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-booking-policy-dated-hours-and-biography"
+    },
+    {
+      "id": "F-195",
+      "category": "The professional sees biography review status while the administrator keeps the reviewed text",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked administrator saved a reviewed private biography. The linked professional saw Professional biography · Reviewed after reloading the setup checklist.",
+      "impact": "A professional may expect the status to open the saved biography and need a clear contact for corrections.",
+      "suggested_next_action": "Explain where the reviewed text is maintained and who can resolve a professional’s update request.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-professional-biography-status"
+    },
+    {
+      "id": "F-196",
+      "category": "Booking diagnostics can direct the front desk to staff-assisted guardian enrollment",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The exact coordinator checked a synthetic minor with the client portal booking channel. The result displayed Use the staff-assisted guardian workflow for a minor and a link that kept the exact branch. The diagnostic created no appointment.",
+      "impact": "If staff read the diagnostic as a booking attempt, they may overlook the task that must happen first.",
+      "suggested_next_action": "Keep the guardian handoff and the current branch visible next to the diagnostic result.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-booking-diagnostics-and-guardian-handoff"
+    },
+    {
+      "id": "F-197",
+      "category": "Inquiries has separate actions for creating the inquiry and updating its status",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "Save inquiry created one inquiry and set its creator as the follow-up owner. The separate Save in the row retained the changed follow-up status and date. With no changes, the same row displayed No status changes to save.",
+      "impact": "A new coordinator can confuse saving the inquiry with scheduling a follow-up and miss the date.",
+      "suggested_next_action": "Label the row action with the status or date it changes and make the current follow-up owner easy to find.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-booking-diagnostics-and-guardian-handoff"
     }
   ]
 }

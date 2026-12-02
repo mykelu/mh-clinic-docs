@@ -80,6 +80,15 @@ Use these three-step guides to find the checked coordinator workspace, read its 
 
 ---
 
+### Checked booking diagnostics and guardian handoff
+
+Use **Why can’t I book?** in the intended brand’s Appointments workspace. **Run booking checks** can explain a prerequisite. The checked minor scenario pointed to staff-assisted guardian enrollment. In Inquiries, use Save inquiry to create the entry and the row’s Save to update an existing follow-up.
+
+- Front desk coordinator · [Run booking checks and find the staff-assisted guardian path](../decks/persona-features/1678-coordinator-run-booking-checks-and-find-the-staff-assisted-guardian-path.md)
+- Front desk coordinator · [Save a new inquiry and check its follow-up owner](../decks/persona-features/1679-coordinator-save-a-new-inquiry-and-check-its-follow-up-owner.md)
+- Front desk coordinator · [Save a follow-up status and due date on an inquiry](../decks/persona-features/1680-coordinator-save-a-follow-up-status-and-due-date-on-an-inquiry.md)
+- Front desk coordinator · [Recognize an unchanged inquiry status save](../decks/persona-features/1681-coordinator-recognize-an-unchanged-inquiry-status-save.md)
+
 ## 3. Visual Workspace Reference
 
 ![8-Gate Booking Simulator and 7-Step Aventus HMO Workflow](../assets/visuals/eight-gate-booking-flow.svg)

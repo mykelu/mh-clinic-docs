@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-04` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-04` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -74,6 +74,12 @@ The [short deck library](../decks/04-persona-feature-library.md) separates savin
 *Synthetic training capture, November 2026. Submission confirms client receipt, not completed clinical review or evaluation release.*
 
 ---
+
+### Checked professional biography status
+
+Open **Getting started and readiness** within My schedule. The checked clinician saw **Professional biography · Reviewed** after the administrator’s review.
+
+- Psychologist · [Find the reviewed biography status in your professional setup](../decks/persona-features/1677-psychologist-find-the-reviewed-biography-status-in-your-professional-setup.md)
 
 ## 4. Compliance Guardrails (`RA 10029`)
 - An `RPm` account **cannot** unilaterally sign and release a final psychological diagnosis or evaluation report; the system enforces `RPsy` co-signature.

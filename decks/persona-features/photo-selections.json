@@ -199659,5 +199659,928 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-registry-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "43aa120ff806f3bc140637ad307e9b288248724ba1b60264bc7500add748afe0",
+    "alt": "Policy registry",
+    "guide_features": [
+      "Review and save a scoped billing policy override draft"
+    ],
+    "guide_steps": {
+      "Review and save a scoped billing policy override draft": 1
+    },
+    "guide_phases": {
+      "Review and save a scoped billing policy override draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-review-change-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e488d914b27608ee98f7236d544607440146665eb89008183865a8ec3506f8fc",
+    "alt": "Review change",
+    "guide_features": [
+      "Review and save a scoped billing policy override draft"
+    ],
+    "guide_steps": {
+      "Review and save a scoped billing policy override draft": 2
+    },
+    "guide_phases": {
+      "Review and save a scoped billing policy override draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-confirm-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e3d4c5e65d1f2f6cdb858e73fd04aaa767bcf692f4925952cbfff57bb27c10b",
+    "alt": "Confirm change",
+    "guide_features": [
+      "Review and save a scoped billing policy override draft"
+    ],
+    "guide_steps": {
+      "Review and save a scoped billing policy override draft": 3
+    },
+    "guide_phases": {
+      "Review and save a scoped billing policy override draft": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-override-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d00156b9bbbc5518249cc0de6ef5cbc9b9b5c2b8d9f0c8fac38ee5b7b0b8bd8",
+    "alt": "Save override draft",
+    "guide_features": [
+      "Review and save a scoped billing policy override draft"
+    ],
+    "guide_steps": {
+      "Review and save a scoped billing policy override draft": 0
+    },
+    "guide_phases": {
+      "Review and save a scoped billing policy override draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-billing-policy-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "381745026448414a99ef40ed570aefa10b63d2f28b247e93c1a160cf77e765cd",
+    "alt": "Billing operating mode",
+    "guide_features": [
+      "Review and save a scoped billing policy override draft"
+    ],
+    "guide_steps": {
+      "Review and save a scoped billing policy override draft": 0
+    },
+    "guide_phases": {
+      "Review and save a scoped billing policy override draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-schedules",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a3830bde62f66acf953c8b55ccde9646e6c765b591829d74b94fd74816067f12",
+    "alt": "Professional assignments",
+    "guide_features": [
+      "Preview planned professional hours for a specific date range"
+    ],
+    "guide_steps": {
+      "Preview planned professional hours for a specific date range": 1
+    },
+    "guide_phases": {
+      "Preview planned professional hours for a specific date range": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-schedule-preview-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-schedules",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c0764976cf8b9c5677a141ccf59034cb6917b598b540b9cd94afdf14bad66d2c",
+    "alt": "Preview date range",
+    "guide_features": [
+      "Preview planned professional hours for a specific date range"
+    ],
+    "guide_steps": {
+      "Preview planned professional hours for a specific date range": 2
+    },
+    "guide_phases": {
+      "Preview planned professional hours for a specific date range": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-schedule-preview-ready-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-schedules",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28886d4c13931354e5667c3879cc3afef56f3cca1c08d926fdce2b1525739122",
+    "alt": "1 of 1 planned windows are ready.",
+    "guide_features": [
+      "Preview planned professional hours for a specific date range",
+      "Publish ready professional hours after previewing the dates"
+    ],
+    "guide_steps": {
+      "Preview planned professional hours for a specific date range": 3,
+      "Publish ready professional hours after previewing the dates": 1
+    },
+    "guide_phases": {
+      "Preview planned professional hours for a specific date range": [
+        "action"
+      ],
+      "Publish ready professional hours after previewing the dates": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-schedule-publish-button-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-schedules",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dc66fcaaf44979b775dd3d5ea6e06d4f3b9002109470bc326405f207b5c2cbbe",
+    "alt": "Publish ready hours",
+    "guide_features": [
+      "Preview planned professional hours for a specific date range",
+      "Publish ready professional hours after previewing the dates"
+    ],
+    "guide_steps": {
+      "Preview planned professional hours for a specific date range": 0,
+      "Publish ready professional hours after previewing the dates": 2
+    },
+    "guide_phases": {
+      "Preview planned professional hours for a specific date range": [
+        "result"
+      ],
+      "Publish ready professional hours after previewing the dates": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-schedule-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-schedules",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7e60b6ca35c321866e8b020ba3d795f88c9064bdcec9dc56cb0b88f73a6ebd70",
+    "alt": "Published 1 planned window(s) for 2026-12-12 through 2026-12-12.",
+    "guide_features": [
+      "Publish ready professional hours after previewing the dates"
+    ],
+    "guide_steps": {
+      "Publish ready professional hours after previewing the dates": 3
+    },
+    "guide_phases": {
+      "Publish ready professional hours after previewing the dates": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-schedule-ready-profile-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b7b8d0f7749949cb73fcfb9ef0841d16c1a275fbf1fd5797504a68208df46cb9",
+    "alt": "6/6 configured booking checks passed",
+    "guide_features": [
+      "Publish ready professional hours after previewing the dates"
+    ],
+    "guide_steps": {
+      "Publish ready professional hours after previewing the dates": 0
+    },
+    "guide_phases": {
+      "Publish ready professional hours after previewing the dates": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-admin-profiles-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b979fca809202973d182cc78d0ca7730d706d7325f5025b52f538d0cc76bd93b",
+    "alt": "Professional profiles",
+    "guide_features": [
+      "Save a reviewed private professional biography"
+    ],
+    "guide_steps": {
+      "Save a reviewed private professional biography": 1
+    },
+    "guide_phases": {
+      "Save a reviewed private professional biography": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-admin-biography-summary-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dd523fe7b6a6834e6dec28654730b465c3eed0661cc0844e248c32fc039afd44",
+    "alt": "Private professional biography",
+    "guide_features": [
+      "Save a reviewed private professional biography"
+    ],
+    "guide_steps": {
+      "Save a reviewed private professional biography": 2
+    },
+    "guide_phases": {
+      "Save a reviewed private professional biography": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-admin-save-biography-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c788d0726488e2976a51a014d74e7144851468c3f55c247660ca169ade4e0e18",
+    "alt": "Save reviewed biography",
+    "guide_features": [
+      "Save a reviewed private professional biography"
+    ],
+    "guide_steps": {
+      "Save a reviewed private professional biography": 3
+    },
+    "guide_phases": {
+      "Save a reviewed private professional biography": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-admin-biography-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b254aef8488aacdb1575ca6e365bbc5b8f0e46f30e5fa9b6777afdbf87e70c5e",
+    "alt": "Reviewed biography saved.",
+    "guide_features": [
+      "Save a reviewed private professional biography"
+    ],
+    "guide_steps": {
+      "Save a reviewed private professional biography": 0
+    },
+    "guide_phases": {
+      "Save a reviewed private professional biography": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-professional-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Find the reviewed biography status in your professional setup"
+    ],
+    "guide_steps": {
+      "Find the reviewed biography status in your professional setup": 1
+    },
+    "guide_phases": {
+      "Find the reviewed biography status in your professional setup": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-professional-readiness-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "94c9547b9826aea3546f2d9fdb00cbe9d8d6526086a1375614576085802961a2",
+    "alt": "Getting started and readiness",
+    "guide_features": [
+      "Find the reviewed biography status in your professional setup"
+    ],
+    "guide_steps": {
+      "Find the reviewed biography status in your professional setup": 2
+    },
+    "guide_phases": {
+      "Find the reviewed biography status in your professional setup": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-professional-reviewed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "93755243fce3bdc3fba5c6ed70f49c70ed5211e3798193300f9f382801261f5b",
+    "alt": "Professional biography · Reviewed",
+    "guide_features": [
+      "Find the reviewed biography status in your professional setup"
+    ],
+    "guide_steps": {
+      "Find the reviewed biography status in your professional setup": 3
+    },
+    "guide_phases": {
+      "Find the reviewed biography status in your professional setup": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-reveal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2d011c8c7d9d435e56794627e44a402137c387526d9f0785747d278354cd7f15",
+    "alt": "Why can’t I book?",
+    "guide_features": [
+      "Run booking checks and find the staff-assisted guardian path"
+    ],
+    "guide_steps": {
+      "Run booking checks and find the staff-assisted guardian path": 1
+    },
+    "guide_phases": {
+      "Run booking checks and find the staff-assisted guardian path": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-run-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d61504b4b1cab57211c7991e45940e6d4e83ab156e231bffc07e7006ace04c5",
+    "alt": "Run booking checks",
+    "guide_features": [
+      "Run booking checks and find the staff-assisted guardian path"
+    ],
+    "guide_steps": {
+      "Run booking checks and find the staff-assisted guardian path": 2
+    },
+    "guide_phases": {
+      "Run booking checks and find the staff-assisted guardian path": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-guardian-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3ec987434636ce8d25cdd71b5bf9a6c4650585154dd2b9ce56ad843ff393c87",
+    "alt": "Use the staff-assisted guardian workflow for a minor.",
+    "guide_features": [
+      "Run booking checks and find the staff-assisted guardian path"
+    ],
+    "guide_steps": {
+      "Run booking checks and find the staff-assisted guardian path": 3
+    },
+    "guide_phases": {
+      "Run booking checks and find the staff-assisted guardian path": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-guardian-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41460cc55099682c413fd2c1ba204d6b8e96dd280fef0ee422cf3320ded67a10",
+    "alt": "Review in workspace",
+    "guide_features": [
+      "Run booking checks and find the staff-assisted guardian path"
+    ],
+    "guide_steps": {
+      "Run booking checks and find the staff-assisted guardian path": 0
+    },
+    "guide_phases": {
+      "Run booking checks and find the staff-assisted guardian path": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-new-inquiry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "824c31134242d7fcb68ff6fcfe2318cee8de973d177a94b43ea15a8e74256fd4",
+    "alt": "New inquiry",
+    "guide_features": [
+      "Save a new inquiry and check its follow-up owner"
+    ],
+    "guide_steps": {
+      "Save a new inquiry and check its follow-up owner": 1
+    },
+    "guide_phases": {
+      "Save a new inquiry and check its follow-up owner": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-contact-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0df72d5433994bad44e7118054df109fdadecd59327a562b5597f15c58798285",
+    "alt": "Enter a mobile number or email address so the team can follow up.",
+    "guide_features": [
+      "Save a new inquiry and check its follow-up owner"
+    ],
+    "guide_steps": {
+      "Save a new inquiry and check its follow-up owner": 2
+    },
+    "guide_phases": {
+      "Save a new inquiry and check its follow-up owner": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-save-inquiry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bb81536a23820f8bc922f6254ec9a041f7fbdc364a184a807ff38ee0d2fcc790",
+    "alt": "Save inquiry",
+    "guide_features": [
+      "Save a new inquiry and check its follow-up owner"
+    ],
+    "guide_steps": {
+      "Save a new inquiry and check its follow-up owner": 3
+    },
+    "guide_phases": {
+      "Save a new inquiry and check its follow-up owner": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-inquiry-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d70ffaa152a8e25cff813d56da69f6e4159828bfbcf87ef02ac3b23375be9e6c",
+    "alt": "Inquiry saved. The creator is the follow-up owner.",
+    "guide_features": [
+      "Save a new inquiry and check its follow-up owner"
+    ],
+    "guide_steps": {
+      "Save a new inquiry and check its follow-up owner": 0
+    },
+    "guide_phases": {
+      "Save a new inquiry and check its follow-up owner": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-inquiries-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3410ad0409a417252839755c4fdf4d2ceef54d3e451883cf5050e89012df7465",
+    "alt": "Inquiries",
+    "guide_features": [
+      "Save a new inquiry and check its follow-up owner",
+      "Save a follow-up status and due date on an inquiry",
+      "Recognize an unchanged inquiry status save"
+    ],
+    "guide_steps": {
+      "Save a new inquiry and check its follow-up owner": 0,
+      "Save a follow-up status and due date on an inquiry": 1,
+      "Recognize an unchanged inquiry status save": 1
+    },
+    "guide_phases": {
+      "Save a new inquiry and check its follow-up owner": [
+        "form"
+      ],
+      "Save a follow-up status and due date on an inquiry": [
+        "entry"
+      ],
+      "Recognize an unchanged inquiry status save": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-owner-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2ef82d9e7315c0ac857640e66989bcc8f9812d6650fae19aab9aca225a82386b",
+    "alt": "Follow-up owner defaults to the coordinator who captures the inquiry.",
+    "guide_features": [
+      "Save a new inquiry and check its follow-up owner"
+    ],
+    "guide_steps": {
+      "Save a new inquiry and check its follow-up owner": 0
+    },
+    "guide_phases": {
+      "Save a new inquiry and check its follow-up owner": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-save-follow-up-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "104fcf1a76a18e421d2b0ed6a978a1d0d5089980809dbf540df190c0d2915da2",
+    "alt": "Save",
+    "guide_features": [
+      "Save a follow-up status and due date on an inquiry",
+      "Recognize an unchanged inquiry status save"
+    ],
+    "guide_steps": {
+      "Save a follow-up status and due date on an inquiry": 2,
+      "Recognize an unchanged inquiry status save": 2
+    },
+    "guide_phases": {
+      "Save a follow-up status and due date on an inquiry": [
+        "form"
+      ],
+      "Recognize an unchanged inquiry status save": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-follow-up-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b19d51f78848fa9e67902aeb90877557983122321a572f17df2560b68e37eb00",
+    "alt": "Inquiry status updated.",
+    "guide_features": [
+      "Save a follow-up status and due date on an inquiry"
+    ],
+    "guide_steps": {
+      "Save a follow-up status and due date on an inquiry": 3
+    },
+    "guide_phases": {
+      "Save a follow-up status and due date on an inquiry": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-follow-up-due-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "53a131409fc10e15fdd296aca23905517b09e8554d56005799ffc8d7be5c3f2d",
+    "alt": "Due Dec 6, 2026",
+    "guide_features": [
+      "Save a follow-up status and due date on an inquiry"
+    ],
+    "guide_steps": {
+      "Save a follow-up status and due date on an inquiry": 0
+    },
+    "guide_phases": {
+      "Save a follow-up status and due date on an inquiry": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/booking-diagnostics-and-readiness-no-change-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/inquiries",
+    "guide_routes": [
+      "/staff/inquiries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9d186ab6cc21a005a5f273bbaaae44ca11a3c3a9588bbda9f9466f3454ef1aae",
+    "alt": "No status changes to save.",
+    "guide_features": [
+      "Recognize an unchanged inquiry status save"
+    ],
+    "guide_steps": {
+      "Recognize an unchanged inquiry status save": 3
+    },
+    "guide_phases": {
+      "Recognize an unchanged inquiry status save": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]
