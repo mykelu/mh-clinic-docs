@@ -45218,80 +45218,49 @@
     "exported": true
   },
   {
-    "plan_key": "a558a5906b2431f067eb",
-    "id": null,
+    "plan_key": "0f58186a3a1633d7f052",
+    "id": "MHD-DCK-1970",
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
     "application": "Clinic",
     "area": "Professional and clinical work",
-    "feature": "Medication reconciliation",
+    "feature": "Ask the prescribing team to reconcile medication for an assigned case",
     "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
     "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1970-ihc-professional-ask-the-prescribing-team-to-reconcile-medication-for-an-assigned-case.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
   },
   {
-    "plan_key": "f4773b42e484c34fde3e",
-    "id": null,
+    "plan_key": "72172f7346946844191f",
+    "id": "MHD-DCK-1971",
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
     "application": "Clinic",
     "area": "Professional and clinical work",
-    "feature": "Sign and record medication status — Medication reconciliation",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bd9342639fc6ba57351e",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Prescription",
+    "feature": "Open an issued prescription from assigned Clinical history",
     "route": "/professional/clients/[clientId]/documents/[documentId]/print",
     "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1971-ihc-professional-open-an-issued-prescription-from-assigned-clinical-history.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
   }
 ]

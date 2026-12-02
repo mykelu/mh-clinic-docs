@@ -174,6 +174,13 @@ Use the exact invited account to activate the pre-approved brand. The separate c
 - Institutional counselor · [Check where to record concerns for an in-house appointment](../decks/persona-features/1968-ihc-professional-check-where-to-record-concerns-for-an-in-house-appointment.md)
 - Institutional counselor · [Check where to direct an institutional benefit decision](../decks/persona-features/1969-ihc-professional-check-where-to-direct-an-institutional-benefit-decision.md)
 
+### Checked institutional prescription handoffs
+
+Use the assigned clinical history to open an issued prescription when the print link is available. Ask the prescribing team for the separate medication reconciliation workflow.
+
+- Institutional counselor · [Ask the prescribing team to reconcile medication for an assigned case](../decks/persona-features/1970-ihc-professional-ask-the-prescribing-team-to-reconcile-medication-for-an-assigned-case.md)
+- Institutional counselor · [Open an issued prescription from assigned Clinical history](../decks/persona-features/1971-ihc-professional-open-an-issued-prescription-from-assigned-clinical-history.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

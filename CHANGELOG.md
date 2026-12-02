@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Institutional prescription handoffs
+
+Wiki revision `d9c6aec7774b1f807b11776ec23aae2c063b923f`.
+
+- Added 2 checked guides for institutional prescription print and medication reconciliation handoffs.
+- Coverage is 1,968 of 1,968 checked paths, with 0 pending. The findings register contains 304 entries.
+
 ## 2 December 2026: Guardian, institutional and specialty handoffs
 
 Wiki revision `0dcf6db56a67e827037784f153e8cb13e292752e`.

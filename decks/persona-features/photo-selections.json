@@ -231788,5 +231788,181 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9f46b315fc0c80e76516dd73f97e6a69d8ecbe9fd3d09340b3a42cbd6a213b48",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Ask the prescribing team to reconcile medication for an assigned case",
+      "Open an issued prescription from assigned Clinical history"
+    ],
+    "guide_steps": {
+      "Ask the prescribing team to reconcile medication for an assigned case": 1,
+      "Open an issued prescription from assigned Clinical history": 1
+    },
+    "guide_phases": {
+      "Ask the prescribing team to reconcile medication for an assigned case": [
+        "entry"
+      ],
+      "Open an issued prescription from assigned Clinical history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Ask the prescribing team to reconcile medication for an assigned case"
+    ],
+    "guide_steps": {
+      "Ask the prescribing team to reconcile medication for an assigned case": 2
+    },
+    "guide_phases": {
+      "Ask the prescribing team to reconcile medication for an assigned case": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-medication-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Ask the prescribing team to reconcile medication for an assigned case"
+    ],
+    "guide_steps": {
+      "Ask the prescribing team to reconcile medication for an assigned case": 3
+    },
+    "guide_phases": {
+      "Ask the prescribing team to reconcile medication for an assigned case": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-print-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82d6383a9362e0c3089c96984d0a60b873a6ca3706ed7e34bfc544a918f0e0bd",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open an issued prescription from assigned Clinical history"
+    ],
+    "guide_steps": {
+      "Open an issued prescription from assigned Clinical history": 2
+    },
+    "guide_phases": {
+      "Open an issued prescription from assigned Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65ce05f7af048d31d6e94572b8b464ee9a9530566cab63d29b88e1af74c1ca0e",
+    "alt": "Prescription",
+    "guide_features": [
+      "Open an issued prescription from assigned Clinical history"
+    ],
+    "guide_steps": {
+      "Open an issued prescription from assigned Clinical history": 3
+    },
+    "guide_phases": {
+      "Open an issued prescription from assigned Clinical history": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dec0f9165622f6e8e2e73668eb6bfac3774e9590130576a07f862b99c2830fa",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Open an issued prescription from assigned Clinical history"
+    ],
+    "guide_steps": {
+      "Open an issued prescription from assigned Clinical history": 0
+    },
+    "guide_phases": {
+      "Open an issued prescription from assigned Clinical history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

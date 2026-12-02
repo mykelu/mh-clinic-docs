@@ -20732,6 +20732,50 @@
         "variant": "review"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a558a5906b2431f067eb",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "f4773b42e484c34fde3e",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Ask the prescribing team to reconcile medication for an assigned case",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bd9342639fc6ba57351e",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Open an issued prescription from assigned Clinical history",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

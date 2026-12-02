@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1966 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1968 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -27525,6 +27525,34 @@
       "walkthrough_steps": "Identify the exact visit and confirm whether it is in-house or covered by a sponsor. | The checked no-charge visit used the institutional calendar and notes route. | If a sponsor decision is needed, check the case with the clinic team that handles sponsored attendance and settlement.",
       "persona_guide": "personas/05-counselor-and-ihc-specialist.md",
       "deck": "decks/persona-features/1969-ihc-professional-check-where-to-direct-an-institutional-benefit-decision.md"
+    },
+    {
+      "key": "institutional-prescription-handoffs-visual-guide-1970",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Ask the prescribing team to reconcile medication for an assigned case",
+      "variant": "review",
+      "observation_type": "Verified institutional prescription handoff",
+      "recorded_context_and_limits": "The exact prescription was issued for a fictional institution case. The checked counselor had a separate verified assignment.",
+      "checked_expected_result": "The checked counselor could open the assigned clinical history. The exact medication reconciliation workspace and Sign and record medication status were unavailable.",
+      "walkthrough_steps": "Confirm the client and the intended issued prescription in your authorized workspace. | In the checked institution scope the workspace showed This page isn’t available. | Ask the prescribing team which authorized operator can record medication status for this document.",
+      "persona_guide": "personas/05-counselor-and-ihc-specialist.md",
+      "deck": "decks/persona-features/1970-ihc-professional-ask-the-prescribing-team-to-reconcile-medication-for-an-assigned-case.md"
+    },
+    {
+      "key": "institutional-prescription-handoffs-visual-guide-1971",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open an issued prescription from assigned Clinical history",
+      "variant": "review",
+      "observation_type": "Verified institutional prescription handoff",
+      "recorded_context_and_limits": "The checked counselor had assigned care in the same institution. A separately qualified prescriber had already issued this synthetic prescription.",
+      "checked_expected_result": "The checked institutional counselor saw the print link and opened the exact issued Prescription page.",
+      "walkthrough_steps": "Confirm the intended client and issued prescription under your current care assignment. | Find the existing print link under Document signatures and issuance. | Use the clinic’s approved disclosure process before sharing the copy with an intended recipient.",
+      "persona_guide": "personas/05-counselor-and-ihc-specialist.md",
+      "deck": "decks/persona-features/1971-ihc-professional-open-an-issued-prescription-from-assigned-clinical-history.md"
     }
   ]
 }

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,966 / 1,969 checked task paths (99.8%)**, 8,018 reviewed images and 3 pending Clinic candidates. Use the [1,966-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,968 / 1,968 checked task paths (100.0%)**, 8,024 reviewed images and 0 pending Clinic candidates. Use the [1,968-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -323,6 +323,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-301](#f-301) | The checked crisis helpline desk opened under company administrator access | Observed workflow · Verified in GCP QA | High |
 | [F-302](#f-302) | The institutional result remained under the designated psychologist after release | Observed workflow · Verified in GCP QA | Medium |
 | [F-303](#f-303) | The confirmed in-house visit uses a different workflow from sponsored attendance | Observed workflow · Verified in GCP QA | Medium |
+| [F-304](#f-304) | Prescription print was readable while medication reconciliation was unavailable | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -546,7 +547,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 3 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan has no pending candidates. Guide notes and findings identify the prerequisites and scope of each checked case, including additional or exceptional paths that still warrant separate verification.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3961,6 +3962,18 @@ Reader or process impact. A counselor may look for sponsor fields on a no-charge
 Suggested next action. Identify the appointment program near its action list. Explain when the assigned professional records a sponsored concern and which staff role owns a sponsored benefit decision.
 
 [Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-encounter-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-open-session-notes-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-acceptance-and-clinical-handoffs).
+
+### F-304
+
+**Prescription print was readable while medication reconciliation was unavailable** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked institutional counselor could open Clinical history and the exact issued prescription print view. Medication reconciliation was unavailable, and the status signing action did not appear.
+
+Reader or process impact. An assigned counselor may see the issued prescription and assume the same assignment permits recording medication status.
+
+Suggested next action. Explain the difference between reading the issued copy and maintaining the reconciled medication status. Point the counselor to the role that can perform reconciliation.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-print-link-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-medication-result-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-prescription-handoffs).
 
 ## 4. Record findings during every remaining walkthrough
 

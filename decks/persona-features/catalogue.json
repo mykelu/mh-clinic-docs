@@ -88016,6 +88016,72 @@
         "IHC Today",
         "Open session notes"
       ]
+    },
+    {
+      "key": "institutional-prescription-handoffs-visual-guide-1970",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Ask the prescribing team to reconcile medication for an assigned case",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the assigned Clinical history",
+        "Check Medication reconciliation availability",
+        "Use the approved prescribing handoff"
+      ],
+      "steps": [
+        "Confirm the client and the intended issued prescription in your authorized workspace.",
+        "In the checked institution scope the workspace showed This page isn’t available.",
+        "Ask the prescribing team which authorized operator can record medication status for this document."
+      ],
+      "result": "The checked counselor could open the assigned clinical history. The exact medication reconciliation workspace and Sign and record medication status were unavailable.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The exact prescription was issued for a fictional institution case. The checked counselor had a separate verified assignment.",
+      "ui_labels": [
+        "Clinical history",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "institutional-prescription-handoffs-visual-guide-1971",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open an issued prescription from assigned Clinical history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the assigned Clinical history",
+        "Select Print / Save as PDF",
+        "Check the Prescription heading on the issued copy"
+      ],
+      "steps": [
+        "Confirm the intended client and issued prescription under your current care assignment.",
+        "Find the existing print link under Document signatures and issuance.",
+        "Use the clinic’s approved disclosure process before sharing the copy with an intended recipient."
+      ],
+      "result": "The checked institutional counselor saw the print link and opened the exact issued Prescription page.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked counselor had assigned care in the same institution. A separately qualified prescriber had already issued this synthetic prescription.",
+      "ui_labels": [
+        "Clinical history",
+        "Print / Save as PDF",
+        "Prescription"
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 3 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan has no pending candidates. Guide notes and findings identify the prerequisites and scope of each checked case, including additional or exceptional paths that still warrant separate verification.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -3031,6 +3031,16 @@
       "impact": "A counselor may look for sponsor fields on a no-charge institutional visit or assume that they adjudicate a sponsored benefit from the clinical workflow.",
       "suggested_next_action": "Identify the appointment program near its action list. Explain when the assigned professional records a sponsored concern and which staff role owns a sponsored benefit decision.",
       "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-acceptance-and-clinical-handoffs"
+    },
+    {
+      "id": "F-304",
+      "category": "Prescription print was readable while medication reconciliation was unavailable",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked institutional counselor could open Clinical history and the exact issued prescription print view. Medication reconciliation was unavailable, and the status signing action did not appear.",
+      "impact": "An assigned counselor may see the issued prescription and assume the same assignment permits recording medication status.",
+      "suggested_next_action": "Explain the difference between reading the issued copy and maintaining the reconciled medication status. Point the counselor to the role that can perform reconciliation.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-prescription-handoffs"
     }
   ]
 }
