@@ -257,6 +257,19 @@ The checked specialty roles could see their confirmed visits in My schedule. The
 - [Lifestyle medicine physician — Check medication reconciliation access after an assigned specialty visit](../decks/persona-features/1456-lifestyle-medicine-physician-check-medication-reconciliation-access-after-an-assigned-specia.md)
 - [Lifestyle medicine physician — Check issued prescription print access after an assigned specialty visit](../decks/persona-features/1457-lifestyle-medicine-physician-check-issued-prescription-print-access-after-an-assigned-specia.md)
 
+### Checked certificate verification access for assigned professionals
+
+The checked issuer could open Certificate verification from the issued certificate. Four other treating accounts could open the print view but had no verification link. Four checked specialty appointments did not make the issued print or verification page available. Ask the issuing clinician to request client permission if verification is needed.
+
+- [Psychologist — Check access to another clinician’s certificate verification](../decks/persona-features/1458-psychologist-check-access-to-another-clinician-s-certificate-verification.md)
+- [Psychiatrist — Check access to another clinician’s certificate verification](../decks/persona-features/1459-psychiatrist-check-access-to-another-clinician-s-certificate-verification.md)
+- [Counselor — Check access to another clinician’s certificate verification](../decks/persona-features/1460-counselor-check-access-to-another-clinician-s-certificate-verification.md)
+- [Coach — Check access to another clinician’s certificate verification](../decks/persona-features/1461-coach-check-access-to-another-clinician-s-certificate-verification.md)
+- [Neurologist — Check access to another clinician’s certificate verification](../decks/persona-features/1462-neurologist-check-access-to-another-clinician-s-certificate-verification.md)
+- [Registered nutritionist-dietitian — Check access to another clinician’s certificate verification](../decks/persona-features/1463-dietitian-check-access-to-another-clinician-s-certificate-verification.md)
+- [Medical acupuncturist — Check access to another clinician’s certificate verification](../decks/persona-features/1464-acupuncturist-check-access-to-another-clinician-s-certificate-verification.md)
+- [Lifestyle medicine physician — Check access to another clinician’s certificate verification](../decks/persona-features/1465-lifestyle-medicine-physician-check-access-to-another-clinician-s-certificate-verification.md)
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

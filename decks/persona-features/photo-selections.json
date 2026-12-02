@@ -179358,5 +179358,909 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychologist-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "093fd106c1ae976b331e6f9b8fa0f858dfb0b8bd5ff2a95ab7b641d5ba41153f",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 1
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychologist-print-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fcb90608f17caa81524b4e9543accc23ef46610c83a4c12710435827d7c87354",
+    "alt": "Synthetic supervised certificate for exact browser visit",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 2
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychologist-verification-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 3
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychologist-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e636e2c94499dee754f2f139259e9e35d81268a5bc3082cc096a8799471b76",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 0
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychiatrist-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "093fd106c1ae976b331e6f9b8fa0f858dfb0b8bd5ff2a95ab7b641d5ba41153f",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 1
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychiatrist-print-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fcb90608f17caa81524b4e9543accc23ef46610c83a4c12710435827d7c87354",
+    "alt": "Synthetic supervised certificate for exact browser visit",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 2
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychiatrist-verification-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 3
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychiatrist-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e636e2c94499dee754f2f139259e9e35d81268a5bc3082cc096a8799471b76",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 0
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-counselor-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "093fd106c1ae976b331e6f9b8fa0f858dfb0b8bd5ff2a95ab7b641d5ba41153f",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 1
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-counselor-print-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fcb90608f17caa81524b4e9543accc23ef46610c83a4c12710435827d7c87354",
+    "alt": "Synthetic supervised certificate for exact browser visit",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 2
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-counselor-verification-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 3
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-counselor-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e636e2c94499dee754f2f139259e9e35d81268a5bc3082cc096a8799471b76",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 0
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "093fd106c1ae976b331e6f9b8fa0f858dfb0b8bd5ff2a95ab7b641d5ba41153f",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 1
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-print-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fcb90608f17caa81524b4e9543accc23ef46610c83a4c12710435827d7c87354",
+    "alt": "Synthetic supervised certificate for exact browser visit",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 2
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-verification-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 3
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-document-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "12e636e2c94499dee754f2f139259e9e35d81268a5bc3082cc096a8799471b76",
+    "alt": "Document signatures and issuance",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 0
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-neurologist-assigned-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 1
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-neurologist-print-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 2
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-neurologist-verification-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 3
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-neurologist-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 0
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-dietitian-assigned-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 1
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-dietitian-print-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 2
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-dietitian-verification-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 3
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-dietitian-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 0
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-acupuncturist-assigned-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 1
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-acupuncturist-print-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 2
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-acupuncturist-verification-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 3
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-acupuncturist-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 0
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-lifestyle-medicine-physician-assigned-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 1
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-lifestyle-medicine-physician-print-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 2
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-lifestyle-medicine-physician-verification-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 3
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-lifestyle-medicine-physician-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "issued certificate verification access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to another clinician’s certificate verification"
+    ],
+    "guide_steps": {
+      "Check access to another clinician’s certificate verification": 0
+    },
+    "guide_phases": {
+      "Check access to another clinician’s certificate verification": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

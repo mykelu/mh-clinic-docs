@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,454 / 1,874 checked task paths (77.6%)**, 6,205 reviewed images and 420 pending Clinic candidates. Use the [1,454-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,462 / 1,874 checked task paths (78.0%)**, 6,237 reviewed images and 412 pending Clinic candidates. Use the [1,462-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -166,6 +166,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-144](#f-144) | The first prescription review captures missed part of the action and its confirmation | Corrected capture · Documentation | Low |
 | [F-145](#f-145) | Issued prescription printing and medication reconciliation have different access requirements | Verified role boundary · Clinical Solutions and Documentation | Low |
 | [F-146](#f-146) | Specialty visit assignments can leave prescription workflows unavailable | Verified role boundary · Clinical Solutions and Engineering | Medium |
+| [F-147](#f-147) | Certificate verification link appeared only for the checked issuer | Verified role boundary · Clinical Solutions and Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -389,7 +390,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 420 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 412 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1920,6 +1921,18 @@ Reader or process impact. The schedule shows a valid assignment. The same generi
 Suggested next action. Confirm the intended access for each specialty, distinguish missing care access from an unavailable page where disclosure is appropriate, and give eligible roles the approved route for a prescription copy or prescriber handoff.
 
 [My schedule](assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-assigned-schedule-2026-12-02.png) · [Unavailable print view](assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-print-result-2026-12-02.png) · [Unavailable reconciliation](assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-medication-result-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-access-after-an-assigned-specialty-visit).
+
+### F-147
+
+**Certificate verification link appeared only for the checked issuer** · Verified role boundary · Clinical Solutions and Documentation. Suggested priority Low.
+
+Observed. Four checked clinicians with active care access could open the issued consultation certificate. Only its issuer saw the Certificate verification link. Four other checked specialty accounts saw their confirmed visits but could open neither the issued certificate nor its verification workspace.
+
+Reader or process impact. A clinician who can print another issuer’s certificate may have no on-page cue about whom to ask if someone needs permission to verify it.
+
+Suggested next action. Describe the separate issuer workflow beside the print guidance and explain how to contact the issuer through the approved care team process.
+
+[My schedule](assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-neurologist-assigned-schedule-2026-12-02.png) · [Printed certificate](assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychologist-print-outcome-2026-12-02.png) · [Unavailable verification](assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-psychologist-verification-outcome-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-access-for-assigned-professionals).
 
 ## 4. Record findings during every remaining walkthrough
 

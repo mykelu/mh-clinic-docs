@@ -70728,6 +70728,230 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
+    },
+    {
+      "key": "certificate-verification-access-by-assigned-role-1458",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check access to another clinician’s certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history",
+        "Open the issued certificate for printing",
+        "Contact the certificate issuer"
+      ],
+      "steps": [
+        "Locate the certificate under Document signatures and issuance in Clinical history.",
+        "Check the certificate’s heading in the print view. The checked account did not see the Certificate verification link.",
+        "Ask the issuer to request client permission. The verification workspace was unavailable to this account."
+      ],
+      "result": "This account could not request permission or issue a verification link for the checked certificate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have care access to a client with a certificate issued by another clinician."
+    },
+    {
+      "key": "certificate-verification-access-by-assigned-role-1459",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check access to another clinician’s certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history",
+        "Open the issued certificate for printing",
+        "Contact the certificate issuer"
+      ],
+      "steps": [
+        "Locate the certificate under Document signatures and issuance in Clinical history.",
+        "Check the certificate’s heading in the print view. The checked account did not see the Certificate verification link.",
+        "Ask the issuer to request client permission. The verification workspace was unavailable to this account."
+      ],
+      "result": "This account could not request permission or issue a verification link for the checked certificate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have care access to a client with a certificate issued by another clinician."
+    },
+    {
+      "key": "certificate-verification-access-by-assigned-role-1460",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check access to another clinician’s certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history",
+        "Open the issued certificate for printing",
+        "Contact the certificate issuer"
+      ],
+      "steps": [
+        "Locate the certificate under Document signatures and issuance in Clinical history.",
+        "Check the certificate’s heading in the print view. The checked account did not see the Certificate verification link.",
+        "Ask the issuer to request client permission. The verification workspace was unavailable to this account."
+      ],
+      "result": "This account could not request permission or issue a verification link for the checked certificate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have care access to a client with a certificate issued by another clinician."
+    },
+    {
+      "key": "certificate-verification-access-by-assigned-role-1461",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check access to another clinician’s certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Clinical history",
+        "Open the issued certificate for printing",
+        "Contact the certificate issuer"
+      ],
+      "steps": [
+        "Locate the certificate under Document signatures and issuance in Clinical history.",
+        "Check the certificate’s heading in the print view. The checked account did not see the Certificate verification link.",
+        "Ask the issuer to request client permission. The verification workspace was unavailable to this account."
+      ],
+      "result": "This account could not request permission or issue a verification link for the checked certificate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have care access to a client with a certificate issued by another clinician."
+    },
+    {
+      "key": "certificate-verification-access-by-assigned-role-1462",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check access to another clinician’s certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the assigned visit",
+        "Check access to the issued certificate",
+        "Contact the certificate issuer"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account could not open the issued certificate print view. Its Clinical history page was also unavailable.",
+        "Ask the issuer through your care team to follow the client’s permission process for certificate verification."
+      ],
+      "result": "This account could not request permission or issue a verification link for the checked certificate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have a confirmed specialty visit. The issued certificate belongs to another clinician in the checked example."
+    },
+    {
+      "key": "certificate-verification-access-by-assigned-role-1463",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check access to another clinician’s certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the assigned visit",
+        "Check access to the issued certificate",
+        "Contact the certificate issuer"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account could not open the issued certificate print view. Its Clinical history page was also unavailable.",
+        "Ask the issuer through your care team to follow the client’s permission process for certificate verification."
+      ],
+      "result": "This account could not request permission or issue a verification link for the checked certificate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have a confirmed specialty visit. The issued certificate belongs to another clinician in the checked example."
+    },
+    {
+      "key": "certificate-verification-access-by-assigned-role-1464",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check access to another clinician’s certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the assigned visit",
+        "Check access to the issued certificate",
+        "Contact the certificate issuer"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account could not open the issued certificate print view. Its Clinical history page was also unavailable.",
+        "Ask the issuer through your care team to follow the client’s permission process for certificate verification."
+      ],
+      "result": "This account could not request permission or issue a verification link for the checked certificate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have a confirmed specialty visit. The issued certificate belongs to another clinician in the checked example."
+    },
+    {
+      "key": "certificate-verification-access-by-assigned-role-1465",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check access to another clinician’s certificate verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find the assigned visit",
+        "Check access to the issued certificate",
+        "Contact the certificate issuer"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account could not open the issued certificate print view. Its Clinical history page was also unavailable.",
+        "Ask the issuer through your care team to follow the client’s permission process for certificate verification."
+      ],
+      "result": "This account could not request permission or issue a verification link for the checked certificate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have a confirmed specialty visit. The issued certificate belongs to another clinician in the checked example."
     }
   ],
   "revised": "2 December 2026"

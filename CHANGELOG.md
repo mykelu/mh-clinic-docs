@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Certificate verification access for assigned clinicians
+
+- Added 8 guides showing certificate verification access for a certificate issued by another clinician for 8 roles.
+- Coverage is 1,462 of 1,874 checked paths, with 412 pending. The findings register contains 147 entries.
+
 ## 2 December 2026: Issued prescription access after a specialty visit
 
 - Added 8 guides showing unavailable issued prescription print and medication reconciliation access after an assigned visit for 4 roles.

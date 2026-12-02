@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 420 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 412 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1461,6 +1461,16 @@
       "impact": "The schedule shows a valid assignment. The same generic message on three separate pages gives the professional little guidance on how to obtain the issued prescription or request a medication status change.",
       "suggested_next_action": "Confirm the intended access for each specialty, distinguish missing care access from an unavailable page where disclosure is appropriate, and give eligible roles the approved route for a prescription copy or prescriber handoff.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-access-after-an-assigned-specialty-visit"
+    },
+    {
+      "id": "F-147",
+      "category": "Certificate verification link appeared only for the checked issuer",
+      "status": "Verified role boundary · Clinical Solutions and Documentation",
+      "priority": "Low",
+      "observed": "Four checked clinicians with active care access could open the issued consultation certificate. Only its issuer saw the Certificate verification link. Four other checked specialty accounts saw their confirmed visits but could open neither the issued certificate nor its verification workspace.",
+      "impact": "A clinician who can print another issuer’s certificate may have no on-page cue about whom to ask if someone needs permission to verify it.",
+      "suggested_next_action": "Describe the separate issuer workflow beside the print guidance and explain how to contact the issuer through the approved care team process.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-access-for-assigned-professionals"
     }
   ]
 }

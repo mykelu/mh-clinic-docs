@@ -13511,6 +13511,158 @@
         "variant": "review"
       },
       "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "76a5e69fabb02b90d334",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check access to another clinician’s certificate verification",
+        "variant": "review"
+      },
+      "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "88fb37112d20929160f7",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check access to another clinician’s certificate verification",
+        "variant": "review"
+      },
+      "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "99898e14c7a8b0bc7c27",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check access to another clinician’s certificate verification",
+        "variant": "review"
+      },
+      "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "30df005ecf6df92bc41a",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check access to another clinician’s certificate verification",
+        "variant": "review"
+      },
+      "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2531aac75b296eb5b4e6",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check access to another clinician’s certificate verification",
+        "variant": "review"
+      },
+      "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cda90e63d2aee009216c",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check access to another clinician’s certificate verification",
+        "variant": "review"
+      },
+      "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e23066aa01d13dba7ee2",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check access to another clinician’s certificate verification",
+        "variant": "review"
+      },
+      "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f49b10b6b360d2108977",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check access to another clinician’s certificate verification",
+        "variant": "review"
+      },
+      "reason": "The assigned account could review its options for a certificate issued by another clinician. Issuer request and publication workflows remain separately tracked."
     }
   ]
 }
