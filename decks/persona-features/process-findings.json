@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 51 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 40 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2781,6 +2781,76 @@
       "impact": "A blank image leaves readers without evidence of which rule revision was published or retired.",
       "suggested_next_action": "Use the reopened release state in training images and compare the captured text with the exact saved result.",
       "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-nutrition-rule-retirement"
+    },
+    {
+      "id": "F-279",
+      "category": "Credential review reminds the administrator without changing appointment validity",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The qualification preview showed a UTC review due date and no validity limit. Leaving the preview before saving left the reminder absent and the qualification verified.",
+      "impact": "Administrators can confuse the reminder with the date that governs whether an appointment can end within the credential validity interval.",
+      "suggested_next_action": "Keep the UTC labels and reminder-only wording visible in the form, preview and saved history.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-administration-previews-and-setup"
+    },
+    {
+      "id": "F-280",
+      "category": "Pending responder MFA preparation leaves clinical roster activation separate",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked professional retained prepared setup version 1 after reload and had no active responder roster entry.",
+      "impact": "A saved pending version can be mistaken for completed MFA enrollment or active responsibility for alerts.",
+      "suggested_next_action": "Show the next owner and action next to the pending version when reviewing responder readiness.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-administration-previews-and-setup"
+    },
+    {
+      "id": "F-281",
+      "category": "Integration status and workspace mapping review use separate screens",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "Integration status showed Check current status and linked to Connected workspace access. The mapping editor previewed the exact Clinic assignment and Accounting destination, with a separate Save mapping action.",
+      "impact": "A generic instruction to review an integration can lead an administrator to check the wrong workspace or assume a preview has granted access.",
+      "suggested_next_action": "Name the event status and access mapping actions separately in administration navigation and operating guides.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-administration-previews-and-setup"
+    },
+    {
+      "id": "F-282",
+      "category": "Brand service examples and approved booking use distinct pages",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The brand preview showed example support options, approved service catalogue guidance and a separate Client sign-in link. Its banner said client booking was disconnected.",
+      "impact": "Preview links shared out of context can make prospective clients expect that the example options are bookable.",
+      "suggested_next_action": "Preserve the visible preview banner and make the approved catalogue or next contact step easy to identify when the page is shared.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-administration-previews-and-setup"
+    },
+    {
+      "id": "F-283",
+      "category": "Anonymous event check-in and optional feedback are separate",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The same synthetic browser received a successful first check-in and the same confirmation after a repeat. The public page used the public event title and offered feedback separately.",
+      "impact": "Attendees can repeat check-in after a reload or think that submitting feedback is needed to complete attendance.",
+      "suggested_next_action": "Keep the attendance confirmation visible and label feedback as optional, especially after a retry.",
+      "evidence": "personas/65-event-attendee-check-in.md#checked-anonymous-event-check-in"
+    },
+    {
+      "id": "F-284",
+      "category": "Verified specialty alone did not open the general assessment score change report",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "A neurologist, dietitian, acupuncturist and lifestyle medicine physician each held current same-brand professional access and their own verified specialty. The direct report entry showed the unavailable page with no Run report control or result.",
+      "impact": "The generic unavailable message can be read as a broken link while the user needs clarity about authorized report scope.",
+      "suggested_next_action": "Confirm the intended eligibility for each specialty, then keep links and handoff guidance consistent with the approved reporting roles.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-access-to-assessment-score-changes"
+    },
+    {
+      "id": "F-285",
+      "category": "Evaluation report visibility follows feedback and release",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked linked adult initially saw no evaluation reports. The exact report appeared after the signed case’s feedback and release were recorded. The printable view omitted the toolbar.",
+      "impact": "Clients can expect a report immediately after assessment or signature even when it is still awaiting authorized release.",
+      "suggested_next_action": "Keep the report list’s empty state aligned with the approved explanation of feedback and release.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-released-evaluation-reports"
     }
   ]
 }

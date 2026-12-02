@@ -193,6 +193,12 @@ Prepare the form for the selected institutional service after reviewing the curr
 
 - Adult client · [Save institutional intake preparation before booking](../decks/persona-features/1915-adult-client-save-institutional-intake-preparation-before-booking.md)
 
+### Checked released evaluation reports
+
+Open the linked adult portal after the professional confirms feedback and releases the report. Use the report’s print action for the authorized copy.
+
+- Adult client · [Open a released psychological evaluation report](../decks/persona-features/1935-adult-client-open-a-released-psychological-evaluation-report.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 09** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review portal and helpline details in [Manual 07: Helpline, Learning Hub & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md).

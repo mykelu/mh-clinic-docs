@@ -227507,5 +227507,1215 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-credential-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-credential-validity",
+    "guide_routes": [
+      "/admin/professional-credential-validity"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2cd967fb1cf42218f7e0383a7a4e3c62b4ec31589c13b1be033c57bc93f4b8d",
+    "alt": "Credential validity and review",
+    "guide_features": [
+      "Preview a qualification review reminder before saving"
+    ],
+    "guide_steps": {
+      "Preview a qualification review reminder before saving": 1
+    },
+    "guide_phases": {
+      "Preview a qualification review reminder before saving": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-credential-review-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-credential-validity",
+    "guide_routes": [
+      "/admin/professional-credential-validity"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c8c5371e97d2ad2c7d2c8cf0d437897813c36a57f53350d825f9d8a4dc1c5f23",
+    "alt": "Review change",
+    "guide_features": [
+      "Preview a qualification review reminder before saving"
+    ],
+    "guide_steps": {
+      "Preview a qualification review reminder before saving": 2
+    },
+    "guide_phases": {
+      "Preview a qualification review reminder before saving": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-credential-review-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-credential-validity",
+    "guide_routes": [
+      "/admin/professional-credential-validity"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5ead847f5b0ea37887e3109ad239217f5d6b1d46b2218173dac45519a9109812",
+    "alt": "Review before saving",
+    "guide_features": [
+      "Preview a qualification review reminder before saving"
+    ],
+    "guide_steps": {
+      "Preview a qualification review reminder before saving": 3
+    },
+    "guide_phases": {
+      "Preview a qualification review reminder before saving": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-credential-review-dates-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-credential-validity",
+    "guide_routes": [
+      "/admin/professional-credential-validity"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "306d9f09d4f2254ea9892b14b7d75eb9390e5180088c29cb3416a84dca5e2d90",
+    "alt": "Valid until: No limit recorded. Review due: 2026-12-16T12:00:00.000Z.",
+    "guide_features": [
+      "Preview a qualification review reminder before saving"
+    ],
+    "guide_steps": {
+      "Preview a qualification review reminder before saving": 0
+    },
+    "guide_phases": {
+      "Preview a qualification review reminder before saving": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-credential-separate-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-credential-validity",
+    "guide_routes": [
+      "/admin/professional-credential-validity"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9b38c0f1c08c4ee790ac43693fe96bd51c25fb9540f9445f5e0ebfcd3d5a9717",
+    "alt": "Save reviewed change",
+    "guide_features": [
+      "Preview a qualification review reminder before saving"
+    ],
+    "guide_steps": {
+      "Preview a qualification review reminder before saving": 0
+    },
+    "guide_phases": {
+      "Preview a qualification review reminder before saving": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-risk-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5f30ade3a18a9acba028481149c9cee56ca7160cd5930e0334eff9c794074a52",
+    "alt": "Assessment response policy and team",
+    "guide_features": [
+      "Prepare responder MFA setup and confirm the saved version"
+    ],
+    "guide_steps": {
+      "Prepare responder MFA setup and confirm the saved version": 1
+    },
+    "guide_phases": {
+      "Prepare responder MFA setup and confirm the saved version": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-risk-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "765053fe9e64be0435f8771a0315840709d99d2e8cd18a830e5aa45663394436",
+    "alt": "Prepare a qualified professional to enroll their own MFA before active roster publication. Pending setup grants no alerts, clinical history, review, closure or other clinical permissions. Already enrolled users can still verify their own MFA after clinical roster removal.",
+    "guide_features": [
+      "Prepare responder MFA setup and confirm the saved version"
+    ],
+    "guide_steps": {
+      "Prepare responder MFA setup and confirm the saved version": 2
+    },
+    "guide_phases": {
+      "Prepare responder MFA setup and confirm the saved version": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-risk-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e2249090a52e68b55cb5dfb522308bd5bdd6f2d28de2457f7cd06ab2b52362f3",
+    "alt": "Save pending setup version",
+    "guide_features": [
+      "Prepare responder MFA setup and confirm the saved version"
+    ],
+    "guide_steps": {
+      "Prepare responder MFA setup and confirm the saved version": 3
+    },
+    "guide_phases": {
+      "Prepare responder MFA setup and confirm the saved version": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-risk-prepared-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/risk-response",
+    "guide_routes": [
+      "/admin/risk-response"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "316f1f022539825baa516a1df8c6097fefbc1f03da5a36c4037521ef22d85f2f",
+    "alt": "Setup version1. prepared. Clinical roster activation remains separate.",
+    "guide_features": [
+      "Prepare responder MFA setup and confirm the saved version"
+    ],
+    "guide_steps": {
+      "Prepare responder MFA setup and confirm the saved version": 0
+    },
+    "guide_phases": {
+      "Prepare responder MFA setup and confirm the saved version": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7f93b145b5453f054f3e6b265c3d55ade95cd4e4849571048e9397fcd2db630f",
+    "alt": "Connected workspace access",
+    "guide_features": [
+      "Preview an Accounting workspace mapping"
+    ],
+    "guide_steps": {
+      "Preview an Accounting workspace mapping": 1
+    },
+    "guide_phases": {
+      "Preview an Accounting workspace mapping": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-review-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e746fff64f3b2e39f291bc7463dd1444eafd6dba8d6296a2a7a92ad62e8b6065",
+    "alt": "Review mapping",
+    "guide_features": [
+      "Preview an Accounting workspace mapping"
+    ],
+    "guide_steps": {
+      "Preview an Accounting workspace mapping": 2
+    },
+    "guide_phases": {
+      "Preview an Accounting workspace mapping": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c570c160740419d1f3a14f4d3645eecb1890e822f888ef4219e7412801e1d100",
+    "alt": "Confirm Clinic mapping",
+    "guide_features": [
+      "Preview an Accounting workspace mapping"
+    ],
+    "guide_steps": {
+      "Preview an Accounting workspace mapping": 3
+    },
+    "guide_phases": {
+      "Preview an Accounting workspace mapping": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-separate-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/connected-workspaces",
+    "guide_routes": [
+      "/admin/connected-workspaces"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9026f2c148f21003c52f9bc91349fa4d29aada8d2717434421e2201494e4d985",
+    "alt": "Save mapping",
+    "guide_features": [
+      "Preview an Accounting workspace mapping"
+    ],
+    "guide_steps": {
+      "Preview an Accounting workspace mapping": 0
+    },
+    "guide_phases": {
+      "Preview an Accounting workspace mapping": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1a217e98138bf2b608c36d09c3c98843897c424997137bec23a0f920bdf6cc09",
+    "alt": "Integration status",
+    "guide_features": [
+      "Find the mapping workspace from Integration status"
+    ],
+    "guide_steps": {
+      "Find the mapping workspace from Integration status": 1
+    },
+    "guide_phases": {
+      "Find the mapping workspace from Integration status": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-lookup-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cae6eb6411b65888b7324de20bf7155b133762a0a1c0c5f2ba8899327e1d6c5d",
+    "alt": "Check current status",
+    "guide_features": [
+      "Find the mapping workspace from Integration status"
+    ],
+    "guide_steps": {
+      "Find the mapping workspace from Integration status": 2
+    },
+    "guide_phases": {
+      "Find the mapping workspace from Integration status": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-mapping-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "428554854e5987bef00933d278c2c4d14f9c5ea00715fa5d9d4fea24813bbf00",
+    "alt": "Connected workspace access",
+    "guide_features": [
+      "Find the mapping workspace from Integration status"
+    ],
+    "guide_steps": {
+      "Find the mapping workspace from Integration status": 3
+    },
+    "guide_phases": {
+      "Find the mapping workspace from Integration status": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/integration-status",
+    "guide_routes": [
+      "/admin/integration-status"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cfadfb4fcb6ab31dfbe48cea9281712fc44470594094666d147fec5822aa942d",
+    "alt": "Check the current status of a Clinic finance event in Accounting or a Clinic referral in CRM.",
+    "guide_features": [
+      "Find the mapping workspace from Integration status"
+    ],
+    "guide_steps": {
+      "Find the mapping workspace from Integration status": 0
+    },
+    "guide_phases": {
+      "Find the mapping workspace from Integration status": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-flag-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/portal-preview/[brand]",
+    "guide_routes": [
+      "/portal-preview/[brand]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ac961305be4e56f87b373c13b975320c4b9380a978d10787f9ff331ac6333054",
+    "alt": "Design preview · Client booking is not connected yet",
+    "guide_features": [
+      "Review the service options in a brand design preview"
+    ],
+    "guide_steps": {
+      "Review the service options in a brand design preview": 1
+    },
+    "guide_phases": {
+      "Review the service options in a brand design preview": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-navigation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/portal-preview/[brand]",
+    "guide_routes": [
+      "/portal-preview/[brand]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "384c76e94c68d4cea6bd6a600aaa2760ee3da6c4a5088802531448022bca7b04",
+    "alt": "Support options",
+    "guide_features": [
+      "Review the service options in a brand design preview"
+    ],
+    "guide_steps": {
+      "Review the service options in a brand design preview": 2
+    },
+    "guide_phases": {
+      "Review the service options in a brand design preview": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-support-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/portal-preview/[brand]",
+    "guide_routes": [
+      "/portal-preview/[brand]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cf4f45c13bfc553ec758bf74e47fc47dcd5105d815142f961cb30153693a0e7a",
+    "alt": "Start with the kind of support you need.",
+    "guide_features": [
+      "Review the service options in a brand design preview"
+    ],
+    "guide_steps": {
+      "Review the service options in a brand design preview": 3
+    },
+    "guide_phases": {
+      "Review the service options in a brand design preview": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-catalogue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/portal-preview/[brand]",
+    "guide_routes": [
+      "/portal-preview/[brand]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "35f23d950ec6dc0410c60c693ea73df322a3067ec3cbd5a8c89906b4c9db1e14",
+    "alt": "Every person arrives with a different question. These examples show how this brand could introduce its services; the final options depend on the approved service catalogue.",
+    "guide_features": [
+      "Review the service options in a brand design preview"
+    ],
+    "guide_steps": {
+      "Review the service options in a brand design preview": 0
+    },
+    "guide_phases": {
+      "Review the service options in a brand design preview": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/events/[eventSlug]/check-in",
+    "guide_routes": [
+      "/events/[eventSlug]/check-in"
+    ],
+    "persona": "event-attendee",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Event attendee, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "19acf53ee8dd1b3a0dbfec186c9860309214e7c1864a83ced3fa8c380d623204",
+    "alt": "Synthetic public event workshop",
+    "guide_features": [
+      "Check in anonymously to a published event"
+    ],
+    "guide_steps": {
+      "Check in anonymously to a published event": 1
+    },
+    "guide_phases": {
+      "Check in anonymously to a published event": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-check-in-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/events/[eventSlug]/check-in",
+    "guide_routes": [
+      "/events/[eventSlug]/check-in"
+    ],
+    "persona": "event-attendee",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Event attendee, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff868f3ca30518dad9ce066f7e912072f8c402245334e82234f6c11f58e59643",
+    "alt": "Check in",
+    "guide_features": [
+      "Check in anonymously to a published event"
+    ],
+    "guide_steps": {
+      "Check in anonymously to a published event": 2
+    },
+    "guide_phases": {
+      "Check in anonymously to a published event": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/events/[eventSlug]/check-in",
+    "guide_routes": [
+      "/events/[eventSlug]/check-in"
+    ],
+    "persona": "event-attendee",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Event attendee, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ec0e6045dd9b4e7bce31ebceece9b5e6192262d1ef788ffefb14ec1687532e71",
+    "alt": "You’re checked in.",
+    "guide_features": [
+      "Check in anonymously to a published event"
+    ],
+    "guide_steps": {
+      "Check in anonymously to a published event": 3
+    },
+    "guide_phases": {
+      "Check in anonymously to a published event": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-window-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/events/[eventSlug]/check-in",
+    "guide_routes": [
+      "/events/[eventSlug]/check-in"
+    ],
+    "persona": "event-attendee",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Event attendee, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cc5a12bd1f38d4137c21dc9a632754468144d664b1290abaabc58157612a59aa",
+    "alt": "Check in from Dec 2, 2026, 7:26 PM to Dec 2, 2026, 7:43 PM (Manila time).",
+    "guide_features": [
+      "Check in anonymously to a published event"
+    ],
+    "guide_steps": {
+      "Check in anonymously to a published event": 0
+    },
+    "guide_phases": {
+      "Check in anonymously to a published event": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-optional-feedback-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/events/[eventSlug]/check-in",
+    "guide_routes": [
+      "/events/[eventSlug]/check-in"
+    ],
+    "persona": "event-attendee",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Event attendee, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2e2f79e41fb7e29d0acffbfedf7f7b4be4536a24c3feb34a361da74e8a033e16",
+    "alt": "Share feedback (optional)",
+    "guide_features": [
+      "Check in anonymously to a published event"
+    ],
+    "guide_steps": {
+      "Check in anonymously to a published event": 0
+    },
+    "guide_phases": {
+      "Check in anonymously to a published event": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 1
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 2
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 3
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-dietitian-dietitian-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 1
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-dietitian-dietitian-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 2
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-dietitian-dietitian-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 3
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-acupuncturist-acupuncturist-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 1
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-acupuncturist-acupuncturist-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 2
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-acupuncturist-acupuncturist-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 3
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 1
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 2
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments/paired-score-change",
+    "guide_routes": [
+      "/professional/assessments/paired-score-change"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check access to the assessment score change report"
+    ],
+    "guide_steps": {
+      "Check access to the assessment score change report": 3
+    },
+    "guide_phases": {
+      "Check access to the assessment score change report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-report-list-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3d96eea357ed5a7519b4f7cc7c9ee5e93f9d8ddb613d1c92db859fc683fc05c8",
+    "alt": "Evaluation reports",
+    "guide_features": [
+      "Open a released psychological evaluation report"
+    ],
+    "guide_steps": {
+      "Open a released psychological evaluation report": 1
+    },
+    "guide_phases": {
+      "Open a released psychological evaluation report": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-released-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "08130e5ecf6efde9cf9161aeaa74b6e3e1aed1bbad0a71f32f14ca0b77c42dd2",
+    "alt": "Psychological evaluation report · Dec 2, 2026 · revision 2",
+    "guide_features": [
+      "Open a released psychological evaluation report"
+    ],
+    "guide_steps": {
+      "Open a released psychological evaluation report": 2
+    },
+    "guide_phases": {
+      "Open a released psychological evaluation report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-print-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a68ca50b30d6c71217ed4ae1f79a931c33e2a8b80fc65d11ec7048e33d55af48",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open a released psychological evaluation report"
+    ],
+    "guide_steps": {
+      "Open a released psychological evaluation report": 3
+    },
+    "guide_phases": {
+      "Open a released psychological evaluation report": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-open-report-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "807f958c169fb876eeea26866a8cabebedc5b4d92cdd839159396fbfef957fd8",
+    "alt": "Psychological evaluation report",
+    "guide_features": [
+      "Open a released psychological evaluation report"
+    ],
+    "guide_steps": {
+      "Open a released psychological evaluation report": 0
+    },
+    "guide_phases": {
+      "Open a released psychological evaluation report": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-before-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0a2b7d96f068e11a6d843551e25fe1552bb7ab2e5accfe6c290f7356eac257f",
+    "alt": "No evaluation reports are available yet.",
+    "guide_features": [
+      "Open a released psychological evaluation report"
+    ],
+    "guide_steps": {
+      "Open a released psychological evaluation report": 0
+    },
+    "guide_phases": {
+      "Open a released psychological evaluation report": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

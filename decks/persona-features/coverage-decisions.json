@@ -19872,6 +19872,215 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "35c4e83a44fd92c23be4",
+          "route": "/admin/professional-credential-validity",
+          "feature": "Review change — Credential validity and review",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/professional-credential-validity",
+        "feature": "Preview a qualification review reminder before saving",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d557edb37a16c1a6bc28",
+          "route": "/admin/risk-response",
+          "feature": "Save pending setup version — Assessment response policy and team",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/risk-response",
+        "feature": "Prepare responder MFA setup and confirm the saved version",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "34ace57e68ba79ec9850",
+          "route": "/admin/connected-workspaces",
+          "feature": "Review mapping — Connected workspace access",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/connected-workspaces",
+        "feature": "Preview an Accounting workspace mapping",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5f253b1a9b583e3a11c3",
+          "route": "/admin/integration-status",
+          "feature": "Review mapping — Integration status",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/integration-status",
+        "feature": "Find the mapping workspace from Integration status",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f6b8d95b6ff74b0b82da",
+          "route": "/portal-preview/[brand]",
+          "feature": "Start with the kind of support you need.",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/portal-preview/[brand]",
+        "feature": "Review the service options in a brand design preview",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "event-attendee",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "897982ad9d9856221749",
+          "route": "/events/[eventSlug]/check-in",
+          "feature": "Check in",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/events/[eventSlug]/check-in",
+        "feature": "Check in anonymously to a published event",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0b74a58a5a7bdf73c516",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Run report — Assessment score changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Check access to the assessment score change report",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "84fa9285c0a888dbc5ba",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Run report — Assessment score changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Check access to the assessment score change report",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3a61742762625c9620ca",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Run report — Assessment score changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Check access to the assessment score change report",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "264a410ca37cb4160bf9",
+          "route": "/professional/assessments/paired-score-change",
+          "feature": "Run report — Assessment score changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments/paired-score-change",
+        "feature": "Check access to the assessment score change report",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b522407d84ff6f3a03b7",
+          "route": "/client/[brand]/evaluation-reports",
+          "feature": "Psychological evaluation report",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/evaluation-reports",
+        "feature": "Open a released psychological evaluation report",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

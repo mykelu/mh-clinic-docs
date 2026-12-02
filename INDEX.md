@@ -75,6 +75,10 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 
 - [Read the checked staff entry paths](personas/64-coordinator-password-recovery.md).
 
+### Event Attendee Check-in
+
+[Open the checked anonymous event walkthrough](personas/65-event-attendee-check-in.md).
+
 ### Lifestyle Medicine Intake Follow-up Availability
 
 Check entry-point availability for a physician with only the reviewed Lifestyle medicine specialty. [Walkthroughs](personas/61-lifestyle-medicine-physician-intake-followup.md).

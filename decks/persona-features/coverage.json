@@ -44183,6 +44183,259 @@
     "exported": true
   },
   {
+    "plan_key": "9d63007f4fe79e671668",
+    "id": "MHD-DCK-1925",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Preview a qualification review reminder before saving",
+    "route": "/admin/professional-credential-validity",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1925-company-administrator-preview-a-qualification-review-reminder-before-saving.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "648612f22895c128d37b",
+    "id": "MHD-DCK-1926",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Prepare responder MFA setup and confirm the saved version",
+    "route": "/admin/risk-response",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1926-company-administrator-prepare-responder-mfa-setup-and-confirm-the-saved-version.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "48f3dcca9ef0f6e20c77",
+    "id": "MHD-DCK-1927",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Preview an Accounting workspace mapping",
+    "route": "/admin/connected-workspaces",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1927-company-administrator-preview-an-accounting-workspace-mapping.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1090bc59eaee263b9d46",
+    "id": "MHD-DCK-1928",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Find the mapping workspace from Integration status",
+    "route": "/admin/integration-status",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1928-company-administrator-find-the-mapping-workspace-from-integration-status.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "02567544935a8a59099f",
+    "id": "MHD-DCK-1929",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Review the service options in a brand design preview",
+    "route": "/portal-preview/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1929-company-administrator-review-the-service-options-in-a-brand-design-preview.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cca46347c10112318f77",
+    "id": "MHD-DCK-1930",
+    "persona": "event-attendee",
+    "persona_name": "Event attendee",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Check in anonymously to a published event",
+    "route": "/events/[eventSlug]/check-in",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1930-event-attendee-check-in-anonymously-to-a-published-event.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d105e22b3e55eebb14c3",
+    "id": "MHD-DCK-1931",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check access to the assessment score change report",
+    "route": "/professional/assessments/paired-score-change",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1931-neurologist-check-access-to-the-assessment-score-change-report.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "eb9f02b1db36fdfd711c",
+    "id": "MHD-DCK-1932",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check access to the assessment score change report",
+    "route": "/professional/assessments/paired-score-change",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1932-dietitian-check-access-to-the-assessment-score-change-report.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "274fb9fea268cf94291e",
+    "id": "MHD-DCK-1933",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check access to the assessment score change report",
+    "route": "/professional/assessments/paired-score-change",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1933-acupuncturist-check-access-to-the-assessment-score-change-report.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "25ab0c24b3d407fdba9d",
+    "id": "MHD-DCK-1934",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check access to the assessment score change report",
+    "route": "/professional/assessments/paired-score-change",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1934-lifestyle-medicine-physician-check-access-to-the-assessment-score-change-report.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "143e317aa01e8a2c6753",
+    "id": "MHD-DCK-1935",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Open a released psychological evaluation report",
+    "route": "/client/[brand]/evaluation-reports",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1935-adult-client-open-a-released-psychological-evaluation-report.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "82b089cbbd8c0b83fd24",
     "id": null,
     "persona": "company-administrator",
@@ -44191,114 +44444,6 @@
     "area": "Administration and configuration",
     "feature": "Sign and queue retry — Prepaid Accounting delivery",
     "route": "/admin/configuration/prepaid-delivery",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "34ace57e68ba79ec9850",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review mapping — Connected workspace access",
-    "route": "/admin/connected-workspaces",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5f253b1a9b583e3a11c3",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review mapping — Integration status",
-    "route": "/admin/integration-status",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "35c4e83a44fd92c23be4",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review change — Credential validity and review",
-    "route": "/admin/professional-credential-validity",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d557edb37a16c1a6bc28",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save pending setup version — Assessment response policy and team",
-    "route": "/admin/risk-response",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -44399,31 +44544,6 @@
     "exported": false
   },
   {
-    "plan_key": "b522407d84ff6f3a03b7",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Psychological evaluation report",
-    "route": "/client/[brand]/evaluation-reports",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "44504b463d14aa836bb9",
     "id": null,
     "persona": "guardian",
@@ -44499,31 +44619,6 @@
     "exported": false
   },
   {
-    "plan_key": "897982ad9d9856221749",
-    "id": null,
-    "persona": "event-attendee",
-    "persona_name": "Event attendee",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Check in",
-    "route": "/events/[eventSlug]/check-in",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "9351752d824f339b6c01",
     "id": null,
     "persona": "sponsor-viewer",
@@ -44532,31 +44627,6 @@
     "area": "Reports and oversight",
     "feature": "Sponsor utilization report",
     "route": "/partner-portal/[brandSlug]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f6b8d95b6ff74b0b82da",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Start with the kind of support you need.",
-    "route": "/portal-preview/[brand]",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -44790,87 +44860,6 @@
     "area": "Professional and clinical work",
     "feature": "Confirm revocation — Reviews and drafts",
     "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0b74a58a5a7bdf73c516",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Run report — Assessment score changes",
-    "route": "/professional/assessments/paired-score-change",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "84fa9285c0a888dbc5ba",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Run report — Assessment score changes",
-    "route": "/professional/assessments/paired-score-change",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3a61742762625c9620ca",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Run report — Assessment score changes",
-    "route": "/professional/assessments/paired-score-change",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -45420,33 +45409,6 @@
     "area": "Professional and clinical work",
     "feature": "Confirm revocation — Reviews and drafts",
     "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "264a410ca37cb4160bf9",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Run report — Assessment score changes",
-    "route": "/professional/assessments/paired-score-change",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

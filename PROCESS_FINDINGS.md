@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,921 / 1,972 checked task paths (97.4%)**, 7,869 reviewed images and 51 pending Clinic candidates. Use the [1,921-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,932 / 1,972 checked task paths (98.0%)**, 7,912 reviewed images and 40 pending Clinic candidates. Use the [1,932-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -298,6 +298,13 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-276](#f-276) | Visit-specific nutrition context and rule release authority use separate workflows | Observed workflow · Verified in GCP QA | Medium |
 | [F-277](#f-277) | Reversing a payment flags the original statutory sale for finance review | Observed workflow · Verified in GCP QA | Medium |
 | [F-278](#f-278) | Rule publication and retirement needed screenshots of the reopened release | Capture finding · Verified in GCP QA | Low |
+| [F-279](#f-279) | Credential review reminds the administrator without changing appointment validity | Observed workflow · Verified in GCP QA | Low |
+| [F-280](#f-280) | Pending responder MFA preparation leaves clinical roster activation separate | Observed workflow · Verified in GCP QA | Medium |
+| [F-281](#f-281) | Integration status and workspace mapping review use separate screens | Observed workflow · Verified in GCP QA | Low |
+| [F-282](#f-282) | Brand service examples and approved booking use distinct pages | Observed workflow · Verified in GCP QA | Low |
+| [F-283](#f-283) | Anonymous event check-in and optional feedback are separate | Observed workflow · Verified in GCP QA | Low |
+| [F-284](#f-284) | Verified specialty alone did not open the general assessment score change report | Observed workflow · Verified in GCP QA | Medium |
+| [F-285](#f-285) | Evaluation report visibility follows feedback and release | Observed workflow · Verified in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -521,7 +528,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 51 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 40 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3636,6 +3643,90 @@ Reader or process impact. A blank image leaves readers without evidence of which
 Suggested next action. Use the reopened release state in training images and compare the captured text with the exact saved result.
 
 [Reviewed screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-rule-published-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-rule-retired-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-nutrition-rule-retirement).
+
+### F-279
+
+**Credential review reminds the administrator without changing appointment validity** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The qualification preview showed a UTC review due date and no validity limit. Leaving the preview before saving left the reminder absent and the qualification verified.
+
+Reader or process impact. Administrators can confuse the reminder with the date that governs whether an appointment can end within the credential validity interval.
+
+Suggested next action. Keep the UTC labels and reminder-only wording visible in the form, preview and saved history.
+
+[Reviewed screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-credential-review-dates-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-credential-separate-save-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-administration-previews-and-setup).
+
+### F-280
+
+**Pending responder MFA preparation leaves clinical roster activation separate** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked professional retained prepared setup version 1 after reload and had no active responder roster entry.
+
+Reader or process impact. A saved pending version can be mistaken for completed MFA enrollment or active responsibility for alerts.
+
+Suggested next action. Show the next owner and action next to the pending version when reviewing responder readiness.
+
+[Reviewed screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-risk-scope-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-risk-prepared-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-administration-previews-and-setup).
+
+### F-281
+
+**Integration status and workspace mapping review use separate screens** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. Integration status showed Check current status and linked to Connected workspace access. The mapping editor previewed the exact Clinic assignment and Accounting destination, with a separate Save mapping action.
+
+Reader or process impact. A generic instruction to review an integration can lead an administrator to check the wrong workspace or assume a preview has granted access.
+
+Suggested next action. Name the event status and access mapping actions separately in administration navigation and operating guides.
+
+[Reviewed screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-lookup-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-confirmation-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-administration-previews-and-setup).
+
+### F-282
+
+**Brand service examples and approved booking use distinct pages** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The brand preview showed example support options, approved service catalogue guidance and a separate Client sign-in link. Its banner said client booking was disconnected.
+
+Reader or process impact. Preview links shared out of context can make prospective clients expect that the example options are bookable.
+
+Suggested next action. Preserve the visible preview banner and make the approved catalogue or next contact step easy to identify when the page is shared.
+
+[Reviewed screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-flag-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-catalogue-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-administration-previews-and-setup).
+
+### F-283
+
+**Anonymous event check-in and optional feedback are separate** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The same synthetic browser received a successful first check-in and the same confirmation after a repeat. The public page used the public event title and offered feedback separately.
+
+Reader or process impact. Attendees can repeat check-in after a reload or think that submitting feedback is needed to complete attendance.
+
+Suggested next action. Keep the attendance confirmation visible and label feedback as optional, especially after a retry.
+
+[Reviewed screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-retained-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-optional-feedback-2026-12-02.png) · [Evidence](personas/65-event-attendee-check-in.md#checked-anonymous-event-check-in).
+
+### F-284
+
+**Verified specialty alone did not open the general assessment score change report** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. A neurologist, dietitian, acupuncturist and lifestyle medicine physician each held current same-brand professional access and their own verified specialty. The direct report entry showed the unavailable page with no Run report control or result.
+
+Reader or process impact. The generic unavailable message can be read as a broken link while the user needs clarity about authorized report scope.
+
+Suggested next action. Confirm the intended eligibility for each specialty, then keep links and handoff guidance consistent with the approved reporting roles.
+
+[Reviewed screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-dietitian-dietitian-guidance-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-access-to-assessment-score-changes).
+
+### F-285
+
+**Evaluation report visibility follows feedback and release** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked linked adult initially saw no evaluation reports. The exact report appeared after the signed case’s feedback and release were recorded. The printable view omitted the toolbar.
+
+Reader or process impact. Clients can expect a report immediately after assessment or signature even when it is still awaiting authorized release.
+
+Suggested next action. Keep the report list’s empty state aligned with the approved explanation of feedback and release.
+
+[Reviewed screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-before-release-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-open-report-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-released-evaluation-reports).
 
 ## 4. Record findings during every remaining walkthrough
 

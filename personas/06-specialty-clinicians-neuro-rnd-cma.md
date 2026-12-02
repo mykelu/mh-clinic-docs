@@ -147,6 +147,15 @@ Use the specialty report for the authorized brand and closed month. Assigned vis
 - Registered nutritionist-dietitian · [Sign nutrition review context on the assigned visit](../decks/persona-features/1921-dietitian-sign-nutrition-review-context-on-the-assigned-visit.md)
 - Medical acupuncturist · [Run acupuncture rating changes for a closed month with a privacy-withheld result](../decks/persona-features/1917-acupuncturist-run-acupuncture-rating-changes-for-a-closed-month-with-a-privacy-withheld-resu.md)
 
+### Checked specialty access to assessment score changes
+
+The checked professional accounts held current brand access and only their relevant verified specialty. Use the authorized report for the assigned role.
+
+- Neurologist · [Check access to the assessment score change report](../decks/persona-features/1931-neurologist-check-access-to-the-assessment-score-change-report.md)
+- Registered nutritionist-dietitian · [Check access to the assessment score change report](../decks/persona-features/1932-dietitian-check-access-to-the-assessment-score-change-report.md)
+- Medical acupuncturist · [Check access to the assessment score change report](../decks/persona-features/1933-acupuncturist-check-access-to-the-assessment-score-change-report.md)
+- Lifestyle medicine physician · [Check access to the assessment score change report](../decks/persona-features/1934-lifestyle-medicine-physician-check-access-to-the-assessment-score-change-report.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).

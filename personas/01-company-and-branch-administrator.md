@@ -179,6 +179,16 @@ Review statutory evidence against the intended appointment. Use the separate cli
 - Company administrator · [Record issued statutory sale evidence for a settled appointment](../decks/persona-features/1923-company-administrator-record-issued-statutory-sale-evidence-for-a-settled-appointment.md)
 - Company administrator · [Review recorded statutory sale evidence after a payment reversal](../decks/persona-features/1924-company-administrator-review-recorded-statutory-sale-evidence-after-a-payment-reversal.md)
 
+### Checked administration previews and setup
+
+Use the separate preview, save or lookup actions shown for each administrator task. Pending responder MFA preparation stands before roster activation.
+
+- Company administrator · [Preview a qualification review reminder before saving](../decks/persona-features/1925-company-administrator-preview-a-qualification-review-reminder-before-saving.md)
+- Company administrator · [Prepare responder MFA setup and confirm the saved version](../decks/persona-features/1926-company-administrator-prepare-responder-mfa-setup-and-confirm-the-saved-version.md)
+- Company administrator · [Preview an Accounting workspace mapping](../decks/persona-features/1927-company-administrator-preview-an-accounting-workspace-mapping.md)
+- Company administrator · [Find the mapping workspace from Integration status](../decks/persona-features/1928-company-administrator-find-the-mapping-workspace-from-integration-status.md)
+- Company administrator · [Review the service options in a brand design preview](../decks/persona-features/1929-company-administrator-review-the-service-options-in-a-brand-design-preview.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

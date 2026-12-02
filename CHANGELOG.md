@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Administrator, specialty and attendee workflows
+
+- Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `85db6c595ef3fe4baa78b550284b87d7560cd18d`.
+- Added 11 checked guides for administrator previews, responder setup, anonymous event attendance, and specialty report access, and released evaluation reports.
+- Coverage is 1,932 of 1,972 checked paths, with 40 pending. The findings register contains 285 entries.
+
 ## 2 December 2026: Institutional, specialty and statutory workflows
 
 - Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `9a5f8b5cafd93a66407f138eeafdc467fcc868c1`.

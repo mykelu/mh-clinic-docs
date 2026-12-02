@@ -200,6 +200,11 @@
       "Clinical supervisor",
       "personas/04-psychologist-and-psychometrician.md",
       "your current reviewed supervision assignment"
+    ],
+    "event-attendee": [
+      "Event attendee",
+      "personas/65-event-attendee-check-in.md",
+      "the published check-in link and event window"
     ]
   },
   "decks": [
@@ -86501,6 +86506,374 @@
         "Statutory sale recorded",
         "Payment reversal requires finance review",
         "Needs review"
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1925",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/professional-credential-validity",
+      "feature": "Preview a qualification review reminder before saving",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Credential validity and review",
+        "Set the reminder and select Review change",
+        "Read Review before saving"
+      ],
+      "steps": [
+        "Select the intended professional and qualification. The checked qualification was already verified.",
+        "Enter the UTC review reminder, permitted evidence reference and reason. Confirm the reviewed limits.",
+        "Verify the due date, actual validity limit and current revision. Select Continue editing to revise the draft or Save reviewed change when authorized."
+      ],
+      "result": "The preview showed a separate reminder date and no validity limit. After leaving without saving, the reminder was absent and the qualification remained verified.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked administrator used an existing company qualification and previewed a reminder change before any save.",
+      "ui_labels": [
+        "Credential validity and review",
+        "Review change",
+        "Review before saving",
+        "Valid until: No limit recorded. Review due: 2026-12-16T12:00:00.000Z."
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1926",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/risk-response",
+      "feature": "Prepare responder MFA setup and confirm the saved version",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Assessment response policy and team",
+        "Enter the reviewed setup references",
+        "Select Save pending setup version"
+      ],
+      "steps": [
+        "Choose the intended company and a qualified professional under Prepare responder MFA setup.",
+        "Select Prepared for own MFA setup. Enter the qualification reference, training reference and change reason.",
+        "Reopen the same professional and read the setup version and roster activation guidance."
+      ],
+      "result": "The exact professional retained prepared setup version 1 after reload and had no active responder roster entry.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The candidate had verified qualification and no active risk responder roster entry at the start of the checked setup.",
+      "ui_labels": [
+        "Assessment response policy and team",
+        "Prepare a qualified professional to enroll their own MFA before active roster publication. Pending setup grants no alerts, clinical history, review, closure or other clinical permissions. Already enrolled users can still verify their own MFA after clinical roster removal.",
+        "Save pending setup version",
+        "Setup version1. prepared. Clinical roster activation remains separate."
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1927",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/connected-workspaces",
+      "feature": "Preview an Accounting workspace mapping",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Connected workspace access",
+        "Find the staff assignment and select Review mapping",
+        "Read Confirm Clinic mapping"
+      ],
+      "steps": [
+        "Choose the authorized company and brand. Open Add a mapping for the intended staff email.",
+        "Choose the exact active Clinic assignment. Select the approved Accounting role and enter the reviewed book and member IDs.",
+        "Compare the selected assignment, destination and member. Save mapping is the separate action for an authorized change."
+      ],
+      "result": "The checked administrator previewed the exact Coordinator to Accounting bookkeeper mapping. The walkthrough ended at the review stage.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked administrator selected a synthetic active Clinic coordinator assignment and fictional destination IDs.",
+      "ui_labels": [
+        "Connected workspace access",
+        "Review mapping",
+        "Confirm Clinic mapping",
+        "Save mapping"
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1928",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/integration-status",
+      "feature": "Find the mapping workspace from Integration status",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Integration status",
+        "Identify Check current status",
+        "Open Connected workspace access for mappings"
+      ],
+      "steps": [
+        "Read the page purpose for Finance events in Accounting or Clinic referrals in CRM.",
+        "Use this lookup to verify a source event or referral when you have the approved source ID.",
+        "Follow the existing Connected workspace access link. Continue with the separate mapping review guide."
+      ],
+      "result": "The checked link opened Connected workspace access. The Integration status page itself showed Check current status and no Review mapping action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The walkthrough checked both screens through the administrator navigation and stopped before any lookup or mapping change.",
+      "ui_labels": [
+        "Integration status",
+        "Check current status",
+        "Connected workspace access"
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1929",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/portal-preview/[brand]",
+      "feature": "Review the service options in a brand design preview",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended brand design preview",
+        "Follow Support options",
+        "Check the approved service catalogue separately"
+      ],
+      "steps": [
+        "Read the preview banner before reading the service layout.",
+        "Jump to Start with the kind of support you need.",
+        "Review the example copy and layout. Use the approved service catalogue to confirm which services will be offered."
+      ],
+      "result": "The preview showed example services, the approved-catalogue guidance, and a separate Client sign-in link.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked organization preview was a brand design preview with client booking disconnected.",
+      "ui_labels": [
+        "Design preview · Client booking is not connected yet",
+        "Support options",
+        "Start with the kind of support you need.",
+        "Every person arrives with a different question. These examples show how this brand could introduce its services; the final options depend on the approved service catalogue."
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1930",
+      "revised": "2 December 2026",
+      "persona": "event-attendee",
+      "persona_name": "Event attendee",
+      "manual": "personas/65-event-attendee-check-in.md",
+      "scope": "the published check-in link and event window",
+      "application": "Clinic",
+      "route": "/events/[eventSlug]/check-in",
+      "feature": "Check in anonymously to a published event",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the event check-in link",
+        "Select Check in during the window",
+        "Check the confirmation"
+      ],
+      "steps": [
+        "Use the link or QR provided by the organizer. Confirm the public title and the Manila check-in window.",
+        "When the Manila check-in window opens, select Check in on the anonymous event page.",
+        "Read You’re checked in. The event can offer a separate optional feedback form."
+      ],
+      "result": "The same synthetic browser showed the confirmation after the first check-in and after a repeat from the same browser.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The organizer published an anonymous event link. The linked work-email flow uses a separate check-in method.",
+      "ui_labels": [
+        "Synthetic public event workshop",
+        "Check in",
+        "You’re checked in."
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1931",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check access to the assessment score change report",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the Assessment score changes entry",
+        "Read the unavailable page",
+        "Use Go to home page"
+      ],
+      "steps": [
+        "Use the professional account and the intended Clinic brand. Check current report access before planning a data review.",
+        "In the checked specialty-only account, the direct report entry showed This page isn’t available.",
+        "Return to Clinic and use the reports authorized for your assignment. If report access is expected, confirm your role and brand with the clinic administrator."
+      ],
+      "result": "The verified specialty-only account saw the unavailable page and no Run report control or results.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This check used current same-brand professional access and the relevant verified specialty. Other role combinations can have different report access.",
+      "ui_labels": [
+        "This page isn’t available",
+        "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1932",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check access to the assessment score change report",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the Assessment score changes entry",
+        "Read the unavailable page",
+        "Use Go to home page"
+      ],
+      "steps": [
+        "Use the professional account and the intended Clinic brand. Check current report access before planning a data review.",
+        "In the checked specialty-only account, the direct report entry showed This page isn’t available.",
+        "Return to Clinic and use the reports authorized for your assignment. If report access is expected, confirm your role and brand with the clinic administrator."
+      ],
+      "result": "The verified specialty-only account saw the unavailable page and no Run report control or results.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This check used current same-brand professional access and the relevant verified specialty. Other role combinations can have different report access.",
+      "ui_labels": [
+        "This page isn’t available",
+        "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1933",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check access to the assessment score change report",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the Assessment score changes entry",
+        "Read the unavailable page",
+        "Use Go to home page"
+      ],
+      "steps": [
+        "Use the professional account and the intended Clinic brand. Check current report access before planning a data review.",
+        "In the checked specialty-only account, the direct report entry showed This page isn’t available.",
+        "Return to Clinic and use the reports authorized for your assignment. If report access is expected, confirm your role and brand with the clinic administrator."
+      ],
+      "result": "The verified specialty-only account saw the unavailable page and no Run report control or results.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This check used current same-brand professional access and the relevant verified specialty. Other role combinations can have different report access.",
+      "ui_labels": [
+        "This page isn’t available",
+        "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1934",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/assessments/paired-score-change",
+      "feature": "Check access to the assessment score change report",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the Assessment score changes entry",
+        "Read the unavailable page",
+        "Use Go to home page"
+      ],
+      "steps": [
+        "Use the professional account and the intended Clinic brand. Check current report access before planning a data review.",
+        "In the checked specialty-only account, the direct report entry showed This page isn’t available.",
+        "Return to Clinic and use the reports authorized for your assignment. If report access is expected, confirm your role and brand with the clinic administrator."
+      ],
+      "result": "The verified specialty-only account saw the unavailable page and no Run report control or results.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This check used current same-brand professional access and the relevant verified specialty. Other role combinations can have different report access.",
+      "ui_labels": [
+        "This page isn’t available",
+        "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "admin-and-specialty-entry-workflows-visual-guide-1935",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/evaluation-reports",
+      "feature": "Open a released psychological evaluation report",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the evaluation report list",
+        "Select Psychological evaluation report",
+        "Open Print / Save as PDF when needed"
+      ],
+      "steps": [
+        "Sign in to the verified linked adult portal and open the evaluation report workspace.",
+        "Choose the intended report after the professional has completed and released the feedback step.",
+        "Check the report title and release. Use the printable view when you need the authorized copy."
+      ],
+      "result": "The checked linked adult saw the report after the professional recorded feedback and released it. The printable view omitted the print toolbar.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The synthetic linked adult started without a released report. The report appeared after the exact signed case’s feedback and release were recorded.",
+      "ui_labels": [
+        "Evaluation reports",
+        "Psychological evaluation report · Dec 2, 2026 · revision 2",
+        "Print / Save as PDF",
+        "Psychological evaluation report"
       ]
     }
   ],
