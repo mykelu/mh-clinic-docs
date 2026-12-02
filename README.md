@@ -42,6 +42,7 @@ The library has checked **1,968 / 1,968** paths in the current plan for Clinic, 
   - [Persona Guides](#3-role-based-persona-guides-personas)
   - [Training Labs & Onboarding](#4-training-labs--onboarding-training)
 - [Glossary](GLOSSARY.md)
+- [Visual Guide Review](DECK_REVIEW.md)
 - [Security](SECURITY.md)
 - [Master Index](INDEX.md)
 - [Visual Guide](VISUAL_GUIDE.md)

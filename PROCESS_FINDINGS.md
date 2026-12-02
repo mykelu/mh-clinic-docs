@@ -8,11 +8,11 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,968 / 1,968 checked task paths (100.0%)**, 8,024 reviewed images and 0 pending Clinic candidates. Use the [1,968-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,968 / 1,968 checked task paths (100.0%)**, 8,024 reviewed screenshot files and 0 pending paths in the current plan. Use the [1,968-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
-The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
+The [coverage tracker](decks/persona-features/coverage.csv) records the current plan and shows pending status as new paths are added. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
-This is a continuing register, not the requested final official Elephant-Goldfish review. Earlier capture notes are still being reconciled for additional actionable findings; absence from this table does not establish that a flow is sound. No real client data, private infrastructure, authentication material or internal execution logs belong here.
+Continue using this register for observed workflows, capture problems and follow-up. The [Elephant-Goldfish review](DECK_REVIEW.md) records the library findings, applied documentation changes and open release checks. Keep real client data, infrastructure details, authentication material and internal logs out of the public register.
 
 ## 2. Triage overview
 

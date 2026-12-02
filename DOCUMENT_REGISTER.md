@@ -108,6 +108,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-REF-08` | Persona and Feature Short Deck Library | [`decks/04-persona-feature-library.md`](decks/04-persona-feature-library.md) | Reference | 2026-12-02 |
 | `MHD-REF-09` | Short Deck Screenshot Index | [`decks/persona-features/screenshots.md`](decks/persona-features/screenshots.md) | Reference | 2026-12-02 |
 | `MHD-REF-10` | Process, Flow and Capture Findings | [`PROCESS_FINDINGS.md`](PROCESS_FINDINGS.md) | Reference | 2026-12-02 |
+| `MHD-REF-11` | Visual Guide Review | [`DECK_REVIEW.md`](DECK_REVIEW.md) | Reference | 2026-12-02 |
 | `MHD-DCK-04` | Helpline not available in the January 2027 pilot — Prospective client or visitor | [`decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md`](decks/persona-features/0004-visitor-helpline-not-available-in-the-january-2027-pilot.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-05` | Choose a staff sign-in method — Company administrator | [`decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md`](decks/persona-features/0005-company-administrator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |
 | `MHD-DCK-06` | Choose a staff sign-in method — Front desk coordinator | [`decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md`](decks/persona-features/0006-coordinator-choose-a-staff-sign-in-method.md) | Explanation | 2026-11-29 |

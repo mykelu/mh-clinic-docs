@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026 — Elephant-Goldfish guide review
+
+Wiki revision `2b691b9069972cf44dcae049ec693934cf485f46`.
+
+- Recorded the independent review across all three applications and four formats, the documented fixes, and the remaining print and release checks in the [Visual Guide Review](DECK_REVIEW.md).
+
 ## 2 December 2026 — Guide navigation and access
 
 Wiki revision `1e0299be6457aeccbd5c0638a1888156ab052327`.

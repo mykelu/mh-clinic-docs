@@ -21,6 +21,7 @@ This index maps every major **route**, **work package (`WP-01`–`WP-32`)**, **t
 | [FAQ](FAQ.md) | Common questions about the platform, access, clinical work, billing and training |
 | [Short Deck Library](decks/04-persona-feature-library.md) | Persona/task walkthroughs in four formats, with screenshot coverage |
 | [Document Register](DOCUMENT_REGISTER.md) | Every document with its ID and type |
+| [Visual Guide Review](DECK_REVIEW.md) | Elephant-Goldfish findings, fixes and release checks |
 | [Accessibility](ACCESSIBILITY.md) | Accessibility statement and checklist |
 | [Contributing](CONTRIBUTING.md) | Style guide and rules for changes |
 | [Changelog](CHANGELOG.md) | What changed and when |
