@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Evaluation sign-off and payment evidence guides
+
+- Added 20 checked guides covering evaluation assignments, reports and signatures, and appointment payment evidence and add-ons.
+- Coverage is 1,728 of 1,954 checked paths, with 226 pending. The findings register contains 220 entries.
+
 ## 2 December 2026: Formulary, statutory benefit and corporate event guides
 
 - Added 17 checked guides covering formulary preparation and review, statutory evidence, and corporate events.

@@ -107,6 +107,15 @@ Open statutory evidence from the exact client in the selected brand. Check the s
 - Front desk coordinator · [Revoke previously verified statutory benefit evidence](../decks/persona-features/1704-coordinator-revoke-previously-verified-statutory-benefit-evidence.md)
 - Front desk coordinator · [Recognize when corporate event controls are unavailable](../decks/persona-features/1705-coordinator-recognize-when-corporate-event-controls-are-unavailable.md)
 
+### Checked appointment payment evidence and add-ons
+
+Select the intended appointment and branch. Use **Record evidence** for an external receipt and **Reverse tracking entry** for a reviewed correction. Review additional services in their separate section.
+
+- Front desk coordinator · [Record evidence of an external payment for the selected appointment](../decks/persona-features/1724-coordinator-record-evidence-of-an-external-payment-for-the-selected-appointment.md)
+- Front desk coordinator · [Reverse an incorrect payment tracking entry](../decks/persona-features/1725-coordinator-reverse-an-incorrect-payment-tracking-entry.md)
+- Front desk coordinator · [Save and check an additional service on an appointment](../decks/persona-features/1726-coordinator-save-and-check-an-additional-service-on-an-appointment.md)
+- Front desk coordinator · [Void a previously saved additional service](../decks/persona-features/1727-coordinator-void-a-previously-saved-additional-service.md)
+
 ## 3. Visual Workspace Reference
 
 ![8-Gate Booking Simulator and 7-Step Aventus HMO Workflow](../assets/visuals/eight-gate-booking-flow.svg)

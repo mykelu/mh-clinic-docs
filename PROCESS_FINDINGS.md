@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,708 / 1,949 checked task paths (87.6%)**, 7,031 reviewed images and 241 pending Clinic candidates. Use the [1,708-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,728 / 1,954 checked task paths (88.4%)**, 7,090 reviewed images and 226 pending Clinic candidates. Use the [1,728-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -234,6 +234,12 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-212](#f-212) | Corporate event scheduling and check-in link publication are separate actions | Observed workflow · Verified in GCP QA | Medium |
 | [F-213](#f-213) | A reviewed corporate event charge can be withdrawn in a later revision | Observed workflow · Verified in GCP QA | Medium |
 | [F-214](#f-214) | Focus markers crossed two corporate event action labels in the initial crops | Capture issue · Corrected | Low |
+| [F-215](#f-215) | Evaluation intake uses one message for assignment or session verification | Observed workflow · Verified in GCP QA | Medium |
+| [F-216](#f-216) | The psychometrician and lead psychologist draft different report sections | Observed workflow · Verified in GCP QA | Medium |
+| [F-217](#f-217) | Evaluation signatures follow a specific order on the same report revision | Observed workflow · Verified in GCP QA | Medium |
+| [F-218](#f-218) | Recording payment evidence leaves external settlement unverified | Observed workflow · Verified in GCP QA | High |
+| [F-219](#f-219) | Payment corrections add a reversal and retain the original entry | Observed workflow · Verified in GCP QA | Medium |
+| [F-220](#f-220) | Voiding an additional service removes it from the active total | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -457,7 +463,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 241 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 226 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2804,6 +2810,78 @@ Reader or process impact. The tight image can make a key control look different 
 Suggested next action. Review the click target at slide scale and recapture if the neighboring field competes with the action label.
 
 [Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-publish-check-in-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-save-charge-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events).
+
+### F-215
+
+**Evaluation intake uses one message for assignment or session verification** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked lead psychologist already had the assigned client. An unverified session displayed Current evaluation access could not be verified. The same lead opened the exact intake when the session was verified.
+
+Reader or process impact. The same message points the reader toward both assignment and session verification even when only the session is at issue.
+
+Suggested next action. If that distinction is available in the workspace, direct the learner to the verification step without losing the selected case or client.
+
+[Reviewed screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-verified-session-required-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-open-case-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-evaluation-scores-drafts-and-signatures).
+
+### F-216
+
+**The psychometrician and lead psychologist draft different report sections** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The assigned psychometrician saved the testing sections, then the lead added clinical content. The tester could still see their own sections and did not see the checked lead interpretation.
+
+Reader or process impact. The same report title can make members of the team expect the same sections or mistake the handoff for missing content.
+
+Suggested next action. Identify the current contributor and visible sections at the top of the report, with the next required action.
+
+[Reviewed screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-assessment-procedures-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-integration-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-evaluation-scores-drafts-and-signatures).
+
+### F-217
+
+**Evaluation signatures follow a specific order on the same report revision** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked report initially showed Awaiting psychometrician signature and no lead signing control. After the psychometrician signed, the lead signed the same revision. Both signatures persisted after reload.
+
+Reader or process impact. A clinician can mistake a completed draft for a report ready for their signature or ask a tester to sign a different revision.
+
+Suggested next action. Keep the exact revision and current signature role visible beside the signing action and the handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-signed-handoff-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-both-signatures-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-evaluation-scores-drafts-and-signatures).
+
+### F-218
+
+**Recording payment evidence leaves external settlement unverified** · Observed workflow · Verified in GCP QA. Suggested priority High.
+
+Observed. The checked coordinator and finance officer each recorded one partial receipt for the selected appointment. Both saw Evidence recorded. External settlement has not been verified by this app.
+
+Reader or process impact. Staff may treat an evidence entry as cash collection or a verified settlement when reporting the appointment status.
+
+Suggested next action. Use the evidence and external-settlement distinction in the payment workspace, help and finance handoffs.
+
+[Reviewed screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-record-action-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-record-saved-2026-12-02.png) · [Evidence](personas/08-hmo-billing-and-finance-officer.md#checked-appointment-payment-evidence-and-add-ons).
+
+### F-219
+
+**Payment corrections add a reversal and retain the original entry** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Each checked role added one reversal of the exact entry. The original remained in the append-only history, the tracked amount changed and the app explicitly said no money is moved.
+
+Reader or process impact. A staff member may reverse the wrong entry or tell a client that a refund has occurred.
+
+Suggested next action. Show the original and reversal together and keep the external refund process separate from the tracking receipt.
+
+[Reviewed screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-append-only-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-reversal-ledger-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-appointment-payment-evidence-and-add-ons).
+
+### F-220
+
+**Voiding an additional service removes it from the active total** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Each checked role added the service and confirmed its total in the printable statement. The separate void removed the active charge, retained the correction history and removed the printable statement action for the empty additional-services total.
+
+Reader or process impact. A learner could keep using a copy printed before the correction or assume the void changed the separate payment evidence.
+
+Suggested next action. Surface the changed additional-services total and its effect on a previously printed statement at the point of correction.
+
+[Reviewed screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-confirmed-total-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-voided-2026-12-02.png) · [Evidence](personas/08-hmo-billing-and-finance-officer.md#checked-appointment-payment-evidence-and-add-ons).
 
 ## 4. Record findings during every remaining walkthrough
 

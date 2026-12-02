@@ -39284,6 +39284,466 @@
     "exported": true
   },
   {
+    "plan_key": "8dc7778840a6f7c48c05",
+    "id": "MHD-DCK-1712",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check evaluation access when the session still needs verification",
+    "route": "/professional/evaluations",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1712-psychologist-check-evaluation-access-when-the-session-still-needs-verification.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6a627bc05f83d00d411f",
+    "id": "MHD-DCK-1713",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open an evaluation case and assign a psychometrician",
+    "route": "/professional/evaluations",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1713-psychologist-open-an-evaluation-case-and-assign-a-psychometrician.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "de6072657c14607b02d1",
+    "id": "MHD-DCK-1714",
+    "persona": "psychometrician",
+    "persona_name": "Psychometrician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open your assigned evaluation case and its scorebook",
+    "route": "/professional/evaluations",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1714-psychometrician-open-your-assigned-evaluation-case-and-its-scorebook.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cd471b7fb6cf2c3a5897",
+    "id": "MHD-DCK-1715",
+    "persona": "psychometrician",
+    "persona_name": "Psychometrician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Find the score entry and recorded results for an assigned evaluation",
+    "route": "/professional/evaluations/scorebook",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1715-psychometrician-find-the-score-entry-and-recorded-results-for-an-assigned-evaluation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9b7adfe459b232ff026a",
+    "id": "MHD-DCK-1716",
+    "persona": "psychometrician",
+    "persona_name": "Psychometrician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Record reviewed scores for one approved index or subscale",
+    "route": "/professional/evaluations/scorebook",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1716-psychometrician-record-reviewed-scores-for-one-approved-index-or-subscale.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0c4fc5037303ffc603e2",
+    "id": "MHD-DCK-1717",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review the lead interpretation in the evaluation report",
+    "route": "/professional/evaluations/report",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1717-psychologist-review-the-lead-interpretation-in-the-evaluation-report.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9337350f1f6f09ea4a27",
+    "id": "MHD-DCK-1718",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save the evaluation report draft for the lead psychologist",
+    "route": "/professional/evaluations/report",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1718-psychologist-save-the-evaluation-report-draft-for-the-lead-psychologist.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "801a235d5dcffab61dad",
+    "id": "MHD-DCK-1719",
+    "persona": "psychometrician",
+    "persona_name": "Psychometrician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review the testing sections in the evaluation report",
+    "route": "/professional/evaluations/report",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1719-psychometrician-review-the-testing-sections-in-the-evaluation-report.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2697d2fc78c404a1a85c",
+    "id": "MHD-DCK-1720",
+    "persona": "psychometrician",
+    "persona_name": "Psychometrician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save the evaluation report draft for the psychometrician",
+    "route": "/professional/evaluations/report",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1720-psychometrician-save-the-evaluation-report-draft-for-the-psychometrician.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "63383b2f5adc1cc7cf10",
+    "id": "MHD-DCK-1721",
+    "persona": "psychometrician",
+    "persona_name": "Psychometrician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign the exact evaluation testing revision as psychometrician",
+    "route": "/professional/evaluations/report",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1721-psychometrician-sign-the-exact-evaluation-testing-revision-as-psychometrician.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "715c90a18cd1b51eee22",
+    "id": "MHD-DCK-1722",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign the same reviewed evaluation revision as lead psychologist",
+    "route": "/professional/evaluations/report",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1722-psychologist-sign-the-same-reviewed-evaluation-revision-as-lead-psychologist.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1854f355a3d898a89088",
+    "id": "MHD-DCK-1723",
+    "persona": "finance-officer",
+    "persona_name": "Clinic finance officer",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Review appointment billing and its separate payment evidence history",
+    "route": "/staff/payments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1723-finance-officer-review-appointment-billing-and-its-separate-payment-evidence-history.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c972419b863e37268e8f",
+    "id": "MHD-DCK-1724",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Record evidence of an external payment for the selected appointment",
+    "route": "/staff/payments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1724-coordinator-record-evidence-of-an-external-payment-for-the-selected-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ca99c26632cb88d4999f",
+    "id": "MHD-DCK-1725",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Reverse an incorrect payment tracking entry",
+    "route": "/staff/payments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1725-coordinator-reverse-an-incorrect-payment-tracking-entry.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "564300c22a6518d1f847",
+    "id": "MHD-DCK-1726",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Save and check an additional service on an appointment",
+    "route": "/staff/payments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1726-coordinator-save-and-check-an-additional-service-on-an-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "aafa3e9a767f895956e7",
+    "id": "MHD-DCK-1727",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Void a previously saved additional service",
+    "route": "/staff/payments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1727-coordinator-void-a-previously-saved-additional-service.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8dbde22f1a0ec41d002b",
+    "id": "MHD-DCK-1728",
+    "persona": "finance-officer",
+    "persona_name": "Clinic finance officer",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Record evidence of an external payment for the selected appointment",
+    "route": "/staff/payments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1728-finance-officer-record-evidence-of-an-external-payment-for-the-selected-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e813ac5d3682219cc0f1",
+    "id": "MHD-DCK-1729",
+    "persona": "finance-officer",
+    "persona_name": "Clinic finance officer",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Reverse an incorrect payment tracking entry",
+    "route": "/staff/payments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1729-finance-officer-reverse-an-incorrect-payment-tracking-entry.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "eacd0f1800051eb4a108",
+    "id": "MHD-DCK-1730",
+    "persona": "finance-officer",
+    "persona_name": "Clinic finance officer",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Save and check an additional service on an appointment",
+    "route": "/staff/payments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1730-finance-officer-save-and-check-an-additional-service-on-an-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fb14f9dabe59d46aaab7",
+    "id": "MHD-DCK-1731",
+    "persona": "finance-officer",
+    "persona_name": "Clinic finance officer",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Void a previously saved additional service",
+    "route": "/staff/payments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1731-finance-officer-void-a-previously-saved-additional-service.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -42872,214 +43332,6 @@
     "exported": false
   },
   {
-    "plan_key": "70476160212f3b196cd0",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Manage an evaluation",
-    "route": "/professional/evaluations",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8424bec914625a379008",
-    "id": null,
-    "persona": "psychometrician",
-    "persona_name": "Psychometrician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Manage an evaluation",
-    "route": "/professional/evaluations",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "04a9c714253e05f8ddfb",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Prepare an evaluation report",
-    "route": "/professional/evaluations/report",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6caa8375288b547909df",
-    "id": null,
-    "persona": "psychometrician",
-    "persona_name": "Psychometrician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Prepare an evaluation report",
-    "route": "/professional/evaluations/report",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "98eae36b8a0b08d8266d",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save report draft — Prepare an evaluation report",
-    "route": "/professional/evaluations/report",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b52d9e568a0c7153c8bc",
-    "id": null,
-    "persona": "psychometrician",
-    "persona_name": "Psychometrician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save report draft — Prepare an evaluation report",
-    "route": "/professional/evaluations/report",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d42644196c1563c6ddfa",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign exact report revision — Prepare an evaluation report",
-    "route": "/professional/evaluations/report",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6cb1b20414ad654bf5a5",
-    "id": null,
-    "persona": "psychometrician",
-    "persona_name": "Psychometrician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign exact report revision — Prepare an evaluation report",
-    "route": "/professional/evaluations/report",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "522709d9039d2170ca5d",
     "id": null,
     "persona": "psychologist",
@@ -43105,62 +43357,10 @@
     "exported": false
   },
   {
-    "plan_key": "78f7522161a3d02a6bf6",
-    "id": null,
-    "persona": "psychometrician",
-    "persona_name": "Psychometrician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record reviewed evaluation scores",
-    "route": "/professional/evaluations/scorebook",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "9835fae5b4aa93cd50c2",
     "id": null,
     "persona": "psychologist",
     "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record scores — Record reviewed evaluation scores",
-    "route": "/professional/evaluations/scorebook",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "88a8472648a9a87d66e4",
-    "id": null,
-    "persona": "psychometrician",
-    "persona_name": "Psychometrician",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Record scores — Record reviewed evaluation scores",
@@ -44133,139 +44333,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b7bbe2fa029fca9de3c8",
-    "id": null,
-    "persona": "finance-officer",
-    "persona_name": "Clinic finance officer",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Appointment billing and payment evidence",
-    "route": "/staff/payments",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d78e6875e8a771c3c217",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Record evidence — Appointment billing and payment evidence",
-    "route": "/staff/payments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3e9b4b1b22edb5aec661",
-    "id": null,
-    "persona": "finance-officer",
-    "persona_name": "Clinic finance officer",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Record evidence — Appointment billing and payment evidence",
-    "route": "/staff/payments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0e270cd1ad4236abc114",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save additional service — Appointment billing and payment evidence",
-    "route": "/staff/payments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a84e790da0a28bf234e3",
-    "id": null,
-    "persona": "finance-officer",
-    "persona_name": "Clinic finance officer",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save additional service — Appointment billing and payment evidence",
-    "route": "/staff/payments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

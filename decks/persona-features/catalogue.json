@@ -190,6 +190,11 @@
       "Parent or guardian",
       "personas/09-client-patient-and-guardian.md",
       "the clinic’s verified guardian case and any separate access granted for the exact child record"
+    ],
+    "finance-officer": [
+      "Clinic finance officer",
+      "personas/08-hmo-billing-and-finance-officer.md",
+      "the selected Clinic appointment and your assigned finance responsibilities"
     ]
   },
   "decks": [
@@ -79364,6 +79369,678 @@
         "Reviewed event charge saved.",
         "Withdraw charge",
         "Event charge withdrawn."
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1712",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations",
+      "feature": "Check evaluation access when the session still needs verification",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intake for the intended client",
+        "Read the assignment and session message",
+        "Reopen the exact intake after verification"
+      ],
+      "steps": [
+        "From the selected client’s evaluation work, open Open a psychological evaluation case.",
+        "If Current evaluation access could not be verified appears, check the client assignment and complete your organization’s verification steps.",
+        "Return to the intended client and check that Open evaluation case is available before entering the referral details."
+      ],
+      "result": "The checked intake was initially unavailable for the lead’s unverified session. The same lead could open the intake after verification.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist already had the current client assignment.",
+      "ui_labels": [
+        "Open a psychological evaluation case",
+        "Current evaluation access could not be verified. Check your assignment and verified session.",
+        "Open evaluation case"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1713",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations",
+      "feature": "Open an evaluation case and assign a psychometrician",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the evaluation intake for the exact client",
+        "Select the assigned psychometrician",
+        "Select Open evaluation case"
+      ],
+      "steps": [
+        "Use the verified professional session for the intended client. Confirm the evaluation purpose before creating a case.",
+        "Check the intended tester, enter the reviewable referral question and any date required by the clinic.",
+        "Open the case and pass the exact assignment to the named psychometrician."
+      ],
+      "result": "The checked psychologist opened one case and the named psychometrician could access that case’s assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist had current care for the selected client and a verified session.",
+      "ui_labels": [
+        "Open a psychological evaluation case",
+        "Assigned psychometrician",
+        "Open evaluation case"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1714",
+      "revised": "2 December 2026",
+      "persona": "psychometrician",
+      "persona_name": "Psychometrician",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks",
+      "application": "Clinic",
+      "route": "/professional/evaluations",
+      "feature": "Open your assigned evaluation case and its scorebook",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open your evaluation cases",
+        "Select Open psychometric scorebook",
+        "Check the score entry workspace"
+      ],
+      "steps": [
+        "Sign in with the verified session for your role. Open the case assigned to you.",
+        "Check that this is the intended case before opening the scorebook.",
+        "Confirm that Psychometric scorebook is available for the assignment. Use the exact approved instrument in the next task."
+      ],
+      "result": "The checked psychometrician could open the named case and the associated scorebook.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychometrician had the explicit case assignment and a verified session.",
+      "ui_labels": [
+        "Assigned psychometrician",
+        "Open psychometric scorebook",
+        "Record an index or subscale",
+        "Psychometric scorebook"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1715",
+      "revised": "2 December 2026",
+      "persona": "psychometrician",
+      "persona_name": "Psychometrician",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks",
+      "application": "Clinic",
+      "route": "/professional/evaluations/scorebook",
+      "feature": "Find the score entry and recorded results for an assigned evaluation",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Psychometric scorebook",
+        "Find Record an index or subscale",
+        "Check Recorded results"
+      ],
+      "steps": [
+        "In your assigned evaluation, open the scorebook and verify the selected case.",
+        "Check the approved instrument and allowed index or subscale in the score entry area.",
+        "Use Recorded results to review entries belonging to the exact case."
+      ],
+      "result": "The checked scorebook showed the approved entries and a separate results section for the assigned case.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychometrician had the explicit case assignment and a verified session.",
+      "ui_labels": [
+        "Psychometric scorebook",
+        "Record an index or subscale",
+        "Recorded results"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1716",
+      "revised": "2 December 2026",
+      "persona": "psychometrician",
+      "persona_name": "Psychometrician",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks",
+      "application": "Clinic",
+      "route": "/professional/evaluations/scorebook",
+      "feature": "Record reviewed scores for one approved index or subscale",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the assigned scorebook",
+        "Select an index or subscale",
+        "Select Record scores"
+      ],
+      "steps": [
+        "Check the intended case and choose the approved instrument version.",
+        "Enter the reviewed score values for the selected instrument, using the allowed fields shown by the scorebook.",
+        "Review the saved row under Recorded results. Compare the metric values with the reviewed score record."
+      ],
+      "result": "The checked entry saved the approved index and its recorded metrics in the exact assigned case.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychometrician had the explicit case assignment and a verified session.",
+      "ui_labels": [
+        "Psychometric scorebook",
+        "Record an index or subscale",
+        "Record scores",
+        "Recorded results"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1717",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/report",
+      "feature": "Review the lead interpretation in the evaluation report",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Psychological evaluation report",
+        "Find Clinical integration and formulation",
+        "Check the report stage"
+      ],
+      "steps": [
+        "From the intended assigned case, open its evaluation report.",
+        "Use the fields available to the lead psychologist. Check what the report is waiting for before editing.",
+        "Review the exact draft and use the report status to identify the next handoff."
+      ],
+      "result": "The lead reviewed the clinical sections and saw the psychometrician signature requirement.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist had current care for the selected client and a verified session.",
+      "ui_labels": [
+        "Psychological evaluation report",
+        "Clinical integration and formulation",
+        "Awaiting psychometrician signature"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1718",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/report",
+      "feature": "Save the evaluation report draft for the lead psychologist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the exact evaluation report",
+        "Complete the lead interpretation",
+        "Select Save report draft"
+      ],
+      "steps": [
+        "Confirm the intended case and current report revision.",
+        "Enter the reviewed content in Clinical integration and formulation and the other applicable fields for your role.",
+        "Check the resulting revision or signature stage before handing the report to the next person."
+      ],
+      "result": "The psychologist saved the lead draft. The same report showed Awaiting psychometrician signature.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist had current care for the selected client and a verified session.",
+      "ui_labels": [
+        "Psychological evaluation report",
+        "Clinical integration and formulation",
+        "Save report draft",
+        "Awaiting psychometrician signature"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1719",
+      "revised": "2 December 2026",
+      "persona": "psychometrician",
+      "persona_name": "Psychometrician",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks",
+      "application": "Clinic",
+      "route": "/professional/evaluations/report",
+      "feature": "Review the testing sections in the evaluation report",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Psychological evaluation report",
+        "Find Assessment procedures",
+        "Check the report stage"
+      ],
+      "steps": [
+        "From the intended assigned case, open its evaluation report.",
+        "Use the fields available to the psychometrician. Check what the report is waiting for before editing.",
+        "Review the exact draft and use the report status to identify the next handoff."
+      ],
+      "result": "The assigned tester could edit testing sections. The lead’s clinical interpretation was outside the tester’s view.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychometrician had the explicit case assignment and a verified session.",
+      "ui_labels": [
+        "Psychological evaluation report",
+        "Assessment procedures",
+        "Draft revision 1 saved."
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1720",
+      "revised": "2 December 2026",
+      "persona": "psychometrician",
+      "persona_name": "Psychometrician",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks",
+      "application": "Clinic",
+      "route": "/professional/evaluations/report",
+      "feature": "Save the evaluation report draft for the psychometrician",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the exact evaluation report",
+        "Complete the testing sections",
+        "Select Save report draft"
+      ],
+      "steps": [
+        "Confirm the intended case and current report revision.",
+        "Enter the reviewed content in Assessment procedures and the other applicable fields for your role.",
+        "Check the resulting revision or signature stage before handing the report to the next person."
+      ],
+      "result": "The psychometrician saved the testing draft and the report showed Draft revision 1 saved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychometrician had the explicit case assignment and a verified session.",
+      "ui_labels": [
+        "Psychological evaluation report",
+        "Assessment procedures",
+        "Save report draft",
+        "Draft revision 1 saved."
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1721",
+      "revised": "2 December 2026",
+      "persona": "psychometrician",
+      "persona_name": "Psychometrician",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks",
+      "application": "Clinic",
+      "route": "/professional/evaluations/report",
+      "feature": "Sign the exact evaluation testing revision as psychometrician",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find Awaiting psychometrician signature",
+        "Complete the signature details",
+        "Select Sign exact report revision"
+      ],
+      "steps": [
+        "Open the report for your exact assigned case. Review the testing sections and the report revision shown.",
+        "Enter your account name, registration and receipt details and the confirmation shown on the form.",
+        "Verify that the report now says Awaiting psychologist signature. The lead signs the same reviewed revision."
+      ],
+      "result": "The checked psychometrician’s signature was recorded and the report moved to Awaiting psychologist signature.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychometrician had the explicit case assignment and a verified session.",
+      "ui_labels": [
+        "Awaiting psychometrician signature",
+        "Assessment procedures",
+        "Sign exact report revision",
+        "Awaiting psychologist signature"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1722",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/report",
+      "feature": "Sign the same reviewed evaluation revision as lead psychologist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find Awaiting psychologist signature",
+        "Confirm the clinical report and signature details",
+        "Select Sign exact report revision"
+      ],
+      "steps": [
+        "Reopen the exact approved case report after the psychometrician has signed the reviewed revision.",
+        "Review the same revision and enter the account name, registration, receipt and confirmation requested in the form.",
+        "Check Both signatures recorded. Both participants should refer to that exact revision for the clinic’s next step."
+      ],
+      "result": "Both signatures remained visible after reload and the checked signatures used the same report revision.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist had current care for the selected client and a verified session.",
+      "ui_labels": [
+        "Awaiting psychologist signature",
+        "Report revision 2",
+        "Sign exact report revision",
+        "Both signatures recorded"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1723",
+      "revised": "2 December 2026",
+      "persona": "finance-officer",
+      "persona_name": "Clinic finance officer",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "the selected Clinic appointment and your assigned finance responsibilities",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Review appointment billing and its separate payment evidence history",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Appointment billing and payment evidence",
+        "Check the evidence state",
+        "Review the correction rule"
+      ],
+      "steps": [
+        "Select the intended branch and appointment. Confirm the appointment’s billing terms.",
+        "Review any existing evidence for that appointment. The starting example showed No payment evidence recorded.",
+        "Read how the append-only evidence history records reversals before changing an entry."
+      ],
+      "result": "Billing details and the appointment’s evidence history were visible in the checked finance workspace.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked Clinic finance officer had Company administrator access and a connected Accounting bookkeeper assignment.",
+      "ui_labels": [
+        "Appointment billing and payment evidence",
+        "No payment evidence recorded.",
+        "Corrections add a reversal entry and preserve the original record. No money is moved."
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1724",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Record evidence of an external payment for the selected appointment",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the exact appointment",
+        "Enter the reviewed external receipt",
+        "Select Record evidence"
+      ],
+      "steps": [
+        "Open Appointment billing and payment evidence. Check the selected branch and appointment.",
+        "In Record external payment evidence, enter the amount, method, time, reference and reason. Review the attestation before submitting.",
+        "Check the saved evidence message and compare the recorded amount with your source record."
+      ],
+      "result": "The checked partial receipt created one evidence entry. The message said external settlement had not been verified by the app.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the checked Front desk coordinator for the selected appointment’s branch.",
+      "ui_labels": [
+        "Appointment billing and payment evidence",
+        "Record external payment evidence",
+        "Record evidence",
+        "Evidence recorded. External settlement has not been verified by this app."
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1725",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Reverse an incorrect payment tracking entry",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the exact original entry",
+        "Select Reverse tracking entry",
+        "Check the append-only evidence history"
+      ],
+      "steps": [
+        "In the appointment’s evidence history, select Correct by reversing this entry on the reviewed entry.",
+        "Enter the correction date, reference and reason. Confirm the attestation, then select Reverse tracking entry.",
+        "Verify the reversal and the original record. Confirm that the tracked totals on the intended appointment reflect the correction."
+      ],
+      "result": "The reversal preserved the initial record, updated the tracked totals and moved no money.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the checked Front desk coordinator for the selected appointment’s branch. The original payment evidence has already been recorded.",
+      "ui_labels": [
+        "Correct by reversing this entry",
+        "Reverse tracking entry",
+        "Corrections add a reversal entry and preserve the original record. No money is moved.",
+        "Tracking reversal of #1 · #2"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1726",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Save and check an additional service on an appointment",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Client add-on services for the appointment",
+        "Enter the extra service and select Save additional service",
+        "Check the saved additional total"
+      ],
+      "steps": [
+        "Confirm the selected branch and appointment, then find Client add-on services.",
+        "Enter the reviewed service name, quantity, unit price and reason. Use Save additional service.",
+        "Read Additional service saved, review the total, and open the printable statement when you need a copy."
+      ],
+      "result": "The checked additional service and exact total were saved. The printable statement showed the service and total.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the checked Front desk coordinator for the selected appointment’s branch.",
+      "ui_labels": [
+        "Client add-on services",
+        "Save additional service",
+        "Additional service saved.",
+        "Total additional charges: ₱251.00"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1727",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Void a previously saved additional service",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the saved additional service",
+        "Enter a reason and select Confirm void",
+        "Check Additional service voided"
+      ],
+      "steps": [
+        "Review the exact appointment and choose Void on the intended service.",
+        "Review the selected service and record the correction reason before selecting Confirm void.",
+        "Verify the visible correction and updated total in the same appointment."
+      ],
+      "result": "The checked additional service was voided, its active charge was removed and the record retained its correction history.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the checked Front desk coordinator for the selected appointment’s branch. The selected appointment already has an additional service.",
+      "ui_labels": [
+        "Client add-on services",
+        "Confirm void",
+        "Additional service voided."
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1728",
+      "revised": "2 December 2026",
+      "persona": "finance-officer",
+      "persona_name": "Clinic finance officer",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "the selected Clinic appointment and your assigned finance responsibilities",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Record evidence of an external payment for the selected appointment",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the exact appointment",
+        "Enter the reviewed external receipt",
+        "Select Record evidence"
+      ],
+      "steps": [
+        "Open Appointment billing and payment evidence. Check the selected branch and appointment.",
+        "In Record external payment evidence, enter the amount, method, time, reference and reason. Review the attestation before submitting.",
+        "Check the saved evidence message and compare the recorded amount with your source record."
+      ],
+      "result": "The checked partial receipt created one evidence entry. The message said external settlement had not been verified by the app.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked Clinic finance officer had Company administrator access and a connected Accounting bookkeeper assignment.",
+      "ui_labels": [
+        "Appointment billing and payment evidence",
+        "Record external payment evidence",
+        "Record evidence",
+        "Evidence recorded. External settlement has not been verified by this app."
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1729",
+      "revised": "2 December 2026",
+      "persona": "finance-officer",
+      "persona_name": "Clinic finance officer",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "the selected Clinic appointment and your assigned finance responsibilities",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Reverse an incorrect payment tracking entry",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the exact original entry",
+        "Select Reverse tracking entry",
+        "Check the append-only evidence history"
+      ],
+      "steps": [
+        "In the appointment’s evidence history, select Correct by reversing this entry on the reviewed entry.",
+        "Enter the correction date, reference and reason. Confirm the attestation, then select Reverse tracking entry.",
+        "Verify the reversal and the original record. Confirm that the tracked totals on the intended appointment reflect the correction."
+      ],
+      "result": "The reversal preserved the initial record, updated the tracked totals and moved no money.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked Clinic finance officer had Company administrator access and a connected Accounting bookkeeper assignment. The original payment evidence has already been recorded.",
+      "ui_labels": [
+        "Correct by reversing this entry",
+        "Reverse tracking entry",
+        "Corrections add a reversal entry and preserve the original record. No money is moved.",
+        "Tracking reversal of #3 · #4"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1730",
+      "revised": "2 December 2026",
+      "persona": "finance-officer",
+      "persona_name": "Clinic finance officer",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "the selected Clinic appointment and your assigned finance responsibilities",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Save and check an additional service on an appointment",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Client add-on services for the appointment",
+        "Enter the extra service and select Save additional service",
+        "Check the saved additional total"
+      ],
+      "steps": [
+        "Confirm the selected branch and appointment, then find Client add-on services.",
+        "Enter the reviewed service name, quantity, unit price and reason. Use Save additional service.",
+        "Read Additional service saved, review the total, and open the printable statement when you need a copy."
+      ],
+      "result": "The checked additional service and exact total were saved. The printable statement showed the service and total.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked Clinic finance officer had Company administrator access and a connected Accounting bookkeeper assignment.",
+      "ui_labels": [
+        "Client add-on services",
+        "Save additional service",
+        "Additional service saved.",
+        "Total additional charges: ₱251.00"
+      ]
+    },
+    {
+      "key": "evaluation-signoff-and-payment-evidence-visual-guide-1731",
+      "revised": "2 December 2026",
+      "persona": "finance-officer",
+      "persona_name": "Clinic finance officer",
+      "manual": "personas/08-hmo-billing-and-finance-officer.md",
+      "scope": "the selected Clinic appointment and your assigned finance responsibilities",
+      "application": "Clinic",
+      "route": "/staff/payments",
+      "feature": "Void a previously saved additional service",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Find the saved additional service",
+        "Enter a reason and select Confirm void",
+        "Check Additional service voided"
+      ],
+      "steps": [
+        "Review the exact appointment and choose Void on the intended service.",
+        "Review the selected service and record the correction reason before selecting Confirm void.",
+        "Verify the visible correction and updated total in the same appointment."
+      ],
+      "result": "The checked additional service was voided, its active charge was removed and the record retained its correction history.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked Clinic finance officer had Company administrator access and a connected Accounting bookkeeper assignment. The selected appointment already has an additional service.",
+      "ui_labels": [
+        "Client add-on services",
+        "Confirm void",
+        "Additional service voided."
       ]
     }
   ],

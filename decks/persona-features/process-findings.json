@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 241 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 226 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2141,6 +2141,66 @@
       "impact": "The tight image can make a key control look different from the label named in the guide.",
       "suggested_next_action": "Review the click target at slide scale and recapture if the neighboring field competes with the action label.",
       "evidence": "personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events"
+    },
+    {
+      "id": "F-215",
+      "category": "Evaluation intake uses one message for assignment or session verification",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked lead psychologist already had the assigned client. An unverified session displayed Current evaluation access could not be verified. The same lead opened the exact intake when the session was verified.",
+      "impact": "The same message points the reader toward both assignment and session verification even when only the session is at issue.",
+      "suggested_next_action": "If that distinction is available in the workspace, direct the learner to the verification step without losing the selected case or client.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-evaluation-scores-drafts-and-signatures"
+    },
+    {
+      "id": "F-216",
+      "category": "The psychometrician and lead psychologist draft different report sections",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The assigned psychometrician saved the testing sections, then the lead added clinical content. The tester could still see their own sections and did not see the checked lead interpretation.",
+      "impact": "The same report title can make members of the team expect the same sections or mistake the handoff for missing content.",
+      "suggested_next_action": "Identify the current contributor and visible sections at the top of the report, with the next required action.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-evaluation-scores-drafts-and-signatures"
+    },
+    {
+      "id": "F-217",
+      "category": "Evaluation signatures follow a specific order on the same report revision",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked report initially showed Awaiting psychometrician signature and no lead signing control. After the psychometrician signed, the lead signed the same revision. Both signatures persisted after reload.",
+      "impact": "A clinician can mistake a completed draft for a report ready for their signature or ask a tester to sign a different revision.",
+      "suggested_next_action": "Keep the exact revision and current signature role visible beside the signing action and the handoff.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-evaluation-scores-drafts-and-signatures"
+    },
+    {
+      "id": "F-218",
+      "category": "Recording payment evidence leaves external settlement unverified",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "High",
+      "observed": "The checked coordinator and finance officer each recorded one partial receipt for the selected appointment. Both saw Evidence recorded. External settlement has not been verified by this app.",
+      "impact": "Staff may treat an evidence entry as cash collection or a verified settlement when reporting the appointment status.",
+      "suggested_next_action": "Use the evidence and external-settlement distinction in the payment workspace, help and finance handoffs.",
+      "evidence": "personas/08-hmo-billing-and-finance-officer.md#checked-appointment-payment-evidence-and-add-ons"
+    },
+    {
+      "id": "F-219",
+      "category": "Payment corrections add a reversal and retain the original entry",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Each checked role added one reversal of the exact entry. The original remained in the append-only history, the tracked amount changed and the app explicitly said no money is moved.",
+      "impact": "A staff member may reverse the wrong entry or tell a client that a refund has occurred.",
+      "suggested_next_action": "Show the original and reversal together and keep the external refund process separate from the tracking receipt.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-appointment-payment-evidence-and-add-ons"
+    },
+    {
+      "id": "F-220",
+      "category": "Voiding an additional service removes it from the active total",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Each checked role added the service and confirmed its total in the printable statement. The separate void removed the active charge, retained the correction history and removed the printable statement action for the empty additional-services total.",
+      "impact": "A learner could keep using a copy printed before the correction or assume the void changed the separate payment evidence.",
+      "suggested_next_action": "Surface the changed additional-services total and its effect on a previously printed statement at the point of correction.",
+      "evidence": "personas/08-hmo-billing-and-finance-officer.md#checked-appointment-payment-evidence-and-add-ons"
     }
   ]
 }

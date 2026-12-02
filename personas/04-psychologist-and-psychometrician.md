@@ -81,6 +81,22 @@ Open **Getting started and readiness** within My schedule. The checked clinician
 
 - Psychologist · [Find the reviewed biography status in your professional setup](../decks/persona-features/1677-psychologist-find-the-reviewed-biography-status-in-your-professional-setup.md)
 
+### Checked evaluation scores, drafts and signatures
+
+Use a verified session and the exact assigned evaluation. The psychometrician records the reviewed scores and testing sections. The lead psychologist saves the clinical sections. The psychometrician signs first and the lead signs the same revision.
+
+- Psychologist · [Check evaluation access when the session still needs verification](../decks/persona-features/1712-psychologist-check-evaluation-access-when-the-session-still-needs-verification.md)
+- Psychologist · [Open an evaluation case and assign a psychometrician](../decks/persona-features/1713-psychologist-open-an-evaluation-case-and-assign-a-psychometrician.md)
+- Psychologist · [Review the lead interpretation in the evaluation report](../decks/persona-features/1717-psychologist-review-the-lead-interpretation-in-the-evaluation-report.md)
+- Psychologist · [Save the evaluation report draft for the lead psychologist](../decks/persona-features/1718-psychologist-save-the-evaluation-report-draft-for-the-lead-psychologist.md)
+- Psychologist · [Sign the same reviewed evaluation revision as lead psychologist](../decks/persona-features/1722-psychologist-sign-the-same-reviewed-evaluation-revision-as-lead-psychologist.md)
+- Psychometrician · [Open your assigned evaluation case and its scorebook](../decks/persona-features/1714-psychometrician-open-your-assigned-evaluation-case-and-its-scorebook.md)
+- Psychometrician · [Find the score entry and recorded results for an assigned evaluation](../decks/persona-features/1715-psychometrician-find-the-score-entry-and-recorded-results-for-an-assigned-evaluation.md)
+- Psychometrician · [Record reviewed scores for one approved index or subscale](../decks/persona-features/1716-psychometrician-record-reviewed-scores-for-one-approved-index-or-subscale.md)
+- Psychometrician · [Review the testing sections in the evaluation report](../decks/persona-features/1719-psychometrician-review-the-testing-sections-in-the-evaluation-report.md)
+- Psychometrician · [Save the evaluation report draft for the psychometrician](../decks/persona-features/1720-psychometrician-save-the-evaluation-report-draft-for-the-psychometrician.md)
+- Psychometrician · [Sign the exact evaluation testing revision as psychometrician](../decks/persona-features/1721-psychometrician-sign-the-exact-evaluation-testing-revision-as-psychometrician.md)
+
 ## 4. Compliance Guardrails (`RA 10029`)
 - An `RPm` account **cannot** unilaterally sign and release a final psychological diagnosis or evaluation report; the system enforces `RPsy` co-signature.
 - Test stimuli and raw item-level proprietary protocols are never exported in plain client summaries unless explicitly authorized.

@@ -203336,5 +203336,1757 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-readiness-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "60a08743b356bca38c23285481e77be3db45a372c291f4971792e7d68bd0b77b",
+    "alt": "Open a psychological evaluation case",
+    "guide_features": [
+      "Check evaluation access when the session still needs verification"
+    ],
+    "guide_steps": {
+      "Check evaluation access when the session still needs verification": 1
+    },
+    "guide_phases": {
+      "Check evaluation access when the session still needs verification": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-verified-session-required-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "569da3f78b9b5ec413751c8f0431b3b1fc7d09a55fd4a1887857716fab23d82f",
+    "alt": "Current evaluation access could not be verified. Check your assignment and verified session.",
+    "guide_features": [
+      "Check evaluation access when the session still needs verification"
+    ],
+    "guide_steps": {
+      "Check evaluation access when the session still needs verification": 2
+    },
+    "guide_phases": {
+      "Check evaluation access when the session still needs verification": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-open-case-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4d5a164dc4581fe98463f6692abed125d93ce421015be47539fc32c81f1cfdd1",
+    "alt": "Open evaluation case",
+    "guide_features": [
+      "Check evaluation access when the session still needs verification",
+      "Open an evaluation case and assign a psychometrician"
+    ],
+    "guide_steps": {
+      "Check evaluation access when the session still needs verification": 3,
+      "Open an evaluation case and assign a psychometrician": 3
+    },
+    "guide_phases": {
+      "Check evaluation access when the session still needs verification": [
+        "action"
+      ],
+      "Open an evaluation case and assign a psychometrician": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-open-case-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "60a08743b356bca38c23285481e77be3db45a372c291f4971792e7d68bd0b77b",
+    "alt": "Open a psychological evaluation case",
+    "guide_features": [
+      "Open an evaluation case and assign a psychometrician"
+    ],
+    "guide_steps": {
+      "Open an evaluation case and assign a psychometrician": 1
+    },
+    "guide_phases": {
+      "Open an evaluation case and assign a psychometrician": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-intake-assigned-tester-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "76c6ee8931fafdcac7fffb6c6720426da783a0c811e1111d065d989c6631c94e",
+    "alt": "Assigned psychometrician",
+    "guide_features": [
+      "Open an evaluation case and assign a psychometrician"
+    ],
+    "guide_steps": {
+      "Open an evaluation case and assign a psychometrician": 2
+    },
+    "guide_phases": {
+      "Open an evaluation case and assign a psychometrician": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-case-assignment-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e2b20567ee1aee787cd19550d496ecbe36d5e1cfab84cf610de6d3eef67efe0",
+    "alt": "Assigned psychometrician",
+    "guide_features": [
+      "Open your assigned evaluation case and its scorebook"
+    ],
+    "guide_steps": {
+      "Open your assigned evaluation case and its scorebook": 1
+    },
+    "guide_phases": {
+      "Open your assigned evaluation case and its scorebook": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-open-scorebook-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ce471a1c6c502c95c8b86136f99756d01cd17ba641c73015beed26d0de559fe",
+    "alt": "Open psychometric scorebook",
+    "guide_features": [
+      "Open your assigned evaluation case and its scorebook"
+    ],
+    "guide_steps": {
+      "Open your assigned evaluation case and its scorebook": 2
+    },
+    "guide_phases": {
+      "Open your assigned evaluation case and its scorebook": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-score-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/scorebook",
+    "guide_routes": [
+      "/professional/evaluations",
+      "/professional/evaluations/scorebook"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "521e27dee755556d52b2778e52b236bc08bc673ca5c72219ef00e130a471b582",
+    "alt": "Record an index or subscale",
+    "guide_features": [
+      "Open your assigned evaluation case and its scorebook",
+      "Find the score entry and recorded results for an assigned evaluation",
+      "Record reviewed scores for one approved index or subscale"
+    ],
+    "guide_steps": {
+      "Open your assigned evaluation case and its scorebook": 3,
+      "Find the score entry and recorded results for an assigned evaluation": 2,
+      "Record reviewed scores for one approved index or subscale": 2
+    },
+    "guide_phases": {
+      "Open your assigned evaluation case and its scorebook": [
+        "action"
+      ],
+      "Find the score entry and recorded results for an assigned evaluation": [
+        "form"
+      ],
+      "Record reviewed scores for one approved index or subscale": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-scorebook-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/scorebook",
+    "guide_routes": [
+      "/professional/evaluations",
+      "/professional/evaluations/scorebook"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1c4699f75df5fbe7e2d0922ea08831bfff610fd25b1df21cc6f41f37ae7bb5a6",
+    "alt": "Psychometric scorebook",
+    "guide_features": [
+      "Open your assigned evaluation case and its scorebook",
+      "Find the score entry and recorded results for an assigned evaluation",
+      "Record reviewed scores for one approved index or subscale"
+    ],
+    "guide_steps": {
+      "Open your assigned evaluation case and its scorebook": 0,
+      "Find the score entry and recorded results for an assigned evaluation": 1,
+      "Record reviewed scores for one approved index or subscale": 1
+    },
+    "guide_phases": {
+      "Open your assigned evaluation case and its scorebook": [
+        "result"
+      ],
+      "Find the score entry and recorded results for an assigned evaluation": [
+        "entry"
+      ],
+      "Record reviewed scores for one approved index or subscale": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-recorded-results-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/scorebook",
+    "guide_routes": [
+      "/professional/evaluations/scorebook"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7bf27d908adf119119ba264e597bcc1b423266416dab46fb91640c93cbe77a01",
+    "alt": "Recorded results",
+    "guide_features": [
+      "Find the score entry and recorded results for an assigned evaluation",
+      "Record reviewed scores for one approved index or subscale"
+    ],
+    "guide_steps": {
+      "Find the score entry and recorded results for an assigned evaluation": 3,
+      "Record reviewed scores for one approved index or subscale": 0
+    },
+    "guide_phases": {
+      "Find the score entry and recorded results for an assigned evaluation": [
+        "action",
+        "result"
+      ],
+      "Record reviewed scores for one approved index or subscale": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-record-scores-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/scorebook",
+    "guide_routes": [
+      "/professional/evaluations/scorebook"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c58f3086506585f8d976ce27836a932f3305b577e2039e2a1b865f2969048819",
+    "alt": "Record scores",
+    "guide_features": [
+      "Record reviewed scores for one approved index or subscale"
+    ],
+    "guide_steps": {
+      "Record reviewed scores for one approved index or subscale": 3
+    },
+    "guide_phases": {
+      "Record reviewed scores for one approved index or subscale": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-report-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "759504f95560e71bf4d266be6dd1050dc36fbd72c8d3dffcb0a50e175a1b4781",
+    "alt": "Psychological evaluation report",
+    "guide_features": [
+      "Review the lead interpretation in the evaluation report",
+      "Save the evaluation report draft for the lead psychologist"
+    ],
+    "guide_steps": {
+      "Review the lead interpretation in the evaluation report": 1,
+      "Save the evaluation report draft for the lead psychologist": 1
+    },
+    "guide_phases": {
+      "Review the lead interpretation in the evaluation report": [
+        "entry"
+      ],
+      "Save the evaluation report draft for the lead psychologist": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-integration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4f93b11d22caa5f42b51557e15de65dc3f5935ee0b02a6eba9980dd03016145b",
+    "alt": "Clinical integration and formulation",
+    "guide_features": [
+      "Review the lead interpretation in the evaluation report",
+      "Save the evaluation report draft for the lead psychologist"
+    ],
+    "guide_steps": {
+      "Review the lead interpretation in the evaluation report": 2,
+      "Save the evaluation report draft for the lead psychologist": 2
+    },
+    "guide_phases": {
+      "Review the lead interpretation in the evaluation report": [
+        "form"
+      ],
+      "Save the evaluation report draft for the lead psychologist": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-await-tester-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7d341782d0104a8b9742093bf0b5fd52ce634f663b2de7261158fd8a8fb0b0ad",
+    "alt": "Awaiting psychometrician signature",
+    "guide_features": [
+      "Review the lead interpretation in the evaluation report",
+      "Save the evaluation report draft for the lead psychologist"
+    ],
+    "guide_steps": {
+      "Review the lead interpretation in the evaluation report": 3,
+      "Save the evaluation report draft for the lead psychologist": 0
+    },
+    "guide_phases": {
+      "Review the lead interpretation in the evaluation report": [
+        "action",
+        "result"
+      ],
+      "Save the evaluation report draft for the lead psychologist": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-save-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "94be4d2f528d757dea4b2ee343940f1e00cf7147e7a7e446d7fbcc6fbe3105df",
+    "alt": "Save report draft",
+    "guide_features": [
+      "Save the evaluation report draft for the lead psychologist"
+    ],
+    "guide_steps": {
+      "Save the evaluation report draft for the lead psychologist": 3
+    },
+    "guide_phases": {
+      "Save the evaluation report draft for the lead psychologist": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-report-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "759504f95560e71bf4d266be6dd1050dc36fbd72c8d3dffcb0a50e175a1b4781",
+    "alt": "Psychological evaluation report",
+    "guide_features": [
+      "Review the testing sections in the evaluation report",
+      "Save the evaluation report draft for the psychometrician"
+    ],
+    "guide_steps": {
+      "Review the testing sections in the evaluation report": 1,
+      "Save the evaluation report draft for the psychometrician": 1
+    },
+    "guide_phases": {
+      "Review the testing sections in the evaluation report": [
+        "entry"
+      ],
+      "Save the evaluation report draft for the psychometrician": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-assessment-procedures-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9d01637b1605e9925f2ae9bd39607e714eb8b6fe1ccc8681443a02636b4de547",
+    "alt": "Assessment procedures",
+    "guide_features": [
+      "Review the testing sections in the evaluation report",
+      "Save the evaluation report draft for the psychometrician",
+      "Sign the exact evaluation testing revision as psychometrician"
+    ],
+    "guide_steps": {
+      "Review the testing sections in the evaluation report": 2,
+      "Save the evaluation report draft for the psychometrician": 2,
+      "Sign the exact evaluation testing revision as psychometrician": 2
+    },
+    "guide_phases": {
+      "Review the testing sections in the evaluation report": [
+        "form"
+      ],
+      "Save the evaluation report draft for the psychometrician": [
+        "form"
+      ],
+      "Sign the exact evaluation testing revision as psychometrician": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-draft-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d5cd5c2047ddf0d9e307cd3723e31e2b4a70a0b9cb3e9e6cb546620c9d60d5c7",
+    "alt": "Draft revision 1 saved.",
+    "guide_features": [
+      "Review the testing sections in the evaluation report",
+      "Save the evaluation report draft for the psychometrician"
+    ],
+    "guide_steps": {
+      "Review the testing sections in the evaluation report": 3,
+      "Save the evaluation report draft for the psychometrician": 0
+    },
+    "guide_phases": {
+      "Review the testing sections in the evaluation report": [
+        "action",
+        "result"
+      ],
+      "Save the evaluation report draft for the psychometrician": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-save-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4a08d755a680c2929ad16d80e0e2c8462866ea5fc8edd47791d8460aa4495b15",
+    "alt": "Save report draft",
+    "guide_features": [
+      "Save the evaluation report draft for the psychometrician"
+    ],
+    "guide_steps": {
+      "Save the evaluation report draft for the psychometrician": 3
+    },
+    "guide_phases": {
+      "Save the evaluation report draft for the psychometrician": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-ready-to-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71bf7e1ce83d2930f044cb3042926b0e7a23c560b738aec05afe0dd52c8e87d3",
+    "alt": "Awaiting psychometrician signature",
+    "guide_features": [
+      "Sign the exact evaluation testing revision as psychometrician"
+    ],
+    "guide_steps": {
+      "Sign the exact evaluation testing revision as psychometrician": 1
+    },
+    "guide_phases": {
+      "Sign the exact evaluation testing revision as psychometrician": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-sign-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1016483f7762391a82c4442a7e567a9d0ca50217c785ff1360eb493402ef0897",
+    "alt": "Sign exact report revision",
+    "guide_features": [
+      "Sign the exact evaluation testing revision as psychometrician"
+    ],
+    "guide_steps": {
+      "Sign the exact evaluation testing revision as psychometrician": 3
+    },
+    "guide_phases": {
+      "Sign the exact evaluation testing revision as psychometrician": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-signed-handoff-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5d002ef37ee294c3ec54895c6a2a024cc95447ff02ace4abb2098ffae48e724d",
+    "alt": "Awaiting psychologist signature",
+    "guide_features": [
+      "Sign the exact evaluation testing revision as psychometrician"
+    ],
+    "guide_steps": {
+      "Sign the exact evaluation testing revision as psychometrician": 0
+    },
+    "guide_phases": {
+      "Sign the exact evaluation testing revision as psychometrician": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-both-signatures-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "138e115b316fc3015206e126fbe6dbefdc58d5f6429666bd03b238766cbf867b",
+    "alt": "Both signatures recorded",
+    "guide_features": [
+      "Sign the exact evaluation testing revision as psychometrician"
+    ],
+    "guide_steps": {
+      "Sign the exact evaluation testing revision as psychometrician": 0
+    },
+    "guide_phases": {
+      "Sign the exact evaluation testing revision as psychometrician": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-ready-to-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a941be31ca72352614e13fa55651642501f2c53e1696c218c093dbc4093b3c72",
+    "alt": "Awaiting psychologist signature",
+    "guide_features": [
+      "Sign the same reviewed evaluation revision as lead psychologist"
+    ],
+    "guide_steps": {
+      "Sign the same reviewed evaluation revision as lead psychologist": 1
+    },
+    "guide_phases": {
+      "Sign the same reviewed evaluation revision as lead psychologist": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-exact-signing-revision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1d3fead1fafedf79df6caf367e5a8f32d46abe8c4ff2249b0e6c1c625c9d2f62",
+    "alt": "Report revision 2",
+    "guide_features": [
+      "Sign the same reviewed evaluation revision as lead psychologist"
+    ],
+    "guide_steps": {
+      "Sign the same reviewed evaluation revision as lead psychologist": 2
+    },
+    "guide_phases": {
+      "Sign the same reviewed evaluation revision as lead psychologist": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-sign-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1016483f7762391a82c4442a7e567a9d0ca50217c785ff1360eb493402ef0897",
+    "alt": "Sign exact report revision",
+    "guide_features": [
+      "Sign the same reviewed evaluation revision as lead psychologist"
+    ],
+    "guide_steps": {
+      "Sign the same reviewed evaluation revision as lead psychologist": 3
+    },
+    "guide_phases": {
+      "Sign the same reviewed evaluation revision as lead psychologist": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-both-signatures-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/report",
+    "guide_routes": [
+      "/professional/evaluations/report"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00d92dfbe0a9111aa8a21abee9d7f2c292b67d6cb75958173b91dac5b428f847",
+    "alt": "Both signatures recorded",
+    "guide_features": [
+      "Sign the same reviewed evaluation revision as lead psychologist"
+    ],
+    "guide_steps": {
+      "Sign the same reviewed evaluation revision as lead psychologist": 0
+    },
+    "guide_phases": {
+      "Sign the same reviewed evaluation revision as lead psychologist": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "642354a3d4cf1b2a572414038a517c8ffda49ebe10d956ad065a17e86c16a2af",
+    "alt": "Appointment billing and payment evidence",
+    "guide_features": [
+      "Review appointment billing and its separate payment evidence history",
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Review appointment billing and its separate payment evidence history": 1,
+      "Record evidence of an external payment for the selected appointment": 1
+    },
+    "guide_phases": {
+      "Review appointment billing and its separate payment evidence history": [
+        "entry"
+      ],
+      "Record evidence of an external payment for the selected appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-empty-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "89689f5e53f266fde527a1a99e549d59bdca87d60db6415a26cebe39277feed6",
+    "alt": "No payment evidence recorded.",
+    "guide_features": [
+      "Review appointment billing and its separate payment evidence history",
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Review appointment billing and its separate payment evidence history": 2,
+      "Record evidence of an external payment for the selected appointment": 0
+    },
+    "guide_phases": {
+      "Review appointment billing and its separate payment evidence history": [
+        "form"
+      ],
+      "Record evidence of an external payment for the selected appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-append-only-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd8d2a375868cca2062ae47cbdb2fbd61c45ea181e8cb675f474a13fc1e9f0d0",
+    "alt": "Corrections add a reversal entry and preserve the original record. No money is moved.",
+    "guide_features": [
+      "Review appointment billing and its separate payment evidence history",
+      "Reverse an incorrect payment tracking entry"
+    ],
+    "guide_steps": {
+      "Review appointment billing and its separate payment evidence history": 3,
+      "Reverse an incorrect payment tracking entry": 3
+    },
+    "guide_phases": {
+      "Review appointment billing and its separate payment evidence history": [
+        "action",
+        "result"
+      ],
+      "Reverse an incorrect payment tracking entry": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "642354a3d4cf1b2a572414038a517c8ffda49ebe10d956ad065a17e86c16a2af",
+    "alt": "Appointment billing and payment evidence",
+    "guide_features": [
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Record evidence of an external payment for the selected appointment": 1
+    },
+    "guide_phases": {
+      "Record evidence of an external payment for the selected appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-record-region-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "10fee1b4f2dc2b8ef1c045d13a96d1707738bdac1b2dd2704c7f67fe50ebce4a",
+    "alt": "Record external payment evidence",
+    "guide_features": [
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Record evidence of an external payment for the selected appointment": 2
+    },
+    "guide_phases": {
+      "Record evidence of an external payment for the selected appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "697c6108735735c8e7f1d13f72807c6cd91da49436e8787e1e26d0e0afcfc2c8",
+    "alt": "Record evidence",
+    "guide_features": [
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Record evidence of an external payment for the selected appointment": 3
+    },
+    "guide_phases": {
+      "Record evidence of an external payment for the selected appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-record-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "547bcea06cb2f44fb5678ab37c29c332a116bd627dc5585bc61175b9230286d1",
+    "alt": "Evidence recorded. External settlement has not been verified by this app.",
+    "guide_features": [
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Record evidence of an external payment for the selected appointment": 0
+    },
+    "guide_phases": {
+      "Record evidence of an external payment for the selected appointment": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-empty-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "89689f5e53f266fde527a1a99e549d59bdca87d60db6415a26cebe39277feed6",
+    "alt": "No payment evidence recorded.",
+    "guide_features": [
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Record evidence of an external payment for the selected appointment": 0
+    },
+    "guide_phases": {
+      "Record evidence of an external payment for the selected appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-open-correction-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e516850fcedc96de69c3fe060b1c0dc126622d7b63a94a564cc41dc5331c9dc0",
+    "alt": "Correct by reversing this entry",
+    "guide_features": [
+      "Reverse an incorrect payment tracking entry"
+    ],
+    "guide_steps": {
+      "Reverse an incorrect payment tracking entry": 1
+    },
+    "guide_phases": {
+      "Reverse an incorrect payment tracking entry": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-reverse-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "94ab37e18f36d7ebf25758e8a8b037e16f64005834e7597ae01c4c73889f0203",
+    "alt": "Reverse tracking entry",
+    "guide_features": [
+      "Reverse an incorrect payment tracking entry"
+    ],
+    "guide_steps": {
+      "Reverse an incorrect payment tracking entry": 2
+    },
+    "guide_phases": {
+      "Reverse an incorrect payment tracking entry": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-append-only-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd8d2a375868cca2062ae47cbdb2fbd61c45ea181e8cb675f474a13fc1e9f0d0",
+    "alt": "Corrections add a reversal entry and preserve the original record. No money is moved.",
+    "guide_features": [
+      "Reverse an incorrect payment tracking entry"
+    ],
+    "guide_steps": {
+      "Reverse an incorrect payment tracking entry": 3
+    },
+    "guide_phases": {
+      "Reverse an incorrect payment tracking entry": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-payment-reversal-ledger-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21cd34b25e7334795e8baa5e56c92ed205c846d8250829ad35d32b3aa449dfbd",
+    "alt": "Tracking reversal of #1 · #2",
+    "guide_features": [
+      "Reverse an incorrect payment tracking entry"
+    ],
+    "guide_steps": {
+      "Reverse an incorrect payment tracking entry": 0
+    },
+    "guide_phases": {
+      "Reverse an incorrect payment tracking entry": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0238c8b3cab080513e912f2086565320692554ae7b78a96851d0e1e8a4db2e82",
+    "alt": "Client add-on services",
+    "guide_features": [
+      "Save and check an additional service on an appointment",
+      "Void a previously saved additional service"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 1,
+      "Void a previously saved additional service": 1
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "entry"
+      ],
+      "Void a previously saved additional service": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-save-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "64dc4d4de69155c36d0839017bfad49b82953e542e69c347bf070d84bd3d150d",
+    "alt": "Save additional service",
+    "guide_features": [
+      "Save and check an additional service on an appointment"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 2
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21604bd636e7e8a7677450a3f2bd28f96b161d316c2c4dff365c564150fccc16",
+    "alt": "Additional service saved.",
+    "guide_features": [
+      "Save and check an additional service on an appointment"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 3
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-confirmed-total-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "56b945d73444f7f111beae0e9baa2f93a35b30b16d24f530b06d8062320058d8",
+    "alt": "Total additional charges: ₱251.00",
+    "guide_features": [
+      "Save and check an additional service on an appointment"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 0
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-statement-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6743acc8175f7491143b4f501c6f82c3674cef5d91f23735bcbc8d7a73d13cea",
+    "alt": "Download printable statement",
+    "guide_features": [
+      "Save and check an additional service on an appointment"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 0
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-confirm-void-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0501a79770fb077b5daedd860cd3a64a7bf6847f4b362c5b0a86398740489d79",
+    "alt": "Confirm void",
+    "guide_features": [
+      "Void a previously saved additional service"
+    ],
+    "guide_steps": {
+      "Void a previously saved additional service": 2
+    },
+    "guide_phases": {
+      "Void a previously saved additional service": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-voided-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8cd4127e537a7bfc23357d5fde14372975164e863f3c289fe3973c3c89b94e2",
+    "alt": "Additional service voided.",
+    "guide_features": [
+      "Void a previously saved additional service"
+    ],
+    "guide_steps": {
+      "Void a previously saved additional service": 3
+    },
+    "guide_phases": {
+      "Void a previously saved additional service": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-record-region-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "10fee1b4f2dc2b8ef1c045d13a96d1707738bdac1b2dd2704c7f67fe50ebce4a",
+    "alt": "Record external payment evidence",
+    "guide_features": [
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Record evidence of an external payment for the selected appointment": 2
+    },
+    "guide_phases": {
+      "Record evidence of an external payment for the selected appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-record-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "697c6108735735c8e7f1d13f72807c6cd91da49436e8787e1e26d0e0afcfc2c8",
+    "alt": "Record evidence",
+    "guide_features": [
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Record evidence of an external payment for the selected appointment": 3
+    },
+    "guide_phases": {
+      "Record evidence of an external payment for the selected appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-record-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "547bcea06cb2f44fb5678ab37c29c332a116bd627dc5585bc61175b9230286d1",
+    "alt": "Evidence recorded. External settlement has not been verified by this app.",
+    "guide_features": [
+      "Record evidence of an external payment for the selected appointment"
+    ],
+    "guide_steps": {
+      "Record evidence of an external payment for the selected appointment": 0
+    },
+    "guide_phases": {
+      "Record evidence of an external payment for the selected appointment": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-open-correction-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e516850fcedc96de69c3fe060b1c0dc126622d7b63a94a564cc41dc5331c9dc0",
+    "alt": "Correct by reversing this entry",
+    "guide_features": [
+      "Reverse an incorrect payment tracking entry"
+    ],
+    "guide_steps": {
+      "Reverse an incorrect payment tracking entry": 1
+    },
+    "guide_phases": {
+      "Reverse an incorrect payment tracking entry": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-reverse-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "94ab37e18f36d7ebf25758e8a8b037e16f64005834e7597ae01c4c73889f0203",
+    "alt": "Reverse tracking entry",
+    "guide_features": [
+      "Reverse an incorrect payment tracking entry"
+    ],
+    "guide_steps": {
+      "Reverse an incorrect payment tracking entry": 2
+    },
+    "guide_phases": {
+      "Reverse an incorrect payment tracking entry": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-reversal-ledger-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9f3c9e738b3e911029acf927fe5534c057e2086a308ea69aaebb44ffcb96c2c",
+    "alt": "Tracking reversal of #3 · #4",
+    "guide_features": [
+      "Reverse an incorrect payment tracking entry"
+    ],
+    "guide_steps": {
+      "Reverse an incorrect payment tracking entry": 0
+    },
+    "guide_phases": {
+      "Reverse an incorrect payment tracking entry": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0238c8b3cab080513e912f2086565320692554ae7b78a96851d0e1e8a4db2e82",
+    "alt": "Client add-on services",
+    "guide_features": [
+      "Save and check an additional service on an appointment",
+      "Void a previously saved additional service"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 1,
+      "Void a previously saved additional service": 1
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "entry"
+      ],
+      "Void a previously saved additional service": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-save-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "64dc4d4de69155c36d0839017bfad49b82953e542e69c347bf070d84bd3d150d",
+    "alt": "Save additional service",
+    "guide_features": [
+      "Save and check an additional service on an appointment"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 2
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21604bd636e7e8a7677450a3f2bd28f96b161d316c2c4dff365c564150fccc16",
+    "alt": "Additional service saved.",
+    "guide_features": [
+      "Save and check an additional service on an appointment"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 3
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-confirmed-total-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "56b945d73444f7f111beae0e9baa2f93a35b30b16d24f530b06d8062320058d8",
+    "alt": "Total additional charges: ₱251.00",
+    "guide_features": [
+      "Save and check an additional service on an appointment"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 0
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-statement-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6743acc8175f7491143b4f501c6f82c3674cef5d91f23735bcbc8d7a73d13cea",
+    "alt": "Download printable statement",
+    "guide_features": [
+      "Save and check an additional service on an appointment"
+    ],
+    "guide_steps": {
+      "Save and check an additional service on an appointment": 0
+    },
+    "guide_phases": {
+      "Save and check an additional service on an appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-confirm-void-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0501a79770fb077b5daedd860cd3a64a7bf6847f4b362c5b0a86398740489d79",
+    "alt": "Confirm void",
+    "guide_features": [
+      "Void a previously saved additional service"
+    ],
+    "guide_steps": {
+      "Void a previously saved additional service": 2
+    },
+    "guide_phases": {
+      "Void a previously saved additional service": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-voided-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/payments",
+    "guide_routes": [
+      "/staff/payments"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d8cd4127e537a7bfc23357d5fde14372975164e863f3c289fe3973c3c89b94e2",
+    "alt": "Additional service voided.",
+    "guide_features": [
+      "Void a previously saved additional service"
+    ],
+    "guide_steps": {
+      "Void a previously saved additional service": 3
+    },
+    "guide_phases": {
+      "Void a previously saved additional service": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

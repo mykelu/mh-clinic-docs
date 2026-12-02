@@ -16743,6 +16743,291 @@
         "variant": "review"
       },
       "reason": "The scoped Front desk coordinator saw the unavailable page and lacked all four listed event action controls. The separate Company administrator guides contain verified actions."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "70476160212f3b196cd0",
+          "route": "/professional/evaluations",
+          "feature": "Manage an evaluation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations",
+        "feature": "Open an evaluation case and assign a psychometrician",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychometrician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8424bec914625a379008",
+          "route": "/professional/evaluations",
+          "feature": "Manage an evaluation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations",
+        "feature": "Open your assigned evaluation case and its scorebook",
+        "variant": "review"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychometrician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "78f7522161a3d02a6bf6",
+          "route": "/professional/evaluations/scorebook",
+          "feature": "Record reviewed evaluation scores",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/scorebook",
+        "feature": "Find the score entry and recorded results for an assigned evaluation",
+        "variant": "review"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychometrician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "88a8472648a9a87d66e4",
+          "route": "/professional/evaluations/scorebook",
+          "feature": "Record scores — Record reviewed evaluation scores",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/scorebook",
+        "feature": "Record reviewed scores for one approved index or subscale",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "04a9c714253e05f8ddfb",
+          "route": "/professional/evaluations/report",
+          "feature": "Prepare an evaluation report",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/report",
+        "feature": "Review the lead interpretation in the evaluation report",
+        "variant": "review"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "98eae36b8a0b08d8266d",
+          "route": "/professional/evaluations/report",
+          "feature": "Save report draft — Prepare an evaluation report",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/report",
+        "feature": "Save the evaluation report draft for the lead psychologist",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychometrician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6caa8375288b547909df",
+          "route": "/professional/evaluations/report",
+          "feature": "Prepare an evaluation report",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/report",
+        "feature": "Review the testing sections in the evaluation report",
+        "variant": "review"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychometrician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b52d9e568a0c7153c8bc",
+          "route": "/professional/evaluations/report",
+          "feature": "Save report draft — Prepare an evaluation report",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/report",
+        "feature": "Save the evaluation report draft for the psychometrician",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychometrician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6cb1b20414ad654bf5a5",
+          "route": "/professional/evaluations/report",
+          "feature": "Sign exact report revision — Prepare an evaluation report",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/report",
+        "feature": "Sign the exact evaluation testing revision as psychometrician",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d42644196c1563c6ddfa",
+          "route": "/professional/evaluations/report",
+          "feature": "Sign exact report revision — Prepare an evaluation report",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/report",
+        "feature": "Sign the same reviewed evaluation revision as lead psychologist",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "finance-officer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b7bbe2fa029fca9de3c8",
+          "route": "/staff/payments",
+          "feature": "Appointment billing and payment evidence",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/payments",
+        "feature": "Review appointment billing and its separate payment evidence history",
+        "variant": "review"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d78e6875e8a771c3c217",
+          "route": "/staff/payments",
+          "feature": "Record evidence — Appointment billing and payment evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/payments",
+        "feature": "Record evidence of an external payment for the selected appointment",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0e270cd1ad4236abc114",
+          "route": "/staff/payments",
+          "feature": "Save additional service — Appointment billing and payment evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/payments",
+        "feature": "Save and check an additional service on an appointment",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "finance-officer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3e9b4b1b22edb5aec661",
+          "route": "/staff/payments",
+          "feature": "Record evidence — Appointment billing and payment evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/payments",
+        "feature": "Record evidence of an external payment for the selected appointment",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "finance-officer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a84e790da0a28bf234e3",
+          "route": "/staff/payments",
+          "feature": "Save additional service — Appointment billing and payment evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/payments",
+        "feature": "Save and check an additional service on an appointment",
+        "variant": "action"
+      },
+      "reason": "The exact account verified the action, assignment and readback in the intended scope."
     }
   ]
 }
