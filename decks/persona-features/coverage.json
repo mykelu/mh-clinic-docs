@@ -38893,6 +38893,397 @@
     "exported": true
   },
   {
+    "plan_key": "3ee61796c06ab4a51498",
+    "id": "MHD-DCK-1695",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a single formulary entry for psychiatric review",
+    "route": "/admin/configuration/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1695-company-administrator-save-a-single-formulary-entry-for-psychiatric-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e68ae0fbf9ca074611f2",
+    "id": "MHD-DCK-1696",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Preview a formulary worksheet before preparing its entries",
+    "route": "/admin/configuration/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1696-company-administrator-preview-a-formulary-worksheet-before-preparing-its-entries.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a1faf15a79a3e2047637",
+    "id": "MHD-DCK-1697",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Prepare the checked formulary worksheet entries for review",
+    "route": "/admin/configuration/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1697-company-administrator-prepare-the-checked-formulary-worksheet-entries-for-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "838acba40beb5db45cd3",
+    "id": "MHD-DCK-1698",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review the exact prepared formulary entry",
+    "route": "/professional/formulary",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1698-psychiatrist-review-the-exact-prepared-formulary-entry.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8256ae9d7368c6a57abe",
+    "id": "MHD-DCK-1699",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Publish a reviewed formulary version for the selected brand",
+    "route": "/professional/formulary",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1699-psychiatrist-publish-a-reviewed-formulary-version-for-the-selected-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "07c45b874665d5b41217",
+    "id": "MHD-DCK-1700",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize when a formulary review brand is unavailable",
+    "route": "/professional/formulary",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1700-neurologist-recognize-when-a-formulary-review-brand-is-unavailable.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3630af004fd749a41acd",
+    "id": "MHD-DCK-1701",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize when a formulary review brand is unavailable",
+    "route": "/professional/formulary",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1701-lifestyle-medicine-physician-recognize-when-a-formulary-review-brand-is-unavailable.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "18378e3f96680a80a4b9",
+    "id": "MHD-DCK-1702",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Open the client’s statutory benefit evidence workspace",
+    "route": "/staff/clients/[clientId]/statutory-eligibility",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1702-coordinator-open-the-client-s-statutory-benefit-evidence-workspace.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4debb37c49004236a223",
+    "id": "MHD-DCK-1703",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Record verified eligibility evidence for a client",
+    "route": "/staff/clients/[clientId]/statutory-eligibility",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1703-coordinator-record-verified-eligibility-evidence-for-a-client.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "809bc9fb149b4049635f",
+    "id": "MHD-DCK-1704",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Revoke previously verified statutory benefit evidence",
+    "route": "/staff/clients/[clientId]/statutory-eligibility",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1704-coordinator-revoke-previously-verified-statutory-benefit-evidence.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f9fed45e9434664432a6",
+    "id": "MHD-DCK-1705",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Recognize when corporate event controls are unavailable",
+    "route": "/staff/corporate-events",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1705-coordinator-recognize-when-corporate-event-controls-are-unavailable.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "89594334d5b19fa2134d",
+    "id": "MHD-DCK-1706",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a corporate event draft for the selected sponsor program",
+    "route": "/staff/corporate-events",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1706-company-administrator-save-a-corporate-event-draft-for-the-selected-sponsor-program.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "51ae9468ca1cb6033023",
+    "id": "MHD-DCK-1707",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Publish a check-in link for a scheduled corporate event",
+    "route": "/staff/corporate-events",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1707-company-administrator-publish-a-check-in-link-for-a-scheduled-corporate-event.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "cc7ed1f11c69c271e84c",
+    "id": "MHD-DCK-1708",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Revoke a published corporate event check-in link",
+    "route": "/staff/corporate-events",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1708-company-administrator-revoke-a-published-corporate-event-check-in-link.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a8e2bdb65fafb81695ac",
+    "id": "MHD-DCK-1709",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Cancel a corporate event and check its final status",
+    "route": "/staff/corporate-events",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1709-company-administrator-cancel-a-corporate-event-and-check-its-final-status.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0079135ff38e0f0642fe",
+    "id": "MHD-DCK-1710",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a reviewed charge for a completed corporate event",
+    "route": "/staff/corporate-events",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1710-company-administrator-save-a-reviewed-charge-for-a-completed-corporate-event.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1227e828b4e38cdd07c6",
+    "id": "MHD-DCK-1711",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Withdraw an existing reviewed corporate event charge",
+    "route": "/staff/corporate-events",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1711-company-administrator-withdraw-an-existing-reviewed-corporate-event-charge.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -38901,60 +39292,6 @@
     "area": "Administration and configuration",
     "feature": "Publish brand setup — Brand launch wizard",
     "route": "/admin/brands/new-wizard",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6166841a17512e3048e8",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Publish reviewed version — Review formulary entries",
-    "route": "/admin/configuration/formulary",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7943038b2983e4c1d523",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Preview worksheet — Review formulary entries",
-    "route": "/admin/configuration/formulary",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -42951,164 +43288,6 @@
     "exported": false
   },
   {
-    "plan_key": "3bf36af0f35c1cce2814",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review formulary entries",
-    "route": "/professional/formulary",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a93e66993692f04b615f",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review formulary entries",
-    "route": "/professional/formulary",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ad05210655c57f4f1ce6",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Publish reviewed version — Review formulary entries",
-    "route": "/professional/formulary",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5916aeec4c67359f519f",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Publish reviewed version — Review formulary entries",
-    "route": "/professional/formulary",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "51d76e5a28b56f47b600",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Preview worksheet — Review formulary entries",
-    "route": "/professional/formulary",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f85429f539b62425f081",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Preview worksheet — Review formulary entries",
-    "route": "/professional/formulary",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "e4a425cd3009e87c1586",
     "id": null,
     "persona": "dietitian",
@@ -43843,193 +44022,6 @@
     "area": "Clinic operations",
     "feature": "Record refund — Review a prepaid refund",
     "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3bf7ea0069d3d950e144",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Record statutory benefit evidence",
-    "route": "/staff/clients/[clientId]/statutory-eligibility",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "baf5be6be49d5e0890ef",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Record verified evidence — Record statutory benefit evidence",
-    "route": "/staff/clients/[clientId]/statutory-eligibility",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "985555269a12311e8093",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Revoke evidence — Record statutory benefit evidence",
-    "route": "/staff/clients/[clientId]/statutory-eligibility",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7cd81e4e7c3f62a8f8ad",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save event draft — Corporate events",
-    "route": "/staff/corporate-events",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "233652d225401d54d79a",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Publish check-in link — Corporate events",
-    "route": "/staff/corporate-events",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2a7dc4c65e5f4bd3fb1c",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save reviewed charge — Corporate events",
-    "route": "/staff/corporate-events",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7260f3472f320adb6339",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Withdraw charge — Corporate events",
-    "route": "/staff/corporate-events",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -45591,85 +45583,6 @@
     "area": "Professional and clinical work",
     "feature": "Save benefit decision — Consultations to attest",
     "route": "/professional/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8fa8d361705c85611d61",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review formulary entries",
-    "route": "/professional/formulary",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2ea2250339c6f105c00d",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Publish reviewed version — Review formulary entries",
-    "route": "/professional/formulary",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7e23c6a5609147830d37",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Preview worksheet — Review formulary entries",
-    "route": "/professional/formulary",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

@@ -16505,6 +16505,244 @@
         "variant": "action"
       },
       "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6166841a17512e3048e8",
+          "route": "/admin/configuration/formulary",
+          "feature": "Publish reviewed version — Review formulary entries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/formulary",
+        "feature": "Save a single formulary entry for psychiatric review",
+        "variant": "action"
+      },
+      "reason": "The checked Company administrator is responsible for preparation. Clinical publication was verified in the psychiatrist workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7943038b2983e4c1d523",
+          "route": "/admin/configuration/formulary",
+          "feature": "Preview worksheet — Review formulary entries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/formulary",
+        "feature": "Preview a formulary worksheet before preparing its entries",
+        "variant": "action"
+      },
+      "reason": "The checked Company administrator is responsible for preparation. Clinical publication was verified in the psychiatrist workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3bf36af0f35c1cce2814",
+          "route": "/professional/formulary",
+          "feature": "Review formulary entries",
+          "variant": "review"
+        },
+        {
+          "plan_key": "51d76e5a28b56f47b600",
+          "route": "/professional/formulary",
+          "feature": "Preview worksheet — Review formulary entries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/formulary",
+        "feature": "Review the exact prepared formulary entry",
+        "variant": "review"
+      },
+      "reason": "The worksheet activity is in administration. The checked psychiatrist can review a prepared item in the separate professional workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ad05210655c57f4f1ce6",
+          "route": "/professional/formulary",
+          "feature": "Publish reviewed version — Review formulary entries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/formulary",
+        "feature": "Publish a reviewed formulary version for the selected brand",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a93e66993692f04b615f",
+          "route": "/professional/formulary",
+          "feature": "Review formulary entries",
+          "variant": "review"
+        },
+        {
+          "plan_key": "5916aeec4c67359f519f",
+          "route": "/professional/formulary",
+          "feature": "Publish reviewed version — Review formulary entries",
+          "variant": "action"
+        },
+        {
+          "plan_key": "f85429f539b62425f081",
+          "route": "/professional/formulary",
+          "feature": "Preview worksheet — Review formulary entries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/formulary",
+        "feature": "Recognize when a formulary review brand is unavailable",
+        "variant": "review"
+      },
+      "reason": "Clinical publication requires a psychiatric reviewer. The checked qualified non-psychiatrist reached the review title but had no brand or action controls."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8fa8d361705c85611d61",
+          "route": "/professional/formulary",
+          "feature": "Review formulary entries",
+          "variant": "review"
+        },
+        {
+          "plan_key": "2ea2250339c6f105c00d",
+          "route": "/professional/formulary",
+          "feature": "Publish reviewed version — Review formulary entries",
+          "variant": "action"
+        },
+        {
+          "plan_key": "7e23c6a5609147830d37",
+          "route": "/professional/formulary",
+          "feature": "Preview worksheet — Review formulary entries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/formulary",
+        "feature": "Recognize when a formulary review brand is unavailable",
+        "variant": "review"
+      },
+      "reason": "Clinical publication requires a psychiatric reviewer. The checked qualified non-psychiatrist reached the review title but had no brand or action controls."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3bf7ea0069d3d950e144",
+          "route": "/staff/clients/[clientId]/statutory-eligibility",
+          "feature": "Record statutory benefit evidence",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/clients/[clientId]/statutory-eligibility",
+        "feature": "Open the client’s statutory benefit evidence workspace",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "baf5be6be49d5e0890ef",
+          "route": "/staff/clients/[clientId]/statutory-eligibility",
+          "feature": "Record verified evidence — Record statutory benefit evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/clients/[clientId]/statutory-eligibility",
+        "feature": "Record verified eligibility evidence for a client",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "985555269a12311e8093",
+          "route": "/staff/clients/[clientId]/statutory-eligibility",
+          "feature": "Revoke evidence — Record statutory benefit evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/clients/[clientId]/statutory-eligibility",
+        "feature": "Revoke previously verified statutory benefit evidence",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "233652d225401d54d79a",
+          "route": "/staff/corporate-events",
+          "feature": "Publish check-in link — Corporate events",
+          "variant": "action"
+        },
+        {
+          "plan_key": "7cd81e4e7c3f62a8f8ad",
+          "route": "/staff/corporate-events",
+          "feature": "Save event draft — Corporate events",
+          "variant": "action"
+        },
+        {
+          "plan_key": "2a7dc4c65e5f4bd3fb1c",
+          "route": "/staff/corporate-events",
+          "feature": "Save reviewed charge — Corporate events",
+          "variant": "action"
+        },
+        {
+          "plan_key": "7260f3472f320adb6339",
+          "route": "/staff/corporate-events",
+          "feature": "Withdraw charge — Corporate events",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/corporate-events",
+        "feature": "Recognize when corporate event controls are unavailable",
+        "variant": "review"
+      },
+      "reason": "The scoped Front desk coordinator saw the unavailable page and lacked all four listed event action controls. The separate Company administrator guides contain verified actions."
     }
   ]
 }

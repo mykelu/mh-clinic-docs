@@ -78797,6 +78797,574 @@
         "Published Synthetic contact-only consultation at revision 1.",
         "Contact the clinic to book"
       ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1695",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/formulary",
+      "feature": "Save a single formulary entry for psychiatric review",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prepare formulary entries",
+        "Use Prepare product evidence",
+        "Select Save for review"
+      ],
+      "steps": [
+        "Open the administration configuration for the intended brand. Select the brand catalog and find the existing entries.",
+        "Record the verified product identity and classification evidence for the intended entry. Use the clinic’s reviewed source references.",
+        "Check the exact entry, select Save for review and read the clinical-review receipt. The reviewing psychiatrist handles publication."
+      ],
+      "result": "The checked draft showed Saved for clinical review. It did not appear as a published version.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand.",
+      "ui_labels": [
+        "Prepare formulary entries",
+        "Prepare product evidence",
+        "Save for review",
+        "Saved for clinical review."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1696",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/formulary",
+      "feature": "Preview a formulary worksheet before preparing its entries",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prepare several products",
+        "Select Preview worksheet",
+        "Check which rows are ready"
+      ],
+      "steps": [
+        "Select the intended brand in Prepare formulary entries and open Prepare several products.",
+        "Paste the reviewed rows into Worksheet cells. Select Preview worksheet and inspect the result.",
+        "Confirm the number of ready rows and inspect any row that needs correction before preparation."
+      ],
+      "result": "The checked worksheet reported 2 product rows ready for preparation. The separate preparation action was still available.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand.",
+      "ui_labels": [
+        "Prepare several products",
+        "Preview worksheet",
+        "2 product rows ready for preparation."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1697",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/formulary",
+      "feature": "Prepare the checked formulary worksheet entries for review",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the ready worksheet preview",
+        "Select Prepare worksheet entries",
+        "Check the preparation receipt"
+      ],
+      "steps": [
+        "Select the exact brand and check the prepared worksheet preview before continuing.",
+        "Select Prepare worksheet entries when the rows are ready for the psychiatrist to review.",
+        "Compare the prepared entry count with the checked preview and hand off the exact brand and entries."
+      ],
+      "result": "The checked worksheet prepared two product entries for clinical review. The entries remained unpublished.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand. The worksheet has passed its preview.",
+      "ui_labels": [
+        "2 product rows ready for preparation.",
+        "Prepare worksheet entries",
+        "2 product entries prepared for clinical review."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1698",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/formulary",
+      "feature": "Review the exact prepared formulary entry",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Formulary review",
+        "Select the prepared entry",
+        "Check the prepared revision"
+      ],
+      "steps": [
+        "Go to Formulary review in the professional workspace. Choose the intended brand catalog.",
+        "Check the record under Review exact prepared evidence. Compare the product and classification evidence with the reviewed sources.",
+        "Confirm the current prepared version before publication. Ask administration to amend an incorrect draft."
+      ],
+      "result": "The checked psychiatrist opened the exact prepared entry. The professional review workspace has no worksheet preparation action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the reviewing psychiatrist with the selected brand in Formulary review.",
+      "ui_labels": [
+        "Review formulary entries",
+        "Review exact prepared evidence",
+        "Prepared version 1 · Release for use"
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1699",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/formulary",
+      "feature": "Publish a reviewed formulary version for the selected brand",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the exact reviewed draft",
+        "Enter the required publication details",
+        "Select Publish reviewed version"
+      ],
+      "steps": [
+        "Choose the intended prepared entry in the correct brand catalog and confirm the prepared version.",
+        "Enter the reason and the full name on your Crew account. Type the confirmation shown in the review form.",
+        "Publish only the checked version. Read The reviewed version was published and verify Published on the same entry."
+      ],
+      "result": "The checked entry was published for the selected brand and the same entry was marked Published.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the reviewing psychiatrist with the selected brand in Formulary review.",
+      "ui_labels": [
+        "Prepared version 1 · Release for use",
+        "Review exact prepared evidence",
+        "Publish reviewed version",
+        "The reviewed version was published."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1700",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/formulary",
+      "feature": "Recognize when a formulary review brand is unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the current professional workspace",
+        "Read the review purpose",
+        "Check the available brand message"
+      ],
+      "steps": [
+        "If a formulary review link opens, check that the workspace is Review formulary entries.",
+        "This workspace releases reviewed entries to the brand formulary. Worksheet preparation is done in administration.",
+        "If No brands are available for this activity appears, ask the clinic to route preparation and publication to the designated people."
+      ],
+      "result": "The checked account had a verified neurologist qualification. The page showed no available brands and offered neither worksheet preparation nor publication.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked account was a neurologist for the branch.",
+      "ui_labels": [
+        "Review formulary entries",
+        "Check the exact product identity and classification before releasing an entry to the brand formulary.",
+        "No brands are available for this activity."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1701",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/formulary",
+      "feature": "Recognize when a formulary review brand is unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the current professional workspace",
+        "Read the review purpose",
+        "Check the available brand message"
+      ],
+      "steps": [
+        "If a formulary review link opens, check that the workspace is Review formulary entries.",
+        "This workspace releases reviewed entries to the brand formulary. Worksheet preparation is done in administration.",
+        "If No brands are available for this activity appears, ask the clinic to route preparation and publication to the designated people."
+      ],
+      "result": "The checked account had a verified lifestyle medicine physician qualification. The page showed no available brands and offered neither worksheet preparation nor publication.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked account was a lifestyle medicine physician for the branch.",
+      "ui_labels": [
+        "Review formulary entries",
+        "Check the exact product identity and classification before releasing an entry to the brand formulary.",
+        "No brands are available for this activity."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1702",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/statutory-eligibility",
+      "feature": "Open the client’s statutory benefit evidence workspace",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the client and brand",
+        "Find the reviewed evidence section",
+        "Read the stored verification state"
+      ],
+      "steps": [
+        "Open the exact client workspace for the intended clinic brand and choose the statutory benefit evidence activity.",
+        "Check the evidence status. Use Record reviewed identity evidence when reviewing a new piece of evidence.",
+        "Reopen the same record when needed. An existing verified revision shows a masked number ending."
+      ],
+      "result": "The checked coordinator could read the exact client workspace and see the saved revision with only the trailing number digits.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand and the exact client.",
+      "ui_labels": [
+        "Statutory checkout eligibility",
+        "Record reviewed identity evidence",
+        "verified · revision 1 · Synthetic LGU · ending 7518"
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1703",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/statutory-eligibility",
+      "feature": "Record verified eligibility evidence for a client",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the correct client’s statutory benefit evidence",
+        "Complete the reviewed evidence fields",
+        "Select Record verified evidence"
+      ],
+      "steps": [
+        "Check the exact client and selected brand. Open Record reviewed identity evidence.",
+        "Enter the evidence reference and issuing authority. Confirm the evidence review and complete the name and confirmation fields.",
+        "Check the verified revision receipt and reopen the same record to confirm only the number ending is shown."
+      ],
+      "result": "The checked receipt showed Eligibility verified at revision 1. The stored readback masked the full evidence number.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand and the exact client.",
+      "ui_labels": [
+        "Record reviewed identity evidence",
+        "Statutory checkout eligibility",
+        "Record verified evidence",
+        "Eligibility verified · revision 1."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1704",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/statutory-eligibility",
+      "feature": "Revoke previously verified statutory benefit evidence",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the verified evidence for the exact client",
+        "Record the reason for revoking the evidence",
+        "Verify the resulting revision"
+      ],
+      "steps": [
+        "Check the current verification status and revision before opening Revoke this evidence.",
+        "Complete the reason, account name and required confirmation. Select Revoke evidence when the reviewed details match.",
+        "Read the revoked receipt. Reload the exact client and check the stored revocation revision."
+      ],
+      "result": "The checked record was revoked at revision 2 and still showed that state after reopening.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand and the exact client.",
+      "ui_labels": [
+        "Revoke this evidence",
+        "Revoke evidence",
+        "Eligibility revoked · revision 2.",
+        "revoked · revision 2 · Synthetic LGU · ending 7518"
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1705",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/corporate-events",
+      "feature": "Recognize when corporate event controls are unavailable",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the intended role and branch",
+        "Read the unavailable-page message",
+        "Return home and hand off the event work"
+      ],
+      "steps": [
+        "If you receive a corporate event link, verify your workspace and the intended branch.",
+        "The checked Front desk coordinator saw This page isn’t available. Check with the clinic when you receive that message.",
+        "Use Go to home page to return to your workspace. Ask the company administrator to manage the event for the intended branch."
+      ],
+      "result": "The checked coordinator had no event action controls. The company administrator could manage the event in the same branch.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked staff account had the Front desk coordinator assignment for the intended branch.",
+      "ui_labels": [
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1706",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/corporate-events",
+      "feature": "Save a corporate event draft for the selected sponsor program",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Manage corporate events",
+        "Enter the event and sponsor program",
+        "Select Save event draft"
+      ],
+      "steps": [
+        "From Care pathways, open Manage corporate events and check the intended branch.",
+        "In Create a corporate event draft, select the sponsor program, set the intended times in Manila time and enter the event title.",
+        "Check the Draft status for the exact event and program. Use the separate scheduling action when the event is ready."
+      ],
+      "result": "The checked workshop appeared as Draft for the exact branch and sponsor program.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand. A sponsor program is available for the selected branch.",
+      "ui_labels": [
+        "Corporate events",
+        "Create a corporate event draft",
+        "Save event draft",
+        "Workshop · Draft · Anonymous check-in"
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1707",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/corporate-events",
+      "feature": "Publish a check-in link for a scheduled corporate event",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the scheduled event",
+        "Open Manage anonymous check-in",
+        "Select Publish check-in link"
+      ],
+      "steps": [
+        "Find the exact scheduled event in Corporate events for the intended branch.",
+        "Set the public event title and the approved check-in opening and closing times in Manila time.",
+        "Read Check-in link published. Share the link only through the event’s intended communication process."
+      ],
+      "result": "The checked scheduled workshop published a check-in link, and an anonymous guest could check in during its configured window.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand. The checked event used anonymous check-in.",
+      "ui_labels": [
+        "Workshop · Scheduled · Anonymous check-in",
+        "Manage anonymous check-in",
+        "Publish check-in link",
+        "Check-in link published."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1708",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/corporate-events",
+      "feature": "Revoke a published corporate event check-in link",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the existing event check-in link controls",
+        "Select Revoke check-in link",
+        "Check the revoked state"
+      ],
+      "steps": [
+        "Open the exact scheduled event and manage its anonymous check-in link.",
+        "Verify the intended event and select Revoke check-in link.",
+        "Read Check-in link revoked. Confirm the previously shared link is unavailable and notify the event team through its normal process."
+      ],
+      "result": "The checked shared link opened before revocation and was unavailable after the link was revoked.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand. The scheduled event has a previously published check-in link.",
+      "ui_labels": [
+        "Manage anonymous check-in",
+        "Revoke check-in link",
+        "Check-in link revoked."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1709",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/corporate-events",
+      "feature": "Cancel a corporate event and check its final status",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the exact scheduled event",
+        "Review the check-in state",
+        "Select Cancel event and reopen the event list"
+      ],
+      "steps": [
+        "Confirm that the intended workshop is Scheduled in the selected branch.",
+        "Check whether any shared check-in link needs to be revoked through its own controls.",
+        "Check Cancelled on the exact event after reload. The checked cancellation removed the scheduling action."
+      ],
+      "result": "The checked corporate workshop displayed Cancelled after reopening the branch.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand. You are viewing a scheduled event that the clinic needs to cancel.",
+      "ui_labels": [
+        "Workshop · Scheduled · Anonymous check-in",
+        "Check-in link revoked.",
+        "Cancel event",
+        "Workshop · Cancelled · Anonymous check-in"
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1710",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/corporate-events",
+      "feature": "Save a reviewed charge for a completed corporate event",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the completed event in Corporate events",
+        "Enter the reviewed charge and reason",
+        "Select Save reviewed charge"
+      ],
+      "steps": [
+        "Select the correct branch and exact workshop. Open Review event charge on the completed event.",
+        "Confirm the reviewed charge in PHP and document the reason for that event.",
+        "Read Reviewed event charge saved. Reopen the same charge and confirm it is still shown."
+      ],
+      "result": "The checked reviewed charge persisted for the exact event after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand. The checked event was already completed.",
+      "ui_labels": [
+        "Review event charge",
+        "Save reviewed charge",
+        "Reviewed event charge saved."
+      ]
+    },
+    {
+      "key": "formulary-statutory-and-corporate-workflows-visual-guide-1711",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/corporate-events",
+      "feature": "Withdraw an existing reviewed corporate event charge",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the event’s reviewed charge",
+        "Record the reason and select Withdraw charge",
+        "Verify the withdrawal on the exact event"
+      ],
+      "steps": [
+        "Open Corporate events for the branch and find the exact completed event.",
+        "Check the existing charge. Enter the review reason and select Withdraw charge.",
+        "Read Event charge withdrawn. Check that the event no longer shows an active reviewed charge."
+      ],
+      "result": "The checked charge was withdrawn and its audit contained the two revisions.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator for the intended brand. The completed event has a previously reviewed charge.",
+      "ui_labels": [
+        "Reviewed event charge saved.",
+        "Withdraw charge",
+        "Event charge withdrawn."
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Formulary, statutory benefit and corporate event guides
+
+- Added 17 checked guides covering formulary preparation and review, statutory evidence, and corporate events.
+- Coverage is 1,708 of 1,949 checked paths, with 241 pending. The findings register contains 214 entries.
+
 ## 2 December 2026: Referral and clinical configuration guides
 
 - Added 13 checked guides covering headache score instrument governance, neurological diagnostic orders, HMO referral and authorization, service booking channels.

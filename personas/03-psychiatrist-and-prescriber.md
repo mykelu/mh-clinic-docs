@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Clinical Workflows & Prescribing](../manuals/03-clinical-workflows-and-prescribing.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-03` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-03` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -77,6 +77,13 @@ MH-Clinic enforces the **Generics Act of 1988 (`RA 6675`)** on every prescriptio
 *Synthetic clinician-training capture, November 2026. Unsigned drafts are clearly marked `Draft` and are not valid issued certificates.*
 
 ---
+
+### Checked formulary review and publication
+
+Open **Formulary review** in the professional workspace. Check the exact prepared evidence for the intended brand. Use **Publish reviewed version** after the evidence review is complete.
+
+- Psychiatrist · [Review the exact prepared formulary entry](../decks/persona-features/1698-psychiatrist-review-the-exact-prepared-formulary-entry.md)
+- Psychiatrist · [Publish a reviewed formulary version for the selected brand](../decks/persona-features/1699-psychiatrist-publish-a-reviewed-formulary-version-for-the-selected-brand.md)
 
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.

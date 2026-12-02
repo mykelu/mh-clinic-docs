@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 259 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 241 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2061,6 +2061,86 @@
       "impact": "Readers could miss the exact action or the authorization prerequisite while following the guide.",
       "suggested_next_action": "Capture the diagnostic controls after moving focus away from entry fields. Limit the HMO crop to the warning paragraph and verify it at slide scale.",
       "evidence": "personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance"
+    },
+    {
+      "id": "F-207",
+      "category": "Formulary preparation and publication use separate workspaces",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The Company administrator saved an entry for clinical review without publishing it. The assigned psychiatrist opened the exact prepared item and marked the reviewed version Published.",
+      "impact": "The shared review wording in the earlier inventory could direct administrators to a publication action that only the reviewer can use.",
+      "suggested_next_action": "Show the next reviewer and the draft state in the preparation receipt. Keep the two workspace names consistent across navigation and help.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events"
+    },
+    {
+      "id": "F-208",
+      "category": "The formulary review page can open with no available brands",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The separately verified Neurologist and Lifestyle medicine physician accounts reached Review formulary entries and saw No brands are available for this activity. Neither showed the publication or worksheet controls.",
+      "impact": "The empty directory may look like a missing brand assignment to clinicians whose brand assignment is valid for their own work.",
+      "suggested_next_action": "Explain that the checked review requires a verified psychiatrist and that workbook preparation belongs in administration.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-formulary-availability"
+    },
+    {
+      "id": "F-209",
+      "category": "The worksheet preview and worksheet preparation give different results",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Preview worksheet showed two ready rows. Prepare worksheet entries returned a separate receipt for two entries prepared for clinical review. Both entries remained unpublished.",
+      "impact": "A learner could read the preview as saved work or the preparation receipt as a publication.",
+      "suggested_next_action": "Keep the ready, prepared and published states visible at each handoff.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events"
+    },
+    {
+      "id": "F-210",
+      "category": "Statutory evidence readback masks the identifier and retains the revocation revision",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The scoped coordinator verified a synthetic evidence record and saw only its number ending on readback. Revoking the evidence produced revision 2, which remained visible after reopening.",
+      "impact": "The coordinator needs both the masked record and current revision to distinguish a completed withdrawal from a temporary confirmation.",
+      "suggested_next_action": "Keep the verification state and revision visible together. Give staff a clear place to review the current masked identifier.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-statutory-benefit-evidence-and-event-access"
+    },
+    {
+      "id": "F-211",
+      "category": "Corporate event actions lead to a generic unavailable page for the checked coordinator",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The exact Front desk coordinator saw This page isn’t available for the event workspace. A separate Company administrator for the same branch created a draft, published a check-in link and managed the reviewed charge.",
+      "impact": "A generic unavailable page makes a role handoff look like a broken link.",
+      "suggested_next_action": "Describe the organization’s event-management role in the navigation and staff handoff. Review the wording shown when a coordinator receives the link.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-statutory-benefit-evidence-and-event-access"
+    },
+    {
+      "id": "F-212",
+      "category": "Corporate event scheduling and check-in link publication are separate actions",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The administrator saved a scoped event draft, scheduled it, then published a separate check-in link. Anonymous check-in persisted through one retry. The link was unavailable after revocation, and cancellation left the event in Cancelled on reload.",
+      "impact": "The event team may assume a draft has reached guests or that link revocation has cancelled the event.",
+      "suggested_next_action": "Keep the event state and the public check-in link state visible together near event actions.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events"
+    },
+    {
+      "id": "F-213",
+      "category": "A reviewed corporate event charge can be withdrawn in a later revision",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The administrator recorded a reviewed charge for a completed event and verified it after reload. The separate withdrawal removed the active reviewed charge and retained the two revisions in history.",
+      "impact": "An event owner needs to distinguish the withdrawal of a charge from cancellation of the event.",
+      "suggested_next_action": "Show the charge state and event state together and identify which revision appears on readback.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events"
+    },
+    {
+      "id": "F-214",
+      "category": "Focus markers crossed two corporate event action labels in the initial crops",
+      "status": "Capture issue · Corrected",
+      "priority": "Low",
+      "observed": "The initial Publish check-in link and Save reviewed charge crops retained a focus marker across the first letter. The repeat capture showed both controls after focus left their entry fields.",
+      "impact": "The tight image can make a key control look different from the label named in the guide.",
+      "suggested_next_action": "Review the click target at slide scale and recapture if the neighboring field competes with the action label.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events"
     }
   ]
 }

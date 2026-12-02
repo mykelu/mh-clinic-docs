@@ -116,6 +116,20 @@ Check the intended company, brand and service before changing a booking policy. 
 - Company administrator · [Review booking channel changes and return to editing](../decks/persona-features/1693-company-administrator-review-booking-channel-changes-and-return-to-editing.md)
 - Company administrator · [Publish reviewed settings for a service’s booking channels](../decks/persona-features/1694-company-administrator-publish-reviewed-settings-for-a-service-s-booking-channels.md)
 
+### Checked formulary preparation and corporate events
+
+Prepare product evidence in the selected brand and hand the prepared entry to the reviewing psychiatrist. Open **Manage corporate events** from Care pathways to work on the exact branch and sponsor program. Check the event, check-in link and reviewed charge states separately.
+
+- Company administrator · [Save a single formulary entry for psychiatric review](../decks/persona-features/1695-company-administrator-save-a-single-formulary-entry-for-psychiatric-review.md)
+- Company administrator · [Preview a formulary worksheet before preparing its entries](../decks/persona-features/1696-company-administrator-preview-a-formulary-worksheet-before-preparing-its-entries.md)
+- Company administrator · [Prepare the checked formulary worksheet entries for review](../decks/persona-features/1697-company-administrator-prepare-the-checked-formulary-worksheet-entries-for-review.md)
+- Company administrator · [Save a corporate event draft for the selected sponsor program](../decks/persona-features/1706-company-administrator-save-a-corporate-event-draft-for-the-selected-sponsor-program.md)
+- Company administrator · [Publish a check-in link for a scheduled corporate event](../decks/persona-features/1707-company-administrator-publish-a-check-in-link-for-a-scheduled-corporate-event.md)
+- Company administrator · [Revoke a published corporate event check-in link](../decks/persona-features/1708-company-administrator-revoke-a-published-corporate-event-check-in-link.md)
+- Company administrator · [Cancel a corporate event and check its final status](../decks/persona-features/1709-company-administrator-cancel-a-corporate-event-and-check-its-final-status.md)
+- Company administrator · [Save a reviewed charge for a completed corporate event](../decks/persona-features/1710-company-administrator-save-a-reviewed-charge-for-a-completed-corporate-event.md)
+- Company administrator · [Withdraw an existing reviewed corporate event charge](../decks/persona-features/1711-company-administrator-withdraw-an-existing-reviewed-corporate-event-charge.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

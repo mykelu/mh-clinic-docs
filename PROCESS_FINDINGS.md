@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,691 / 1,950 checked task paths (86.7%)**, 6,982 reviewed images and 259 pending Clinic candidates. Use the [1,691-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,708 / 1,949 checked task paths (87.6%)**, 7,031 reviewed images and 241 pending Clinic candidates. Use the [1,708-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -226,6 +226,14 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-204](#f-204) | Booking channel review retains the draft before a separate publication | Observed workflow · Verified in GCP QA | Medium |
 | [F-205](#f-205) | A contact-only service moves from online booking to the clinic contact section | Observed workflow · Verified in GCP QA | Medium |
 | [F-206](#f-206) | Diagnostic controls and an HMO status message needed different screenshot crops | Capture issue · Corrected | Low |
+| [F-207](#f-207) | Formulary preparation and publication use separate workspaces | Observed workflow · Verified in GCP QA | Medium |
+| [F-208](#f-208) | The formulary review page can open with no available brands | Observed workflow · Verified in GCP QA | Medium |
+| [F-209](#f-209) | The worksheet preview and worksheet preparation give different results | Observed workflow · Verified in GCP QA | Medium |
+| [F-210](#f-210) | Statutory evidence readback masks the identifier and retains the revocation revision | Observed workflow · Verified in GCP QA | Medium |
+| [F-211](#f-211) | Corporate event actions lead to a generic unavailable page for the checked coordinator | Observed workflow · Verified in GCP QA | Medium |
+| [F-212](#f-212) | Corporate event scheduling and check-in link publication are separate actions | Observed workflow · Verified in GCP QA | Medium |
+| [F-213](#f-213) | A reviewed corporate event charge can be withdrawn in a later revision | Observed workflow · Verified in GCP QA | Medium |
+| [F-214](#f-214) | Focus markers crossed two corporate event action labels in the initial crops | Capture issue · Corrected | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -449,7 +457,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 259 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 241 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2700,6 +2708,102 @@ Reader or process impact. Readers could miss the exact action or the authorizati
 Suggested next action. Capture the diagnostic controls after moving focus away from entry fields. Limit the HMO crop to the warning paragraph and verify it at slide scale.
 
 [Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-pause-orders-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-authorization-required-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance).
+
+### F-207
+
+**Formulary preparation and publication use separate workspaces** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The Company administrator saved an entry for clinical review without publishing it. The assigned psychiatrist opened the exact prepared item and marked the reviewed version Published.
+
+Reader or process impact. The shared review wording in the earlier inventory could direct administrators to a publication action that only the reviewer can use.
+
+Suggested next action. Show the next reviewer and the draft state in the preparation receipt. Keep the two workspace names consistent across navigation and help.
+
+[Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-admin-formulary-review-receipt-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-psychiatrist-formulary-published-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events).
+
+### F-208
+
+**The formulary review page can open with no available brands** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The separately verified Neurologist and Lifestyle medicine physician accounts reached Review formulary entries and saw No brands are available for this activity. Neither showed the publication or worksheet controls.
+
+Reader or process impact. The empty directory may look like a missing brand assignment to clinicians whose brand assignment is valid for their own work.
+
+Suggested next action. Explain that the checked review requires a verified psychiatrist and that workbook preparation belongs in administration.
+
+[Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-neurologist-formulary-no-brands-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-lifestyle-physician-formulary-no-brands-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-formulary-availability).
+
+### F-209
+
+**The worksheet preview and worksheet preparation give different results** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Preview worksheet showed two ready rows. Prepare worksheet entries returned a separate receipt for two entries prepared for clinical review. Both entries remained unpublished.
+
+Reader or process impact. A learner could read the preview as saved work or the preparation receipt as a publication.
+
+Suggested next action. Keep the ready, prepared and published states visible at each handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-admin-formulary-rows-ready-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-admin-formulary-batch-prepared-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events).
+
+### F-210
+
+**Statutory evidence readback masks the identifier and retains the revocation revision** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The scoped coordinator verified a synthetic evidence record and saw only its number ending on readback. Revoking the evidence produced revision 2, which remained visible after reopening.
+
+Reader or process impact. The coordinator needs both the masked record and current revision to distinguish a completed withdrawal from a temporary confirmation.
+
+Suggested next action. Keep the verification state and revision visible together. Give staff a clear place to review the current masked identifier.
+
+[Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-statutory-revised-masked-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-statutory-revocation-reloaded-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-statutory-benefit-evidence-and-event-access).
+
+### F-211
+
+**Corporate event actions lead to a generic unavailable page for the checked coordinator** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The exact Front desk coordinator saw This page isn’t available for the event workspace. A separate Company administrator for the same branch created a draft, published a check-in link and managed the reviewed charge.
+
+Reader or process impact. A generic unavailable page makes a role handoff look like a broken link.
+
+Suggested next action. Describe the organization’s event-management role in the navigation and staff handoff. Review the wording shown when a coordinator receives the link.
+
+[Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-unavailable-coordinator-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-events-heading-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-statutory-benefit-evidence-and-event-access).
+
+### F-212
+
+**Corporate event scheduling and check-in link publication are separate actions** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The administrator saved a scoped event draft, scheduled it, then published a separate check-in link. Anonymous check-in persisted through one retry. The link was unavailable after revocation, and cancellation left the event in Cancelled on reload.
+
+Reader or process impact. The event team may assume a draft has reached guests or that link revocation has cancelled the event.
+
+Suggested next action. Keep the event state and the public check-in link state visible together near event actions.
+
+[Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-draft-status-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-published-check-in-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events).
+
+### F-213
+
+**A reviewed corporate event charge can be withdrawn in a later revision** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The administrator recorded a reviewed charge for a completed event and verified it after reload. The separate withdrawal removed the active reviewed charge and retained the two revisions in history.
+
+Reader or process impact. An event owner needs to distinguish the withdrawal of a charge from cancellation of the event.
+
+Suggested next action. Show the charge state and event state together and identify which revision appears on readback.
+
+[Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-charge-saved-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-charge-withdrawn-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events).
+
+### F-214
+
+**Focus markers crossed two corporate event action labels in the initial crops** · Capture issue · Corrected. Suggested priority Low.
+
+Observed. The initial Publish check-in link and Save reviewed charge crops retained a focus marker across the first letter. The repeat capture showed both controls after focus left their entry fields.
+
+Reader or process impact. The tight image can make a key control look different from the label named in the guide.
+
+Suggested next action. Review the click target at slide scale and recapture if the neighboring field competes with the action label.
+
+[Reviewed screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-publish-check-in-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-save-charge-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-formulary-preparation-and-corporate-events).
 
 ## 4. Record findings during every remaining walkthrough
 

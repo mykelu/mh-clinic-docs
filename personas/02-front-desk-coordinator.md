@@ -98,6 +98,15 @@ Open the HMO consultation follow-up board for the intended brand. The incoming r
 - Front desk coordinator · [Prepare HMO follow-up when required authorization is missing](../decks/persona-features/1691-coordinator-prepare-hmo-follow-up-when-required-authorization-is-missing.md)
 - Front desk coordinator · [Verify the authorization and confirm the exact HMO held slot](../decks/persona-features/1692-coordinator-verify-the-authorization-and-confirm-the-exact-hmo-held-slot.md)
 
+### Checked statutory benefit evidence and event access
+
+Open statutory evidence from the exact client in the selected brand. Check the saved revision and masked number. Send corporate event work to the company administrator for the intended branch.
+
+- Front desk coordinator · [Open the client’s statutory benefit evidence workspace](../decks/persona-features/1702-coordinator-open-the-client-s-statutory-benefit-evidence-workspace.md)
+- Front desk coordinator · [Record verified eligibility evidence for a client](../decks/persona-features/1703-coordinator-record-verified-eligibility-evidence-for-a-client.md)
+- Front desk coordinator · [Revoke previously verified statutory benefit evidence](../decks/persona-features/1704-coordinator-revoke-previously-verified-statutory-benefit-evidence.md)
+- Front desk coordinator · [Recognize when corporate event controls are unavailable](../decks/persona-features/1705-coordinator-recognize-when-corporate-event-controls-are-unavailable.md)
+
 ## 3. Visual Workspace Reference
 
 ![8-Gate Booking Simulator and 7-Step Aventus HMO Workflow](../assets/visuals/eight-gate-booking-flow.svg)

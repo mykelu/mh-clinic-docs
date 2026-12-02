@@ -92,6 +92,13 @@ In the assigned visit’s neurological chart, open **Review brand instrument rel
 - Neurologist · [Retire headache score capture while keeping signed visit history](../decks/persona-features/1685-neurologist-retire-headache-score-capture-while-keeping-signed-visit-history.md)
 - Neurologist · [Find neurological diagnostic orders and check order-set availability](../decks/persona-features/1686-neurologist-find-neurological-diagnostic-orders-and-check-order-set-availability.md)
 
+### Checked formulary availability
+
+The checked Neurologist and Lifestyle medicine physician accounts could open Review formulary entries and saw **No brands are available for this activity**. Route preparation to administration and psychiatric publication to the designated reviewer.
+
+- Neurologist · [Recognize when a formulary review brand is unavailable](../decks/persona-features/1700-neurologist-recognize-when-a-formulary-review-brand-is-unavailable.md)
+- Lifestyle medicine physician · [Recognize when a formulary review brand is unavailable](../decks/persona-features/1701-lifestyle-medicine-physician-recognize-when-a-formulary-review-brand-is-unavailable.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).
