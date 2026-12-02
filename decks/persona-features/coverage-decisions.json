@@ -13083,6 +13083,82 @@
         "variant": "review"
       },
       "reason": "The walkthrough verifies this exact role and outcome after the issuer shares an available link."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dcd282a3ad95f3bafae7",
+          "route": "/professional/clients/[clientId]/notes",
+          "feature": "Record clinical review — Clinical history",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/notes",
+        "feature": "Record a clinical review of a structured prescription draft",
+        "variant": "action"
+      },
+      "reason": "The assigned psychiatrist exercised this exact path in the synthetic workflow."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "16c2e9c6217d287a063b",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Find medication status on an issued prescription",
+        "variant": "review"
+      },
+      "reason": "The assigned psychiatrist exercised this exact path in the synthetic workflow."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "80fe4d4e6828a229d7f6",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Open the issued prescription print view",
+        "variant": "review"
+      },
+      "reason": "The assigned psychiatrist exercised this exact path in the synthetic workflow."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2ef45af88b491baf3653",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Record Confirmed current on a medication line",
+        "variant": "action"
+      },
+      "reason": "The assigned psychiatrist exercised this exact path in the synthetic workflow."
     }
   ]
 }

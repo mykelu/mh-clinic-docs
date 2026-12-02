@@ -70084,6 +70084,202 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "Open the verification link shared with you through an authorized channel."
+    },
+    {
+      "key": "psychiatrist-structured-medication-1435",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Recognize a prescription review blocked by missing MFA",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Review structured prescription",
+        "Check the draft revision and submit",
+        "Read the signing feedback"
+      ],
+      "steps": [
+        "Open the review for the draft in the client’s Clinical history.",
+        "Review the exact revision and use Record clinical review when you are ready.",
+        "If access or MFA changed, check the feedback before re-entering your review."
+      ],
+      "result": "The app displayed Review access or MFA changed and cleared the local fields. The test confirmed that no review was saved.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Work in an assigned client’s Clinical history as a qualified psychiatrist. This example begins before signing MFA is enrolled."
+    },
+    {
+      "key": "psychiatrist-structured-medication-1436",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/notes",
+      "feature": "Record a clinical review of a structured prescription draft",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Review structured prescription",
+        "Review the exact draft and decision",
+        "Select Record clinical review"
+      ],
+      "steps": [
+        "Open the structured prescription review in Clinical history.",
+        "Check the displayed revision. Select the decision and enter the reason.",
+        "Enter your full account name and the displayed signing confirmation. Select Record clinical review."
+      ],
+      "result": "The app displayed Clinical review recorded. The draft remains unsigned. Issuance is a separate action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Work in an assigned client’s Clinical history as a qualified psychiatrist. Complete signing MFA before recording the review."
+    },
+    {
+      "key": "psychiatrist-structured-medication-1437",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Find medication status on an issued prescription",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Medication reconciliation",
+        "Review the workspace",
+        "Read Issued · use unconfirmed"
+      ],
+      "steps": [
+        "Use the link alongside the issued prescription in Clinical history.",
+        "Check the issued prescription and select the medication line you need to review.",
+        "Check whether a medication status has already been recorded."
+      ],
+      "result": "The issued prescription opened with Issued · use unconfirmed in the checked case. No reconciliation entry had been recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the issued structured prescription for your assigned client. Verify your identity before recording medication status."
+    },
+    {
+      "key": "psychiatrist-structured-medication-1438",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Open the issued prescription print view",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select Print / Save as PDF",
+        "Check the Prescription heading",
+        "Review the issuing facility"
+      ],
+      "steps": [
+        "Open the action for the issued prescription in Clinical history.",
+        "Confirm the issued document opened for the selected record.",
+        "Read the issuer details in the printed snapshot before continuing."
+      ],
+      "result": "The issued print view kept the same prescription number after medication status was updated. Internal status reasons remained in the workspace.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Work in an assigned client’s Clinical history as a qualified psychiatrist. Use an issued structured prescription."
+    },
+    {
+      "key": "psychiatrist-structured-medication-1439",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Record Confirmed current on a medication line",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Reconcile medication status",
+        "Select Confirmed current",
+        "Sign and record medication status"
+      ],
+      "steps": [
+        "Open Reconcile medication status for the exact medication line.",
+        "Choose Confirmed current and record the source and reason supporting the entry.",
+        "Enter your account name and the requested confirmation. Select Sign and record medication status."
+      ],
+      "result": "After reload the checked line displayed Confirmed current. The issued prescription print view stayed unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the issued structured prescription for your assigned client. Verify your identity before recording medication status."
+    },
+    {
+      "key": "psychiatrist-structured-medication-1440",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Update a medication line to Confirmed stopped",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Reconcile medication status",
+        "Select Confirmed stopped",
+        "Sign and record medication status"
+      ],
+      "steps": [
+        "Open Reconcile medication status for the exact medication line.",
+        "Choose Confirmed stopped and record the source and reason supporting the entry.",
+        "Enter your account name and the requested confirmation. Select Sign and record medication status."
+      ],
+      "result": "After reload the checked line displayed Confirmed stopped. The issued prescription print view stayed unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the issued structured prescription for your assigned client. Verify your identity before recording medication status."
+    },
+    {
+      "key": "psychiatrist-structured-medication-1441",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Record Use unknown on a medication line",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Reconcile medication status",
+        "Select Use unknown",
+        "Sign and record medication status"
+      ],
+      "steps": [
+        "Open Reconcile medication status for the exact medication line.",
+        "Choose Use unknown and record the source and reason supporting the entry.",
+        "Enter your account name and the requested confirmation. Select Sign and record medication status."
+      ],
+      "result": "After reload the checked line displayed Use unknown. The issued prescription print view stayed unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the issued structured prescription for your assigned client. Verify your identity before recording medication status."
     }
   ],
   "revised": "2 December 2026"

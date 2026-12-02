@@ -177494,5 +177494,773 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b6dce73f3b7641aeb621cb639ba7dd3e0688b154867dc67d8a03682eabc68cc9",
+    "alt": "Review structured prescription",
+    "guide_features": [
+      "Recognize a prescription review blocked by missing MFA",
+      "Record a clinical review of a structured prescription draft"
+    ],
+    "guide_steps": {
+      "Recognize a prescription review blocked by missing MFA": 1,
+      "Record a clinical review of a structured prescription draft": 1
+    },
+    "guide_phases": {
+      "Recognize a prescription review blocked by missing MFA": [
+        "entry"
+      ],
+      "Record a clinical review of a structured prescription draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-revision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "472e6ccad81b2b7821cb221beaddcfe6f7a258cae55d8a76c531e51b562e8913",
+    "alt": "Draft revision 1",
+    "guide_features": [
+      "Recognize a prescription review blocked by missing MFA",
+      "Record a clinical review of a structured prescription draft"
+    ],
+    "guide_steps": {
+      "Recognize a prescription review blocked by missing MFA": 2,
+      "Record a clinical review of a structured prescription draft": 2
+    },
+    "guide_phases": {
+      "Recognize a prescription review blocked by missing MFA": [
+        "form"
+      ],
+      "Record a clinical review of a structured prescription draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-mfa-required-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d57cbabc846f53e93779fa9292a1f4d5d6ad0e5f7844f213263a1101003cf4d3",
+    "alt": "Review access or MFA changed. The local fields were cleared.",
+    "guide_features": [
+      "Recognize a prescription review blocked by missing MFA"
+    ],
+    "guide_steps": {
+      "Recognize a prescription review blocked by missing MFA": 3
+    },
+    "guide_phases": {
+      "Recognize a prescription review blocked by missing MFA": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cbcbb71236ece2494dd84b819319e7c86864a9966afc6e1af832942eea607f8d",
+    "alt": "Record clinical review",
+    "guide_features": [
+      "Record a clinical review of a structured prescription draft"
+    ],
+    "guide_steps": {
+      "Record a clinical review of a structured prescription draft": 3
+    },
+    "guide_phases": {
+      "Record a clinical review of a structured prescription draft": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/notes"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65c6c6b371f9d14c8664afa36b9418007438f6516238d2c6607bf56786e9a325",
+    "alt": "Clinical review recorded. The draft remains unsigned.",
+    "guide_features": [
+      "Record a clinical review of a structured prescription draft"
+    ],
+    "guide_steps": {
+      "Record a clinical review of a structured prescription draft": 0
+    },
+    "guide_phases": {
+      "Record a clinical review of a structured prescription draft": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-reconciliation-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "06a8af438e698885dfea495825bc37c02c7c30692f73623bb845711dc1fa48cf",
+    "alt": "Medication reconciliation",
+    "guide_features": [
+      "Find medication status on an issued prescription"
+    ],
+    "guide_steps": {
+      "Find medication status on an issued prescription": 1
+    },
+    "guide_phases": {
+      "Find medication status on an issued prescription": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-reconciliation-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c65eac9ea0122ac6b91ccbb1843d750a0ba62ca6c669b6fbd8137b9c8dd5efc",
+    "alt": "Medication reconciliation",
+    "guide_features": [
+      "Find medication status on an issued prescription"
+    ],
+    "guide_steps": {
+      "Find medication status on an issued prescription": 2
+    },
+    "guide_phases": {
+      "Find medication status on an issued prescription": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-use-unconfirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "078a2646bdc477b35a28419aed41f0929b3293a0f2ff94536471cfb5201a7a28",
+    "alt": "Issued · use unconfirmed",
+    "guide_features": [
+      "Find medication status on an issued prescription"
+    ],
+    "guide_steps": {
+      "Find medication status on an issued prescription": 3
+    },
+    "guide_phases": {
+      "Find medication status on an issued prescription": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-issued-print-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82d6383a9362e0c3089c96984d0a60b873a6ca3706ed7e34bfc544a918f0e0bd",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the issued prescription print view"
+    ],
+    "guide_steps": {
+      "Open the issued prescription print view": 1
+    },
+    "guide_phases": {
+      "Open the issued prescription print view": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-issued-print-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3d10981405e2b7b897f8e28dcb49616087e4e6e58019e4b53bb9fdc9afa1aa7d",
+    "alt": "Prescription",
+    "guide_features": [
+      "Open the issued prescription print view"
+    ],
+    "guide_steps": {
+      "Open the issued prescription print view": 2
+    },
+    "guide_phases": {
+      "Open the issued prescription print view": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-issued-facility-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d6fd14684273d6a5cb8a4f56cf52c79a8bfc593c835e5685e219e4fbb07afa7d",
+    "alt": "Synthetic licensed facility",
+    "guide_features": [
+      "Open the issued prescription print view"
+    ],
+    "guide_steps": {
+      "Open the issued prescription print view": 3
+    },
+    "guide_phases": {
+      "Open the issued prescription print view": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-print-after-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3d10981405e2b7b897f8e28dcb49616087e4e6e58019e4b53bb9fdc9afa1aa7d",
+    "alt": "Prescription",
+    "guide_features": [
+      "Open the issued prescription print view"
+    ],
+    "guide_steps": {
+      "Open the issued prescription print view": 0
+    },
+    "guide_phases": {
+      "Open the issued prescription print view": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_current-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4bc0f5460c222055e77f7f3848cc1baf20a2ea4626a1c6d295c7da6b064238eb",
+    "alt": "Reconcile medication status",
+    "guide_features": [
+      "Record Confirmed current on a medication line"
+    ],
+    "guide_steps": {
+      "Record Confirmed current on a medication line": 1
+    },
+    "guide_phases": {
+      "Record Confirmed current on a medication line": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_current-selected-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28c2c2fb13319c5763bda6c56bb0b5282b1af1c15becdc61d6843a9fab697c88",
+    "alt": "Confirmed current",
+    "guide_features": [
+      "Record Confirmed current on a medication line"
+    ],
+    "guide_steps": {
+      "Record Confirmed current on a medication line": 2
+    },
+    "guide_phases": {
+      "Record Confirmed current on a medication line": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_current-submit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d82d586a901c5cdc7c6bad345939241d74edf0b945ad682ce524c849b9febf29",
+    "alt": "Sign and record medication status",
+    "guide_features": [
+      "Record Confirmed current on a medication line"
+    ],
+    "guide_steps": {
+      "Record Confirmed current on a medication line": 3
+    },
+    "guide_phases": {
+      "Record Confirmed current on a medication line": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_current-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "48e2552428fd7b4c090d2c67e6cbbcda1b1f98df2161ac9756865321d1d837fe",
+    "alt": "Confirmed current",
+    "guide_features": [
+      "Record Confirmed current on a medication line"
+    ],
+    "guide_steps": {
+      "Record Confirmed current on a medication line": 0
+    },
+    "guide_phases": {
+      "Record Confirmed current on a medication line": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_current-evidence-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8f87f012526aa139d9f82c9d6db95dfb3e916f66baa01f1c58bcfb676df962bf",
+    "alt": "Clinician verification",
+    "guide_features": [
+      "Record Confirmed current on a medication line"
+    ],
+    "guide_steps": {
+      "Record Confirmed current on a medication line": 0
+    },
+    "guide_phases": {
+      "Record Confirmed current on a medication line": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_stopped-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5fb831dada6110322471819279591f2c94373d54db4d84ed3256085f8ad4950a",
+    "alt": "Reconcile medication status",
+    "guide_features": [
+      "Update a medication line to Confirmed stopped"
+    ],
+    "guide_steps": {
+      "Update a medication line to Confirmed stopped": 1
+    },
+    "guide_phases": {
+      "Update a medication line to Confirmed stopped": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_stopped-selected-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "936dbdc057f81f35758b4dd8bb3ddb231ce4149bb4a8ff42363e78203a73fa0e",
+    "alt": "Confirmed stopped",
+    "guide_features": [
+      "Update a medication line to Confirmed stopped"
+    ],
+    "guide_steps": {
+      "Update a medication line to Confirmed stopped": 2
+    },
+    "guide_phases": {
+      "Update a medication line to Confirmed stopped": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_stopped-submit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d82d586a901c5cdc7c6bad345939241d74edf0b945ad682ce524c849b9febf29",
+    "alt": "Sign and record medication status",
+    "guide_features": [
+      "Update a medication line to Confirmed stopped"
+    ],
+    "guide_steps": {
+      "Update a medication line to Confirmed stopped": 3
+    },
+    "guide_phases": {
+      "Update a medication line to Confirmed stopped": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_stopped-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dcc4954db128241112c7fd18caa051cafadaaff10c7b0be46355b85d1ed2b399",
+    "alt": "Confirmed stopped",
+    "guide_features": [
+      "Update a medication line to Confirmed stopped"
+    ],
+    "guide_steps": {
+      "Update a medication line to Confirmed stopped": 0
+    },
+    "guide_phases": {
+      "Update a medication line to Confirmed stopped": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-confirmed_stopped-evidence-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8f87f012526aa139d9f82c9d6db95dfb3e916f66baa01f1c58bcfb676df962bf",
+    "alt": "Clinician verification",
+    "guide_features": [
+      "Update a medication line to Confirmed stopped"
+    ],
+    "guide_steps": {
+      "Update a medication line to Confirmed stopped": 0
+    },
+    "guide_phases": {
+      "Update a medication line to Confirmed stopped": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-unknown-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5fb831dada6110322471819279591f2c94373d54db4d84ed3256085f8ad4950a",
+    "alt": "Reconcile medication status",
+    "guide_features": [
+      "Record Use unknown on a medication line"
+    ],
+    "guide_steps": {
+      "Record Use unknown on a medication line": 1
+    },
+    "guide_phases": {
+      "Record Use unknown on a medication line": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-unknown-selected-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9b12a9c522e0d2e14f32b78fe9f945180516bc71aa694fe9d7d0308675f6f725",
+    "alt": "Use unknown",
+    "guide_features": [
+      "Record Use unknown on a medication line"
+    ],
+    "guide_steps": {
+      "Record Use unknown on a medication line": 2
+    },
+    "guide_phases": {
+      "Record Use unknown on a medication line": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-unknown-submit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d82d586a901c5cdc7c6bad345939241d74edf0b945ad682ce524c849b9febf29",
+    "alt": "Sign and record medication status",
+    "guide_features": [
+      "Record Use unknown on a medication line"
+    ],
+    "guide_steps": {
+      "Record Use unknown on a medication line": 3
+    },
+    "guide_phases": {
+      "Record Use unknown on a medication line": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-unknown-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a23c5c8d1466e9040def039d3c025aed2235d28fda739e98a4e86709abf12366",
+    "alt": "Use unknown",
+    "guide_features": [
+      "Record Use unknown on a medication line"
+    ],
+    "guide_steps": {
+      "Record Use unknown on a medication line": 0
+    },
+    "guide_phases": {
+      "Record Use unknown on a medication line": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-unknown-evidence-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "detail",
+    "capture_persona": "psychiatrist review walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "733465199841fdee7db688a9bc6c0ecb8189e5d0800bd2a8b0c50759a55eed14",
+    "alt": "Patient report",
+    "guide_features": [
+      "Record Use unknown on a medication line"
+    ],
+    "guide_steps": {
+      "Record Use unknown on a medication line": 0
+    },
+    "guide_phases": {
+      "Record Use unknown on a medication line": [
+        "detail"
+      ]
+    },
+    "layout": "compact"
   }
 ]

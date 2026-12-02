@@ -219,6 +219,18 @@ The issuer could see Request expired. The public page distinguished an expired v
 - [Recognize an expired certificate verification link](../decks/persona-features/1433-external-certificate-verifier-recognize-an-expired-certificate-verification-link.md)
 - [Recognize an unrecognized certificate verification link](../decks/persona-features/1434-external-certificate-verifier-recognize-an-unrecognized-certificate-verification-link.md)
 
+### Checked prescription review and medication status
+
+The qualified psychiatrist could read the exact structured draft before completing MFA. The signed review required recent MFA. The blocked attempt cleared the entered fields and saved no review. The same synthetic account completed account signing setup and recent verification before recording an exact review. Medication reconciliation recorded status for the issued line and kept the printed prescription unchanged.
+
+- [Recognize a prescription review blocked by missing MFA](../decks/persona-features/1435-psychiatrist-recognize-a-prescription-review-blocked-by-missing-mfa.md)
+- [Record a clinical review of a structured prescription draft](../decks/persona-features/1436-psychiatrist-record-a-clinical-review-of-a-structured-prescription-draft.md)
+- [Find medication status on an issued prescription](../decks/persona-features/1437-psychiatrist-find-medication-status-on-an-issued-prescription.md)
+- [Open the issued prescription print view](../decks/persona-features/1438-psychiatrist-open-the-issued-prescription-print-view.md)
+- [Record Confirmed current on a medication line](../decks/persona-features/1439-psychiatrist-record-confirmed-current-on-a-medication-line.md)
+- [Update a medication line to Confirmed stopped](../decks/persona-features/1440-psychiatrist-update-a-medication-line-to-confirmed-stopped.md)
+- [Record Use unknown on a medication line](../decks/persona-features/1441-psychiatrist-record-use-unknown-on-a-medication-line.md)
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

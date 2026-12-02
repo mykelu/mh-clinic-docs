@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,431 / 1,879 checked task paths (76.2%)**, 6,142 reviewed images and 448 pending Clinic candidates. Use the [1,431-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,438 / 1,882 checked task paths (76.4%)**, 6,169 reviewed images and 444 pending Clinic candidates. Use the [1,438-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -163,6 +163,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-141](#f-141) | Issued certificate links lose their copy and open controls after reload | Observed · Solutions and Design | Medium |
 | [F-142](#f-142) | Expired certificate sharing requests disappear from the client list | Observed · Solutions and Design | Low |
 | [F-143](#f-143) | Prescription review clears fields when signing MFA is missing | Observed · Clinical Solutions and Engineering | Medium |
+| [F-144](#f-144) | The first prescription review captures missed part of the action and its confirmation | Corrected capture · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -386,7 +387,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 448 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 444 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1874,13 +1875,25 @@ Suggested next action. Consider explaining that the portal shows current request
 
 **Prescription review clears fields when signing MFA is missing** · Observed · Clinical Solutions and Engineering. Suggested priority Medium.
 
-Observed. A qualified synthetic psychiatrist without MFA enrollment could open Draft revision 1 and enter a clinical review. Record clinical review displayed Review access or MFA changed. The local fields were cleared. The review panel offered no verification action. The attempted review did not save.
+Observed. A qualified synthetic psychiatrist without MFA enrollment could open Draft revision 1 and enter a clinical review. Record clinical review displayed Review access or MFA changed. The local fields were cleared. The review panel offered no verification action. The attempted review did not save. In a separate empty assigned chart, the same account could select Enable signing and verify MFA. That action was absent from the checked chart with only a structured prescription draft.
 
 Reader or process impact. The psychiatrist has to find the signing setup and re-enter the decision and reason before finishing the review.
 
 Suggested next action. Show the signing requirement before entry and provide the account verification path from this panel.
 
-[Review action](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-open-2026-12-02.png) · [Draft revision](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-revision-2026-12-02.png) · [MFA message](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-mfa-required-2026-12-02.png).
+[Review action](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-open-2026-12-02.png) · [Draft revision](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-revision-2026-12-02.png) · [MFA message](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-mfa-required-2026-12-02.png) · [Signing setup control](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-enable-signing-2026-12-02.png).
+
+### F-144
+
+**The first prescription review captures missed part of the action and its confirmation** · Corrected capture · Documentation. Suggested priority Low.
+
+Observed. The first successful browser walkthrough produced a clipped Record clinical review control and pictured Draft revision 1 in place of the saved review message. A focused replay captured the complete action and Clinical review recorded. The draft remains unsigned.
+
+Reader or process impact. The first images could leave readers unsure which action was used and what confirmed that the review saved.
+
+Suggested next action. Check the rendered screenshot after the review refresh and capture the visible action and confirmation separately.
+
+[Complete review control](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-record-2026-12-02.png) · [Saved review message](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-recorded-2026-12-02.png).
 
 ## 4. Record findings during every remaining walkthrough
 

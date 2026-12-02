@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Prescription review and medication status guides
+
+- Added 7 psychiatrist guides with native synthetic evidence.
+- Coverage is 1,438 of 1,882 checked paths, with 444 pending. The findings register contains 144 entries.
+
 ## 2 December 2026: Prescription review signing finding
 
 - Documented the draft review that clears entered fields when signing MFA is missing. The findings register contains 143 entries.
