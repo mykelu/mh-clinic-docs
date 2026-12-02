@@ -450,7 +450,7 @@ The supervised synthetic Psychotherapist rehearsed a couples visit with two atte
 
 #### Checked couples chart signing refusal
 
-The synthetic Psychologist, Psychiatrist and Counselor opened the couples chart after authorized staff confirmed care for both participants. The visit was recorded as served. The tested sessions lacked enrolled MFA and a recent verification. Signing saved no revision. The form displayed a general checklist. The generic MFA setup address returned to My schedule. Successful signing and reading saved addenda for these roles remain pending. [Signing refusal](../assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-signing-result-needs-review-2026-12-02.png) · [Return to My schedule](../assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-generic-mfa-entry-returns-to-schedule-2026-12-02.png).
+The synthetic Psychologist, Psychiatrist, Counselor and Coach opened the couples chart after authorized staff confirmed care for both participants. The visit was recorded as served. The tested sessions lacked enrolled MFA and a recent verification. Signing saved no revision. The form displayed a general checklist. The generic MFA setup address returned to My schedule. Successful signing and reading saved addenda for these roles remain pending. [Signing refusal](../assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychologist-signing-result-needs-review-2026-12-02.png) · [Return to My schedule](../assets/screenshots/short-guides/clinical-group-chart-signing-readiness-psychiatrist-generic-mfa-entry-returns-to-schedule-2026-12-02.png).
 
 - Psychologist · [Recognize the unavailable couples session chart before participant access is ready](../decks/persona-features/1119-psychologist-recognize-the-unavailable-couples-session-chart-before-participant-access-is-re.md)
 - Psychologist · [Check the signing prerequisite in a couples session chart](../decks/persona-features/1120-psychologist-check-the-signing-prerequisite-in-a-couples-session-chart.md)
@@ -461,6 +461,30 @@ The synthetic Psychologist, Psychiatrist and Counselor opened the couples chart 
 - Counselor · [Recognize the unavailable couples session chart before participant access is ready](../decks/persona-features/1125-counselor-recognize-the-unavailable-couples-session-chart-before-participant-access-is-ready.md)
 - Counselor · [Check the signing prerequisite in a couples session chart](../decks/persona-features/1126-counselor-check-the-signing-prerequisite-in-a-couples-session-chart.md)
 - Counselor · [Recognize a refused couples chart signature before MFA verification](../decks/persona-features/1127-counselor-recognize-a-refused-couples-chart-signature-before-mfa-verification.md)
+- Coach · [Open the couples chart after both care relationships are active](../decks/persona-features/1606-coach-open-the-couples-chart-after-both-care-relationships-are-active.md)
+- Coach · [Check the served prerequisite for a couples chart](../decks/persona-features/1607-coach-check-the-served-prerequisite-for-a-couples-chart.md)
+- Coach · [Recognize a refused couples chart signature as Coach](../decks/persona-features/1608-coach-recognize-a-refused-couples-chart-signature-as-coach.md)
+
+#### Checked specialty group chart and care assignment availability
+
+The checked specialty clinicians saw their confirmed couples appointment in **My schedule**. The group chart and participant group addenda were unavailable in those accounts. A Company administrator separately checked **Client care access** for the second participant. The row for the booked specialist displayed **No verified brand specialty**, with **Assign or restore care access** disabled. Follow the clinic’s supported care handoff when this occurs.
+
+- Neurologist · [Check whether the assigned couples chart is available](../decks/persona-features/1590-neurologist-check-whether-the-assigned-couples-chart-is-available.md)
+- Neurologist · [Check signing availability for the assigned couples chart](../decks/persona-features/1591-neurologist-check-signing-availability-for-the-assigned-couples-chart.md)
+- Neurologist · [Check access to the group addenda for the assigned visit](../decks/persona-features/1592-neurologist-check-access-to-the-group-addenda-for-the-assigned-visit.md)
+- Company administrator · [Check ongoing care assignment after a neurology booking](../decks/persona-features/1593-company-administrator-check-ongoing-care-assignment-after-a-neurology-booking.md)
+- Registered nutritionist-dietitian · [Check whether the assigned couples chart is available](../decks/persona-features/1594-dietitian-check-whether-the-assigned-couples-chart-is-available.md)
+- Registered nutritionist-dietitian · [Check signing availability for the assigned couples chart](../decks/persona-features/1595-dietitian-check-signing-availability-for-the-assigned-couples-chart.md)
+- Registered nutritionist-dietitian · [Check access to the group addenda for the assigned visit](../decks/persona-features/1596-dietitian-check-access-to-the-group-addenda-for-the-assigned-visit.md)
+- Company administrator · [Check ongoing care assignment after a nutrition and dietetics booking](../decks/persona-features/1597-company-administrator-check-ongoing-care-assignment-after-a-nutrition-and-dietetics-booking.md)
+- Medical acupuncturist · [Check whether the assigned couples chart is available](../decks/persona-features/1598-acupuncturist-check-whether-the-assigned-couples-chart-is-available.md)
+- Medical acupuncturist · [Check signing availability for the assigned couples chart](../decks/persona-features/1599-acupuncturist-check-signing-availability-for-the-assigned-couples-chart.md)
+- Medical acupuncturist · [Check access to the group addenda for the assigned visit](../decks/persona-features/1600-acupuncturist-check-access-to-the-group-addenda-for-the-assigned-visit.md)
+- Company administrator · [Check ongoing care assignment after an acupuncture booking](../decks/persona-features/1601-company-administrator-check-ongoing-care-assignment-after-an-acupuncture-booking.md)
+- Lifestyle medicine physician · [Check whether the assigned couples chart is available](../decks/persona-features/1602-lifestyle-medicine-physician-check-whether-the-assigned-couples-chart-is-available.md)
+- Lifestyle medicine physician · [Check signing availability for the assigned couples chart](../decks/persona-features/1603-lifestyle-medicine-physician-check-signing-availability-for-the-assigned-couples-chart.md)
+- Lifestyle medicine physician · [Check access to the group addenda for the assigned visit](../decks/persona-features/1604-lifestyle-medicine-physician-check-access-to-the-group-addenda-for-the-assigned-visit.md)
+- Company administrator · [Check ongoing care assignment after a lifestyle medicine booking](../decks/persona-features/1605-company-administrator-check-ongoing-care-assignment-after-a-lifestyle-medicine-booking.md)
 
 ### Checked appointment certificate draft
 

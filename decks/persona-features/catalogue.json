@@ -74540,6 +74540,747 @@
         "Open enrollment case",
         "Confirm case action"
       ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1590",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check whether the assigned couples chart is available",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your confirmed couples appointment",
+        "Check the appointment’s chart entry",
+        "Recognize the unavailable group chart"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "Check the appointment’s available chart entry. This example has a specialty chart link and no Group session chart entry.",
+        "If you reach Group session chart, the checked account displayed This page isn’t available. Confirm the supported chart handoff with clinic staff."
+      ],
+      "result": "The assigned specialty account could see the booked visit. The group chart remained unavailable after refresh.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1591",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check signing availability for the assigned couples chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the confirmed appointment",
+        "Check whether the group chart opens",
+        "Check the signing outcome"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "The checked Group session chart route displayed This page isn’t available.",
+        "The same page remained unavailable after refresh. No Sign group chart action was available in this workflow."
+      ],
+      "result": "No signing action was offered to the checked specialty account for this group chart.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1592",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/group-chart",
+      "feature": "Check access to the group addenda for the assigned visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Return to My schedule",
+        "Check the exact appointment",
+        "Recognize the unavailable addenda page"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "Use the clinic’s approved route for the participant record. The confirmed appointment was visible in the checked account.",
+        "This page isn’t available appeared when the checked account opened Group session addenda for the participant. Ask the clinic about the appropriate handoff."
+      ],
+      "result": "The participant’s group addenda were unavailable to the checked specialty account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1593",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/care-access",
+      "feature": "Check ongoing care assignment after a neurology booking",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Client care access",
+        "Check the appointment’s specialty professional",
+        "Check the assignment action"
+      ],
+      "steps": [
+        "Open Client care access for the second participant in the checked couples booking.",
+        "Find the exact professional. The checked row read No verified brand specialty.",
+        "With a care change reason entered, Assign or restore care access stayed unavailable. Ask which role should handle ongoing care."
+      ],
+      "result": "The Company administrator could review this participant’s care page. The checked specialty professional was ineligible for that assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator reviewing ongoing care after a confirmed neurology booking.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1594",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check whether the assigned couples chart is available",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your confirmed couples appointment",
+        "Check the appointment’s chart entry",
+        "Recognize the unavailable group chart"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "Check the appointment’s available chart entry. This example has a specialty chart link and no Group session chart entry.",
+        "If you reach Group session chart, the checked account displayed This page isn’t available. Confirm the supported chart handoff with clinic staff."
+      ],
+      "result": "The assigned specialty account could see the booked visit. The group chart remained unavailable after refresh.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1595",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check signing availability for the assigned couples chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the confirmed appointment",
+        "Check whether the group chart opens",
+        "Check the signing outcome"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "The checked Group session chart route displayed This page isn’t available.",
+        "The same page remained unavailable after refresh. No Sign group chart action was available in this workflow."
+      ],
+      "result": "No signing action was offered to the checked specialty account for this group chart.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1596",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/group-chart",
+      "feature": "Check access to the group addenda for the assigned visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Return to My schedule",
+        "Check the exact appointment",
+        "Recognize the unavailable addenda page"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "Use the clinic’s approved route for the participant record. The confirmed appointment was visible in the checked account.",
+        "This page isn’t available appeared when the checked account opened Group session addenda for the participant. Ask the clinic about the appropriate handoff."
+      ],
+      "result": "The participant’s group addenda were unavailable to the checked specialty account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1597",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/care-access",
+      "feature": "Check ongoing care assignment after a nutrition and dietetics booking",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Client care access",
+        "Check the appointment’s specialty professional",
+        "Check the assignment action"
+      ],
+      "steps": [
+        "Open Client care access for the second participant in the checked couples booking.",
+        "Find the exact professional. The checked row read No verified brand specialty.",
+        "With a care change reason entered, Assign or restore care access stayed unavailable. Ask which role should handle ongoing care."
+      ],
+      "result": "The Company administrator could review this participant’s care page. The checked specialty professional was ineligible for that assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator reviewing ongoing care after a confirmed nutrition and dietetics booking.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1598",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check whether the assigned couples chart is available",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your confirmed couples appointment",
+        "Check the appointment’s chart entry",
+        "Recognize the unavailable group chart"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "Check the appointment’s available chart entry. This example has a specialty chart link and no Group session chart entry.",
+        "If you reach Group session chart, the checked account displayed This page isn’t available. Confirm the supported chart handoff with clinic staff."
+      ],
+      "result": "The assigned specialty account could see the booked visit. The group chart remained unavailable after refresh.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1599",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check signing availability for the assigned couples chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the confirmed appointment",
+        "Check whether the group chart opens",
+        "Check the signing outcome"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "The checked Group session chart route displayed This page isn’t available.",
+        "The same page remained unavailable after refresh. No Sign group chart action was available in this workflow."
+      ],
+      "result": "No signing action was offered to the checked specialty account for this group chart.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1600",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/group-chart",
+      "feature": "Check access to the group addenda for the assigned visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Return to My schedule",
+        "Check the exact appointment",
+        "Recognize the unavailable addenda page"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "Use the clinic’s approved route for the participant record. The confirmed appointment was visible in the checked account.",
+        "This page isn’t available appeared when the checked account opened Group session addenda for the participant. Ask the clinic about the appropriate handoff."
+      ],
+      "result": "The participant’s group addenda were unavailable to the checked specialty account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1601",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/care-access",
+      "feature": "Check ongoing care assignment after an acupuncture booking",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Client care access",
+        "Check the appointment’s specialty professional",
+        "Check the assignment action"
+      ],
+      "steps": [
+        "Open Client care access for the second participant in the checked couples booking.",
+        "Find the exact professional. The checked row read No verified brand specialty.",
+        "With a care change reason entered, Assign or restore care access stayed unavailable. Ask which role should handle ongoing care."
+      ],
+      "result": "The Company administrator could review this participant’s care page. The checked specialty professional was ineligible for that assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator reviewing ongoing care after a confirmed acupuncture booking.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1602",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check whether the assigned couples chart is available",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your confirmed couples appointment",
+        "Check the appointment’s chart entry",
+        "Recognize the unavailable group chart"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "Check the appointment in My schedule. The checked lifestyle medicine visit offered no Group session chart entry.",
+        "If you reach Group session chart, the checked account displayed This page isn’t available. Confirm the supported chart handoff with clinic staff."
+      ],
+      "result": "The assigned specialty account could see the booked visit. The group chart remained unavailable after refresh.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1603",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check signing availability for the assigned couples chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the confirmed appointment",
+        "Check whether the group chart opens",
+        "Check the signing outcome"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "The checked Group session chart route displayed This page isn’t available.",
+        "The same page remained unavailable after refresh. No Sign group chart action was available in this workflow."
+      ],
+      "result": "No signing action was offered to the checked specialty account for this group chart.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1604",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/group-chart",
+      "feature": "Check access to the group addenda for the assigned visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Return to My schedule",
+        "Check the exact appointment",
+        "Recognize the unavailable addenda page"
+      ],
+      "steps": [
+        "Open My schedule and find the clinic-confirmed appointment for you.",
+        "Use the clinic’s approved route for the participant record. The confirmed appointment was visible in the checked account.",
+        "This page isn’t available appeared when the checked account opened Group session addenda for the participant. Ask the clinic about the appropriate handoff."
+      ],
+      "result": "The participant’s group addenda were unavailable to the checked specialty account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to the exact specialty account for a confirmed fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1605",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/care-access",
+      "feature": "Check ongoing care assignment after a lifestyle medicine booking",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Client care access",
+        "Check the appointment’s specialty professional",
+        "Check the assignment action"
+      ],
+      "steps": [
+        "Open Client care access for the second participant in the checked couples booking.",
+        "Find the exact professional. The checked row read No verified brand specialty.",
+        "With a care change reason entered, Assign or restore care access stayed unavailable. Ask which role should handle ongoing care."
+      ],
+      "result": "The Company administrator could review this participant’s care page. The checked specialty professional was ineligible for that assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Company administrator reviewing ongoing care after a confirmed lifestyle medicine booking.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1606",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Open the couples chart after both care relationships are active",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select Group session chart",
+        "Check the full roster access",
+        "Reopen after the care review"
+      ],
+      "steps": [
+        "In Session notes for the exact visit, select Group session chart.",
+        "The chart displayed This page isn’t available before the second participant had current care access.",
+        "After authorized staff recorded current care for both participants, the same link opened Group session chart."
+      ],
+      "result": "The checked Coach opened the couples chart after both participants had current care access.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Coach assigned to a fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1607",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check the served prerequisite for a couples chart",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the couples chart",
+        "Read the served prerequisite",
+        "Check the recorded outcome"
+      ],
+      "steps": [
+        "Open Group session chart for the exact confirmed visit with both care relationships active.",
+        "The chart requests a served attestation before the signing form appears.",
+        "After recording the appropriate outcome for the fictional visit, the checked appointment showed Current outcome: served."
+      ],
+      "result": "The sign section appeared after the checked appointment recorded its served outcome.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Coach assigned to a fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
+    },
+    {
+      "key": "group-chart-care-and-signing-visual-guide-1608",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize a refused couples chart signature as Coach",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the attendance and individual addenda",
+        "Check the signature fields",
+        "Read the signing refusal"
+      ],
+      "steps": [
+        "After the visit is recorded as served, review the group narrative and the attendance and individual addendum for each participant.",
+        "Review the name, typed confirmation and Sign group chart action before submitting.",
+        "The checked session lacked the required identity verification. The signing form showed a general checklist and saved no revision."
+      ],
+      "result": "The checked Coach’s signing was refused. The generic setup entry returned to My schedule.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Coach assigned to a fictional couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Assign or restore care access",
+        "Sign group chart",
+        "Current outcome: served"
+      ]
     }
   ],
   "revised": "2 December 2026"

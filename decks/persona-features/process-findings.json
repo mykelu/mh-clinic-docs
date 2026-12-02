@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 333 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 320 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -827,7 +827,7 @@
       "category": "The couples chart link appears before all roster care access is ready",
       "status": "Observed · Engineering and Solutions",
       "priority": "Medium",
-      "observed": "In the synthetic couples visit, Session notes offered Group session chart while the Psychotherapist had current care access for the primary participant only. The link opened This page isn’t available. After authorized staff enabled current care for the second participant, the same link opened the chart and showed the separate served-attestation prerequisite. The same current-care transition was verified in the Psychologist, Psychiatrist and Counselor training cases.",
+      "observed": "In the synthetic couples visit, Session notes offered Group session chart while the Psychotherapist had current care access for the primary participant only. The link opened This page isn’t available. After authorized staff enabled current care for the second participant, the same link opened the chart and showed the separate served-attestation prerequisite. The same current-care transition was verified in the Psychologist, Psychiatrist, Counselor and Coach training cases.",
       "impact": "The generic page gives the assigned clinician no indication which care or encounter prerequisite should be checked.",
       "suggested_next_action": "Consider explaining that the group chart requires current care for the full roster. Provide an appropriate staff follow-up route without disclosing another participant’s details.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-couples-session-chart-and-addenda"
@@ -837,7 +837,7 @@
       "category": "Group signing gives a generic refusal when signing MFA is missing",
       "status": "Observed · Engineering and Solutions",
       "priority": "Medium",
-      "observed": "The synthetic Psychologist, Psychiatrist and Counselor could open a served couples chart after both participants were in current care. Their sessions had no MFA enrollment or recent verification. Signing displayed a generic checklist and saved no revision. The generic MFA setup address returned each active session to My schedule.",
+      "observed": "The synthetic Psychologist, Psychiatrist, Counselor and Coach could open a served couples chart after both participants were in current care. Their sessions had no MFA enrollment or recent verification. Signing displayed a generic checklist and saved no revision. The generic MFA setup address returned each active session to My schedule.",
       "impact": "The clinician has no indication that signing requires MFA or how to reach the supported verification flow.",
       "suggested_next_action": "Show the signing MFA requirement before submission and provide the supported enrollment or verification path for that session. Keep role and care checks in place.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal"
@@ -1691,6 +1691,26 @@
       "impact": "The contact line distracts from the handoff state and would be inappropriate on a general training screenshot.",
       "suggested_next_action": "Capture only the status, actions and result needed for the guide. Visually check the final crop before publishing.",
       "evidence": "personas/02-front-desk-coordinator.md#checked-guardian-enrollment-for-the-front-desk"
+    },
+    {
+      "id": "F-170",
+      "category": "A confirmed specialty visit can lack ongoing care and group chart access",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked Neurologist, Registered nutritionist-dietitian, Medical acupuncturist and Lifestyle medicine physician each had a confirmed fictional couples visit. Their assigned accounts could open My schedule. Group session chart and participant addenda stayed unavailable. The corresponding administrator care rows displayed No verified brand specialty and disabled Assign or restore care access.",
+      "impact": "A booked specialty and the care-access display give different cues. Staff may mistake the care limitation for a missing booking credential or expect the specialty clinician to complete the group record.",
+      "suggested_next_action": "Clarify which current-care and group workflows each reviewed specialty supports. Show the authorized care handoff and explain what the care-access label represents.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-group-chart-and-care-assignment-availability"
+    },
+    {
+      "id": "F-171",
+      "category": "The Coach signature button crop obscured part of the label",
+      "status": "Capture gap · Corrected in GCP QA",
+      "priority": "Low",
+      "observed": "A narrow strip crossed the first letter in the individually captured Sign group chart button. A separate capture of the same form shows the complete name, typed confirmation and signature button controls.",
+      "impact": "The isolated crop gives a poor visual cue for the action used in the signing walkthrough.",
+      "suggested_next_action": "Show the full signature controls when an isolated button crop obscures the label.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal"
     }
   ]
 }

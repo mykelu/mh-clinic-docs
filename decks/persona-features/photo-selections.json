@@ -191173,5 +191173,1543 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-my-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d204456012ec530d70f6460a7d4c4b56bef7026d5ae7275af7f27d3a21125d4b",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 1,
+      "Check access to the group addenda for the assigned visit": 1
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "entry"
+      ],
+      "Check access to the group addenda for the assigned visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-specialty-chart-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fda153225230e9c690ba14eb0454bd6e7afb961c6d9b19afe208b9ff04c83ddd",
+    "alt": "Neurological exam",
+    "guide_features": [
+      "Check whether the assigned couples chart is available"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 2
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 3,
+      "Check signing availability for the assigned couples chart": 2
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "action"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-still-unavailable-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available after refresh",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 0,
+      "Check signing availability for the assigned couples chart": 3
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "result"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-assigned-confirmed-visit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "63a9be90e15f820783ac6b2087de28e66ce0c57fb90d00c3a60705c4c0fa0eb1",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Check signing availability for the assigned couples chart",
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check signing availability for the assigned couples chart": 1,
+      "Check access to the group addenda for the assigned visit": 2
+    },
+    "guide_phases": {
+      "Check signing availability for the assigned couples chart": [
+        "entry"
+      ],
+      "Check access to the group addenda for the assigned visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-participant-addenda-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check access to the group addenda for the assigned visit": 3
+    },
+    "guide_phases": {
+      "Check access to the group addenda for the assigned visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-staff-care-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e69627fe4f4608338a571d3966960e70d2d428041234044a24578b45828593a9",
+    "alt": "Client care access",
+    "guide_features": [
+      "Check ongoing care assignment after a neurology booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a neurology booking": 1
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a neurology booking": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-staff-secondary-care-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "53a57a02646070736f8703a6091a4b39b44d981fbfeadc7e2dfaab29960eb3d3",
+    "alt": "No verified brand specialty and disabled Assign or restore care access",
+    "guide_features": [
+      "Check ongoing care assignment after a neurology booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a neurology booking": 2
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a neurology booking": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-neurologist-staff-care-action-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7d0b2e1c0649753410351650cbc947b0889fa090311dc806be1e58fc2538437",
+    "alt": "Assign or restore care access is disabled",
+    "guide_features": [
+      "Check ongoing care assignment after a neurology booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a neurology booking": 3
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a neurology booking": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-my-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d204456012ec530d70f6460a7d4c4b56bef7026d5ae7275af7f27d3a21125d4b",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 1,
+      "Check access to the group addenda for the assigned visit": 1
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "entry"
+      ],
+      "Check access to the group addenda for the assigned visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-specialty-chart-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef2c31d14653ed121728db3466ba434b88e150f99185599331d2436271da6fd6",
+    "alt": "Nutrition chart",
+    "guide_features": [
+      "Check whether the assigned couples chart is available"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 2
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 3,
+      "Check signing availability for the assigned couples chart": 2
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "action"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-still-unavailable-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available after refresh",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 0,
+      "Check signing availability for the assigned couples chart": 3
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "result"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-assigned-confirmed-visit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "016afdf798c82927d8ae69fb6a3e9ec29aa56d87cfe84dae835f5c39a23a7741",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Check signing availability for the assigned couples chart",
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check signing availability for the assigned couples chart": 1,
+      "Check access to the group addenda for the assigned visit": 2
+    },
+    "guide_phases": {
+      "Check signing availability for the assigned couples chart": [
+        "entry"
+      ],
+      "Check access to the group addenda for the assigned visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-participant-addenda-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check access to the group addenda for the assigned visit": 3
+    },
+    "guide_phases": {
+      "Check access to the group addenda for the assigned visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-staff-care-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e69627fe4f4608338a571d3966960e70d2d428041234044a24578b45828593a9",
+    "alt": "Client care access",
+    "guide_features": [
+      "Check ongoing care assignment after a nutrition and dietetics booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a nutrition and dietetics booking": 1
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a nutrition and dietetics booking": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-staff-secondary-care-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "56324f0634cf9a3ef0b1cc2e8e26a71225240372ec9fbece0b71864f410800b0",
+    "alt": "No verified brand specialty and disabled Assign or restore care access",
+    "guide_features": [
+      "Check ongoing care assignment after a nutrition and dietetics booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a nutrition and dietetics booking": 2
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a nutrition and dietetics booking": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-staff-care-action-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7d0b2e1c0649753410351650cbc947b0889fa090311dc806be1e58fc2538437",
+    "alt": "Assign or restore care access is disabled",
+    "guide_features": [
+      "Check ongoing care assignment after a nutrition and dietetics booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a nutrition and dietetics booking": 3
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a nutrition and dietetics booking": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-my-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d204456012ec530d70f6460a7d4c4b56bef7026d5ae7275af7f27d3a21125d4b",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 1,
+      "Check access to the group addenda for the assigned visit": 1
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "entry"
+      ],
+      "Check access to the group addenda for the assigned visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-specialty-chart-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6d22bd6dca8366f9e2fe520e81d2b7d1002bac75b5edef51428a1aa7a3e9a84a",
+    "alt": "Acupuncture chart",
+    "guide_features": [
+      "Check whether the assigned couples chart is available"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 2
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 3,
+      "Check signing availability for the assigned couples chart": 2
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "action"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-still-unavailable-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available after refresh",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 0,
+      "Check signing availability for the assigned couples chart": 3
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "result"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-assigned-confirmed-visit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "016afdf798c82927d8ae69fb6a3e9ec29aa56d87cfe84dae835f5c39a23a7741",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Check signing availability for the assigned couples chart",
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check signing availability for the assigned couples chart": 1,
+      "Check access to the group addenda for the assigned visit": 2
+    },
+    "guide_phases": {
+      "Check signing availability for the assigned couples chart": [
+        "entry"
+      ],
+      "Check access to the group addenda for the assigned visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-participant-addenda-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check access to the group addenda for the assigned visit": 3
+    },
+    "guide_phases": {
+      "Check access to the group addenda for the assigned visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-staff-care-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e69627fe4f4608338a571d3966960e70d2d428041234044a24578b45828593a9",
+    "alt": "Client care access",
+    "guide_features": [
+      "Check ongoing care assignment after an acupuncture booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after an acupuncture booking": 1
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after an acupuncture booking": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-staff-secondary-care-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "54abd31ebd6442a96fe10b610a345db2443f7ba7edb0d0d11fffc567e5001902",
+    "alt": "No verified brand specialty and disabled Assign or restore care access",
+    "guide_features": [
+      "Check ongoing care assignment after an acupuncture booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after an acupuncture booking": 2
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after an acupuncture booking": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-staff-care-action-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7d0b2e1c0649753410351650cbc947b0889fa090311dc806be1e58fc2538437",
+    "alt": "Assign or restore care access is disabled",
+    "guide_features": [
+      "Check ongoing care assignment after an acupuncture booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after an acupuncture booking": 3
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after an acupuncture booking": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-my-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d204456012ec530d70f6460a7d4c4b56bef7026d5ae7275af7f27d3a21125d4b",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 1,
+      "Check access to the group addenda for the assigned visit": 1
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "entry"
+      ],
+      "Check access to the group addenda for the assigned visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-assigned-confirmed-visit-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "63a9be90e15f820783ac6b2087de28e66ce0c57fb90d00c3a60705c4c0fa0eb1",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart",
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 2,
+      "Check signing availability for the assigned couples chart": 1,
+      "Check access to the group addenda for the assigned visit": 2
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "form"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "entry"
+      ],
+      "Check access to the group addenda for the assigned visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 3,
+      "Check signing availability for the assigned couples chart": 2
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "action"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-still-unavailable-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available after refresh",
+    "guide_features": [
+      "Check whether the assigned couples chart is available",
+      "Check signing availability for the assigned couples chart"
+    ],
+    "guide_steps": {
+      "Check whether the assigned couples chart is available": 0,
+      "Check signing availability for the assigned couples chart": 3
+    },
+    "guide_phases": {
+      "Check whether the assigned couples chart is available": [
+        "result"
+      ],
+      "Check signing availability for the assigned couples chart": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-participant-addenda-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to the group addenda for the assigned visit"
+    ],
+    "guide_steps": {
+      "Check access to the group addenda for the assigned visit": 3
+    },
+    "guide_phases": {
+      "Check access to the group addenda for the assigned visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-staff-care-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e69627fe4f4608338a571d3966960e70d2d428041234044a24578b45828593a9",
+    "alt": "Client care access",
+    "guide_features": [
+      "Check ongoing care assignment after a lifestyle medicine booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a lifestyle medicine booking": 1
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a lifestyle medicine booking": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-staff-secondary-care-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f2c9b7096b611f76636e3baa67ccd0958611b043baba72416817373288f1322c",
+    "alt": "No verified brand specialty and disabled Assign or restore care access",
+    "guide_features": [
+      "Check ongoing care assignment after a lifestyle medicine booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a lifestyle medicine booking": 2
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a lifestyle medicine booking": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-staff-care-action-disabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7d0b2e1c0649753410351650cbc947b0889fa090311dc806be1e58fc2538437",
+    "alt": "Assign or restore care access is disabled",
+    "guide_features": [
+      "Check ongoing care assignment after a lifestyle medicine booking"
+    ],
+    "guide_steps": {
+      "Check ongoing care assignment after a lifestyle medicine booking": 3
+    },
+    "guide_phases": {
+      "Check ongoing care assignment after a lifestyle medicine booking": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-group-chart-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5733d9321a83eccf72ae4fbc60c468b66f89c32b41a777774be80a826c6005ad",
+    "alt": "Group session chart",
+    "guide_features": [
+      "Open the couples chart after both care relationships are active"
+    ],
+    "guide_steps": {
+      "Open the couples chart after both care relationships are active": 1
+    },
+    "guide_phases": {
+      "Open the couples chart after both care relationships are active": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-no-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Open the couples chart after both care relationships are active"
+    ],
+    "guide_steps": {
+      "Open the couples chart after both care relationships are active": 2
+    },
+    "guide_phases": {
+      "Open the couples chart after both care relationships are active": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-group-chart-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e2c90f975a6828fb9bfabc0f614e459b17d3158ab184a06c3e117007906ae68b",
+    "alt": "Group session chart",
+    "guide_features": [
+      "Open the couples chart after both care relationships are active"
+    ],
+    "guide_steps": {
+      "Open the couples chart after both care relationships are active": 3
+    },
+    "guide_phases": {
+      "Open the couples chart after both care relationships are active": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-couples-participants-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "56505441dc861f7543cbb837b194d19407b66eacefc3d58297babdac77a9d0e3",
+    "alt": "Couples · 2 participants",
+    "guide_features": [
+      "Open the couples chart after both care relationships are active",
+      "Check the served prerequisite for a couples chart"
+    ],
+    "guide_steps": {
+      "Open the couples chart after both care relationships are active": 0,
+      "Check the served prerequisite for a couples chart": 1
+    },
+    "guide_phases": {
+      "Open the couples chart after both care relationships are active": [
+        "result"
+      ],
+      "Check the served prerequisite for a couples chart": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-before-served-signing-prerequisite-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6000adb4f3fa8917465a5fd61c9713a450c144e1d13c208ec163cd6c05974d86",
+    "alt": "Attest the consultation as served before signing the group chart.",
+    "guide_features": [
+      "Check the served prerequisite for a couples chart"
+    ],
+    "guide_steps": {
+      "Check the served prerequisite for a couples chart": 2
+    },
+    "guide_phases": {
+      "Check the served prerequisite for a couples chart": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-recorded-served-outcome-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c890cc0e379e38d7e7ffaf9d5679255ba8d1cd2928dd6d7afd83bdc8b5ecc505",
+    "alt": "Booking: confirmed · Current outcome: served",
+    "guide_features": [
+      "Check the served prerequisite for a couples chart"
+    ],
+    "guide_steps": {
+      "Check the served prerequisite for a couples chart": 3
+    },
+    "guide_phases": {
+      "Check the served prerequisite for a couples chart": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-sign-group-session-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71e045e6a508e89bba60a155fc08368d125a814ff8b70c796ece67640317f9c1",
+    "alt": "Sign group session",
+    "guide_features": [
+      "Check the served prerequisite for a couples chart"
+    ],
+    "guide_steps": {
+      "Check the served prerequisite for a couples chart": 0
+    },
+    "guide_phases": {
+      "Check the served prerequisite for a couples chart": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-individual-addendum-rule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "32d6b2213997676b5174cc654ca0a5e9caa3fc818ccf002fef46bc07f421b1a2",
+    "alt": "Enter an addendum for each participant who attended. Each addendum appears only in that participant’s chart.",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 1
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-signature-controls-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "797858240836c17cfb1a5d085d2f2f50f98fec83a2be0cac17dab57bd28a7cc5",
+    "alt": "Your full account name, typed confirmation and Sign group chart",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 2
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-signing-result-needs-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e20ab0a7ec1ca1efd6b033b34c4afe9524d67cc78186de365a9d14883f53560d",
+    "alt": "Check current care access, attendance, each attended participant’s addendum and your signature.",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 3
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-generic-mfa-entry-returns-to-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d204456012ec530d70f6460a7d4c4b56bef7026d5ae7275af7f27d3a21125d4b",
+    "alt": "My schedule",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-completed-shared-narrative-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2fa2f6516d10514f404073d52fcba91269d6136d96ccec6c23bd0a4819514794",
+    "alt": "Fictional shared group narrative",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-first-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "54615f9f9e4a388d989bdf0c3a27ca3e5c54400e929e18adb2a282b9196756f7",
+    "alt": "First fictional participant attendance and addendum",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-second-participant-attendance-addendum-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "82c84941cfa4d7a6970af41255a0ee1ee566014ae999d760e294b8074fa4d13d",
+    "alt": "Second fictional participant attendance and addendum",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-signature-confirmation-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dc2c0607fbf6a93973a43c1c05e3e716bb62df55fc62c6f74c0d2770d8cb6179",
+    "alt": "Type SIGN GROUP SESSION",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/group-chart-care-and-signing-coach-signature-name-label-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "21d28aef7706c55078117411d52585a61d83853dedb9fe3fce613c378c0111f6",
+    "alt": "Your full account name",
+    "guide_features": [
+      "Recognize a refused couples chart signature as Coach"
+    ],
+    "guide_steps": {
+      "Recognize a refused couples chart signature as Coach": 0
+    },
+    "guide_phases": {
+      "Recognize a refused couples chart signature as Coach": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

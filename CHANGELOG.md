@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Group chart and care assignment availability
+
+- Added 19 guides for specialty group-chart and addenda availability, administrator care checks and the Coach’s couples-chart prerequisites.
+- Coverage is 1,605 of 1,925 checked paths, with 320 pending. The findings register contains 171 entries.
+
 ## 2 December 2026: Staff-assisted guardian enrollment
 
 - Added 7 guides for front desk enrollment and the authorized reviewer’s authority, child record link and consent checks.
