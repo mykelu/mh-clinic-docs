@@ -70504,6 +70504,230 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You have care access to a client whose issued prescription is in Clinical history."
+    },
+    {
+      "key": "specialty-issued-prescription-access-1450",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access after an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned visit",
+        "Check Clinical history availability",
+        "Contact the authorized prescriber"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account saw This page isn’t available for the general Clinical history page.",
+        "The checked account also saw This page isn’t available for Medication reconciliation. Ask the authorized prescriber about recording medication status."
+      ],
+      "result": "Medication reconciliation and the medication status action were unavailable in the checked assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
+    },
+    {
+      "key": "specialty-issued-prescription-access-1451",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Check issued prescription print access after an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned visit",
+        "Check Clinical history availability",
+        "Ask for the issued prescription through your care team"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account saw This page isn’t available for the general Clinical history page.",
+        "The checked account also saw This page isn’t available for the issued print view. Follow your team’s approved process for obtaining a copy."
+      ],
+      "result": "The issued prescription print view was unavailable in the checked assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
+    },
+    {
+      "key": "specialty-issued-prescription-access-1452",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access after an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned visit",
+        "Check Clinical history availability",
+        "Contact the authorized prescriber"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account saw This page isn’t available for the general Clinical history page.",
+        "The checked account also saw This page isn’t available for Medication reconciliation. Ask the authorized prescriber about recording medication status."
+      ],
+      "result": "Medication reconciliation and the medication status action were unavailable in the checked assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
+    },
+    {
+      "key": "specialty-issued-prescription-access-1453",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Check issued prescription print access after an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned visit",
+        "Check Clinical history availability",
+        "Ask for the issued prescription through your care team"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account saw This page isn’t available for the general Clinical history page.",
+        "The checked account also saw This page isn’t available for the issued print view. Follow your team’s approved process for obtaining a copy."
+      ],
+      "result": "The issued prescription print view was unavailable in the checked assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
+    },
+    {
+      "key": "specialty-issued-prescription-access-1454",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access after an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned visit",
+        "Check Clinical history availability",
+        "Contact the authorized prescriber"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account saw This page isn’t available for the general Clinical history page.",
+        "The checked account also saw This page isn’t available for Medication reconciliation. Ask the authorized prescriber about recording medication status."
+      ],
+      "result": "Medication reconciliation and the medication status action were unavailable in the checked assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
+    },
+    {
+      "key": "specialty-issued-prescription-access-1455",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Check issued prescription print access after an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned visit",
+        "Check Clinical history availability",
+        "Ask for the issued prescription through your care team"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account saw This page isn’t available for the general Clinical history page.",
+        "The checked account also saw This page isn’t available for the issued print view. Follow your team’s approved process for obtaining a copy."
+      ],
+      "result": "The issued prescription print view was unavailable in the checked assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
+    },
+    {
+      "key": "specialty-issued-prescription-access-1456",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access after an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned visit",
+        "Check Clinical history availability",
+        "Contact the authorized prescriber"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account saw This page isn’t available for the general Clinical history page.",
+        "The checked account also saw This page isn’t available for Medication reconciliation. Ask the authorized prescriber about recording medication status."
+      ],
+      "result": "Medication reconciliation and the medication status action were unavailable in the checked assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
+    },
+    {
+      "key": "specialty-issued-prescription-access-1457",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Check issued prescription print access after an assigned specialty visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find your assigned visit",
+        "Check Clinical history availability",
+        "Ask for the issued prescription through your care team"
+      ],
+      "steps": [
+        "Start from the confirmed specialty visit in My schedule.",
+        "The checked account saw This page isn’t available for the general Clinical history page.",
+        "The checked account also saw This page isn’t available for the issued print view. Follow your team’s approved process for obtaining a copy."
+      ],
+      "result": "The issued prescription print view was unavailable in the checked assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription."
     }
   ],
   "revised": "2 December 2026"

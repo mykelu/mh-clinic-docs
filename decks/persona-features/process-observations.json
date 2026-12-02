@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1446 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1454 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -20245,6 +20245,118 @@
       "walkthrough_steps": "Open the assigned client’s Clinical history and find the issued document. | Use Print / Save as PDF for the issued prescription. | The issued prescription opens in the print view.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1449-coach-open-the-issued-prescription-for-printing.md"
+    },
+    {
+      "key": "specialty-issued-prescription-access-1450",
+      "persona": "Neurologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access after an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Verified specialty prescription access boundary",
+      "recorded_context_and_limits": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription.",
+      "checked_expected_result": "Medication reconciliation and the medication status action were unavailable in the checked assignment.",
+      "walkthrough_steps": "Start from the confirmed specialty visit in My schedule. | The checked account saw This page isn’t available for the general Clinical history page. | The checked account also saw This page isn’t available for Medication reconciliation. Ask the authorized prescriber about recording medication status.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1450-neurologist-check-medication-reconciliation-access-after-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "specialty-issued-prescription-access-1451",
+      "persona": "Neurologist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Check issued prescription print access after an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Verified specialty prescription access boundary",
+      "recorded_context_and_limits": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription.",
+      "checked_expected_result": "The issued prescription print view was unavailable in the checked assignment.",
+      "walkthrough_steps": "Start from the confirmed specialty visit in My schedule. | The checked account saw This page isn’t available for the general Clinical history page. | The checked account also saw This page isn’t available for the issued print view. Follow your team’s approved process for obtaining a copy.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1451-neurologist-check-issued-prescription-print-access-after-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "specialty-issued-prescription-access-1452",
+      "persona": "Registered nutritionist-dietitian",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access after an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Verified specialty prescription access boundary",
+      "recorded_context_and_limits": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription.",
+      "checked_expected_result": "Medication reconciliation and the medication status action were unavailable in the checked assignment.",
+      "walkthrough_steps": "Start from the confirmed specialty visit in My schedule. | The checked account saw This page isn’t available for the general Clinical history page. | The checked account also saw This page isn’t available for Medication reconciliation. Ask the authorized prescriber about recording medication status.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1452-dietitian-check-medication-reconciliation-access-after-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "specialty-issued-prescription-access-1453",
+      "persona": "Registered nutritionist-dietitian",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Check issued prescription print access after an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Verified specialty prescription access boundary",
+      "recorded_context_and_limits": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription.",
+      "checked_expected_result": "The issued prescription print view was unavailable in the checked assignment.",
+      "walkthrough_steps": "Start from the confirmed specialty visit in My schedule. | The checked account saw This page isn’t available for the general Clinical history page. | The checked account also saw This page isn’t available for the issued print view. Follow your team’s approved process for obtaining a copy.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1453-dietitian-check-issued-prescription-print-access-after-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "specialty-issued-prescription-access-1454",
+      "persona": "Medical acupuncturist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access after an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Verified specialty prescription access boundary",
+      "recorded_context_and_limits": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription.",
+      "checked_expected_result": "Medication reconciliation and the medication status action were unavailable in the checked assignment.",
+      "walkthrough_steps": "Start from the confirmed specialty visit in My schedule. | The checked account saw This page isn’t available for the general Clinical history page. | The checked account also saw This page isn’t available for Medication reconciliation. Ask the authorized prescriber about recording medication status.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1454-acupuncturist-check-medication-reconciliation-access-after-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "specialty-issued-prescription-access-1455",
+      "persona": "Medical acupuncturist",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Check issued prescription print access after an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Verified specialty prescription access boundary",
+      "recorded_context_and_limits": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription.",
+      "checked_expected_result": "The issued prescription print view was unavailable in the checked assignment.",
+      "walkthrough_steps": "Start from the confirmed specialty visit in My schedule. | The checked account saw This page isn’t available for the general Clinical history page. | The checked account also saw This page isn’t available for the issued print view. Follow your team’s approved process for obtaining a copy.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1455-acupuncturist-check-issued-prescription-print-access-after-an-assigned-specialty-visit.md"
+    },
+    {
+      "key": "specialty-issued-prescription-access-1456",
+      "persona": "Lifestyle medicine physician",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "feature": "Check medication reconciliation access after an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Verified specialty prescription access boundary",
+      "recorded_context_and_limits": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription.",
+      "checked_expected_result": "Medication reconciliation and the medication status action were unavailable in the checked assignment.",
+      "walkthrough_steps": "Start from the confirmed specialty visit in My schedule. | The checked account saw This page isn’t available for the general Clinical history page. | The checked account also saw This page isn’t available for Medication reconciliation. Ask the authorized prescriber about recording medication status.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1456-lifestyle-medicine-physician-check-medication-reconciliation-access-after-an-assigned-specia.md"
+    },
+    {
+      "key": "specialty-issued-prescription-access-1457",
+      "persona": "Lifestyle medicine physician",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+      "feature": "Check issued prescription print access after an assigned specialty visit",
+      "variant": "review",
+      "observation_type": "Verified specialty prescription access boundary",
+      "recorded_context_and_limits": "You have an assigned specialty visit. This guide describes the access checked for the associated client and issued prescription.",
+      "checked_expected_result": "The issued prescription print view was unavailable in the checked assignment.",
+      "walkthrough_steps": "Start from the confirmed specialty visit in My schedule. | The checked account saw This page isn’t available for the general Clinical history page. | The checked account also saw This page isn’t available for the issued print view. Follow your team’s approved process for obtaining a copy.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1457-lifestyle-medicine-physician-check-issued-prescription-print-access-after-an-assigned-specia.md"
     }
   ]
 }

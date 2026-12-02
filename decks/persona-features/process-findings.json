@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 432 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 420 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1451,6 +1451,16 @@
       "impact": "A reader who can print the issued prescription may still need an authorized prescriber to record medication status.",
       "suggested_next_action": "Describe the two access paths beside the document actions and identify who can reconcile medication status.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-issued-prescription-and-medication-reconciliation-access"
+    },
+    {
+      "id": "F-146",
+      "category": "Specialty visit assignments can leave prescription workflows unavailable",
+      "status": "Verified role boundary · Clinical Solutions and Engineering",
+      "priority": "Medium",
+      "observed": "The checked Neurologist, Registered nutritionist-dietitian, Medical acupuncturist and Lifestyle medicine physician accounts had a confirmed visit in My schedule. Clinical history, the issued prescription print view and Medication reconciliation each showed This page isn’t available.",
+      "impact": "The schedule shows a valid assignment. The same generic message on three separate pages gives the professional little guidance on how to obtain the issued prescription or request a medication status change.",
+      "suggested_next_action": "Confirm the intended access for each specialty, distinguish missing care access from an unavailable page where disclosure is appropriate, and give eligible roles the approved route for a prescription copy or prescriber handoff.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-access-after-an-assigned-specialty-visit"
     }
   ]
 }

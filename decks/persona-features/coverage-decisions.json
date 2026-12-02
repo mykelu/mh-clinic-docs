@@ -13335,6 +13335,182 @@
         "variant": "review"
       },
       "reason": "The assigned role has this observed access outcome. A missing reconciliation entry also leaves the status action unavailable."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a70653b01f565aeb76ca",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "d828942b839e97c2d2e9",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Check medication reconciliation access after an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4f704f779095f3bd4776",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Check issued prescription print access after an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8efe391004bf3d43ca3d",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "50bd322c6d737cb0626f",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Check medication reconciliation access after an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e312a2bac489cdc97119",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Check issued prescription print access after an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3cada8a922b5bacefbc4",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "1f2758efd867eef8cc18",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Check medication reconciliation access after an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ea01b7c94916e9cdf3d5",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Check issued prescription print access after an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e62f3752097bb89e831d",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Medication reconciliation",
+          "variant": "review"
+        },
+        {
+          "plan_key": "358a6b73a8c922700df3",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+          "feature": "Sign and record medication status — Medication reconciliation",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+        "feature": "Check medication reconciliation access after an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3fd2b9a821956c31187d",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+          "feature": "Prescription",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+        "feature": "Check issued prescription print access after an assigned specialty visit",
+        "variant": "review"
+      },
+      "reason": "The exact specialty role had an assigned visit and received the documented unavailable result. The status action requires the reconciliation workspace."
     }
   ]
 }

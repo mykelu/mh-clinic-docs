@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,446 / 1,878 checked task paths (77.0%)**, 6,189 reviewed images and 432 pending Clinic candidates. Use the [1,446-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,454 / 1,874 checked task paths (77.6%)**, 6,205 reviewed images and 420 pending Clinic candidates. Use the [1,454-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -165,6 +165,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-143](#f-143) | Prescription review clears fields when signing MFA is missing | Observed · Clinical Solutions and Engineering | Medium |
 | [F-144](#f-144) | The first prescription review captures missed part of the action and its confirmation | Corrected capture · Documentation | Low |
 | [F-145](#f-145) | Issued prescription printing and medication reconciliation have different access requirements | Verified role boundary · Clinical Solutions and Documentation | Low |
+| [F-146](#f-146) | Specialty visit assignments can leave prescription workflows unavailable | Verified role boundary · Clinical Solutions and Engineering | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -388,7 +389,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 432 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 420 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1907,6 +1908,18 @@ Reader or process impact. A reader who can print the issued prescription may sti
 Suggested next action. Describe the two access paths beside the document actions and identify who can reconcile medication status.
 
 [Print action](assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-print-link-2026-12-02.png) · [Unavailable reconciliation](assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychologist-medication-result-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-issued-prescription-and-medication-reconciliation-access).
+
+### F-146
+
+**Specialty visit assignments can leave prescription workflows unavailable** · Verified role boundary · Clinical Solutions and Engineering. Suggested priority Medium.
+
+Observed. The checked Neurologist, Registered nutritionist-dietitian, Medical acupuncturist and Lifestyle medicine physician accounts had a confirmed visit in My schedule. Clinical history, the issued prescription print view and Medication reconciliation each showed This page isn’t available.
+
+Reader or process impact. The schedule shows a valid assignment. The same generic message on three separate pages gives the professional little guidance on how to obtain the issued prescription or request a medication status change.
+
+Suggested next action. Confirm the intended access for each specialty, distinguish missing care access from an unavailable page where disclosure is appropriate, and give eligible roles the approved route for a prescription copy or prescriber handoff.
+
+[My schedule](assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-assigned-schedule-2026-12-02.png) · [Unavailable print view](assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-print-result-2026-12-02.png) · [Unavailable reconciliation](assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-medication-result-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-prescription-access-after-an-assigned-specialty-visit).
 
 ## 4. Record findings during every remaining walkthrough
 

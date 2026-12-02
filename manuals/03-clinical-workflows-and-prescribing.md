@@ -244,6 +244,19 @@ An assigned professional may be able to open the issued prescription in a read-o
 - [Coach — Check medication reconciliation access for an issued prescription](../decks/persona-features/1448-coach-check-medication-reconciliation-access-for-an-issued-prescription.md)
 - [Coach — Open the issued prescription for printing](../decks/persona-features/1449-coach-open-the-issued-prescription-for-printing.md)
 
+### Checked prescription access after an assigned specialty visit
+
+The checked specialty roles could see their confirmed visits in My schedule. The general Clinical history page, issued prescription print view and Medication reconciliation were unavailable in those accounts. Follow the approved care team process if you need the document or a medication status change for an assigned client.
+
+- [Neurologist — Check medication reconciliation access after an assigned specialty visit](../decks/persona-features/1450-neurologist-check-medication-reconciliation-access-after-an-assigned-specialty-visit.md)
+- [Neurologist — Check issued prescription print access after an assigned specialty visit](../decks/persona-features/1451-neurologist-check-issued-prescription-print-access-after-an-assigned-specialty-visit.md)
+- [Registered nutritionist-dietitian — Check medication reconciliation access after an assigned specialty visit](../decks/persona-features/1452-dietitian-check-medication-reconciliation-access-after-an-assigned-specialty-visit.md)
+- [Registered nutritionist-dietitian — Check issued prescription print access after an assigned specialty visit](../decks/persona-features/1453-dietitian-check-issued-prescription-print-access-after-an-assigned-specialty-visit.md)
+- [Medical acupuncturist — Check medication reconciliation access after an assigned specialty visit](../decks/persona-features/1454-acupuncturist-check-medication-reconciliation-access-after-an-assigned-specialty-visit.md)
+- [Medical acupuncturist — Check issued prescription print access after an assigned specialty visit](../decks/persona-features/1455-acupuncturist-check-issued-prescription-print-access-after-an-assigned-specialty-visit.md)
+- [Lifestyle medicine physician — Check medication reconciliation access after an assigned specialty visit](../decks/persona-features/1456-lifestyle-medicine-physician-check-medication-reconciliation-access-after-an-assigned-specia.md)
+- [Lifestyle medicine physician — Check issued prescription print access after an assigned specialty visit](../decks/persona-features/1457-lifestyle-medicine-physician-check-issued-prescription-print-access-after-an-assigned-specia.md)
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

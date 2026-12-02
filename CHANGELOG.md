@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Issued prescription access after a specialty visit
+
+- Added 8 guides showing unavailable issued prescription print and medication reconciliation access after an assigned visit for 4 roles.
+- Coverage is 1,454 of 1,874 checked paths, with 420 pending. The findings register contains 146 entries.
+
 ## 2 December 2026: Issued prescription access by role
 
 - Added 8 guides showing issued prescription print and medication reconciliation access for 4 roles.

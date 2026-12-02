@@ -178854,5 +178854,509 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-assigned-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit",
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 1,
+      "Check issued prescription print access after an assigned specialty visit": 1
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "entry"
+      ],
+      "Check issued prescription print access after an assigned specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit",
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 2,
+      "Check issued prescription print access after an assigned specialty visit": 2
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "form"
+      ],
+      "Check issued prescription print access after an assigned specialty visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-neurologist-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check issued prescription print access after an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check issued prescription print access after an assigned specialty visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-assigned-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit",
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 1,
+      "Check issued prescription print access after an assigned specialty visit": 1
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "entry"
+      ],
+      "Check issued prescription print access after an assigned specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit",
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 2,
+      "Check issued prescription print access after an assigned specialty visit": 2
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "form"
+      ],
+      "Check issued prescription print access after an assigned specialty visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check issued prescription print access after an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check issued prescription print access after an assigned specialty visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-acupuncturist-assigned-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit",
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 1,
+      "Check issued prescription print access after an assigned specialty visit": 1
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "entry"
+      ],
+      "Check issued prescription print access after an assigned specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-acupuncturist-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit",
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 2,
+      "Check issued prescription print access after an assigned specialty visit": 2
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "form"
+      ],
+      "Check issued prescription print access after an assigned specialty visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-acupuncturist-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-acupuncturist-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check issued prescription print access after an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check issued prescription print access after an assigned specialty visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-lifestyle-medicine-physician-assigned-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37e5d2543078e18606decead35b8700bc05ca9d9c710ad32c8f5dd47356c621",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit",
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 1,
+      "Check issued prescription print access after an assigned specialty visit": 1
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "entry"
+      ],
+      "Check issued prescription print access after an assigned specialty visit": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-lifestyle-medicine-physician-history-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit",
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 2,
+      "Check issued prescription print access after an assigned specialty visit": 2
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "form"
+      ],
+      "Check issued prescription print access after an assigned specialty visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-lifestyle-medicine-physician-medication-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check medication reconciliation access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check medication reconciliation access after an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check medication reconciliation access after an assigned specialty visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-lifestyle-medicine-physician-print-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/print",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/print"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "assigned specialty visit and prescription access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2a3e5b66a6e63e9bafb1e67da19657c7664eb156e8d92aa6da675ef69a95c77",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check issued prescription print access after an assigned specialty visit"
+    ],
+    "guide_steps": {
+      "Check issued prescription print access after an assigned specialty visit": 3
+    },
+    "guide_phases": {
+      "Check issued prescription print access after an assigned specialty visit": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]
