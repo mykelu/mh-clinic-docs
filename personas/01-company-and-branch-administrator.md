@@ -106,6 +106,16 @@ Check the company and brand before saving a policy draft. In Professional assign
 - Company administrator · [Publish ready professional hours after previewing the dates](../decks/persona-features/1675-company-administrator-publish-ready-professional-hours-after-previewing-the-dates.md)
 - Company administrator · [Save a reviewed private professional biography](../decks/persona-features/1676-company-administrator-save-a-reviewed-private-professional-biography.md)
 
+### Checked booking channel policy and clinical governance
+
+Check the intended company, brand and service before changing a booking policy. For clinical governance, use the brand selected in the administrator workspace and follow the review handoff described in the guide.
+
+- Company administrator · [Prepare a headache score instrument draft for neurologist review](../decks/persona-features/1682-company-administrator-prepare-a-headache-score-instrument-draft-for-neurologist-review.md)
+- Company administrator · [Publish a reviewed neurological diagnostic order set](../decks/persona-features/1687-company-administrator-publish-a-reviewed-neurological-diagnostic-order-set.md)
+- Company administrator · [Pause new neurological diagnostic orders for one brand](../decks/persona-features/1688-company-administrator-pause-new-neurological-diagnostic-orders-for-one-brand.md)
+- Company administrator · [Review booking channel changes and return to editing](../decks/persona-features/1693-company-administrator-review-booking-channel-changes-and-return-to-editing.md)
+- Company administrator · [Publish reviewed settings for a service’s booking channels](../decks/persona-features/1694-company-administrator-publish-reviewed-settings-for-a-service-s-booking-channels.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

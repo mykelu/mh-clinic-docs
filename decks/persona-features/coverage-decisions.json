@@ -16322,6 +16322,189 @@
         "variant": "action"
       },
       "reason": "The exact synthetic persona confirmed the checked workflow, observed outcome and documented care or portal scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "627c3be074df361b8c9b",
+          "route": "/admin/configuration/headache-instruments",
+          "feature": "Save instrument draft — Review headache score capture",
+          "variant": "action"
+        },
+        {
+          "plan_key": "2971dcd54c958d592b43",
+          "route": "/admin/configuration/headache-instruments",
+          "feature": "Retire score capture — Review headache score capture",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/headache-instruments",
+        "feature": "Prepare a headache score instrument draft for neurologist review",
+        "variant": "action"
+      },
+      "reason": "The administrator uses Prepare headache score capture and can only save the draft. The neurologist controls publication and retirement."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "654b1271097112ef3c1e",
+          "route": "/professional/headache-instruments",
+          "feature": "Review headache score capture",
+          "variant": "review"
+        },
+        {
+          "plan_key": "4ceedb65db5c0ebcadd0",
+          "route": "/professional/headache-instruments",
+          "feature": "Save instrument draft — Review headache score capture",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/headache-instruments",
+        "feature": "Review the headache score instrument draft for your brand",
+        "variant": "review"
+      },
+      "reason": "The neurologist uses the separate review workspace. The administrator prepares the draft."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f4b686cefe34fa5deebe",
+          "route": "/professional/headache-instruments",
+          "feature": "Retire score capture — Review headache score capture",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/headache-instruments",
+        "feature": "Retire headache score capture while keeping signed visit history",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "26f7cbf67574513a6cd6",
+          "route": "/professional/appointments/[appointmentId]/neuro-diagnostics",
+          "feature": "Neurological diagnostic orders",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/neuro-diagnostics",
+        "feature": "Find neurological diagnostic orders and check order-set availability",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2a0bc7128c8d2b533559",
+          "route": "/admin/configuration/neuro-diagnostics",
+          "feature": "Pause new orders — Neurological diagnostic order sets",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/neuro-diagnostics",
+        "feature": "Pause new neurological diagnostic orders for one brand",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c30345d1d8b42ed8b86d",
+          "route": "/staff/hmo-requests",
+          "feature": "HMO consultation follow-up",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/hmo-requests",
+        "feature": "Open the clinic’s HMO consultation follow-up queue",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2b3b16dc631faa996227",
+          "route": "/staff/hmo-requests",
+          "feature": "Save incoming referral — HMO consultation follow-up",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/hmo-requests",
+        "feature": "Save an incoming HMO referral to the queue",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "db1e53555ca1f1a644f8",
+          "route": "/staff/hmo-requests",
+          "feature": "Confirm clinic appointment — HMO consultation follow-up",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/hmo-requests",
+        "feature": "Verify the authorization and confirm the exact HMO held slot",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c1f680d962079de56b7a",
+          "route": "/admin/service-channel-policies",
+          "feature": "Review channel policy — Service and booking channels",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/service-channel-policies",
+        "feature": "Review booking channel changes and return to editing",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic persona confirmed the checked action and outcome in the intended scope."
     }
   ]
 }

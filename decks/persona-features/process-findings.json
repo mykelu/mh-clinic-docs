@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 270 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 259 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1971,6 +1971,96 @@
       "impact": "A new coordinator can confuse saving the inquiry with scheduling a follow-up and miss the date.",
       "suggested_next_action": "Label the row action with the status or date it changes and make the current follow-up owner easy to find.",
       "evidence": "personas/02-front-desk-coordinator.md#checked-booking-diagnostics-and-guardian-handoff"
+    },
+    {
+      "id": "F-198",
+      "category": "Headache score preparation and clinical publication belong to different roles",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The administrator saw Prepare headache score capture and could save the instrument draft. The neurologist saw Review headache score capture and could publish or retire it. Each role lacked the other role’s draft or signing controls.",
+      "impact": "The original inventory used the clinical review title for administration and listed draft and retirement in the wrong role. Staff relying on those labels could look in the wrong screen.",
+      "suggested_next_action": "Show the reviewer and next action in the administrator receipt. Preserve the exact workspace names in help and test inventories.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance"
+    },
+    {
+      "id": "F-199",
+      "category": "Retirement disables new headache score capture and preserves signed history",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked neurologist retired the published instrument. The appointment no longer offered new capture and still showed its existing signed score in Headache score history.",
+      "impact": "Staff may expect retirement to erase a signed record and misread the retained history.",
+      "suggested_next_action": "Keep the effect on future capture and signed history clear in the retirement confirmation.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-headache-score-governance-and-diagnostic-orders"
+    },
+    {
+      "id": "F-200",
+      "category": "Pausing a diagnostic order set preserves existing signed orders",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The administrator reopened the same brand and saw Ordering off at revision 2. The assigned neurologist could still see the existing order awaiting a result. The workspace no longer offered New order draft.",
+      "impact": "A paused catalog may be mistaken for cancellation of individual signed orders.",
+      "suggested_next_action": "State which action is paused near the revision and preserve a visible route to existing order results.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance"
+    },
+    {
+      "id": "F-201",
+      "category": "An incoming HMO referral is saved before any appointment is reserved",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The scoped coordinator used Save incoming referral. The queue receipt said Scheduling is still pending, and the checked referral had no linked appointment.",
+      "impact": "Staff could mistake a saved referral for a confirmed booking when handing the case to the next team.",
+      "suggested_next_action": "Keep the scheduling status and next responsible role visible on the queue receipt.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-hmo-referral-capture-and-held-slot-confirmation"
+    },
+    {
+      "id": "F-202",
+      "category": "Missing authorization blocks HMO confirmation and keeps the exact hold active",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The scoped coordinator tried to confirm the held slot without the required reviewed letter. Confirmation was blocked. Prepare request produced a clinic follow-up message and preserved the same hold.",
+      "impact": "The prepared message may be mistaken for an outgoing notification or for a confirmed appointment.",
+      "suggested_next_action": "Show the current hold and the delivery action beside the prepared message.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-hmo-referral-capture-and-held-slot-confirmation"
+    },
+    {
+      "id": "F-203",
+      "category": "HMO appointment confirmation is checked on the refreshed request board",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The scoped coordinator verified the reviewed letter, confirmed the exact held slot and saw Confirmed on that request after reopening the brand. The confirmation panel’s temporary receipt was unsuitable as durable screenshot evidence.",
+      "impact": "A coordinator who misses the temporary receipt may repeat the action or confuse booking status with notification delivery.",
+      "suggested_next_action": "Keep a durable confirmation indicator with a clear link to the separate delivery status.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-hmo-referral-capture-and-held-slot-confirmation"
+    },
+    {
+      "id": "F-204",
+      "category": "Booking channel review retains the draft before a separate publication",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Review channel policy showed the exact proposed choices. Back to editing retained the selected portal setting. Only Publish channel policy saved the revision.",
+      "impact": "An administrator can finish review and expect the new booking choices to be available immediately.",
+      "suggested_next_action": "Align the review heading and action label with the draft state and surface the published revision in the editor.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance"
+    },
+    {
+      "id": "F-205",
+      "category": "A contact-only service moves from online booking to the clinic contact section",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "After publication for the exact synthetic service, the brand’s portal displayed it in Contact the clinic to book and omitted it from the online service picker. The staff picker also honored the approved booking method.",
+      "impact": "A learner who checks only the online picker may report that the service disappeared.",
+      "suggested_next_action": "Explain where clients will see a contact-only service and how the reviewed method changes the staff picker.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance"
+    },
+    {
+      "id": "F-206",
+      "category": "Diagnostic controls and an HMO status message needed different screenshot crops",
+      "status": "Capture issue · Corrected",
+      "priority": "Low",
+      "observed": "A focus marker crossed the lettering in the diagnostic order-set controls. The HMO authorization warning crop included a long strip of adjacent content, making the intended copy too small on the slide.",
+      "impact": "Readers could miss the exact action or the authorization prerequisite while following the guide.",
+      "suggested_next_action": "Capture the diagnostic controls after moving focus away from entry fields. Limit the HMO crop to the warning paragraph and verify it at slide scale.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance"
     }
   ]
 }

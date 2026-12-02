@@ -83,6 +83,15 @@ Check the intended appointment and the active care relationship before opening p
 - Medical acupuncturist · [Open Clinical history and check the client’s saved session notes](../decks/persona-features/1665-acupuncturist-open-clinical-history-and-check-the-client-s-saved-session-notes.md)
 - Medical acupuncturist · [Recognize an access refusal when saving an appointment draft](../decks/persona-features/1666-acupuncturist-recognize-an-access-refusal-when-saving-an-appointment-draft.md)
 
+### Checked headache score governance and diagnostic orders
+
+In the assigned visit’s neurological chart, open **Review brand instrument releases** under Externally scored headache measures. Check the selected brand. Use **Diagnostic orders and results** from the same visit to review the current state of the brand’s order set.
+
+- Neurologist · [Review the headache score instrument draft for your brand](../decks/persona-features/1683-neurologist-review-the-headache-score-instrument-draft-for-your-brand.md)
+- Neurologist · [Publish reviewed headache score capture for one brand](../decks/persona-features/1684-neurologist-publish-reviewed-headache-score-capture-for-one-brand.md)
+- Neurologist · [Retire headache score capture while keeping signed visit history](../decks/persona-features/1685-neurologist-retire-headache-score-capture-while-keeping-signed-visit-history.md)
+- Neurologist · [Find neurological diagnostic orders and check order-set availability](../decks/persona-features/1686-neurologist-find-neurological-diagnostic-orders-and-check-order-set-availability.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).

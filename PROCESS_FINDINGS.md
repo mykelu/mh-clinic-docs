@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,678 / 1,948 checked task paths (86.1%)**, 6,937 reviewed images and 270 pending Clinic candidates. Use the [1,678-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,691 / 1,950 checked task paths (86.7%)**, 6,982 reviewed images and 259 pending Clinic candidates. Use the [1,691-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -217,6 +217,15 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-195](#f-195) | The professional sees biography review status while the administrator keeps the reviewed text | Observed workflow · Verified in GCP QA | Low |
 | [F-196](#f-196) | Booking diagnostics can direct the front desk to staff-assisted guardian enrollment | Observed workflow · Verified in GCP QA | Medium |
 | [F-197](#f-197) | Inquiries has separate actions for creating the inquiry and updating its status | Observed workflow · Verified in GCP QA | Low |
+| [F-198](#f-198) | Headache score preparation and clinical publication belong to different roles | Observed workflow · Verified in GCP QA | Medium |
+| [F-199](#f-199) | Retirement disables new headache score capture and preserves signed history | Observed workflow · Verified in GCP QA | Medium |
+| [F-200](#f-200) | Pausing a diagnostic order set preserves existing signed orders | Observed workflow · Verified in GCP QA | Medium |
+| [F-201](#f-201) | An incoming HMO referral is saved before any appointment is reserved | Observed workflow · Verified in GCP QA | Medium |
+| [F-202](#f-202) | Missing authorization blocks HMO confirmation and keeps the exact hold active | Observed workflow · Verified in GCP QA | Medium |
+| [F-203](#f-203) | HMO appointment confirmation is checked on the refreshed request board | Observed workflow · Verified in GCP QA | Low |
+| [F-204](#f-204) | Booking channel review retains the draft before a separate publication | Observed workflow · Verified in GCP QA | Medium |
+| [F-205](#f-205) | A contact-only service moves from online booking to the clinic contact section | Observed workflow · Verified in GCP QA | Medium |
+| [F-206](#f-206) | Diagnostic controls and an HMO status message needed different screenshot crops | Capture issue · Corrected | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -440,7 +449,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 270 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 259 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2583,6 +2592,114 @@ Reader or process impact. A new coordinator can confuse saving the inquiry with 
 Suggested next action. Label the row action with the status or date it changes and make the current follow-up owner easy to find.
 
 [Reviewed screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-inquiry-saved-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/booking-diagnostics-and-readiness-follow-up-due-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-booking-diagnostics-and-guardian-handoff).
+
+### F-198
+
+**Headache score preparation and clinical publication belong to different roles** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The administrator saw Prepare headache score capture and could save the instrument draft. The neurologist saw Review headache score capture and could publish or retire it. Each role lacked the other role’s draft or signing controls.
+
+Reader or process impact. The original inventory used the clinical review title for administration and listed draft and retirement in the wrong role. Staff relying on those labels could look in the wrong screen.
+
+Suggested next action. Show the reviewer and next action in the administrator receipt. Preserve the exact workspace names in help and test inventories.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-admin-draft-saved-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-clinical-published-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance).
+
+### F-199
+
+**Retirement disables new headache score capture and preserves signed history** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked neurologist retired the published instrument. The appointment no longer offered new capture and still showed its existing signed score in Headache score history.
+
+Reader or process impact. Staff may expect retirement to erase a signed record and misread the retained history.
+
+Suggested next action. Keep the effect on future capture and signed history clear in the retirement confirmation.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-clinical-retired-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-retained-history-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-headache-score-governance-and-diagnostic-orders).
+
+### F-200
+
+**Pausing a diagnostic order set preserves existing signed orders** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The administrator reopened the same brand and saw Ordering off at revision 2. The assigned neurologist could still see the existing order awaiting a result. The workspace no longer offered New order draft.
+
+Reader or process impact. A paused catalog may be mistaken for cancellation of individual signed orders.
+
+Suggested next action. State which action is paused near the revision and preserve a visible route to existing order results.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-ordering-off-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-existing-order-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance).
+
+### F-201
+
+**An incoming HMO referral is saved before any appointment is reserved** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The scoped coordinator used Save incoming referral. The queue receipt said Scheduling is still pending, and the checked referral had no linked appointment.
+
+Reader or process impact. Staff could mistake a saved referral for a confirmed booking when handing the case to the next team.
+
+Suggested next action. Keep the scheduling status and next responsible role visible on the queue receipt.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-save-referral-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-referral-saved-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-hmo-referral-capture-and-held-slot-confirmation).
+
+### F-202
+
+**Missing authorization blocks HMO confirmation and keeps the exact hold active** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The scoped coordinator tried to confirm the held slot without the required reviewed letter. Confirmation was blocked. Prepare request produced a clinic follow-up message and preserved the same hold.
+
+Reader or process impact. The prepared message may be mistaken for an outgoing notification or for a confirmed appointment.
+
+Suggested next action. Show the current hold and the delivery action beside the prepared message.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-authorization-required-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-authorization-follow-up-prepared-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-hmo-referral-capture-and-held-slot-confirmation).
+
+### F-203
+
+**HMO appointment confirmation is checked on the refreshed request board** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The scoped coordinator verified the reviewed letter, confirmed the exact held slot and saw Confirmed on that request after reopening the brand. The confirmation panel’s temporary receipt was unsuitable as durable screenshot evidence.
+
+Reader or process impact. A coordinator who misses the temporary receipt may repeat the action or confuse booking status with notification delivery.
+
+Suggested next action. Keep a durable confirmation indicator with a clear link to the separate delivery status.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-verify-and-confirm-held-slot-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-clinic-confirmation-recorded-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-hmo-referral-capture-and-held-slot-confirmation).
+
+### F-204
+
+**Booking channel review retains the draft before a separate publication** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Review channel policy showed the exact proposed choices. Back to editing retained the selected portal setting. Only Publish channel policy saved the revision.
+
+Reader or process impact. An administrator can finish review and expect the new booking choices to be available immediately.
+
+Suggested next action. Align the review heading and action label with the draft state and surface the published revision in the editor.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-back-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-published-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance).
+
+### F-205
+
+**A contact-only service moves from online booking to the clinic contact section** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. After publication for the exact synthetic service, the brand’s portal displayed it in Contact the clinic to book and omitted it from the online service picker. The staff picker also honored the approved booking method.
+
+Reader or process impact. A learner who checks only the online picker may report that the service disappeared.
+
+Suggested next action. Explain where clients will see a contact-only service and how the reviewed method changes the staff picker.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-preview-contact-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-portal-contact-heading-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance).
+
+### F-206
+
+**Diagnostic controls and an HMO status message needed different screenshot crops** · Capture issue · Corrected. Suggested priority Low.
+
+Observed. A focus marker crossed the lettering in the diagnostic order-set controls. The HMO authorization warning crop included a long strip of adjacent content, making the intended copy too small on the slide.
+
+Reader or process impact. Readers could miss the exact action or the authorization prerequisite while following the guide.
+
+Suggested next action. Capture the diagnostic controls after moving focus away from entry fields. Limit the HMO crop to the warning paragraph and verify it at slide scale.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-pause-orders-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-authorization-and-governed-settings-authorization-required-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-booking-channel-policy-and-clinical-governance).
 
 ## 4. Record findings during every remaining walkthrough
 

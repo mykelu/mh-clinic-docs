@@ -200582,5 +200582,1327 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-admin-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/headache-instruments",
+    "guide_routes": [
+      "/admin/configuration/headache-instruments"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7480937ed981614cef7a01ba9dbf3ca256f396a605aceb21040f115bd3b584e9",
+    "alt": "Prepare headache score capture",
+    "guide_features": [
+      "Prepare a headache score instrument draft for neurologist review"
+    ],
+    "guide_steps": {
+      "Prepare a headache score instrument draft for neurologist review": 1
+    },
+    "guide_phases": {
+      "Prepare a headache score instrument draft for neurologist review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-admin-handoff-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/headache-instruments",
+    "guide_routes": [
+      "/admin/configuration/headache-instruments"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d130eae8768b4c1f4edb713dc457668b6bfb63b802ecd2565c73d9e3d7bb6c4d",
+    "alt": "Record the edition, rights, and bounds for a credentialed neurologist to review.",
+    "guide_features": [
+      "Prepare a headache score instrument draft for neurologist review"
+    ],
+    "guide_steps": {
+      "Prepare a headache score instrument draft for neurologist review": 2
+    },
+    "guide_phases": {
+      "Prepare a headache score instrument draft for neurologist review": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-admin-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/headache-instruments",
+    "guide_routes": [
+      "/admin/configuration/headache-instruments"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "28a3c113af6adcb8e31a9359fdbc82cb75188ca7ca24f1822fb9791e4bd7c550",
+    "alt": "Save instrument draft",
+    "guide_features": [
+      "Prepare a headache score instrument draft for neurologist review"
+    ],
+    "guide_steps": {
+      "Prepare a headache score instrument draft for neurologist review": 3
+    },
+    "guide_phases": {
+      "Prepare a headache score instrument draft for neurologist review": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-admin-draft-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/headache-instruments",
+    "guide_routes": [
+      "/admin/configuration/headache-instruments"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0d2c1e0d50069f52a1328fa2467e27e56995aedf25e0e8bd29850f72caa963be",
+    "alt": "Instrument draft saved for clinical review.",
+    "guide_features": [
+      "Prepare a headache score instrument draft for neurologist review"
+    ],
+    "guide_steps": {
+      "Prepare a headache score instrument draft for neurologist review": 0
+    },
+    "guide_phases": {
+      "Prepare a headache score instrument draft for neurologist review": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-professional-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/headache-instruments",
+    "guide_routes": [
+      "/professional/headache-instruments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9b4ca4f5c5ad1468f0e3e4957c26340ee1a73cf14d0ad158495c81f2d2770a2",
+    "alt": "Review headache score capture",
+    "guide_features": [
+      "Review the headache score instrument draft for your brand",
+      "Publish reviewed headache score capture for one brand",
+      "Retire headache score capture while keeping signed visit history"
+    ],
+    "guide_steps": {
+      "Review the headache score instrument draft for your brand": 1,
+      "Publish reviewed headache score capture for one brand": 1,
+      "Retire headache score capture while keeping signed visit history": 1
+    },
+    "guide_phases": {
+      "Review the headache score instrument draft for your brand": [
+        "entry"
+      ],
+      "Publish reviewed headache score capture for one brand": [
+        "entry"
+      ],
+      "Retire headache score capture while keeping signed visit history": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-clinical-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/headache-instruments",
+    "guide_routes": [
+      "/professional/headache-instruments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4a268c0c8242a3f6df6d0b2593244a6418e6b6ca6ae71907a9db3f4ba2360f84",
+    "alt": "Review the exact instrument edition, source, and recording rights before signing.",
+    "guide_features": [
+      "Review the headache score instrument draft for your brand",
+      "Publish reviewed headache score capture for one brand"
+    ],
+    "guide_steps": {
+      "Review the headache score instrument draft for your brand": 2,
+      "Publish reviewed headache score capture for one brand": 2
+    },
+    "guide_phases": {
+      "Review the headache score instrument draft for your brand": [
+        "form",
+        "result"
+      ],
+      "Publish reviewed headache score capture for one brand": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-publish-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/headache-instruments",
+    "guide_routes": [
+      "/professional/headache-instruments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "98c32f3b5664ba25ab13841f0ba54a89dac0d9d09b9adf8bb4530048a68ca1c1",
+    "alt": "Publish score capture",
+    "guide_features": [
+      "Review the headache score instrument draft for your brand",
+      "Publish reviewed headache score capture for one brand"
+    ],
+    "guide_steps": {
+      "Review the headache score instrument draft for your brand": 3,
+      "Publish reviewed headache score capture for one brand": 3
+    },
+    "guide_phases": {
+      "Review the headache score instrument draft for your brand": [
+        "action"
+      ],
+      "Publish reviewed headache score capture for one brand": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-capture-enabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/neurology-chart",
+    "guide_routes": [
+      "/professional/headache-instruments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f0e555f584c3c48227e9c71137663ae7518745cc5073f70eafbb08bb66f728f",
+    "alt": "Record MIDAS total",
+    "guide_features": [
+      "Publish reviewed headache score capture for one brand"
+    ],
+    "guide_steps": {
+      "Publish reviewed headache score capture for one brand": 0
+    },
+    "guide_phases": {
+      "Publish reviewed headache score capture for one brand": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-clinical-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/headache-instruments",
+    "guide_routes": [
+      "/professional/headache-instruments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f34d09c842eb4b06f3dfe8594c9f84684f344b230cf834475b7b7489b5eed83",
+    "alt": "Score capture published.",
+    "guide_features": [
+      "Publish reviewed headache score capture for one brand"
+    ],
+    "guide_steps": {
+      "Publish reviewed headache score capture for one brand": 0
+    },
+    "guide_phases": {
+      "Publish reviewed headache score capture for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-retire-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/headache-instruments",
+    "guide_routes": [
+      "/professional/headache-instruments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3e3b7d873ab499c095ef0e08ee026e6cf0c8c1977a1431bc0b132241be734457",
+    "alt": "Retire score capture",
+    "guide_features": [
+      "Retire headache score capture while keeping signed visit history"
+    ],
+    "guide_steps": {
+      "Retire headache score capture while keeping signed visit history": 2
+    },
+    "guide_phases": {
+      "Retire headache score capture while keeping signed visit history": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-clinical-retired-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/headache-instruments",
+    "guide_routes": [
+      "/professional/headache-instruments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "762cd12bef21b21850ad43c338de22764545ba31b07ed5a73fa8d94efd283c56",
+    "alt": "Score capture retired.",
+    "guide_features": [
+      "Retire headache score capture while keeping signed visit history"
+    ],
+    "guide_steps": {
+      "Retire headache score capture while keeping signed visit history": 3
+    },
+    "guide_phases": {
+      "Retire headache score capture while keeping signed visit history": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-retained-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/neurology-chart",
+    "guide_routes": [
+      "/professional/headache-instruments"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e570f1730fb8f7804fcc8449b8e34bc5ed746f455a383723c91dcd7d8b091b65",
+    "alt": "Headache score history",
+    "guide_features": [
+      "Retire headache score capture while keeping signed visit history"
+    ],
+    "guide_steps": {
+      "Retire headache score capture while keeping signed visit history": 0
+    },
+    "guide_phases": {
+      "Retire headache score capture while keeping signed visit history": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/neuro-diagnostics",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neuro-diagnostics"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bee4f668c72404d8cc9d32cb3f7440be3b284f266f216ed4564383f291b15a22",
+    "alt": "Neurological diagnostic orders",
+    "guide_features": [
+      "Find neurological diagnostic orders and check order-set availability"
+    ],
+    "guide_steps": {
+      "Find neurological diagnostic orders and check order-set availability": 1
+    },
+    "guide_phases": {
+      "Find neurological diagnostic orders and check order-set availability": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-order-set-missing-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/neuro-diagnostics",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neuro-diagnostics"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "326c193e20a70734ea1015de3c3004a9151110b790aedaa158e38ec7854f3ed6",
+    "alt": "A brand-approved order set is needed to draft or sign new orders. Existing signed orders can still receive a result.",
+    "guide_features": [
+      "Find neurological diagnostic orders and check order-set availability"
+    ],
+    "guide_steps": {
+      "Find neurological diagnostic orders and check order-set availability": 2
+    },
+    "guide_phases": {
+      "Find neurological diagnostic orders and check order-set availability": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-existing-order-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/neuro-diagnostics",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/neuro-diagnostics"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad3fcece9ba4576033a4d957937750a637a973818ed2311eae00b421a374c560",
+    "alt": "Awaiting result",
+    "guide_features": [
+      "Find neurological diagnostic orders and check order-set availability"
+    ],
+    "guide_steps": {
+      "Find neurological diagnostic orders and check order-set availability": 3
+    },
+    "guide_phases": {
+      "Find neurological diagnostic orders and check order-set availability": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-admin-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "guide_routes": [
+      "/admin/configuration/neuro-diagnostics"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bb8c5fe9b84d3b31fc87a490ad739fc3245f0a906ba0c648adff3bd38d51c134",
+    "alt": "Neurological diagnostic order sets",
+    "guide_features": [
+      "Publish a reviewed neurological diagnostic order set",
+      "Pause new neurological diagnostic orders for one brand"
+    ],
+    "guide_steps": {
+      "Publish a reviewed neurological diagnostic order set": 0,
+      "Pause new neurological diagnostic orders for one brand": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed neurological diagnostic order set": [
+        "form"
+      ],
+      "Pause new neurological diagnostic orders for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-open-order-set-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "guide_routes": [
+      "/admin/configuration/neuro-diagnostics"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "57230d3ade17f80fa655121c2212733e0d71481ac4d4081484bd37eb506f0c3c",
+    "alt": "Open order set",
+    "guide_features": [
+      "Publish a reviewed neurological diagnostic order set",
+      "Pause new neurological diagnostic orders for one brand"
+    ],
+    "guide_steps": {
+      "Publish a reviewed neurological diagnostic order set": 1,
+      "Pause new neurological diagnostic orders for one brand": 1
+    },
+    "guide_phases": {
+      "Publish a reviewed neurological diagnostic order set": [
+        "entry"
+      ],
+      "Pause new neurological diagnostic orders for one brand": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-publish-set-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "guide_routes": [
+      "/admin/configuration/neuro-diagnostics"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4fb9fd8fe65aeccc227c029cc8901d8a423961035d36f4cd39f6ca9d022d7d0c",
+    "alt": "Publish approved order set",
+    "guide_features": [
+      "Publish a reviewed neurological diagnostic order set"
+    ],
+    "guide_steps": {
+      "Publish a reviewed neurological diagnostic order set": 3
+    },
+    "guide_phases": {
+      "Publish a reviewed neurological diagnostic order set": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-ordering-enabled-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "guide_routes": [
+      "/admin/configuration/neuro-diagnostics"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "068e954c8e9e7e9e839f1c793d51a672d774c7ec137a8710488598ec4d5e9e43",
+    "alt": "Ordering enabled · Revision 1",
+    "guide_features": [
+      "Publish a reviewed neurological diagnostic order set"
+    ],
+    "guide_steps": {
+      "Publish a reviewed neurological diagnostic order set": 0
+    },
+    "guide_phases": {
+      "Publish a reviewed neurological diagnostic order set": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-pause-orders-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "guide_routes": [
+      "/admin/configuration/neuro-diagnostics"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "529ee728117b301d3b7d1408e3dc0537774439cfeaab95448ff1c7a595ec421f",
+    "alt": "Pause new orders",
+    "guide_features": [
+      "Pause new neurological diagnostic orders for one brand"
+    ],
+    "guide_steps": {
+      "Pause new neurological diagnostic orders for one brand": 3
+    },
+    "guide_phases": {
+      "Pause new neurological diagnostic orders for one brand": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-ordering-off-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "guide_routes": [
+      "/admin/configuration/neuro-diagnostics"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1c822823adeaa64d77c66459478bbbda01d83909f0d244b21e685fe516510631",
+    "alt": "Ordering off · Revision 2",
+    "guide_features": [
+      "Pause new neurological diagnostic orders for one brand"
+    ],
+    "guide_steps": {
+      "Pause new neurological diagnostic orders for one brand": 0
+    },
+    "guide_phases": {
+      "Pause new neurological diagnostic orders for one brand": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-staff-hmo-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7e2ced80c43b979d1bc2a86c9ba957a585b02f0a17c8bebb3a18e07a4ce06798",
+    "alt": "HMO consultation follow-up",
+    "guide_features": [
+      "Open the clinic’s HMO consultation follow-up queue"
+    ],
+    "guide_steps": {
+      "Open the clinic’s HMO consultation follow-up queue": 1
+    },
+    "guide_phases": {
+      "Open the clinic’s HMO consultation follow-up queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-add-referral-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "627612c4f23f5d15a9f910573530be0b24b71ff2e621b3988fc699ed065936b5",
+    "alt": "Add referral",
+    "guide_features": [
+      "Open the clinic’s HMO consultation follow-up queue",
+      "Save an incoming HMO referral to the queue"
+    ],
+    "guide_steps": {
+      "Open the clinic’s HMO consultation follow-up queue": 2,
+      "Save an incoming HMO referral to the queue": 1
+    },
+    "guide_phases": {
+      "Open the clinic’s HMO consultation follow-up queue": [
+        "form"
+      ],
+      "Save an incoming HMO referral to the queue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-review-clinic-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dbc7b6e3a46fff403c52d56b3b3bf04c6b7ed0c212a1a0cd2ab91ddd7e48c52b",
+    "alt": "Review clinic confirmation",
+    "guide_features": [
+      "Open the clinic’s HMO consultation follow-up queue",
+      "Prepare HMO follow-up when required authorization is missing",
+      "Verify the authorization and confirm the exact HMO held slot"
+    ],
+    "guide_steps": {
+      "Open the clinic’s HMO consultation follow-up queue": 3,
+      "Prepare HMO follow-up when required authorization is missing": 1,
+      "Verify the authorization and confirm the exact HMO held slot": 1
+    },
+    "guide_phases": {
+      "Open the clinic’s HMO consultation follow-up queue": [
+        "action"
+      ],
+      "Prepare HMO follow-up when required authorization is missing": [
+        "entry"
+      ],
+      "Verify the authorization and confirm the exact HMO held slot": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-referral-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5928f8731d33d03033f0410306f17cd140fe7563ca1c701b3e187643ca8c285c",
+    "alt": "Referral saved to the queue. Scheduling is still pending.",
+    "guide_features": [
+      "Open the clinic’s HMO consultation follow-up queue",
+      "Save an incoming HMO referral to the queue"
+    ],
+    "guide_steps": {
+      "Open the clinic’s HMO consultation follow-up queue": 0,
+      "Save an incoming HMO referral to the queue": 0
+    },
+    "guide_phases": {
+      "Open the clinic’s HMO consultation follow-up queue": [
+        "result"
+      ],
+      "Save an incoming HMO referral to the queue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-review-paste-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0c0f59870b1df241576b1b82c277f442562878796480d2f828f49e8d1c700eb9",
+    "alt": "Review pasted fields",
+    "guide_features": [
+      "Save an incoming HMO referral to the queue"
+    ],
+    "guide_steps": {
+      "Save an incoming HMO referral to the queue": 2
+    },
+    "guide_phases": {
+      "Save an incoming HMO referral to the queue": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-save-referral-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b37d27dd5bfbebcb6962b302f26b8764af54d31fcc531e9cc9c78b7d20a5c421",
+    "alt": "Save incoming referral",
+    "guide_features": [
+      "Save an incoming HMO referral to the queue"
+    ],
+    "guide_steps": {
+      "Save an incoming HMO referral to the queue": 3
+    },
+    "guide_phases": {
+      "Save an incoming HMO referral to the queue": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-use-fields-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e3500e2198c27ff57b128c54163c201447f951ff887b500debd20e2c7bfc1fa3",
+    "alt": "Use these fields",
+    "guide_features": [
+      "Save an incoming HMO referral to the queue"
+    ],
+    "guide_steps": {
+      "Save an incoming HMO referral to the queue": 0
+    },
+    "guide_phases": {
+      "Save an incoming HMO referral to the queue": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-authorization-required-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e369ee78d802c7bd0243a9555e03e7f6b25f94d46e0dacab2e0e070948e24de3",
+    "alt": "This care pathway requires authorization before confirmation.",
+    "guide_features": [
+      "Prepare HMO follow-up when required authorization is missing",
+      "Verify the authorization and confirm the exact HMO held slot"
+    ],
+    "guide_steps": {
+      "Prepare HMO follow-up when required authorization is missing": 2,
+      "Verify the authorization and confirm the exact HMO held slot": 2
+    },
+    "guide_phases": {
+      "Prepare HMO follow-up when required authorization is missing": [
+        "form"
+      ],
+      "Verify the authorization and confirm the exact HMO held slot": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-request-new-letter-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "77a8d13f8cb78bcdc6474f9a9be702f42a5a1e041c0270d36bec5a5c0381ba50",
+    "alt": "Request a new letter of authorization",
+    "guide_features": [
+      "Prepare HMO follow-up when required authorization is missing"
+    ],
+    "guide_steps": {
+      "Prepare HMO follow-up when required authorization is missing": 3
+    },
+    "guide_phases": {
+      "Prepare HMO follow-up when required authorization is missing": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-authorization-follow-up-prepared-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a0bfa9dd1a0002aa38473543c5f8d8c32ead531985d459a0082b897e98527f43",
+    "alt": "Request prepared for clinic follow-up.",
+    "guide_features": [
+      "Prepare HMO follow-up when required authorization is missing"
+    ],
+    "guide_steps": {
+      "Prepare HMO follow-up when required authorization is missing": 0
+    },
+    "guide_phases": {
+      "Prepare HMO follow-up when required authorization is missing": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-confirm-clinic-appointment-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6cc223677f1aeafec5aa761117349cced33878e1f0079cf2722375276470739f",
+    "alt": "Confirm clinic appointment",
+    "guide_features": [
+      "Prepare HMO follow-up when required authorization is missing"
+    ],
+    "guide_steps": {
+      "Prepare HMO follow-up when required authorization is missing": 0
+    },
+    "guide_phases": {
+      "Prepare HMO follow-up when required authorization is missing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-verify-and-confirm-held-slot-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "657800be6fbcd2b508b1eb0d1352bb0d30fa238dbc220c5ffba00e92dcd066a0",
+    "alt": "Verify authorization and confirm held slot",
+    "guide_features": [
+      "Verify the authorization and confirm the exact HMO held slot"
+    ],
+    "guide_steps": {
+      "Verify the authorization and confirm the exact HMO held slot": 3
+    },
+    "guide_phases": {
+      "Verify the authorization and confirm the exact HMO held slot": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-clinic-confirmation-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-requests",
+    "guide_routes": [
+      "/staff/hmo-requests"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2ac0971a58b73fb91caefb7ebdf5d0d02c07bb226f8f630153b47fb362facbe1",
+    "alt": "Psychological Consultation · Confirmed",
+    "guide_features": [
+      "Verify the authorization and confirm the exact HMO held slot"
+    ],
+    "guide_steps": {
+      "Verify the authorization and confirm the exact HMO held slot": 0
+    },
+    "guide_phases": {
+      "Verify the authorization and confirm the exact HMO held slot": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/service-channel-policies",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d87913792e3cd4f0c98ee60b712eebde70b5d08288f694f25880ed5ff39b0f47",
+    "alt": "Service and booking channels",
+    "guide_features": [
+      "Review booking channel changes and return to editing"
+    ],
+    "guide_steps": {
+      "Review booking channel changes and return to editing": 1
+    },
+    "guide_phases": {
+      "Review booking channel changes and return to editing": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/service-channel-policies",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "18228b253d620ab5c81430e1f702ca3e31e34750bb0ff39548eb4e69b6cef1d2",
+    "alt": "Review channel policy",
+    "guide_features": [
+      "Review booking channel changes and return to editing"
+    ],
+    "guide_steps": {
+      "Review booking channel changes and return to editing": 2
+    },
+    "guide_phases": {
+      "Review booking channel changes and return to editing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-back-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/service-channel-policies",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6d8baa416a34a5ab56c0559ef049c58b2b0801ff1e0dc3c144fcbea4d8fdc265",
+    "alt": "Back to editing",
+    "guide_features": [
+      "Review booking channel changes and return to editing"
+    ],
+    "guide_steps": {
+      "Review booking channel changes and return to editing": 3
+    },
+    "guide_phases": {
+      "Review booking channel changes and return to editing": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-editor-restored-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/service-channel-policies",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3a3cc954a50d9c7465bd9b9ea00f678fe3a20d6289a0e4b099980e9910205991",
+    "alt": "Booking channel settings",
+    "guide_features": [
+      "Review booking channel changes and return to editing"
+    ],
+    "guide_steps": {
+      "Review booking channel changes and return to editing": 0
+    },
+    "guide_phases": {
+      "Review booking channel changes and return to editing": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-preview-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/service-channel-policies",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "15d6b8e79bc68360805078dd895cbb663bc2bfb4b9440be3a3b586f843ed6a38",
+    "alt": "Review channel policy",
+    "guide_features": [
+      "Review booking channel changes and return to editing",
+      "Publish reviewed settings for a service’s booking channels"
+    ],
+    "guide_steps": {
+      "Review booking channel changes and return to editing": 0,
+      "Publish reviewed settings for a service’s booking channels": 1
+    },
+    "guide_phases": {
+      "Review booking channel changes and return to editing": [
+        "form"
+      ],
+      "Publish reviewed settings for a service’s booking channels": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-preview-contact-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/service-channel-policies",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e16b605511c88db76d2d7fa731b1c72f7caa650193782f307b46c5f0d800a802",
+    "alt": "Contact clinic",
+    "guide_features": [
+      "Review booking channel changes and return to editing"
+    ],
+    "guide_steps": {
+      "Review booking channel changes and return to editing": 0
+    },
+    "guide_phases": {
+      "Review booking channel changes and return to editing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-publish-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/service-channel-policies",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1fc3cdd42f447ebf8f160ba6140fc0192111ebdf9938e9a53a44350f4ebce734",
+    "alt": "Publish channel policy",
+    "guide_features": [
+      "Publish reviewed settings for a service’s booking channels"
+    ],
+    "guide_steps": {
+      "Publish reviewed settings for a service’s booking channels": 2
+    },
+    "guide_phases": {
+      "Publish reviewed settings for a service’s booking channels": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-channels-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/service-channel-policies",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a0f991afb69db3784c672caa3aa591c75fe4b951d7e3c0c4408725c844404f58",
+    "alt": "Published Synthetic contact-only consultation at revision 1.",
+    "guide_features": [
+      "Publish reviewed settings for a service’s booking channels"
+    ],
+    "guide_steps": {
+      "Publish reviewed settings for a service’s booking channels": 3
+    },
+    "guide_phases": {
+      "Publish reviewed settings for a service’s booking channels": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-portal-contact-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/mindwell-ph",
+    "guide_routes": [
+      "/admin/service-channel-policies"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "de8c97238dc6f23b05911693ed47f6db964cf1b9422fd7925dba61b11d2f46a4",
+    "alt": "Contact the clinic to book",
+    "guide_features": [
+      "Publish reviewed settings for a service’s booking channels"
+    ],
+    "guide_steps": {
+      "Publish reviewed settings for a service’s booking channels": 0
+    },
+    "guide_phases": {
+      "Publish reviewed settings for a service’s booking channels": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-allow-checked-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "guide_routes": [
+      "/admin/configuration/neuro-diagnostics"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5b58cdad579bef90e904245d5839bc0481d332502bdd711d9cd94a5933984338",
+    "alt": "Allow new diagnostic orders · checked",
+    "guide_features": [
+      "Publish a reviewed neurological diagnostic order set"
+    ],
+    "guide_steps": {
+      "Publish a reviewed neurological diagnostic order set": 2
+    },
+    "guide_phases": {
+      "Publish a reviewed neurological diagnostic order set": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-allow-cleared-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/neuro-diagnostics",
+    "guide_routes": [
+      "/admin/configuration/neuro-diagnostics"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dd27f728b1653a305a546d1b37123e69db6aa4112b5da97eeca0536f6c512fb5",
+    "alt": "Allow new diagnostic orders · cleared",
+    "guide_features": [
+      "Pause new neurological diagnostic orders for one brand"
+    ],
+    "guide_steps": {
+      "Pause new neurological diagnostic orders for one brand": 2
+    },
+    "guide_phases": {
+      "Pause new neurological diagnostic orders for one brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

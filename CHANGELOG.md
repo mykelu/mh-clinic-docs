@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Referral and clinical configuration guides
+
+- Added 13 checked guides covering headache score instrument governance, neurological diagnostic orders, HMO referral and authorization, service booking channels.
+- Coverage is 1,691 of 1,950 checked paths, with 259 pending. The findings register contains 206 entries.
+
 ## 2 December 2026: Booking diagnostics, dated hours and profile review
 
 - Added 9 checked guides for booking diagnostics, the policy draft, dated hours and the private biography review and inquiry follow-up.

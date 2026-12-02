@@ -78357,6 +78357,446 @@
         "Run booking checks",
         "Use the staff-assisted guardian workflow for a minor."
       ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1682",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/headache-instruments",
+      "feature": "Prepare a headache score instrument draft for neurologist review",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Headache score capture",
+        "Prepare the documented edition",
+        "Select Save instrument draft"
+      ],
+      "steps": [
+        "In Configuration and permissions, select Headache score capture. On Prepare headache score capture, check the brand and choose the instrument.",
+        "Use the edition, language, form, scoring and recording-rights references approved for the intended instrument. Enter the approved score bounds.",
+        "Save the draft. Read Instrument draft saved for clinical review and pass the exact brand and instrument to the reviewing neurologist."
+      ],
+      "result": "The checked administrator could save the draft. The appointment still offered no new capture, and the administrator screen offered neither publication nor retirement.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have administrator access to the brand. Clinical governance details come from the clinician’s approved references.",
+      "ui_labels": [
+        "Prepare headache score capture",
+        "Record the edition, rights, and bounds for a credentialed neurologist to review.",
+        "Save instrument draft",
+        "Instrument draft saved for clinical review."
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1683",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/headache-instruments",
+      "feature": "Review the headache score instrument draft for your brand",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the review from the neurological chart",
+        "Select the brand and instrument",
+        "Continue with the authorized clinical decision"
+      ],
+      "steps": [
+        "In the assigned visit’s neurological chart, find Externally scored headache measures and select Review brand instrument releases.",
+        "Choose the brand and instrument for the intended scope. Check the reviewed edition, source and recording rights.",
+        "Reviewers sign the brand’s publication or retirement. Ask the administrator to amend any draft details that need correction."
+      ],
+      "result": "The neurologist reached the clinical review workspace. The preparation action belongs to administration.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Your neurologist access and brand assignment are current.",
+      "ui_labels": [
+        "Review headache score capture",
+        "Review the exact instrument edition, source, and recording rights before signing.",
+        "Publish score capture"
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1684",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/headache-instruments",
+      "feature": "Publish reviewed headache score capture for one brand",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Review brand instrument releases",
+        "Complete the publication confirmation",
+        "Select Publish score capture"
+      ],
+      "steps": [
+        "Use the link under Externally scored headache measures in the neurological chart. Choose the intended brand and instrument, and compare the edition, source and recording rights with the reviewed draft.",
+        "Enter the full name on your Crew account. Type the confirmation phrase exactly as the workspace displays it.",
+        "Select Publish score capture. Read Score capture published and check that the assigned visit offers the approved action."
+      ],
+      "result": "The checked publication enabled capture for the reviewed instrument in the assigned appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The administrator has prepared the exact draft. You are the reviewing neurologist for the selected brand.",
+      "ui_labels": [
+        "Review headache score capture",
+        "Review the exact instrument edition, source, and recording rights before signing.",
+        "Publish score capture",
+        "Record MIDAS total"
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1685",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/headache-instruments",
+      "feature": "Retire headache score capture while keeping signed visit history",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the published instrument for the correct brand",
+        "Enter the retirement reason and sign",
+        "Verify the change in the clinical workspace"
+      ],
+      "steps": [
+        "Select Review brand instrument releases in the neurological chart. In Review headache score capture, choose the correct brand and published instrument.",
+        "Enter the reason, the full name on your Crew account and the retirement phrase displayed in the form. Select Retire score capture.",
+        "Check Score capture retired. Reopen the assigned visit and review the signed history section."
+      ],
+      "result": "The checked retirement removed the new capture action and preserved the existing signed record in Headache score history.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The instrument was published for this brand and the checked visit already had a signed record.",
+      "ui_labels": [
+        "Review headache score capture",
+        "Retire score capture",
+        "Score capture retired.",
+        "Headache score history"
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1686",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/neuro-diagnostics",
+      "feature": "Find neurological diagnostic orders and check order-set availability",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Diagnostic orders and results for the assigned visit",
+        "Read the order-set requirement",
+        "Check any existing order separately"
+      ],
+      "steps": [
+        "Open the intended appointment’s neurological workspace. Choose Diagnostic orders and results.",
+        "Review the brand-specific status. An order set approved for the brand is required before the New order draft action is available.",
+        "Check the existing order history in the exact appointment. An existing signed order can remain in its own result workflow."
+      ],
+      "result": "The assigned neurologist could open the appointment workspace. It omitted New order draft when there was no active approved set. An existing signed order still showed Awaiting result after the pause.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned neurologist with access to the intended appointment.",
+      "ui_labels": [
+        "Neurological diagnostic orders",
+        "A brand-approved order set is needed to draft or sign new orders. Existing signed orders can still receive a result.",
+        "Awaiting result"
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1687",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/neuro-diagnostics",
+      "feature": "Publish a reviewed neurological diagnostic order set",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Diagnostic order sets",
+        "Apply the reviewed order-set choices",
+        "Select Publish approved order set"
+      ],
+      "steps": [
+        "From Configuration and permissions, select Diagnostic order sets. Choose the intended brand and select Open order set.",
+        "Enable Allow new diagnostic orders. Select only reviewed procedures and enter the clinical review reference.",
+        "Publish the checked selection. Reopen the exact brand to check the saved ordering status and revision."
+      ],
+      "result": "The checked brand showed Ordering enabled · Revision 1 when reopened.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use the clinic’s qualified review for the selected brand. Keep client details out of the reference field.",
+      "ui_labels": [
+        "Neurological diagnostic order sets",
+        "Open order set",
+        "Publish approved order set",
+        "Ordering enabled · Revision 1"
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1688",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/neuro-diagnostics",
+      "feature": "Pause new neurological diagnostic orders for one brand",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the order set for the exact brand",
+        "Clear Allow new diagnostic orders",
+        "Select Pause new orders and reopen the same brand"
+      ],
+      "steps": [
+        "From Configuration and permissions, select Diagnostic order sets. Choose the intended brand, select Open order set, and verify the revision.",
+        "Clear the checkbox and enter the clinical review or pause reference.",
+        "Select Pause new orders. Reopen the brand to verify Ordering off on the saved revision. Use the clinician’s existing order to check its result workflow."
+      ],
+      "result": "The checked brand showed Ordering off · Revision 2. Its clinician still saw the existing signed order.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have administrator access and the clinic’s approved reason for pausing new orders.",
+      "ui_labels": [
+        "Neurological diagnostic order sets",
+        "Open order set",
+        "Pause new orders",
+        "Ordering off · Revision 2"
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1689",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/hmo-requests",
+      "feature": "Open the clinic’s HMO consultation follow-up queue",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open HMO requests",
+        "Identify the work you need to do",
+        "Check the existing referral status before continuing"
+      ],
+      "steps": [
+        "In the staff workspace, select HMO requests. In HMO consultation follow-up, check the intended brand before selecting a referral.",
+        "Use Add referral for incoming referral details. For a held slot, find the exact request and open Review clinic confirmation.",
+        "Confirm whether the referral is still waiting for scheduling or already has a held slot to review."
+      ],
+      "result": "The exact brand coordinator could open the follow-up queue and find the intake and confirmation entry points.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand.",
+      "ui_labels": [
+        "HMO consultation follow-up",
+        "Add referral",
+        "Review clinic confirmation",
+        "Referral saved to the queue. Scheduling is still pending."
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1690",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/hmo-requests",
+      "feature": "Save an incoming HMO referral to the queue",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Add referral",
+        "Review the pasted fields",
+        "Select Save incoming referral"
+      ],
+      "steps": [
+        "Open HMO requests for the intended brand. Select Add referral and check the payer and service.",
+        "If using pasted details, select Review pasted fields and compare the proposed values with the source. Use these fields only after checking them, and enter the verified contact information.",
+        "Check the intended request details and save. Read the queue receipt and arrange scheduling through the assigned process."
+      ],
+      "result": "The selected referral appeared in the queue with scheduling still pending. It had no appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand.",
+      "ui_labels": [
+        "Add referral",
+        "Review pasted fields",
+        "Save incoming referral",
+        "Referral saved to the queue. Scheduling is still pending."
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1691",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/hmo-requests",
+      "feature": "Prepare HMO follow-up when required authorization is missing",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Review clinic confirmation",
+        "Read the authorization requirement",
+        "Choose the reason and select Prepare request"
+      ],
+      "steps": [
+        "Select the exact held request. Review the matched client, saved slot, and any staff-assisted intake steps.",
+        "If the care pathway says it requires authorization before confirmation, check the current evidence. Open Request a new letter of authorization when the required letter is missing.",
+        "Read Request prepared for clinic follow-up. Use the approved clinic process to share the prepared message."
+      ],
+      "result": "Preparing the follow-up kept the exact hold active. Confirmation still required reviewed authorization.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand. The checked care pathway required a current letter of authorization.",
+      "ui_labels": [
+        "Review clinic confirmation",
+        "This care pathway requires authorization before confirmation.",
+        "Request a new letter of authorization",
+        "Request prepared for clinic follow-up."
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1692",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/hmo-requests",
+      "feature": "Verify the authorization and confirm the exact HMO held slot",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the existing confirmation review",
+        "Review the authorization document for the held slot",
+        "Select Verify authorization and confirm held slot"
+      ],
+      "steps": [
+        "Select the reviewed client and verify the saved professional and consultation time. Check the required identity, contact and assistance details.",
+        "Check the letter, revision, dates and approved scope against the exact slot and service. Complete the review confirmations shown in the workspace.",
+        "Refresh the request board and check Confirmed on the exact request."
+      ],
+      "result": "The checked request displayed a confirmed appointment in the request board. Check delivery through the separate clinic workflow.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the selected clinic brand.",
+      "ui_labels": [
+        "Review clinic confirmation",
+        "This care pathway requires authorization before confirmation.",
+        "Verify authorization and confirm held slot",
+        "Psychological Consultation · Confirmed"
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1693",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/service-channel-policies",
+      "feature": "Review booking channel changes and return to editing",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Service and booking channels",
+        "Select Review channel policy",
+        "Use Back to editing when changes are needed"
+      ],
+      "steps": [
+        "Select the intended company, brand and service. Read the current settings before changing them.",
+        "Choose the approved channel values, enter the reason, and review the exact company, brand, service and proposed settings.",
+        "Return to the draft if a choice needs correction. Check the retained selection in the editor."
+      ],
+      "result": "The checked review showed Contact clinic for the portal. Back to editing retained the draft without publication.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the company administrator for the selected clinic brand.",
+      "ui_labels": [
+        "Service and booking channels",
+        "Review channel policy",
+        "Back to editing",
+        "Booking channel settings"
+      ]
+    },
+    {
+      "key": "referral-authorization-and-governed-settings-visual-guide-1694",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/service-channel-policies",
+      "feature": "Publish reviewed settings for a service’s booking channels",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the service’s reviewed policy",
+        "Select Publish channel policy",
+        "Check the service and revision on the receipt"
+      ],
+      "steps": [
+        "Check the company, brand, service, proposed channel values and reason.",
+        "Publish once the review matches the clinic’s approved changes.",
+        "Review the published receipt. For a Contact clinic change, the checked service appeared in the portal’s contact section separately from online booking."
+      ],
+      "result": "The checked policy publication applied to the exact service. It appeared in Contact the clinic to book and was absent from the online booking picker.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked company administrator published the reviewed change for one synthetic service.",
+      "ui_labels": [
+        "Review channel policy",
+        "Publish channel policy",
+        "Published Synthetic contact-only consultation at revision 1.",
+        "Contact the clinic to book"
+      ]
     }
   ],
   "revised": "2 December 2026"

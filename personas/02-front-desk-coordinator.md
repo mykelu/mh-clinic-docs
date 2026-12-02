@@ -89,6 +89,15 @@ Use **Why can’t I book?** in the intended brand’s Appointments workspace. **
 - Front desk coordinator · [Save a follow-up status and due date on an inquiry](../decks/persona-features/1680-coordinator-save-a-follow-up-status-and-due-date-on-an-inquiry.md)
 - Front desk coordinator · [Recognize an unchanged inquiry status save](../decks/persona-features/1681-coordinator-recognize-an-unchanged-inquiry-status-save.md)
 
+### Checked HMO referral capture and held slot confirmation
+
+Open the HMO consultation follow-up board for the intended brand. The incoming referral, any hold, required authorization and the final appointment each have a separate status to check.
+
+- Front desk coordinator · [Open the clinic’s HMO consultation follow-up queue](../decks/persona-features/1689-coordinator-open-the-clinic-s-hmo-consultation-follow-up-queue.md)
+- Front desk coordinator · [Save an incoming HMO referral to the queue](../decks/persona-features/1690-coordinator-save-an-incoming-hmo-referral-to-the-queue.md)
+- Front desk coordinator · [Prepare HMO follow-up when required authorization is missing](../decks/persona-features/1691-coordinator-prepare-hmo-follow-up-when-required-authorization-is-missing.md)
+- Front desk coordinator · [Verify the authorization and confirm the exact HMO held slot](../decks/persona-features/1692-coordinator-verify-the-authorization-and-confirm-the-exact-hmo-held-slot.md)
+
 ## 3. Visual Workspace Reference
 
 ![8-Gate Booking Simulator and 7-Step Aventus HMO Workflow](../assets/visuals/eight-gate-booking-flow.svg)
