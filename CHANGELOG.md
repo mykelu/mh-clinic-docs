@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Institutional calendar import guides
+
+- Added five guides for file requirements, reference correction, preview, unresolved events and applying exact matches.
+- Coverage is 1,501 of 1,887 checked paths, with 386 pending. The findings register contains 154 entries.
+
 ## 2 December 2026: Company administrator setup navigation
 
 - Added 16 guides for Company administrator setup, reference screens and access requirements.

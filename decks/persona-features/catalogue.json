@@ -71904,6 +71904,146 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "institutional-calendar-import-visual-guide-1500",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-calendar-import",
+      "feature": "Open Institutional calendar import and check the file requirements",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Institutional calendar import",
+        "Read Current calendar links",
+        "Check the Calendar file requirements"
+      ],
+      "steps": [
+        "Open Institutional calendar import from the institution’s administration tools. Select your Institutional brand.",
+        "Check how many events are already linked in the selected brand. The checked example started at zero.",
+        "Prepare an .ics file of single events with UTC start and end times. The import leaves out titles, descriptions and attendees."
+      ],
+      "result": "The checked branch showed the current link count and the file requirements.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator and have selected the institutional brand you manage."
+    },
+    {
+      "key": "institutional-calendar-import-visual-guide-1501",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-calendar-import",
+      "feature": "Correct an invalid appointment reference before calendar preview",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Choose the calendar file",
+        "Read the validation message",
+        "Correct the reference and preview again"
+      ],
+      "steps": [
+        "Under Review a calendar file, add your .ics file and review its appointment reference fields.",
+        "After Preview calendar, the checked example said Enter a valid Clinic appointment reference for event 1.",
+        "Use the correct Clinic appointment reference for the indicated event, then select Preview calendar again."
+      ],
+      "result": "Correcting the reference allowed the checked file to reach Calendar preview.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator and have selected the institutional brand you manage."
+    },
+    {
+      "key": "institutional-calendar-import-visual-guide-1502",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-calendar-import",
+      "feature": "Preview an institutional calendar before applying matches",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Choose the Calendar .ics file",
+        "Select Preview calendar",
+        "Read the exact match count"
+      ],
+      "steps": [
+        "Add the .ics file for the selected brand. Enter the Clinic appointment reference when available.",
+        "Review the provisional check before linking any events.",
+        "The checked example showed one exact match and one unresolved event."
+      ],
+      "result": "Calendar preview was available. The current link count was unchanged before applying.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator and have selected the institutional brand you manage."
+    },
+    {
+      "key": "institutional-calendar-import-visual-guide-1503",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-calendar-import",
+      "feature": "Review the unresolved count in Calendar preview",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read Unresolved",
+        "Read the exact match rule",
+        "Find Edit appointment references"
+      ],
+      "steps": [
+        "Find the unresolved count in Calendar preview. The checked file showed one.",
+        "Only reviewed appointment references with matching times will be linked. Unresolved events stay unchanged.",
+        "Use Edit appointment references when you need to review or correct a reference before applying matches."
+      ],
+      "result": "The checked preview showed the unresolved count, the matching rule and the editing control.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You previewed the selected institutional calendar file and are reviewing its unresolved count."
+    },
+    {
+      "key": "institutional-calendar-import-visual-guide-1504",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/ihc-calendar-import",
+      "feature": "Apply exact matches from an institutional calendar preview",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Check matches ready to link",
+        "Select Apply exact matches",
+        "Confirm the saved link"
+      ],
+      "steps": [
+        "Read Exact matches ready to link before applying. The checked file had one exact match and one unresolved event.",
+        "Apply the reviewed references with matching appointment times. Unresolved events stay unchanged.",
+        "The checked result said Calendar matches applied. 1 linked. Read Current calendar links afterward."
+      ],
+      "result": "The current link count increased to one. The unresolved event stayed unlinked.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Calendar preview is open for the selected brand and at least one exact match is ready to link."
     }
   ],
   "revised": "2 December 2026"

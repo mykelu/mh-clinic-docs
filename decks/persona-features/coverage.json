@@ -34408,6 +34408,121 @@
     "exported": true
   },
   {
+    "plan_key": "28b45974a733a75bab7d",
+    "id": "MHD-DCK-1500",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Open Institutional calendar import and check the file requirements",
+    "route": "/admin/ihc-calendar-import",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1500-company-administrator-open-institutional-calendar-import-and-check-the-file-requirements.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ec9845e837f19d7bfa85",
+    "id": "MHD-DCK-1501",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Correct an invalid appointment reference before calendar preview",
+    "route": "/admin/ihc-calendar-import",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1501-company-administrator-correct-an-invalid-appointment-reference-before-calendar-preview.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f208dc1568fec5a1a77e",
+    "id": "MHD-DCK-1502",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Preview an institutional calendar before applying matches",
+    "route": "/admin/ihc-calendar-import",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1502-company-administrator-preview-an-institutional-calendar-before-applying-matches.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8ad9bda025147d334869",
+    "id": "MHD-DCK-1503",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review the unresolved count in Calendar preview",
+    "route": "/admin/ihc-calendar-import",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1503-company-administrator-review-the-unresolved-count-in-calendar-preview.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d73d1681e2c1f587a546",
+    "id": "MHD-DCK-1504",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Apply exact matches from an institutional calendar preview",
+    "route": "/admin/ihc-calendar-import",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1504-company-administrator-apply-exact-matches-from-an-institutional-calendar-preview.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -34983,85 +35098,6 @@
     "area": "Administration and configuration",
     "feature": "Preview volume pricing draft — Contract service mapping",
     "route": "/admin/hmo-services",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3d91fd9ac70040598ada",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Institutional calendar import",
-    "route": "/admin/ihc-calendar-import",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "f2307f914551023376d6",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Preview calendar — Institutional calendar import",
-    "route": "/admin/ihc-calendar-import",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "078c9888fb850b0d7f99",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Apply exact matches — Institutional calendar import",
-    "route": "/admin/ihc-calendar-import",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

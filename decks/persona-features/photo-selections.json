@@ -183456,5 +183456,466 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-import-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "738c6cf0a653882163a349ef92aaf0dee56757cdc3e379f367d40b0a82564d44",
+    "alt": "Institutional calendar import",
+    "guide_features": [
+      "Open Institutional calendar import and check the file requirements"
+    ],
+    "guide_steps": {
+      "Open Institutional calendar import and check the file requirements": 1
+    },
+    "guide_phases": {
+      "Open Institutional calendar import and check the file requirements": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-no-links-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b03b6e5e16d3472b1e724a5a8a64353aec616517e6c3cd36e0c3c0e4b78b5aa",
+    "alt": "0 linked events",
+    "guide_features": [
+      "Open Institutional calendar import and check the file requirements",
+      "Preview an institutional calendar before applying matches"
+    ],
+    "guide_steps": {
+      "Open Institutional calendar import and check the file requirements": 2,
+      "Preview an institutional calendar before applying matches": 0
+    },
+    "guide_phases": {
+      "Open Institutional calendar import and check the file requirements": [
+        "form"
+      ],
+      "Preview an institutional calendar before applying matches": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-ics-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9e97afeb3393cc38663c10e7a34be28b81f3398ac4c0f5fe3b9585c55b88dbe5",
+    "alt": "Use single events with a UTC start and end. Titles, descriptions and attendees are left out of the import.",
+    "guide_features": [
+      "Open Institutional calendar import and check the file requirements"
+    ],
+    "guide_steps": {
+      "Open Institutional calendar import and check the file requirements": 3
+    },
+    "guide_phases": {
+      "Open Institutional calendar import and check the file requirements": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-review-file-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aefe981a71b97ed941fc08af1ebb5a416d95830dd1d51f19c7e4e97237b065e8",
+    "alt": "Review a calendar file",
+    "guide_features": [
+      "Open Institutional calendar import and check the file requirements",
+      "Correct an invalid appointment reference before calendar preview"
+    ],
+    "guide_steps": {
+      "Open Institutional calendar import and check the file requirements": 0,
+      "Correct an invalid appointment reference before calendar preview": 1
+    },
+    "guide_phases": {
+      "Open Institutional calendar import and check the file requirements": [
+        "result"
+      ],
+      "Correct an invalid appointment reference before calendar preview": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-ics-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3028c722ef9c251f69c5bb31491c5b68c27eea5e515dd44f469f3ad6f7b461cb",
+    "alt": "Calendar .ics file",
+    "guide_features": [
+      "Open Institutional calendar import and check the file requirements",
+      "Preview an institutional calendar before applying matches"
+    ],
+    "guide_steps": {
+      "Open Institutional calendar import and check the file requirements": 0,
+      "Preview an institutional calendar before applying matches": 1
+    },
+    "guide_phases": {
+      "Open Institutional calendar import and check the file requirements": [
+        "form"
+      ],
+      "Preview an institutional calendar before applying matches": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-invalid-reference-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "53a9135c9eedee1caea4d5fb6878bdaae0e346ac735885ac4ab3c621cc480c9d",
+    "alt": "Enter a valid Clinic appointment reference for event 1.",
+    "guide_features": [
+      "Correct an invalid appointment reference before calendar preview"
+    ],
+    "guide_steps": {
+      "Correct an invalid appointment reference before calendar preview": 2
+    },
+    "guide_phases": {
+      "Correct an invalid appointment reference before calendar preview": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6b68436bf4b462a77691684362b19dcddcfdf2d23bf27ed2bc812c1756ea0bd0",
+    "alt": "Preview calendar",
+    "guide_features": [
+      "Correct an invalid appointment reference before calendar preview",
+      "Preview an institutional calendar before applying matches"
+    ],
+    "guide_steps": {
+      "Correct an invalid appointment reference before calendar preview": 3,
+      "Preview an institutional calendar before applying matches": 2
+    },
+    "guide_phases": {
+      "Correct an invalid appointment reference before calendar preview": [
+        "action"
+      ],
+      "Preview an institutional calendar before applying matches": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f9c40c74881b119ea277e985f6521269f5f7ab36ef5dea7c89c8face7c37e812",
+    "alt": "Calendar preview",
+    "guide_features": [
+      "Correct an invalid appointment reference before calendar preview",
+      "Preview an institutional calendar before applying matches"
+    ],
+    "guide_steps": {
+      "Correct an invalid appointment reference before calendar preview": 0,
+      "Preview an institutional calendar before applying matches": 0
+    },
+    "guide_phases": {
+      "Correct an invalid appointment reference before calendar preview": [
+        "result"
+      ],
+      "Preview an institutional calendar before applying matches": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-exact-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e2062eec6a1fcccd013320fd5d94b8a1f09b4d32b0aa94ec4809c2b7a98183fc",
+    "alt": "Exact matches ready to link 1",
+    "guide_features": [
+      "Preview an institutional calendar before applying matches",
+      "Apply exact matches from an institutional calendar preview"
+    ],
+    "guide_steps": {
+      "Preview an institutional calendar before applying matches": 3,
+      "Apply exact matches from an institutional calendar preview": 1
+    },
+    "guide_phases": {
+      "Preview an institutional calendar before applying matches": [
+        "action"
+      ],
+      "Apply exact matches from an institutional calendar preview": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-unresolved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "09ab6e3a8ac3977d200427a11a693807e03017262c63cb9e66c33323badd2d24",
+    "alt": "Unresolved 1",
+    "guide_features": [
+      "Preview an institutional calendar before applying matches",
+      "Review the unresolved count in Calendar preview"
+    ],
+    "guide_steps": {
+      "Preview an institutional calendar before applying matches": 0,
+      "Review the unresolved count in Calendar preview": 1
+    },
+    "guide_phases": {
+      "Preview an institutional calendar before applying matches": [
+        "form"
+      ],
+      "Review the unresolved count in Calendar preview": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-exact-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7fb945c6e18249882ae2cf96bab7e1e5d16883fb5995658d847c1da2fe8c33d6",
+    "alt": "Only reviewed appointment references with matching times will be linked. Unresolved events stay unchanged.",
+    "guide_features": [
+      "Review the unresolved count in Calendar preview",
+      "Apply exact matches from an institutional calendar preview"
+    ],
+    "guide_steps": {
+      "Review the unresolved count in Calendar preview": 2,
+      "Apply exact matches from an institutional calendar preview": 0
+    },
+    "guide_phases": {
+      "Review the unresolved count in Calendar preview": [
+        "form"
+      ],
+      "Apply exact matches from an institutional calendar preview": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-edit-references-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c4df5cfcc4dac1910af900be840ae775a70fc654e45dab4f9328779a446fdb9b",
+    "alt": "Edit appointment references",
+    "guide_features": [
+      "Review the unresolved count in Calendar preview"
+    ],
+    "guide_steps": {
+      "Review the unresolved count in Calendar preview": 3
+    },
+    "guide_phases": {
+      "Review the unresolved count in Calendar preview": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-apply-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4908a2333ec40bf402623d528d30c3f6c6c427d40c9f996e257dbef481f6e7d7",
+    "alt": "Apply exact matches",
+    "guide_features": [
+      "Apply exact matches from an institutional calendar preview"
+    ],
+    "guide_steps": {
+      "Apply exact matches from an institutional calendar preview": 2
+    },
+    "guide_phases": {
+      "Apply exact matches from an institutional calendar preview": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-apply-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "11c39c74412505b3fb1dbed824666480944c115c15245c9b4851b6d1241ecc09",
+    "alt": "Calendar matches applied. 1 linked.",
+    "guide_features": [
+      "Apply exact matches from an institutional calendar preview"
+    ],
+    "guide_steps": {
+      "Apply exact matches from an institutional calendar preview": 3
+    },
+    "guide_phases": {
+      "Apply exact matches from an institutional calendar preview": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-one-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/ihc-calendar-import",
+    "guide_routes": [
+      "/admin/ihc-calendar-import"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "institutional calendar import, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8007903d95d267f2bf58bbed9ad4dd797b70e85c762d04b91bb917da4c8b56bf",
+    "alt": "1 linked event",
+    "guide_features": [
+      "Apply exact matches from an institutional calendar preview"
+    ],
+    "guide_steps": {
+      "Apply exact matches from an institutional calendar preview": 0
+    },
+    "guide_phases": {
+      "Apply exact matches from an institutional calendar preview": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

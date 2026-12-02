@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Counselor Guide](../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-MAN-05` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-05` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ## 1. Zero-Billing Institutional Mode
 Brands configured with `billing.operating_mode = 'in_house_non_billable'` (such as ABC Bank IHC) operate completely outside Accounting/SOA billing:
@@ -25,7 +25,7 @@ Brands configured with `billing.operating_mode = 'in_house_non_billable'` (such 
 
 ## 3. Roster, Calendar `.ics` Import & Workplan (`/admin/ihc-roster`, `/admin/ihc-calendar-import`, `/admin/ihc-workplan`)
 - **De-Identified Roster:** Upload up to `10,000` pseudonymous `sourceId` tokens against total population (default `4,000`) to track `XXX / 4,000` reach without storing raw employee names or emails.
-- **RFC 5545 `.ics` Calendar Import:** Imports UTC-normalized counselor calendar blocks while stripping external attendee PII.
+- **RFC 5545 `.ics` Calendar Import:** Matches single events with UTC start and end times to existing Clinic appointments. Applying reviewed exact matches creates the links. The import leaves out event titles, descriptions and attendees.
 - **Annual Workplan:** Tracks annual targets vs. actuals across individual sessions, group sessions, trainings, programs, advisory meetings, field interventions, and outbound referral closures (`R14`–`R21`).
 
 ### Reviewing de-identified roster and `.ics` calendar import
@@ -36,13 +36,23 @@ Brands configured with `billing.operating_mode = 'in_house_non_billable'` (such 
 
 ![Institutional calendar import workspace for ABC Bank explaining that single UTC events are linked while titles, descriptions, and attendees are stripped](../assets/screenshots/abc-bank-ihc-calendar-import.png)
 
-*Synthetic administrator-training capture, November 2026. Calendar previews link UTC start/end timestamps while stripping attendee PII, titles, and descriptions.*
+*Synthetic administrator-training capture, November 2026. Calendar preview reports exact and unresolved matches. Apply exact matches records links to existing appointments.*
 
 ### Reviewing the ABC Bank annual workplan and `R14`–`R21` links
 
 ![Institutional workplan for ABC Bank 2026 showing links to R14 through R21 reports, annual target inputs, and Actual column showing Withheld for privacy](../assets/screenshots/abc-bank-ihc-workplan.png)
 
 *Synthetic administrator-training capture, November 2026. Annual deliverables link directly to turnkey `R14`–`R21` reports, while small-cohort actuals automatically show **Withheld for privacy**.*
+
+### Checked institutional calendar import
+
+The checked Company administrator previewed a synthetic .ics file with one exact match and one unresolved event. The reference validation identified the event needing correction. Applying exact matches linked one existing appointment and left the unresolved event unlinked.
+
+- [Open Institutional calendar import and check the file requirements](../decks/persona-features/1500-company-administrator-open-institutional-calendar-import-and-check-the-file-requirements.md)
+- [Correct an invalid appointment reference before calendar preview](../decks/persona-features/1501-company-administrator-correct-an-invalid-appointment-reference-before-calendar-preview.md)
+- [Preview an institutional calendar before applying matches](../decks/persona-features/1502-company-administrator-preview-an-institutional-calendar-before-applying-matches.md)
+- [Review the unresolved count in Calendar preview](../decks/persona-features/1503-company-administrator-review-the-unresolved-count-in-calendar-preview.md)
+- [Apply exact matches from an institutional calendar preview](../decks/persona-features/1504-company-administrator-apply-exact-matches-from-an-institutional-calendar-preview.md)
 
 ## 4. `SOAP <-> 5Ps` Formulation & 27-Subtopic Taxonomy
 - Inside `MHCLINIC-SOAP/3`, IHC clinicians can switch between `SOAP` and `5Ps` (`Presenting`, `Predisposing`, `Precipitating`, `Perpetuating`, `Protective`), tag up to **27 presenting-issue subtopics**, set `reintegrationStatus` (`ongoing`, `recovered_and_reintegrated`, `referred`), and log `referralTarget`.

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,496 / 1,885 checked task paths (79.4%)**, 6,348 reviewed images and 389 pending Clinic candidates. Use the [1,496-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,501 / 1,887 checked task paths (79.5%)**, 6,363 reviewed images and 386 pending Clinic candidates. Use the [1,501-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -172,6 +172,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-150](#f-150) | Certificate signing MFA link returned both checked accounts to My schedule | Observed · Identity and Clinical Solutions | Medium |
 | [F-151](#f-151) | Sandbox training setup gives a generic unavailable message on the operational installation | Verified installation boundary · Operations and Documentation | Low |
 | [F-152](#f-152) | Workspace previews require Platform Master access | Verified role boundary · Platform Solutions and Documentation | Low |
+| [F-153](#f-153) | Calendar preview counts unresolved events without identifying them in the summary | Observed · Institutional Solutions and Documentation | Low |
+| [F-154](#f-154) | Earlier calendar manual conflated previewing and applying links | Fixed in guide · Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -395,7 +397,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 389 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 386 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1998,6 +2000,30 @@ Reader or process impact. Company administrators who expect the preview can reac
 Suggested next action. Document the Platform Master requirement in the navigation and provide the approved route to request or arrange a preview.
 
 [Unavailable result](assets/screenshots/short-guides/company-administrator-native-setup-navigation-workspace-preview-unavailable-or-redirect-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access).
+
+### F-153
+
+**Calendar preview counts unresolved events without identifying them in the summary** · Observed · Institutional Solutions and Documentation. Suggested priority Low.
+
+Observed. The checked calendar preview showed one exact match and one unresolved event. The visible preview showed totals and offered Edit appointment references.
+
+Reader or process impact. An administrator may need to go back to the reference editor to determine which event needs attention.
+
+Suggested next action. Explain how to locate an unresolved event from the preview. Consider a row number or date and time that preserves the existing privacy boundary for source event details.
+
+[Unresolved count](assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-unresolved-2026-12-02.png) · [Edit appointment references](assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-edit-references-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import).
+
+### F-154
+
+**Earlier calendar manual conflated previewing and applying links** · Fixed in guide · Documentation. Suggested priority Low.
+
+Observed. The earlier manual said Calendar previews link UTC start/end timestamps. The checked preview left the link count at zero. Apply exact matches then linked one existing appointment.
+
+Reader or process impact. The earlier wording could lead an administrator to expect Preview calendar to save links.
+
+Suggested next action. Describe preview and apply as separate actions whenever the calendar import is documented.
+
+[Before applying](assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-no-links-2026-12-02.png) · [Apply confirmation](assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-apply-confirmed-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-institutional-calendar-import).
 
 ## 4. Record findings during every remaining walkthrough
 

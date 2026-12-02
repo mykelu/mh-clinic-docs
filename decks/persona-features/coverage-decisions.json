@@ -14087,6 +14087,63 @@
         "variant": "review"
       },
       "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3d91fd9ac70040598ada",
+          "route": "/admin/ihc-calendar-import",
+          "feature": "Institutional calendar import",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-calendar-import",
+        "feature": "Open Institutional calendar import and check the file requirements",
+        "variant": "review"
+      },
+      "reason": "The exact Company administrator saw this native workflow and its visible result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f2307f914551023376d6",
+          "route": "/admin/ihc-calendar-import",
+          "feature": "Preview calendar — Institutional calendar import",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-calendar-import",
+        "feature": "Preview an institutional calendar before applying matches",
+        "variant": "action"
+      },
+      "reason": "The exact Company administrator saw this native workflow and its visible result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "078c9888fb850b0d7f99",
+          "route": "/admin/ihc-calendar-import",
+          "feature": "Apply exact matches — Institutional calendar import",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/ihc-calendar-import",
+        "feature": "Apply exact matches from an institutional calendar preview",
+        "variant": "action"
+      },
+      "reason": "The exact Company administrator saw this native workflow and its visible result."
     }
   ]
 }
