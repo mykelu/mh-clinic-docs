@@ -58,7 +58,13 @@ for guide in generated:
   info=subprocess.run(['pdfinfo',str(pdf)],capture_output=True,text=True,check=True).stdout
   check(bool(re.search(r'^Pages:\s+6$',info,re.M)),'six PDF pages: '+stem)
   plaintext=subprocess.run(['pdftotext',str(pdf),'-'],capture_output=True,text=True,check=True).stdout
-  check(guide['feature'] in re.sub(r'\s+',' ',plaintext),'PDF text: '+stem)
+  title_found=guide['feature'] in re.sub(r'\s+',' ',plaintext)
+  if not title_found:
+   # Poppler can join a wrapped hyphenated heading differently in reading order.
+   first_page=subprocess.run(['pdftotext','-f','1','-l','1','-layout',str(pdf),'-'],capture_output=True,text=True,check=True).stdout
+   wrapped_title=re.sub(r'(?<=\w)-[ \t]*\n[ \t]*(?=\w)','-',first_page)
+   title_found=guide['feature'] in re.sub(r'\s+',' ',wrapped_title)
+  check(title_found,'PDF text: '+stem)
   urls=subprocess.run(['pdfinfo','-url',str(pdf)],capture_output=True,text=True,check=True).stdout
   check(not re.search(r'file:|/work/|/workspace/|/var/tmp/',urls),'local PDF hyperlink: '+stem)
   if '](../../GLOSSARY.md)' in text:check('https://github.com/mykelu/mh-clinic-docs/blob/' in urls,'public PDF glossary reference: '+stem)

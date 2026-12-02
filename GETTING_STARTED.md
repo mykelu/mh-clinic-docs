@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [FAQ](FAQ.md) · [Master Index](INDEX.md) · [Glossary](GLOSSARY.md)
 >
-> **Doc ID:** `MHD-HOW-02` · **Type:** How-to guide · **Audience:** Everyone new to MH-Clinic · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-HOW-02` · **Type:** How-to guide · **Audience:** Everyone new to MH-Clinic · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 This page gives you a path through the knowledge base based on who you are and how much time you have. Every screenshot and example here uses **synthetic data**.
 
@@ -21,6 +21,11 @@ This page gives you a path through the knowledge base based on who you are and h
 | **HMO billing / finance** | [Persona 08](personas/08-hmo-billing-and-finance-officer.md) | [Manual 08: Accounting](manuals/08-accounting-invoicing-and-payouts.md) | [Lab 08](training/01-role-exercises-and-labs.md) |
 | **Client, patient or guardian** | [Persona 09](personas/09-client-patient-and-guardian.md) | [Manual 01: Sign-in & MFA](manuals/01-getting-started-and-mfa.md) | [Lab 09](training/01-role-exercises-and-labs.md) |
 | **Engineer** | [Engineering Deck](decks/02-engineering-and-developer-deck.md) | [Manual 11: Technical Reference](manuals/11-configurations-and-reference.md) | [Security policy](SECURITY.md) |
+
+If you sign in to Accounting or CRM directly, use the grant shown in your book or the role shown in your workspace.
+
+- Accounting. [Check your book grant](manuals/08-accounting-invoicing-and-payouts.md#isolated-role-opening-journal-and-register-paths) and open the guide for your intended action.
+- CRM. [Check your workspace role](manuals/09-crm-inquiries-and-outreach.md) and use the corresponding contact, pipeline or reporting guide.
 
 ## 2. Learn the basics everyone needs
 

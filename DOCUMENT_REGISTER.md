@@ -13,7 +13,7 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-03` | MH-Clinic: Clinical & Operations User Walkthrough Deck | [`decks/03-clinical-and-operations-user-deck.md`](decks/03-clinical-and-operations-user-deck.md) | Explanation | 2026-11-25 |
 | `MHD-HOM-01` | Knowledge Base Home | [`README.md`](README.md) | Reference | 2026-12-02 |
 | `MHD-HOW-01` | MH-Clinic Visual Guide | [`VISUAL_GUIDE.md`](VISUAL_GUIDE.md) | How-to guide | 2026-11-29 |
-| `MHD-HOW-02` | Getting Started | [`GETTING_STARTED.md`](GETTING_STARTED.md) | How-to guide | 2026-11-25 |
+| `MHD-HOW-02` | Getting Started | [`GETTING_STARTED.md`](GETTING_STARTED.md) | How-to guide | 2026-12-02 |
 | `MHD-HOW-03` | Contributing and Style Guide | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How-to guide | 2026-11-25 |
 | `MHD-HOW-04` | Pagsisimula sa MH-Clinic Knowledge Base (Filipino / Taglish Draft — needs native-speaker review) | [`GETTING_STARTED_FIL.md`](GETTING_STARTED_FIL.md) | How-to guide | 2026-11-25 |
 | `MHD-MAN-01` | Manual 01: Getting Started, Authentication & Mandatory MFA | [`manuals/01-getting-started-and-mfa.md`](manuals/01-getting-started-and-mfa.md) | Reference | 2026-12-02 |
@@ -22,9 +22,9 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-MAN-04` | Manual 04: Psychological Assessments (`DSM-5-TR`), `Lifestyle Rx` & Specialty Tracks | [`manuals/04-assessments-and-specialty-tracks.md`](manuals/04-assessments-and-specialty-tracks.md) | Reference | 2026-12-02 |
 | `MHD-MAN-05` | Manual 05: ABC Bank In-House Counseling (`IHC`) & MDT Case Management (`WP-29`) | [`manuals/05-ihc-and-case-management.md`](manuals/05-ihc-and-case-management.md) | Reference | 2026-12-02 |
 | `MHD-MAN-06` | Manual 06: BI Dashboards, `R01`–`R30` Turnkey Reports & Report Studio (`WP-30`) | [`manuals/06-reporting-and-analytics-guide.md`](manuals/06-reporting-and-analytics-guide.md) | Reference | 2026-12-02 |
-| `MHD-MAN-07` | Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`) | [`manuals/07-helpline-learning-hub-and-ai-coordinator.md`](manuals/07-helpline-learning-hub-and-ai-coordinator.md) | Reference | 2026-11-25 |
-| `MHD-MAN-08` | Manual 08: Accounting, Invoicing & Journal Mapping | [`manuals/08-accounting-invoicing-and-payouts.md`](manuals/08-accounting-invoicing-and-payouts.md) | Reference | 2026-11-30 |
-| `MHD-MAN-09` | Manual 09: CRM, Inquiries, Outreach & Corporate Events | [`manuals/09-crm-inquiries-and-outreach.md`](manuals/09-crm-inquiries-and-outreach.md) | Reference | 2026-11-30 |
+| `MHD-MAN-07` | Manual 07: Anonymous Helpline, Learning Hub & AI Virtual Coordinator (`WP-31` & `WP-32`) | [`manuals/07-helpline-learning-hub-and-ai-coordinator.md`](manuals/07-helpline-learning-hub-and-ai-coordinator.md) | Reference | 2026-12-02 |
+| `MHD-MAN-08` | Manual 08: Accounting, Invoicing & Journal Mapping | [`manuals/08-accounting-invoicing-and-payouts.md`](manuals/08-accounting-invoicing-and-payouts.md) | Reference | 2026-12-02 |
+| `MHD-MAN-09` | Manual 09: CRM, Inquiries, Outreach & Corporate Events | [`manuals/09-crm-inquiries-and-outreach.md`](manuals/09-crm-inquiries-and-outreach.md) | Reference | 2026-12-02 |
 | `MHD-MAN-10` | Manual 10: SaaS Clients, Multi-Tenancy & Brand Onboarding | [`manuals/10-saas-clients-and-tenant-onboarding.md`](manuals/10-saas-clients-and-tenant-onboarding.md) | Reference | 2026-11-25 |
 | `MHD-MAN-11` | Manual 11: System Configurations & Technical Reference | [`manuals/11-configurations-and-reference.md`](manuals/11-configurations-and-reference.md) | Reference | 2026-12-02 |
 | `MHD-PER-01` | Persona Guide 01: Company & Branch Administrator | [`personas/01-company-and-branch-administrator.md`](personas/01-company-and-branch-administrator.md) | How-to guide | 2026-12-02 |
@@ -2082,6 +2082,9 @@ This is the master list of documents in this public knowledge base. IDs use the 
 | `MHD-DCK-1971` | Open an issued prescription from assigned Clinical history — Institutional counselor | [`decks/persona-features/1971-ihc-professional-open-an-issued-prescription-from-assigned-clinical-history.md`](decks/persona-features/1971-ihc-professional-open-an-issued-prescription-from-assigned-clinical-history.md) | Explanation | 2026-12-02 |
 
 | `MHD-WIK-01` | Wiki Home | [Wiki: Home](https://github.com/mykelu/mh-clinic-docs/wiki/Home) | Reference | 2026-11-29 |
+| `MHD-WIK-03` | Wiki Role Guides | [Wiki](https://github.com/mykelu/mh-clinic-docs/wiki/Role-Guides) | How-to guide | 2026-12-02 |
+| `MHD-WIK-10` | Wiki Case Manager and Safety Responder | [Wiki](https://github.com/mykelu/mh-clinic-docs/wiki/Case-Manager-and-Safety-Responder-Guide) | How-to guide | 2026-12-02 |
+| `MHD-WIK-12` | Wiki Client, Patient and Guardian | [Wiki](https://github.com/mykelu/mh-clinic-docs/wiki/Patient-and-Guardian-Guide) | How-to guide | 2026-12-02 |
 | `MHD-WIK-14` | Wiki FAQ and Troubleshooting | [Wiki: FAQ](https://github.com/mykelu/mh-clinic-docs/wiki/FAQ) | Reference | 2026-12-02 |
 | `MHD-WIK-19` | Wiki Changelog | [Wiki: Changelog](https://github.com/mykelu/mh-clinic-docs/wiki/Changelog) | Reference | 2026-12-02 |
 | `MHD-WIK-20` | Wiki Short Deck Library | [Wiki: Short-Deck-Library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) | Reference | 2026-12-02 |

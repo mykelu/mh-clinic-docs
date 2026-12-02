@@ -17,7 +17,20 @@ Staff standard operating procedures live in the internal operator documentation.
 ---
 
 
-[Process, flow and capture findings](PROCESS_FINDINGS.md) gives engineering and solutions teams the observed issues, evidence gaps and suggested follow-up. The library has checked **1,968 / 1,968** planned task paths. [Download the findings CSV](decks/persona-features/process-findings.csv).
+## Find a guide
+
+Start in the application where you do the work. Use the role shown in that application and choose the task and outcome you need.
+
+| Application | Where to start |
+| :--- | :--- |
+| Clinic | [Find your Clinic role](GETTING_STARTED.md#1-pick-your-path). If staff reviewed a guardian case, start with [guardian appointment and verification handoffs](personas/09-client-patient-and-guardian.md#checked-guardian-appointment-and-verification-handoffs). |
+| Accounting | [Check the grant for your selected Accounting book](manuals/08-accounting-invoicing-and-payouts.md#isolated-role-opening-journal-and-register-paths). Bookkeepers can start with [Preview an opening journal](decks/persona-features/0466-bookkeeper-preview-an-opening-journal-with-isolated-bookkeeper-access.md). |
+| CRM | [Check your standalone CRM workspace role](manuals/09-crm-inquiries-and-outreach.md). Managers can start with [Import a reviewed contact CSV](decks/persona-features/0421-crm-manager-import-the-ready-contact-row-from-a-reviewed-csv.md). |
+
+Use the [short deck library](decks/04-persona-feature-library.md) for any other checked path. Download and extract the repository to search the HTML library by application, role, task words, or document ID. Open `decks/persona-features/index.html` from the extracted folders.
+
+The library has checked **1,968 / 1,968** paths in the current plan for Clinic, Accounting and CRM. [Process, flow and capture findings](PROCESS_FINDINGS.md) gives Engineering and Solutions the observed issues, evidence gaps and suggested follow-up. A [sortable CSV](decks/persona-features/process-findings.csv) contains the same register.
+
 ## Contents
 
 - [Getting Started](GETTING_STARTED.md) · [Pagsisimula (Filipino / Taglish draft)](GETTING_STARTED_FIL.md)
@@ -44,7 +57,7 @@ Staff standard operating procedures live in the internal operator documentation.
 
 ### 1. Presentation Decks (`decks/`)
 
-For one persona and one task, start with the [Persona and Feature Short Deck Library](decks/04-persona-feature-library.md). It provides browser presentations, PDFs, editable PowerPoint files and Markdown, with an explicit tracker for missing screenshots and pending guides.
+For one persona and one task, start with the [Persona and Feature Short Deck Library](decks/04-persona-feature-library.md). It provides browser presentations, PDFs, editable PowerPoint files and Markdown, and a tracker for current coverage and formats. New paths can show pending status while they are being prepared.
 
 Clinic note guides separate saving a draft, saving changes, finalizing and appending a reasoned correction for six professional personas with authorized assignments. Each uses its own fictional appointment and saved version history; note finalization does not attest that a consultation occurred.
 
@@ -100,7 +113,7 @@ Twenty posting-rule guides separate unsaved proposals, saved drafts, below/at-th
 
 The simplified remittance uploads demonstrate retention; readable PDF contents are not illustrated.
 
-Three CRM Administrator controls reuse checked Manager-grant, reviewed-pair merge and declined-retention guides. The coverage map records these limited examples; other role combinations and outcomes remain pending.
+Three CRM Administrator controls reuse checked Manager-grant, reviewed-pair merge and declined-retention guides. The coverage map records these examples and their checked scope. Other combinations can be considered when a new workflow is identified.
 
 Seventeen CRM directory guides now cover fictional organization/contact creation, matching searches, empty-result recovery, directory-owner changes and Read-only boundaries. Exact standalone membership states are checked; the same peer account is used sequentially for Manager, Member and Read-only examples.
 

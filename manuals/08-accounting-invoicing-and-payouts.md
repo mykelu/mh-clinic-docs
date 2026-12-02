@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Scheduling & HMO Operations](02-scheduling-and-hmo-operations.md) · [BI & Reports](06-reporting-and-analytics-guide.md) · [Finance Persona Guide](../personas/08-hmo-billing-and-finance-officer.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-MAN-08` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-08` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -195,6 +195,12 @@ The separate Finance approver opens **Needs my approval**, expands **View journa
 Bookkeeper, Finance approver and Auditor each have a native **Posted journal register** guide with explicit 30 November 2026 boundaries. The current row identifies the existing posted fictional journal and its PHP 100.00 journal total. No register read changes the financial record. An earlier range is empty; restoring the date returns the same journal. Reversed dates clear the prior result and require a start on or before the end before a request is sent.
 
 Register row and empty-message close-ups use a separate exact-role fictional replay with matching dates, memo, amounts and query scope. Original full-context captures remain available. The account-filter example selects the fictional cash account and returns a journal that contains it. The displayed total belongs to the journal, not just the selected account’s lines, and is not an account balance. These paths do not demonstrate bank settlement, customer issuance or statutory filing. Earlier examples with ownership or combined grants remain distinct from these isolated-role captures.
+
+The opening journal passes between two separately authorized roles. Follow the step that matches your book grant.
+
+1. Bookkeeper · [Preview the opening journal](../decks/persona-features/0466-bookkeeper-preview-an-opening-journal-with-isolated-bookkeeper-access.md).
+2. Finance approver · [Approve the reviewed opening journal](../decks/persona-features/0471-finance-approver-approve-an-opening-journal-with-isolated-finance-approver-access.md).
+3. Bookkeeper · [Post the approved opening journal](../decks/persona-features/0472-bookkeeper-post-an-approved-opening-journal-with-isolated-bookkeeper-access.md).
 
 ## Five financial report types with isolated book access
 

@@ -23,7 +23,7 @@ The **Client, Patient & Authorized Guardian** (`PATIENT` / `GUARDIAN`) accesses 
 ### 2.1 Manage Appointments & Join Telehealth (`/client/[brand]`, `/client/[brand]/appointments/[appointmentId]/prepare`)
 1. View upcoming in-person and telehealth visits.
 2. Complete digital **Consent to Care** and **RA 10173 Privacy Notice** before the first session.
-3. Click **Join Telehealth** 10 minutes before the scheduled time; run the pre-call camera/mic check.
+3. Use the visit instructions from your clinic. The checked January 2027 pilot shows an unavailable notice for the native telehealth route. Contact the clinic to confirm how to attend. [Check the pilot notice](../decks/persona-features/0023-adult-client-not-available-in-the-january-2027-pilot.md).
 
 ### 2.2 Complete Pre-Visit Assessments (`/client/[brand]`)
 1. Open assigned **DSM-5-TR** / **PHQ-9** / **GAD-7** / **Pediatric** questionnaires prior to the visit.

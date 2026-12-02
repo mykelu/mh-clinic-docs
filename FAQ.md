@@ -65,8 +65,8 @@ Yes. Open the [Short Deck Library](decks/04-persona-feature-library.md), then se
 **How do I use the browser decks offline?**
 Download and extract the repository, then open `decks/persona-features/index.html`. Keep the extracted folders together so the presentation can load its screenshots.
 
-**Does every planned row already have a finished deck?**
-No. The library separates exported guides from paths that still need content review, screenshots or export checks. See the [coverage tracker](decks/persona-features/coverage.csv).
+**Does every path in the current plan have a finished deck?**
+Yes. The current plan has 1,968 checked paths across Clinic, Accounting and CRM. The [coverage tracker](decks/persona-features/coverage.csv) shows each task and its formats. Additional cases can be added to the plan as they are identified.
 
 **Why does a guide show a preview or an unavailable screen?**
 It documents the boundary shown by the application. Do not treat a preview as a live clinical service or an unavailable metric as zero; see the [Short Deck Library](decks/04-persona-feature-library.md).
@@ -1103,7 +1103,7 @@ The preview reads the saved targets for the selected brand and year. Close it to
 
 ## Where can engineering see confusing flows and missing variations?
 
-Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked ledger preserves all 1,020 checked decks’ process notes, while the coverage tracker keeps unverified candidates separate from confirmed defects.
+Use the [process findings register](PROCESS_FINDINGS.md) for observations, evidence, suggested actions and resolution status. Its linked observation ledger records one process note for each of the 1,968 checked guides in the current plan. The coverage tracker records task and export status.
 
 ## Does Review plan save a membership or grant benefits?
 

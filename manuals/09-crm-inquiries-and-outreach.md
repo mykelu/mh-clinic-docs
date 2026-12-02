@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Scheduling & HMO Operations](02-scheduling-and-hmo-operations.md) · [Front-Desk Guide](../personas/02-front-desk-coordinator.md) · [Case Manager Guide](../personas/07-case-manager-and-safety-responder.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-MAN-09` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-09` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -104,6 +104,12 @@ A separately scoped brand returns the instruction to ask the Clinic administrato
 The source-discovered Administrator controls now point to three existing checked tasks: [grant Manager access](../decks/persona-features/0072-crm-administrator-grant-manager-access-to-a-crm-workspace.md), [merge the reviewed contact pair](../decks/persona-features/0076-crm-administrator-merge-the-reviewed-crm-contact-pair.md) and [record a declined retention outcome](../decks/persona-features/0078-crm-administrator-record-a-declined-crm-retention-outcome.md). Their existing synthetic screenshots show the prepared inputs and corresponding roster, merge receipt or outcome history.
 
 These mappings reuse the specific illustrated task. They do not establish other access changes, Manager-role merges, unreviewed contact matching, completed disposition or deletion. The declined retention example leaves the contact active; legal and retention decisions still require your organization’s review with a lawyer or the Data Protection Officer.
+
+## Continue an Accounting party reference
+
+A CRM Administrator can [create a party reference](../decks/persona-features/0453-crm-administrator-create-a-fictional-accounting-party-reference-as-crm-administrator.md). Use a current reference for the intended workspace. An Accounting Bookkeeper with the selected book grant can [link the supplied reference to the receivable](../decks/persona-features/0618-bookkeeper-link-a-crm-party-to-the-selected-receivable.md) or [recover after a rejected reference](../decks/persona-features/0620-bookkeeper-recover-from-a-rejected-crm-party-reference.md).
+
+The two applications use separate synthetic examples. Confirm the company, workspace, recipient and book before the handoff.
 
 ## Standalone directory records, search and ownership
 

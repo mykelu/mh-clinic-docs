@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026 — Guide navigation and access
+
+Wiki revision `1e0299be6457aeccbd5c0638a1888156ab052327`.
+
+- Added application and role entry points and search by multiple words or exact document ID.
+- Aligned the FAQs and library with all 1,968 planned guides. Clarified the account shown in gallery captures and the prerequisites for guardian access, video visits, risk triage and the helpline desk.
+- Updated the PDF checker to read literal hyphens in wrapped titles. The GCP checker passed all 1,968 guides and all 8,024 reviewed screenshot files.
+
 ## 2 December 2026: Institutional prescription handoffs
 
 Wiki revision `d9c6aec7774b1f807b11776ec23aae2c063b923f`.

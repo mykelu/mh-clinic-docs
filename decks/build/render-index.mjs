@@ -2,9 +2,18 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 const root=path.resolve(process.argv[2]||'.');
 const dir=path.join(root,'decks/persona-features');
-const revised=JSON.parse(await fs.readFile(path.join(dir,'catalogue.json'),'utf8')).revised||'29 November 2026';
+const catalogue=JSON.parse(await fs.readFile(path.join(dir,'catalogue.json'),'utf8'));
+const revised=catalogue.revised||'29 November 2026';
 const coverage=JSON.parse(await fs.readFile(path.join(dir,'coverage.json'),'utf8'));
 const generated=JSON.parse(await fs.readFile(path.join(dir,'generated.json'),'utf8'));
+const pending=coverage.filter(row=>!row.exported).length;
+const count=value=>value.toLocaleString('en-US');
+const coverageSummary=pending
+ ? `${count(generated.length)} of ${count(coverage.length)} planned paths are available as short decks. ${count(pending)} still need review, screenshots or exports.`
+ : `All ${count(coverage.length)} paths in the current plan are available as short decks.`;
+const statusFilter=pending
+ ? '<label>Show<select id="status"><option value="exported">Exported guides</option><option value="">All planned paths</option><option value="pending">Capture or export pending</option></select></label>'
+ : '';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const heads=['id','persona_name','application','area','feature','route','variant','screenshot_status','missing_phases','exported'];
 const csv=v=>'"'+String(Array.isArray(v)?v.join('; '):v??'').replaceAll('"','""')+'"';
@@ -29,7 +38,7 @@ Choose a short guide for one persona, task and outcome. Each exported guide has 
 
 ## Coverage and completion
 
-This is an expanding library. **${generated.length} short decks are exported in four formats.** The current authoring plan lists **${coverage.length} persona/task paths**. This source-derived plan still requires content and access review for pending rows. A planned row is not a completed guide. The coverage files identify missing entry, form or result screenshots. New paths may be added when another meaningful user choice is identified.
+${coverageSummary} The coverage files track the steps and screenshots for each path. New workflows can be added when another meaningful user choice is identified.
 
 A separate deck is planned when a persona, task, access boundary or outcome changes the instructions. Arbitrary dates and record IDs are examples within a path. The route shown in each guide is a workspace pattern, not a public login address. Open the workspace supplied by your organization.
 
@@ -66,6 +75,35 @@ Keep screenshot captures, content review and export verification separate. Befor
 // Deck rows are relative to this hub rather than the nested guide directory.
 hub=hub.replace(/\]\((\d{4}-[^)]+\.md)\)/g,'](persona-features/$1)').replace(/\]\(formats\//g,'](persona-features/formats/');
 await fs.writeFile(path.join(root,'decks/04-persona-feature-library.md'),hub);
-const data=JSON.stringify(coverage).replaceAll('<','\\u003c');
-await fs.writeFile(path.join(dir,'index.html'),`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MH-Clinic short deck library</title><style>*{box-sizing:border-box}body{font:17px/1.5 Arial,sans-serif;color:#132b3b;background:#f6f8fa;max-width:1280px;margin:auto;padding:24px}a{color:#12685f}header{border-bottom:3px solid #12685f}h1{font-size:36px;line-height:1.15}.filters{display:flex;flex-wrap:wrap;gap:16px;padding:24px 0}label{display:grid;gap:6px}input,select{font:inherit;padding:10px;min-height:44px;max-width:100%}input{min-width:250px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px}article{background:white;border:1px solid #cad6df;border-radius:10px;padding:20px}h2{font-size:22px;line-height:1.25}.meta{font-size:14px;color:#43596b}.pending{border-left:4px solid #98642b;padding-left:12px}.formats{display:flex;flex-wrap:wrap;gap:14px}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a75716;outline-offset:3px}code{overflow-wrap:anywhere}footer{margin-top:36px;border-top:1px solid #cad6df;padding-top:16px}@media print{.filters{display:none}}</style></head><body><header><p>MHD-REF-08 · MH-Clinic · ${revised} · Fictional training examples</p><h1>One persona. One task. One short deck.</h1><p>${generated.length} exported guides in Markdown, HTML, PDF and editable PowerPoint. ${coverage.length} paths in the current authoring plan.</p><p><a href="../04-persona-feature-library.md">Library notes</a> · <a href="coverage.csv">Coverage CSV</a> · <a href="screenshots.html">Screenshot gallery</a> · <a href="../../README.md">Knowledge base</a></p></header><p>Download and extract the repository to browse HTML offline. Planned paths remain visible until their screenshots and exports are complete. Access depends on your actual permissions and assignment.</p><form class="filters" onsubmit="return false"><label>Find a task<input id="query" type="search" placeholder="Search a feature or workspace"></label><label>Persona<select id="persona"><option value="">All personas</option></select></label><label>Application<select id="application"><option value="">All applications</option></select></label><label>Show<select id="status"><option value="exported">Exported guides</option><option value="">All planned paths</option><option value="pending">Capture or export pending</option></select></label></form><p id="count" role="status" aria-live="polite"></p><main id="cards" class="cards"></main><footer>Public demonstrations using synthetic data. A captured click does not prove success. Only the Product Owner approves and merges changes.</footer><script>const rows=${data};const by=id=>document.getElementById(id);const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const [id,key] of [['persona','persona_name'],['application','application']])for(const value of [...new Set(rows.map(r=>r[key]))].sort()){const o=document.createElement('option');o.value=o.textContent=value;by(id).append(o)}function render(){const query=by('query').value.toLowerCase();const visible=rows.filter(r=>(!by('persona').value||r.persona_name===by('persona').value)&&(!by('application').value||r.application===by('application').value)&&(!by('status').value||(by('status').value==='exported'?r.exported:!r.exported))&&[r.feature,r.area,r.route,r.persona_name].join(' ').toLowerCase().includes(query));by('count').textContent=visible.length+' matching paths'+(!visible.length&&by('status').value==='exported'?'. Choose All planned paths to see pending guides.':'');by('cards').innerHTML=visible.map(r=>{const name=r.file?.split('/').pop().replace(/\\.md$/,'');return '<article><p class="meta">'+escape(r.application)+' · '+escape(r.persona_name)+'</p><h2>'+escape(r.feature)+'</h2><p>'+escape(r.area)+'</p><p class="meta">Workspace: <code>'+escape(r.route)+'</code></p>'+(r.exported?'<p class="formats"><a href="'+name+'.md">Markdown</a><a href="formats/'+name+'.html">HTML</a><a href="formats/'+name+'.pdf">PDF</a><a href="formats/'+name+'.pptx">PowerPoint</a></p>':'<p class="pending">'+(r.missing_phases.length?'Screenshot capture pending: '+escape(r.missing_phases.join(', '))+'. ':'')+'Authoring or export review pending.</p>')+'</article>'}).join('')}document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',render));render();</script></body></html>`);
+const identity=row=>JSON.stringify([row.application,row.persona,row.route,row.feature,row.variant]);
+const contexts=new Map(catalogue.decks.map(row=>[identity(row),[row.scope,row.result].filter(Boolean).join(' ')]));
+const searchableRows=coverage.map(row=>({...row,context:contexts.get(identity(row))}));
+const data=JSON.stringify(searchableRows).replaceAll('<','\\u003c');
+await fs.writeFile(path.join(dir,'index.html'),`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MH-Clinic short deck library</title><style>*{box-sizing:border-box}body{font:17px/1.5 Arial,sans-serif;color:#132b3b;background:#f6f8fa;max-width:1280px;margin:auto;padding:24px}a{color:#12685f}header{border-bottom:3px solid #12685f}h1{font-size:36px;line-height:1.15}.filters{display:flex;flex-wrap:wrap;gap:16px;padding:24px 0}label{display:grid;gap:6px;min-width:0;max-width:100%}input,select{font:inherit;padding:10px;min-height:44px;min-width:0;max-width:100%}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px}article{background:white;border:1px solid #cad6df;border-radius:10px;padding:20px}h2{font-size:22px;line-height:1.25}.meta{font-size:14px;color:#43596b}.pending{border-left:4px solid #98642b;padding-left:12px}.formats{display:flex;flex-wrap:wrap;gap:14px}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a75716;outline-offset:3px}code{overflow-wrap:anywhere}footer{margin-top:36px;border-top:1px solid #cad6df;padding-top:16px}@media print{.filters{display:none}}</style></head><body><header><p>MHD-REF-08 · MH-Clinic · ${revised} · Fictional training examples</p><h1>One persona. One task. One short deck.</h1><p>${coverageSummary} Formats include Markdown, HTML, PDF and editable PowerPoint.</p><p><a href="../04-persona-feature-library.md">Library notes</a> · <a href="coverage.csv">Coverage CSV</a> · <a href="screenshots.html">Screenshot gallery</a> · <a href="../../README.md">Knowledge base</a></p></header><p>Download and extract the repository to browse HTML offline. Search by feature, workspace or role. Access depends on your actual permissions and assignment.</p><form class="filters" onsubmit="return false"><label>Find a task<input id="query" type="search" placeholder="Search a feature or workspace"></label><label>Persona<select id="persona"><option value="">All personas</option></select></label><label>Application<select id="application"><option value="">All applications</option></select></label>${statusFilter}</form><p id="count" role="status" aria-live="polite"></p><main id="cards" class="cards"></main><footer>Public demonstrations using synthetic data. A captured click does not prove success. Only the Product Owner approves and merges changes.</footer><script>const rows=${data};const by=id=>document.getElementById(id);const escape=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));for(const [id,key] of [['persona','persona_name'],['application','application']])for(const value of [...new Set(rows.map(r=>r[key]))].sort()){const o=document.createElement('option');o.value=o.textContent=value;by(id).append(o)}
+const tokens=text=>text.toLowerCase().match(/[\\p{L}\\p{N}]+/gu)??[];
+const searchable=rows.map(row=>({
+ row,
+ text:tokens([row.feature,row.area,row.route,row.persona_name,row.context].join(' ')).join(' ')
+}));
+function render(){
+ const input=by('query').value.trim().toLowerCase();
+ const documentId=/^mhd-dck-\\d+$/.test(input);
+ const query=tokens(input);
+ const persona=by('persona').value;
+ const application=by('application').value;
+ const status=by('status')?.value;
+ const matches=searchable.filter(({row,text})=>
+   (!persona||row.persona_name===persona)&&
+   (!application||row.application===application)&&
+   (documentId?row.id?.toLowerCase()===input:query.every(term=>text.includes(term)))
+ ).map(({row})=>row);
+ const visible=matches.filter(row=>!status||(status==='exported'?row.exported:!row.exported));
+ if(visible.length){
+   by('count').textContent=visible.length.toLocaleString('en-US')+(visible.length===1?' matching path':' matching paths');
+ }else if(status==='exported'&&matches.some(row=>!row.exported)){
+   by('count').textContent='Matching paths are pending. Choose All planned paths to see them.';
+ }else{
+   by('count').textContent='No matching guides. Try fewer words or clear a filter.';
+ }
+ by('cards').innerHTML=visible.map(r=>{const name=r.file?.split('/').pop().replace(/\\.md$/,'');return '<article><p class="meta">'+escape(r.application)+' · '+escape(r.persona_name)+'</p><h2>'+escape(r.feature)+'</h2><p>'+escape(r.area)+'</p><p class="meta">Workspace: <code>'+escape(r.route)+'</code></p>'+(r.exported?'<p class="formats"><a href="'+name+'.md">Markdown</a><a href="formats/'+name+'.html">HTML</a><a href="formats/'+name+'.pdf">PDF</a><a href="formats/'+name+'.pptx">PowerPoint</a></p>':'<p class="pending">'+(r.missing_phases.length?'Screenshot capture pending: '+escape(r.missing_phases.join(', '))+'. ':'')+'Authoring or export review pending.</p>')+'</article>'}).join('')}document.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',render));render();</script></body></html>`);
 console.log(JSON.stringify({exported:generated.length,planned:coverage.length}));
