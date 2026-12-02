@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Counselor and Coach appointment certificate paths
+
+- Added 8 guides showing the served-visit prerequisite, unsigned draft, and signing verification requirement for 2 roles.
+- Coverage is 1,480 of 1,886 checked paths, with 406 pending. The findings register contains 150 entries.
+
 ## 2 December 2026: Independent certificate issuance and verification
 
 - Added 10 guides showing appointment certificate issuance, printing, and verification for 2 independently issuing roles.

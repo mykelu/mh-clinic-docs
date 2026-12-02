@@ -33856,6 +33856,190 @@
     "exported": true
   },
   {
+    "plan_key": "7517713fec1e15070354",
+    "id": "MHD-DCK-1476",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check when appointment certificate drafting becomes available",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1476-counselor-check-when-appointment-certificate-drafting-becomes-available.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e3ee0f9a298ab8340d64",
+    "id": "MHD-DCK-1477",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save and reopen an unsigned appointment certificate draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1477-counselor-save-and-reopen-an-unsigned-appointment-certificate-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2f698489edd9f0d02632",
+    "id": "MHD-DCK-1478",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the MFA requirement for signing an appointment certificate",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1478-counselor-check-the-mfa-requirement-for-signing-an-appointment-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "66371581dbbd002e3a2a",
+    "id": "MHD-DCK-1479",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check when appointment certificate drafting becomes available",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1479-coach-check-when-appointment-certificate-drafting-becomes-available.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "96131ed7f57b0eb80a1f",
+    "id": "MHD-DCK-1480",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Save and reopen an unsigned appointment certificate draft",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1480-coach-save-and-reopen-an-unsigned-appointment-certificate-draft.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e8b99c664f40ec4b3b69",
+    "id": "MHD-DCK-1481",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the MFA requirement for signing an appointment certificate",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1481-coach-check-the-mfa-requirement-for-signing-an-appointment-certificate.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "25bdf7febda75b6230b9",
+    "id": "MHD-DCK-1482",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Follow the certificate signing MFA link when setup does not open",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1482-counselor-follow-the-certificate-signing-mfa-link-when-setup-does-not-open.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fc37127f14813628af13",
+    "id": "MHD-DCK-1483",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Follow the certificate signing MFA link when setup does not open",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1483-coach-follow-the-certificate-signing-mfa-link-when-setup-does-not-open.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -37226,33 +37410,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7e925464b48d5db12b29",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save certificate draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -43025,33 +43182,6 @@
     "area": "Professional and clinical work",
     "feature": "Sign group chart — Group session chart",
     "route": "/professional/appointments/[appointmentId]/group-chart",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d137cb3f1778c3b9797e",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save certificate draft — Session notes",
-    "route": "/professional/appointments/[appointmentId]/notes",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

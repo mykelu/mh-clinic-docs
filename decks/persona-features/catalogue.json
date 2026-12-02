@@ -71232,6 +71232,230 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You issued this certificate and have current signing verification."
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1476",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes",
+        "Check the visit outcome",
+        "Locate Consultation certificates"
+      ],
+      "steps": [
+        "Open Session notes for the assigned visit. Before the visit is recorded as served, the checked page has no Consultation certificates section.",
+        "Confirm the visit shows the served outcome in Consultations to attest.",
+        "Reopen Session notes and look for Consultation certificates."
+      ],
+      "result": "The Consultation certificates section appeared after the checked visit was recorded as served.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned appointment in the checked workspace."
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1477",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the draft form",
+        "Save certificate draft",
+        "Reopen the saved revision"
+      ],
+      "steps": [
+        "In Consultation certificates, choose Prepare a certificate draft.",
+        "Choose the certificate type and enter the title and text for the draft. Select Save certificate draft.",
+        "Open the exact saved certificate and check the revision shown."
+      ],
+      "result": "The checked revision remained an unsigned draft after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned visit that is recorded as served and can open its Consultation certificates section."
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1478",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement for signing an appointment certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Review the exact saved revision",
+        "Check what happens when you sign",
+        "Locate Complete signing MFA"
+      ],
+      "steps": [
+        "Open the saved certificate and select Review certificate issuance.",
+        "The checked account tried to sign without MFA enrolled and saw Complete MFA enrollment before signing.",
+        "Clinic offers Complete signing MFA. See the separate MFA link guide for the checked destination."
+      ],
+      "result": "Signing was refused and the checked certificate stayed unsigned. Clinic offered Complete signing MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an unsigned appointment certificate draft. The synthetic account used for this guide has no enrolled MFA factor."
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1479",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Session notes",
+        "Check the visit outcome",
+        "Locate Consultation certificates"
+      ],
+      "steps": [
+        "Open Session notes for the assigned visit. Before the visit is recorded as served, the checked page has no Consultation certificates section.",
+        "Confirm the visit shows the served outcome in Consultations to attest.",
+        "Reopen Session notes and look for Consultation certificates."
+      ],
+      "result": "The Consultation certificates section appeared after the checked visit was recorded as served.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned appointment in the checked workspace."
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1480",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the draft form",
+        "Save certificate draft",
+        "Reopen the saved revision"
+      ],
+      "steps": [
+        "In Consultation certificates, choose Prepare a certificate draft.",
+        "Choose the certificate type and enter the title and text for the draft. Select Save certificate draft.",
+        "Open the exact saved certificate and check the revision shown."
+      ],
+      "result": "The checked revision remained an unsigned draft after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an assigned visit that is recorded as served and can open its Consultation certificates section."
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1481",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement for signing an appointment certificate",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Review the exact saved revision",
+        "Check what happens when you sign",
+        "Locate Complete signing MFA"
+      ],
+      "steps": [
+        "Open the saved certificate and select Review certificate issuance.",
+        "The checked account tried to sign without MFA enrolled and saw Complete MFA enrollment before signing.",
+        "Clinic offers Complete signing MFA. See the separate MFA link guide for the checked destination."
+      ],
+      "result": "Signing was refused and the checked certificate stayed unsigned. Clinic offered Complete signing MFA.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You have an unsigned appointment certificate draft. The synthetic account used for this guide has no enrolled MFA factor."
+    },
+    {
+      "key": "appointment-certificate-signing-handoff-1482",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Follow the certificate signing MFA link when setup does not open",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the signing message",
+        "Select Complete signing MFA",
+        "Check the destination"
+      ],
+      "steps": [
+        "Confirm the review shows Complete MFA enrollment before signing.",
+        "Open the in-context link beside the signing message.",
+        "The checked account returned to My schedule. Ask your support team for the MFA route available to your account if this happens."
+      ],
+      "result": "The link returned to My schedule without opening MFA enrollment. The checked certificate remained unsigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You tried to sign an unsigned appointment certificate without an enrolled MFA factor."
+    },
+    {
+      "key": "appointment-certificate-signing-handoff-1483",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Follow the certificate signing MFA link when setup does not open",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the signing message",
+        "Select Complete signing MFA",
+        "Check the destination"
+      ],
+      "steps": [
+        "Confirm the review shows Complete MFA enrollment before signing.",
+        "Open the in-context link beside the signing message.",
+        "The checked account returned to My schedule. Ask your support team for the MFA route available to your account if this happens."
+      ],
+      "result": "The link returned to My schedule without opening MFA enrollment. The checked certificate remained unsigned.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You tried to sign an unsigned appointment certificate without an enrolled MFA factor."
     }
   ],
   "revised": "2 December 2026"

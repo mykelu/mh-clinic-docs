@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1472 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1480 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -20609,6 +20609,118 @@
       "walkthrough_steps": "Open Certificate verification and find Client permission recorded for the intended recipient. | Enter your full account name, type PUBLISH VERIFICATION, and select Sign and issue link. | Read the validity window. The checked verification page shows Valid issuance.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1475-psychiatrist-sign-and-issue-a-verification-link-for-your-issued-certificate.md"
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1476",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "variant": "review",
+      "observation_type": "Verified appointment certificate availability or signing boundary",
+      "recorded_context_and_limits": "You have an assigned appointment in the checked workspace.",
+      "checked_expected_result": "The Consultation certificates section appeared after the checked visit was recorded as served.",
+      "walkthrough_steps": "Open Session notes for the assigned visit. Before the visit is recorded as served, the checked page has no Consultation certificates section. | Confirm the visit shows the served outcome in Consultations to attest. | Reopen Session notes and look for Consultation certificates.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1476-counselor-check-when-appointment-certificate-drafting-becomes-available.md"
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1477",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "variant": "action",
+      "observation_type": "Verified appointment certificate availability or signing boundary",
+      "recorded_context_and_limits": "You have an assigned visit that is recorded as served and can open its Consultation certificates section.",
+      "checked_expected_result": "The checked revision remained an unsigned draft after reload.",
+      "walkthrough_steps": "In Consultation certificates, choose Prepare a certificate draft. | Choose the certificate type and enter the title and text for the draft. Select Save certificate draft. | Open the exact saved certificate and check the revision shown.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1477-counselor-save-and-reopen-an-unsigned-appointment-certificate-draft.md"
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1478",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement for signing an appointment certificate",
+      "variant": "review",
+      "observation_type": "Verified appointment certificate availability or signing boundary",
+      "recorded_context_and_limits": "You have an unsigned appointment certificate draft. The synthetic account used for this guide has no enrolled MFA factor.",
+      "checked_expected_result": "Signing was refused and the checked certificate stayed unsigned. Clinic offered Complete signing MFA.",
+      "walkthrough_steps": "Open the saved certificate and select Review certificate issuance. | The checked account tried to sign without MFA enrolled and saw Complete MFA enrollment before signing. | Clinic offers Complete signing MFA. See the separate MFA link guide for the checked destination.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1478-counselor-check-the-mfa-requirement-for-signing-an-appointment-certificate.md"
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1479",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check when appointment certificate drafting becomes available",
+      "variant": "review",
+      "observation_type": "Verified appointment certificate availability or signing boundary",
+      "recorded_context_and_limits": "You have an assigned appointment in the checked workspace.",
+      "checked_expected_result": "The Consultation certificates section appeared after the checked visit was recorded as served.",
+      "walkthrough_steps": "Open Session notes for the assigned visit. Before the visit is recorded as served, the checked page has no Consultation certificates section. | Confirm the visit shows the served outcome in Consultations to attest. | Reopen Session notes and look for Consultation certificates.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1479-coach-check-when-appointment-certificate-drafting-becomes-available.md"
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1480",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Save and reopen an unsigned appointment certificate draft",
+      "variant": "action",
+      "observation_type": "Verified appointment certificate availability or signing boundary",
+      "recorded_context_and_limits": "You have an assigned visit that is recorded as served and can open its Consultation certificates section.",
+      "checked_expected_result": "The checked revision remained an unsigned draft after reload.",
+      "walkthrough_steps": "In Consultation certificates, choose Prepare a certificate draft. | Choose the certificate type and enter the title and text for the draft. Select Save certificate draft. | Open the exact saved certificate and check the revision shown.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1480-coach-save-and-reopen-an-unsigned-appointment-certificate-draft.md"
+    },
+    {
+      "key": "certificate-appointment-draft-and-signing-boundary-1481",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check the MFA requirement for signing an appointment certificate",
+      "variant": "review",
+      "observation_type": "Verified appointment certificate availability or signing boundary",
+      "recorded_context_and_limits": "You have an unsigned appointment certificate draft. The synthetic account used for this guide has no enrolled MFA factor.",
+      "checked_expected_result": "Signing was refused and the checked certificate stayed unsigned. Clinic offered Complete signing MFA.",
+      "walkthrough_steps": "Open the saved certificate and select Review certificate issuance. | The checked account tried to sign without MFA enrolled and saw Complete MFA enrollment before signing. | Clinic offers Complete signing MFA. See the separate MFA link guide for the checked destination.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1481-coach-check-the-mfa-requirement-for-signing-an-appointment-certificate.md"
+    },
+    {
+      "key": "appointment-certificate-signing-handoff-1482",
+      "persona": "Counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Follow the certificate signing MFA link when setup does not open",
+      "variant": "review",
+      "observation_type": "Verified MFA handoff outcome",
+      "recorded_context_and_limits": "You tried to sign an unsigned appointment certificate without an enrolled MFA factor.",
+      "checked_expected_result": "The link returned to My schedule without opening MFA enrollment. The checked certificate remained unsigned.",
+      "walkthrough_steps": "Confirm the review shows Complete MFA enrollment before signing. | Open the in-context link beside the signing message. | The checked account returned to My schedule. Ask your support team for the MFA route available to your account if this happens.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1482-counselor-follow-the-certificate-signing-mfa-link-when-setup-does-not-open.md"
+    },
+    {
+      "key": "appointment-certificate-signing-handoff-1483",
+      "persona": "Coach",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Follow the certificate signing MFA link when setup does not open",
+      "variant": "review",
+      "observation_type": "Verified MFA handoff outcome",
+      "recorded_context_and_limits": "You tried to sign an unsigned appointment certificate without an enrolled MFA factor.",
+      "checked_expected_result": "The link returned to My schedule without opening MFA enrollment. The checked certificate remained unsigned.",
+      "walkthrough_steps": "Confirm the review shows Complete MFA enrollment before signing. | Open the in-context link beside the signing message. | The checked account returned to My schedule. Ask your support team for the MFA route available to your account if this happens.",
+      "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
+      "deck": "decks/persona-features/1483-coach-follow-the-certificate-signing-mfa-link-when-setup-does-not-open.md"
     }
   ]
 }

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,472 / 1,880 checked task paths (78.3%)**, 6,273 reviewed images and 408 pending Clinic candidates. Use the [1,472-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,480 / 1,886 checked task paths (78.5%)**, 6,306 reviewed images and 406 pending Clinic candidates. Use the [1,480-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -169,6 +169,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-147](#f-147) | Certificate verification link appeared only for the checked issuer | Verified role boundary · Clinical Solutions and Documentation | Low |
 | [F-148](#f-148) | Independent certificate draft confirmation refers to sharing | Observed · Clinical Solutions and Engineering | Low |
 | [F-149](#f-149) | Full-width certificate status captures rendered with very small text | Fixed in guide · Documentation | Low |
+| [F-150](#f-150) | Certificate signing MFA link returned both checked accounts to My schedule | Observed · Identity and Clinical Solutions | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -392,7 +393,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 408 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 406 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1959,6 +1960,18 @@ Reader or process impact. Readers could miss the confirmation that issuance succ
 Suggested next action. Use the focused capture of each complete status message. Check it in the browser and in the slide export before publishing.
 
 [Focused signing confirmation](assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-signed-certificate-2026-12-02.png) · [Focused permission status](assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-issuer-sees-permission-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification).
+
+### F-150
+
+**Certificate signing MFA link returned both checked accounts to My schedule** · Observed · Identity and Clinical Solutions. Suggested priority Medium.
+
+Observed. The checked Counselor and Coach could save and reopen an unsigned appointment certificate. Both saw Complete MFA enrollment before signing and Complete signing MFA. The link returned each account to My schedule without opening MFA enrollment. Clinical history showed Enable signing and verify MFA for the checked Counselor. The checked Coach did not see that action.
+
+Reader or process impact. The in-context link leaves the professional away from the unsigned certificate without completing the required MFA enrollment. The nearby recovery action also differs by role.
+
+Suggested next action. Route eligible accounts to actual MFA enrollment or show the precise prerequisite and supported recovery route. Give the professional a clear way to return to the exact unsigned certificate.
+
+[Coach appointment MFA link](assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-complete-signing-mfa-2026-12-02.png) · [Coach returned to My schedule](assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-coach-signing-handoff-destination-2026-12-02.png) · [Counselor Clinical history recovery](assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-history-signing-recovery-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-counselor-and-coach-appointment-certificate-paths).
 
 ## 4. Record findings during every remaining walkthrough
 

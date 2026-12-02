@@ -13739,6 +13739,44 @@
         "variant": "action"
       },
       "reason": "The exact role independently issued the source certificate and completed the illustrated verification action."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7e925464b48d5db12b29",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save certificate draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save and reopen an unsigned appointment certificate draft",
+        "variant": "action"
+      },
+      "reason": "The exact role saved and reopened the appointment certificate draft. Signing is tracked as a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d137cb3f1778c3b9797e",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save certificate draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Save and reopen an unsigned appointment certificate draft",
+        "variant": "action"
+      },
+      "reason": "The exact role saved and reopened the appointment certificate draft. Signing is tracked as a separate task."
     }
   ]
 }

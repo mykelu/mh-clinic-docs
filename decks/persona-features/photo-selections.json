@@ -181308,5 +181308,935 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-notes-before-completion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5c179313b99d813a866215bc4c013e4e992af6c8e5cdb2780e2397fbf4f73670",
+    "alt": "Session notes before the appointment is recorded as served",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 1
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-visit-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d4520e59f038bcae29af9039adb42ad095546e0235b8122bf87778be269d78aa",
+    "alt": "Current outcome: served",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 2
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-certificate-panel-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dfb4d76efb1add052c33631110ce592910f89e9594332350ee2a95f2861ba50a",
+    "alt": "Consultation certificates",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 3
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-prepare-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d0e86fa4ffa4fd82452587db91afb1eb3f266da7be07799e4c83a0e0f49f1219",
+    "alt": "Prepare a certificate draft",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 1
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-save-certificate-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8dc3003eeeed1c580a691c495956b92974ae03f0be4458074b8ae272585325d7",
+    "alt": "Save certificate draft",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-opened-revision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c5a067b808944d487ff3836b60f68b8563b5c2f2b2b8d1256d88a410d0234675",
+    "alt": "Synthetic consultation certificate for training, revision 1",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-save-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1ed8d1895ae3a7383f49c5f2721fde7fc04bdb483bb372bc1ff1966441899e08",
+    "alt": "Draft saved. Open its exact revision before sharing.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-draft-listed-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "66face96b902d5fc85be3f41c64b141fa58e9d33282eced3f82024e96dff69d7",
+    "alt": "The saved fictional certificate revision after reload",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-separate-issue-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "965b575b397a4365d725befce0009e86c8176a91d87b9bc42c6f657555157bf1",
+    "alt": "Review certificate issuance",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 1
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-signing-refused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f33c192ec9887e32c06ed2ee3bb97bb975d7b1399d0a0d4c3e7af7da12c901a5",
+    "alt": "Complete MFA enrollment before signing.",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 2
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-complete-signing-mfa-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fe976e7c57eae14c269a56e73b0558e6eb495823495b79d063d1189fbecd79cb",
+    "alt": "Complete signing MFA",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 3
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-sign-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddc17f10c5ab289e6c5a3b469309e30b2850b3bc66b231698d88c717758b6db2",
+    "alt": "Sign and issue certificate",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9b2bc3039ed41fcbee4fd60fa2ff2f1b1a441ed56aad77ff20363e1f824009de",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-history-signing-recovery-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "526f7df4abb18a4bdb75af3362bdd7d80ead1d0e99186c27681d55ef02c57b33",
+    "alt": "Enable signing and verify MFA",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-notes-before-completion-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5c179313b99d813a866215bc4c013e4e992af6c8e5cdb2780e2397fbf4f73670",
+    "alt": "Session notes before the appointment is recorded as served",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 1
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-visit-served-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f79fb3e246c414807502f2df94e67aad1c83f31fd60437e477f41d5416575162",
+    "alt": "Current outcome: served",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 2
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-certificate-panel-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dfb4d76efb1add052c33631110ce592910f89e9594332350ee2a95f2861ba50a",
+    "alt": "Consultation certificates",
+    "guide_features": [
+      "Check when appointment certificate drafting becomes available"
+    ],
+    "guide_steps": {
+      "Check when appointment certificate drafting becomes available": 3
+    },
+    "guide_phases": {
+      "Check when appointment certificate drafting becomes available": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-prepare-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d0e86fa4ffa4fd82452587db91afb1eb3f266da7be07799e4c83a0e0f49f1219",
+    "alt": "Prepare a certificate draft",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 1
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-save-certificate-draft-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8dc3003eeeed1c580a691c495956b92974ae03f0be4458074b8ae272585325d7",
+    "alt": "Save certificate draft",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 2
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-opened-revision-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c5a067b808944d487ff3836b60f68b8563b5c2f2b2b8d1256d88a410d0234675",
+    "alt": "Synthetic consultation certificate for training, revision 1",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 3
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-save-confirmation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1ed8d1895ae3a7383f49c5f2721fde7fc04bdb483bb372bc1ff1966441899e08",
+    "alt": "Draft saved. Open its exact revision before sharing.",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-draft-listed-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "66face96b902d5fc85be3f41c64b141fa58e9d33282eced3f82024e96dff69d7",
+    "alt": "The saved fictional certificate revision after reload",
+    "guide_features": [
+      "Save and reopen an unsigned appointment certificate draft"
+    ],
+    "guide_steps": {
+      "Save and reopen an unsigned appointment certificate draft": 0
+    },
+    "guide_phases": {
+      "Save and reopen an unsigned appointment certificate draft": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-separate-issue-control-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "965b575b397a4365d725befce0009e86c8176a91d87b9bc42c6f657555157bf1",
+    "alt": "Review certificate issuance",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 1
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-signing-refused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f33c192ec9887e32c06ed2ee3bb97bb975d7b1399d0a0d4c3e7af7da12c901a5",
+    "alt": "Complete MFA enrollment before signing.",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 2
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-complete-signing-mfa-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fe976e7c57eae14c269a56e73b0558e6eb495823495b79d063d1189fbecd79cb",
+    "alt": "Complete signing MFA",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 3
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-sign-certificate-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ddc17f10c5ab289e6c5a3b469309e30b2850b3bc66b231698d88c717758b6db2",
+    "alt": "Sign and issue certificate",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "appointment certificate drafting and signing access, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9b2bc3039ed41fcbee4fd60fa2ff2f1b1a441ed56aad77ff20363e1f824009de",
+    "alt": "Clinical history",
+    "guide_features": [
+      "Check the MFA requirement for signing an appointment certificate"
+    ],
+    "guide_steps": {
+      "Check the MFA requirement for signing an appointment certificate": 0
+    },
+    "guide_phases": {
+      "Check the MFA requirement for signing an appointment certificate": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-signing-refused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate signing MFA handoff, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f33c192ec9887e32c06ed2ee3bb97bb975d7b1399d0a0d4c3e7af7da12c901a5",
+    "alt": "Complete MFA enrollment before signing.",
+    "guide_features": [
+      "Follow the certificate signing MFA link when setup does not open"
+    ],
+    "guide_steps": {
+      "Follow the certificate signing MFA link when setup does not open": 1
+    },
+    "guide_phases": {
+      "Follow the certificate signing MFA link when setup does not open": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-complete-signing-mfa-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate signing MFA handoff, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fe976e7c57eae14c269a56e73b0558e6eb495823495b79d063d1189fbecd79cb",
+    "alt": "Complete signing MFA",
+    "guide_features": [
+      "Follow the certificate signing MFA link when setup does not open"
+    ],
+    "guide_steps": {
+      "Follow the certificate signing MFA link when setup does not open": 2
+    },
+    "guide_phases": {
+      "Follow the certificate signing MFA link when setup does not open": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-signing-handoff-destination-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate signing MFA handoff, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bc238d08eaa666352ac6cb0292348657843286ec7083fecb1c79c635a79bf26c",
+    "alt": "My schedule",
+    "guide_features": [
+      "Follow the certificate signing MFA link when setup does not open"
+    ],
+    "guide_steps": {
+      "Follow the certificate signing MFA link when setup does not open": 3
+    },
+    "guide_phases": {
+      "Follow the certificate signing MFA link when setup does not open": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-coach-signing-refused-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate signing MFA handoff, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f33c192ec9887e32c06ed2ee3bb97bb975d7b1399d0a0d4c3e7af7da12c901a5",
+    "alt": "Complete MFA enrollment before signing.",
+    "guide_features": [
+      "Follow the certificate signing MFA link when setup does not open"
+    ],
+    "guide_steps": {
+      "Follow the certificate signing MFA link when setup does not open": 1
+    },
+    "guide_phases": {
+      "Follow the certificate signing MFA link when setup does not open": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-coach-complete-signing-mfa-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate signing MFA handoff, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fe976e7c57eae14c269a56e73b0558e6eb495823495b79d063d1189fbecd79cb",
+    "alt": "Complete signing MFA",
+    "guide_features": [
+      "Follow the certificate signing MFA link when setup does not open"
+    ],
+    "guide_steps": {
+      "Follow the certificate signing MFA link when setup does not open": 2
+    },
+    "guide_phases": {
+      "Follow the certificate signing MFA link when setup does not open": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-coach-signing-handoff-destination-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate signing MFA handoff, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bc238d08eaa666352ac6cb0292348657843286ec7083fecb1c79c635a79bf26c",
+    "alt": "My schedule",
+    "guide_features": [
+      "Follow the certificate signing MFA link when setup does not open"
+    ],
+    "guide_steps": {
+      "Follow the certificate signing MFA link when setup does not open": 3
+    },
+    "guide_phases": {
+      "Follow the certificate signing MFA link when setup does not open": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

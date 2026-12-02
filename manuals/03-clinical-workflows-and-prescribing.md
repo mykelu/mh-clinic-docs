@@ -285,6 +285,20 @@ The checked Psychologist and Psychiatrist issued their own exact consultation ce
 - [Psychiatrist — Sign and request permission to verify your issued certificate](../decks/persona-features/1474-psychiatrist-sign-and-request-permission-to-verify-your-issued-certificate.md)
 - [Psychiatrist — Sign and issue a verification link for your issued certificate](../decks/persona-features/1475-psychiatrist-sign-and-issue-a-verification-link-for-your-issued-certificate.md)
 
+### Checked Counselor and Coach appointment certificate paths
+
+The checked Counselor and Coach could save and reopen an unsigned appointment certificate after the visit was recorded as served. The checked accounts had no enrolled MFA factor. Signing was refused and the review offered Complete signing MFA. Following the link returned both checked accounts to My schedule. If your account does the same, ask your support team for the appropriate MFA setup and return path.
+
+- [Counselor — Check when appointment certificate drafting becomes available](../decks/persona-features/1476-counselor-check-when-appointment-certificate-drafting-becomes-available.md)
+- [Counselor — Save and reopen an unsigned appointment certificate draft](../decks/persona-features/1477-counselor-save-and-reopen-an-unsigned-appointment-certificate-draft.md)
+- [Counselor — Check the MFA requirement for signing an appointment certificate](../decks/persona-features/1478-counselor-check-the-mfa-requirement-for-signing-an-appointment-certificate.md)
+- [Coach — Check when appointment certificate drafting becomes available](../decks/persona-features/1479-coach-check-when-appointment-certificate-drafting-becomes-available.md)
+- [Coach — Save and reopen an unsigned appointment certificate draft](../decks/persona-features/1480-coach-save-and-reopen-an-unsigned-appointment-certificate-draft.md)
+- [Coach — Check the MFA requirement for signing an appointment certificate](../decks/persona-features/1481-coach-check-the-mfa-requirement-for-signing-an-appointment-certificate.md)
+
+- [Counselor — Follow the certificate signing MFA link when setup does not open](../decks/persona-features/1482-counselor-follow-the-certificate-signing-mfa-link-when-setup-does-not-open.md)
+- [Coach — Follow the certificate signing MFA link when setup does not open](../decks/persona-features/1483-coach-follow-the-certificate-signing-mfa-link-when-setup-does-not-open.md)
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

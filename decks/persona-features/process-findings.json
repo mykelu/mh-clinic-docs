@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 408 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 406 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1491,6 +1491,16 @@
       "impact": "Readers could miss the confirmation that issuance succeeded or the difference between awaiting permission and permission recorded.",
       "suggested_next_action": "Use the focused capture of each complete status message. Check it in the browser and in the slide export before publishing.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-independent-certificate-issuance-and-verification"
+    },
+    {
+      "id": "F-150",
+      "category": "Certificate signing MFA link returned both checked accounts to My schedule",
+      "status": "Observed · Identity and Clinical Solutions",
+      "priority": "Medium",
+      "observed": "The checked Counselor and Coach could save and reopen an unsigned appointment certificate. Both saw Complete MFA enrollment before signing and Complete signing MFA. The link returned each account to My schedule without opening MFA enrollment. Clinical history showed Enable signing and verify MFA for the checked Counselor. The checked Coach did not see that action.",
+      "impact": "The in-context link leaves the professional away from the unsigned certificate without completing the required MFA enrollment. The nearby recovery action also differs by role.",
+      "suggested_next_action": "Route eligible accounts to actual MFA enrollment or show the precise prerequisite and supported recovery route. Give the professional a clear way to return to the exact unsigned certificate.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-counselor-and-coach-appointment-certificate-paths"
     }
   ]
 }
