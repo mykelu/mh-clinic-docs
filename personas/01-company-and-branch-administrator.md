@@ -170,6 +170,15 @@ Use the exact brand, service or professional in each workspace. Publishing a bra
 - Company administrator · [Publish a public Learning Hub guide](../decks/persona-features/1906-company-administrator-publish-a-public-learning-hub-guide.md)
 - Company administrator · [Publish an entitled-only Learning Hub guide](../decks/persona-features/1907-company-administrator-publish-an-entitled-only-learning-hub-guide.md)
 
+### Checked statutory sale and nutrition rule handoffs
+
+Review statutory evidence against the intended appointment. Use the separate clinical reviewer handoff for approved nutrition medication rules.
+
+- Company administrator · [Save a nutrition medication rule draft for separate clinical review](../decks/persona-features/1919-company-administrator-save-a-nutrition-medication-rule-draft-for-separate-clinical-review.md)
+- Company administrator · [Check the administrator handoff for nutrition medication rule retirement](../decks/persona-features/1920-company-administrator-check-the-administrator-handoff-for-nutrition-medication-rule-retireme.md)
+- Company administrator · [Record issued statutory sale evidence for a settled appointment](../decks/persona-features/1923-company-administrator-record-issued-statutory-sale-evidence-for-a-settled-appointment.md)
+- Company administrator · [Review recorded statutory sale evidence after a payment reversal](../decks/persona-features/1924-company-administrator-review-recorded-statutory-sale-evidence-after-a-payment-reversal.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)

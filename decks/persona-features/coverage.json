@@ -43953,58 +43953,234 @@
     "exported": true
   },
   {
-    "plan_key": "745bcad596ba5fe4e34b",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
+    "plan_key": "6a385ceafddfa3cb9a7b",
+    "id": "MHD-DCK-1915",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
     "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save rule draft — Review nutrition medication rules",
-    "route": "/admin/configuration/nutrition-medication-rules",
+    "area": "Client and guardian access",
+    "feature": "Save institutional intake preparation before booking",
+    "route": "/client/[brand]",
     "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1915-adult-client-save-institutional-intake-preparation-before-booking.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
   },
   {
-    "plan_key": "254c8d3383d2feb8195a",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
+    "plan_key": "95aa41dc12961edeab8a",
+    "id": "MHD-DCK-1916",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
     "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Retire rule — Review nutrition medication rules",
-    "route": "/admin/configuration/nutrition-medication-rules",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "area": "Professional and clinical work",
+    "feature": "Run recorded weight changes for a closed month with a privacy-withheld result",
+    "route": "/professional/nutrition-weight-changes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1916-dietitian-run-recorded-weight-changes-for-a-closed-month-with-a-privacy-withheld-result.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
+  },
+  {
+    "plan_key": "9fb135151acca2e0d6e9",
+    "id": "MHD-DCK-1917",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Run acupuncture rating changes for a closed month with a privacy-withheld result",
+    "route": "/professional/acupuncture-ratings",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1917-acupuncturist-run-acupuncture-rating-changes-for-a-closed-month-with-a-privacy-withheld-resu.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0cca1f335950e7a23a44",
+    "id": "MHD-DCK-1918",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize nutrition rule review availability for the dietitian",
+    "route": "/professional/nutrition-medication-rules",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1918-dietitian-recognize-nutrition-rule-review-availability-for-the-dietitian.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f8cf07da661f4d1c7563",
+    "id": "MHD-DCK-1919",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a nutrition medication rule draft for separate clinical review",
+    "route": "/admin/configuration/nutrition-medication-rules",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1919-company-administrator-save-a-nutrition-medication-rule-draft-for-separate-clinical-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "33ea1782d0fef82ed6d5",
+    "id": "MHD-DCK-1920",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Check the administrator handoff for nutrition medication rule retirement",
+    "route": "/admin/configuration/nutrition-medication-rules",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1920-company-administrator-check-the-administrator-handoff-for-nutrition-medication-rule-retireme.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a707c3d4d3114a122796",
+    "id": "MHD-DCK-1921",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign nutrition review context on the assigned visit",
+    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1921-dietitian-sign-nutrition-review-context-on-the-assigned-visit.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e828dc3b314c5f457485",
+    "id": "MHD-DCK-1922",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Sign retirement of a published nutrition medication rule",
+    "route": "/professional/nutrition-medication-rules",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1922-psychiatrist-sign-retirement-of-a-published-nutrition-medication-rule.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "99cc6613364011f241c4",
+    "id": "MHD-DCK-1923",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Record issued statutory sale evidence for a settled appointment",
+    "route": "/admin/configuration/statutory-sales",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1923-company-administrator-record-issued-statutory-sale-evidence-for-a-settled-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "93dc17759eb10f6483c5",
+    "id": "MHD-DCK-1924",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review recorded statutory sale evidence after a payment reversal",
+    "route": "/admin/configuration/statutory-sales",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1924-company-administrator-review-recorded-statutory-sale-evidence-after-a-payment-reversal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
   },
   {
     "plan_key": "82b089cbbd8c0b83fd24",
@@ -44015,33 +44191,6 @@
     "area": "Administration and configuration",
     "feature": "Sign and queue retry — Prepaid Accounting delivery",
     "route": "/admin/configuration/prepaid-delivery",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4ec184608e445d365e51",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Record statutory sale — Statutory sales evidence",
-    "route": "/admin/configuration/statutory-sales",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -44275,33 +44424,6 @@
     "exported": false
   },
   {
-    "plan_key": "b54a27a2a6c4b81293c2",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Save intake preparation — Open your linked client workspace",
-    "route": "/client/[brand]",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "44504b463d14aa836bb9",
     "id": null,
     "persona": "guardian",
@@ -44440,85 +44562,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1ebe3010dd109aad76f4",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Acupuncture rating changes",
-    "route": "/professional/acupuncture-ratings",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "05b832a4e75e05eb98ce",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Run report — Acupuncture rating changes",
-    "route": "/professional/acupuncture-ratings",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "db1b2f6d8e2bca7b34a9",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign nutrition review context — Nutrition chart",
-    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -45121,137 +45164,6 @@
     "area": "Professional and clinical work",
     "feature": "Save benefit decision — Consultations to attest",
     "route": "/professional/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e4a425cd3009e87c1586",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Review nutrition medication rules",
-    "route": "/professional/nutrition-medication-rules",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9777bf94a1a5069657ea",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save rule draft — Review nutrition medication rules",
-    "route": "/professional/nutrition-medication-rules",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "92a6ada80b6208e8a453",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Retire rule — Review nutrition medication rules",
-    "route": "/professional/nutrition-medication-rules",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "edc37fc7af6fdeb0114b",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Recorded weight changes",
-    "route": "/professional/nutrition-weight-changes",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1c1a3e41ad13fcfb9b5e",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Run report — Recorded weight changes",
-    "route": "/professional/nutrition-weight-changes",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

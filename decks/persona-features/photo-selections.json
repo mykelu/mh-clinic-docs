@@ -226557,5 +226557,955 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-adult-client-prepare-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c40a0e447a836690712d36a6847398aff19b18f8bc61429c36589a9cc613ce99",
+    "alt": "Prepare intake before booking",
+    "guide_features": [
+      "Save institutional intake preparation before booking"
+    ],
+    "guide_steps": {
+      "Save institutional intake preparation before booking": 1
+    },
+    "guide_phases": {
+      "Save institutional intake preparation before booking": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-adult-client-review-current-consent-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d01fc6030b3424f34a5e90b8acadb1f8924fba8089070b52af71a9da4fd97bb5",
+    "alt": "Review current consent",
+    "guide_features": [
+      "Save institutional intake preparation before booking"
+    ],
+    "guide_steps": {
+      "Save institutional intake preparation before booking": 2
+    },
+    "guide_phases": {
+      "Save institutional intake preparation before booking": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-adult-client-save-preparation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9eb59f9dac5f3b59cf87ca702d0ece0b18b5b8287768fc9a52d668efcc27acb3",
+    "alt": "Save intake preparation",
+    "guide_features": [
+      "Save institutional intake preparation before booking"
+    ],
+    "guide_steps": {
+      "Save institutional intake preparation before booking": 3
+    },
+    "guide_phases": {
+      "Save institutional intake preparation before booking": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-adult-client-preparation-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "73b2eb100b9d5496f1a2baeebf7317a7c42f28d473fb3c8862410daf94d4ab42",
+    "alt": "Intake preparation saved.",
+    "guide_features": [
+      "Save institutional intake preparation before booking"
+    ],
+    "guide_steps": {
+      "Save institutional intake preparation before booking": 0
+    },
+    "guide_phases": {
+      "Save institutional intake preparation before booking": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-nutrition-report-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-weight-changes",
+    "guide_routes": [
+      "/professional/nutrition-weight-changes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d39155034311822b944f53c530dd79c9dc1345e0edcd4deca636c2e0d81fb1f1",
+    "alt": "Recorded weight changes",
+    "guide_features": [
+      "Run recorded weight changes for a closed month with a privacy-withheld result"
+    ],
+    "guide_steps": {
+      "Run recorded weight changes for a closed month with a privacy-withheld result": 1
+    },
+    "guide_phases": {
+      "Run recorded weight changes for a closed month with a privacy-withheld result": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-nutrition-report-run-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-weight-changes",
+    "guide_routes": [
+      "/professional/nutrition-weight-changes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a633f3d767444ffde5db341ac90e083e75345d35e63327f128f049db3ac85f8c",
+    "alt": "Run report",
+    "guide_features": [
+      "Run recorded weight changes for a closed month with a privacy-withheld result"
+    ],
+    "guide_steps": {
+      "Run recorded weight changes for a closed month with a privacy-withheld result": 2
+    },
+    "guide_phases": {
+      "Run recorded weight changes for a closed month with a privacy-withheld result": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-nutrition-report-withheld-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-weight-changes",
+    "guide_routes": [
+      "/professional/nutrition-weight-changes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "96865d225b00ed3cc8648e6e3d9302db20b640bc50b24a87174a738151ebf516",
+    "alt": "Withheld for privacy",
+    "guide_features": [
+      "Run recorded weight changes for a closed month with a privacy-withheld result"
+    ],
+    "guide_steps": {
+      "Run recorded weight changes for a closed month with a privacy-withheld result": 3
+    },
+    "guide_phases": {
+      "Run recorded weight changes for a closed month with a privacy-withheld result": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-nutrition-report-month-column-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-weight-changes",
+    "guide_routes": [
+      "/professional/nutrition-weight-changes"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ea9af6d1c4d0de22b9d63928286cad2606308c223b7c543ad4bbc9c043484d5c",
+    "alt": "FOLLOW-UP MONTH",
+    "guide_features": [
+      "Run recorded weight changes for a closed month with a privacy-withheld result"
+    ],
+    "guide_steps": {
+      "Run recorded weight changes for a closed month with a privacy-withheld result": 0
+    },
+    "guide_phases": {
+      "Run recorded weight changes for a closed month with a privacy-withheld result": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-ratings",
+    "guide_routes": [
+      "/professional/acupuncture-ratings"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "31b0330b6e35e9019032a5724d362fd549153d91b038e992e3cf9d780b424758",
+    "alt": "Acupuncture rating changes",
+    "guide_features": [
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result"
+    ],
+    "guide_steps": {
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result": 1
+    },
+    "guide_phases": {
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-run-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-ratings",
+    "guide_routes": [
+      "/professional/acupuncture-ratings"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a633f3d767444ffde5db341ac90e083e75345d35e63327f128f049db3ac85f8c",
+    "alt": "Run report",
+    "guide_features": [
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result"
+    ],
+    "guide_steps": {
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result": 2
+    },
+    "guide_phases": {
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-withheld-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-ratings",
+    "guide_routes": [
+      "/professional/acupuncture-ratings"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "34b716175bdbad77bd32be9091e5e654da3e077d16ec86299841d7ab625c3ef4",
+    "alt": "Withheld for privacy",
+    "guide_features": [
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result"
+    ],
+    "guide_steps": {
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result": 3
+    },
+    "guide_phases": {
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-month-column-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/acupuncture-ratings",
+    "guide_routes": [
+      "/professional/acupuncture-ratings"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2c2ff9e3ebd64b6876349364354ead571cdd4db0a57c6fd6fb8ca42fb7361758",
+    "alt": "MANILA MONTH",
+    "guide_features": [
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result"
+    ],
+    "guide_steps": {
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result": 0
+    },
+    "guide_phases": {
+      "Run acupuncture rating changes for a closed month with a privacy-withheld result": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-rule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-medication-rules",
+    "guide_routes": [
+      "/professional/nutrition-medication-rules"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cf4a48496a7a2155db97718831cef6b0f0ebcd5bd2962d9b2ce4b24985048230",
+    "alt": "Review nutrition medication rules",
+    "guide_features": [
+      "Recognize nutrition rule review availability for the dietitian"
+    ],
+    "guide_steps": {
+      "Recognize nutrition rule review availability for the dietitian": 1
+    },
+    "guide_phases": {
+      "Recognize nutrition rule review availability for the dietitian": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-rule-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-medication-rules",
+    "guide_routes": [
+      "/professional/nutrition-medication-rules"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "219f2eb668f996ff69cc8114a0635dd767f735489a0db9cdfdf74f7b5bfc642f",
+    "alt": "No brands are available for this activity.",
+    "guide_features": [
+      "Recognize nutrition rule review availability for the dietitian"
+    ],
+    "guide_steps": {
+      "Recognize nutrition rule review availability for the dietitian": 2
+    },
+    "guide_phases": {
+      "Recognize nutrition rule review availability for the dietitian": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-return-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-medication-rules",
+    "guide_routes": [
+      "/professional/nutrition-medication-rules"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3af8a9f21fa2f68488b08dd4d96590237b5779d388b1b2f042c320d556bd7289",
+    "alt": "Back to schedule",
+    "guide_features": [
+      "Recognize nutrition rule review availability for the dietitian"
+    ],
+    "guide_steps": {
+      "Recognize nutrition rule review availability for the dietitian": 3
+    },
+    "guide_phases": {
+      "Recognize nutrition rule review availability for the dietitian": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/nutrition-medication-rules",
+    "guide_routes": [
+      "/admin/configuration/nutrition-medication-rules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "90cb1458b20f18cbc60e7fe4724e06f7b1af39da3fc15b30610b0267ec05591b",
+    "alt": "Prepare nutrition medication rules",
+    "guide_features": [
+      "Save a nutrition medication rule draft for separate clinical review",
+      "Check the administrator handoff for nutrition medication rule retirement"
+    ],
+    "guide_steps": {
+      "Save a nutrition medication rule draft for separate clinical review": 1,
+      "Check the administrator handoff for nutrition medication rule retirement": 1
+    },
+    "guide_phases": {
+      "Save a nutrition medication rule draft for separate clinical review": [
+        "entry"
+      ],
+      "Check the administrator handoff for nutrition medication rule retirement": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/nutrition-medication-rules",
+    "guide_routes": [
+      "/admin/configuration/nutrition-medication-rules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "481033edaa2e579937d1aa191704942a1e2b91ae4a57d169c8d32d25f4d54025",
+    "alt": "Prepare a versioned rule for a credentialed psychiatrist to review.",
+    "guide_features": [
+      "Save a nutrition medication rule draft for separate clinical review",
+      "Check the administrator handoff for nutrition medication rule retirement"
+    ],
+    "guide_steps": {
+      "Save a nutrition medication rule draft for separate clinical review": 2,
+      "Check the administrator handoff for nutrition medication rule retirement": 3
+    },
+    "guide_phases": {
+      "Save a nutrition medication rule draft for separate clinical review": [
+        "form"
+      ],
+      "Check the administrator handoff for nutrition medication rule retirement": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-draft-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/nutrition-medication-rules",
+    "guide_routes": [
+      "/admin/configuration/nutrition-medication-rules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7dc21f3e3e8e56c9fc842d995a99699299597270747445304cb4fbcc9e134604",
+    "alt": "Save rule draft",
+    "guide_features": [
+      "Save a nutrition medication rule draft for separate clinical review",
+      "Check the administrator handoff for nutrition medication rule retirement"
+    ],
+    "guide_steps": {
+      "Save a nutrition medication rule draft for separate clinical review": 3,
+      "Check the administrator handoff for nutrition medication rule retirement": 2
+    },
+    "guide_phases": {
+      "Save a nutrition medication rule draft for separate clinical review": [
+        "action"
+      ],
+      "Check the administrator handoff for nutrition medication rule retirement": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-draft-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/nutrition-medication-rules",
+    "guide_routes": [
+      "/admin/configuration/nutrition-medication-rules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "97224ddbaedda063e5b5a3d37d850a2f081aa9c1282dad1d61344867013b4fc3",
+    "alt": "Rule draft saved for clinical review.",
+    "guide_features": [
+      "Save a nutrition medication rule draft for separate clinical review"
+    ],
+    "guide_steps": {
+      "Save a nutrition medication rule draft for separate clinical review": 0
+    },
+    "guide_phases": {
+      "Save a nutrition medication rule draft for separate clinical review": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-chart-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2e2ab30ecf9d9eadccb27badf16562aaad327ae8f8122e39f8dc9a3cb0df826e",
+    "alt": "Nutrition chart",
+    "guide_features": [
+      "Sign nutrition review context on the assigned visit"
+    ],
+    "guide_steps": {
+      "Sign nutrition review context on the assigned visit": 1
+    },
+    "guide_phases": {
+      "Sign nutrition review context on the assigned visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-context-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b3a74063bd266b19bfa1e0b5fb30595cd19330df03e365620ebe1bcb3b01ead8",
+    "alt": "Record nutrition review context",
+    "guide_features": [
+      "Sign nutrition review context on the assigned visit"
+    ],
+    "guide_steps": {
+      "Sign nutrition review context on the assigned visit": 2
+    },
+    "guide_phases": {
+      "Sign nutrition review context on the assigned visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-context-sign-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bc87ba2065920ab2449782bcfcdfc79b34d235abf265997fe06e69f7ce2d6758",
+    "alt": "Sign nutrition review context",
+    "guide_features": [
+      "Sign nutrition review context on the assigned visit"
+    ],
+    "guide_steps": {
+      "Sign nutrition review context on the assigned visit": 3
+    },
+    "guide_phases": {
+      "Sign nutrition review context on the assigned visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-context-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/nutrition-chart"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "60293b74a911776a6f07a2f8bca526a7e95a50ec204b5ebf02d930a3d83a8b96",
+    "alt": "Signed context revision 1 · Food pattern concern",
+    "guide_features": [
+      "Sign nutrition review context on the assigned visit"
+    ],
+    "guide_steps": {
+      "Sign nutrition review context on the assigned visit": 0
+    },
+    "guide_phases": {
+      "Sign nutrition review context on the assigned visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-rule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-medication-rules",
+    "guide_routes": [
+      "/professional/nutrition-medication-rules"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cf4a48496a7a2155db97718831cef6b0f0ebcd5bd2962d9b2ce4b24985048230",
+    "alt": "Review nutrition medication rules",
+    "guide_features": [
+      "Sign retirement of a published nutrition medication rule"
+    ],
+    "guide_steps": {
+      "Sign retirement of a published nutrition medication rule": 1
+    },
+    "guide_phases": {
+      "Sign retirement of a published nutrition medication rule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-retire-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-medication-rules",
+    "guide_routes": [
+      "/professional/nutrition-medication-rules"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1b118a222c46dc51038f94bd79ed3bcf8bf12b0a86418c4bc579db2f99360a79",
+    "alt": "Sign rule retirement",
+    "guide_features": [
+      "Sign retirement of a published nutrition medication rule"
+    ],
+    "guide_steps": {
+      "Sign retirement of a published nutrition medication rule": 2
+    },
+    "guide_phases": {
+      "Sign retirement of a published nutrition medication rule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-rule-retire-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-medication-rules",
+    "guide_routes": [
+      "/professional/nutrition-medication-rules"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b4f42363c829e4f32a586cb86b8c9ba2ca465343ab68b9dcd522802208c24b4b",
+    "alt": "Retire rule",
+    "guide_features": [
+      "Sign retirement of a published nutrition medication rule"
+    ],
+    "guide_steps": {
+      "Sign retirement of a published nutrition medication rule": 3
+    },
+    "guide_phases": {
+      "Sign retirement of a published nutrition medication rule": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-rule-retired-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-medication-rules",
+    "guide_routes": [
+      "/professional/nutrition-medication-rules"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "27ea1625f084e47c588e664f721bacafefa2fa557645185684653bcc53ec5080",
+    "alt": "Retired release 2, based on draft 1.",
+    "guide_features": [
+      "Sign retirement of a published nutrition medication rule"
+    ],
+    "guide_steps": {
+      "Sign retirement of a published nutrition medication rule": 0
+    },
+    "guide_phases": {
+      "Sign retirement of a published nutrition medication rule": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-rule-published-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/nutrition-medication-rules",
+    "guide_routes": [
+      "/professional/nutrition-medication-rules"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "014816ec56c66f2cc4d4643313b89062f76d7fcce6f2e6c7bcb055a55fbe0996",
+    "alt": "Published release 1, based on draft 1.",
+    "guide_features": [
+      "Sign retirement of a published nutrition medication rule"
+    ],
+    "guide_steps": {
+      "Sign retirement of a published nutrition medication rule": 0
+    },
+    "guide_phases": {
+      "Sign retirement of a published nutrition medication rule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/statutory-sales",
+    "guide_routes": [
+      "/admin/configuration/statutory-sales"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8335b755027c6e76d6abc19b4d98885f355c6f983904e3a526933323219d503d",
+    "alt": "Statutory sales evidence",
+    "guide_features": [
+      "Record issued statutory sale evidence for a settled appointment"
+    ],
+    "guide_steps": {
+      "Record issued statutory sale evidence for a settled appointment": 1
+    },
+    "guide_phases": {
+      "Record issued statutory sale evidence for a settled appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-record-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/statutory-sales",
+    "guide_routes": [
+      "/admin/configuration/statutory-sales"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2db8d9fb171e46415c397a371a605846dfe25292412da3ae3da1380ff91443d2",
+    "alt": "Record statutory sale",
+    "guide_features": [
+      "Record issued statutory sale evidence for a settled appointment"
+    ],
+    "guide_steps": {
+      "Record issued statutory sale evidence for a settled appointment": 2
+    },
+    "guide_phases": {
+      "Record issued statutory sale evidence for a settled appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/statutory-sales",
+    "guide_routes": [
+      "/admin/configuration/statutory-sales"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9768b5806f36fd1a94d5d775a9702f3a6bbf0b076efa581c5cfa3447950ce155",
+    "alt": "Statutory sale recorded",
+    "guide_features": [
+      "Record issued statutory sale evidence for a settled appointment",
+      "Review recorded statutory sale evidence after a payment reversal"
+    ],
+    "guide_steps": {
+      "Record issued statutory sale evidence for a settled appointment": 3,
+      "Review recorded statutory sale evidence after a payment reversal": 1
+    },
+    "guide_phases": {
+      "Record issued statutory sale evidence for a settled appointment": [
+        "action",
+        "result"
+      ],
+      "Review recorded statutory sale evidence after a payment reversal": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-reversal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/statutory-sales",
+    "guide_routes": [
+      "/admin/configuration/statutory-sales"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d722a283afcbd2247184d090182f1dae5d2d2417e56270e72787ee9cee63e1b8",
+    "alt": "Payment reversal requires finance review",
+    "guide_features": [
+      "Review recorded statutory sale evidence after a payment reversal"
+    ],
+    "guide_steps": {
+      "Review recorded statutory sale evidence after a payment reversal": 2
+    },
+    "guide_phases": {
+      "Review recorded statutory sale evidence after a payment reversal": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-register-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/statutory-sales/register",
+    "guide_routes": [
+      "/admin/configuration/statutory-sales"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ada0e236b17d03e3d6086e0d2e3e5687ff1d54496a1b53e778db46f3cd12c749",
+    "alt": "Needs review",
+    "guide_features": [
+      "Review recorded statutory sale evidence after a payment reversal"
+    ],
+    "guide_steps": {
+      "Review recorded statutory sale evidence after a payment reversal": 3
+    },
+    "guide_phases": {
+      "Review recorded statutory sale evidence after a payment reversal": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

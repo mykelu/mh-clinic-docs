@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,911 / 1,974 checked task paths (96.8%)**, 7,836 reviewed images and 63 pending Clinic candidates. Use the [1,911-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,921 / 1,972 checked task paths (97.4%)**, 7,869 reviewed images and 51 pending Clinic candidates. Use the [1,921-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -293,6 +293,11 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-271](#f-271) | Direct appointment links show different messages for the same unlinked guardian account | Observed workflow · Verified in GCP QA | Medium |
 | [F-272](#f-272) | Administrator-only payment workspaces look like broken links to the coordinator | Observed workflow · Verified in GCP QA | Medium |
 | [F-273](#f-273) | Team invitation acceptance leaves a separate access review and grant | Observed workflow · Verified in GCP QA | Medium |
+| [F-274](#f-274) | Saving institutional intake preparation leaves booking and clinical intake separate | Observed workflow · Verified in GCP QA | Medium |
+| [F-275](#f-275) | Specialty report results can withhold paired measurements or ratings | Observed workflow · Verified in GCP QA | Low |
+| [F-276](#f-276) | Visit-specific nutrition context and rule release authority use separate workflows | Observed workflow · Verified in GCP QA | Medium |
+| [F-277](#f-277) | Reversing a payment flags the original statutory sale for finance review | Observed workflow · Verified in GCP QA | Medium |
+| [F-278](#f-278) | Rule publication and retirement needed screenshots of the reopened release | Capture finding · Verified in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -516,7 +521,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 63 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 51 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3571,6 +3576,66 @@ Reader or process impact. A recipient may read the acceptance as final workspace
 Suggested next action. Show the pending access review and the next organization contact after invitation intent is recorded.
 
 [Reviewed screenshot](assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-intended-role-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-acceptance-saved-2026-12-02.png) · [Evidence](personas/63-invited-staff-password-entry.md#checked-clinic-team-invitation-intent).
+
+### F-274
+
+**Saving institutional intake preparation leaves booking and clinical intake separate** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked linked adult accepted the current consent and saved intake preparation for the selected service. The exact answers returned after reload. The save created no appointment hold or clinical intake submission.
+
+Reader or process impact. A client can mistake the saved preparation message for a reservation or a submitted clinical form.
+
+Suggested next action. Explain the next booking step beside the preparation confirmation and label readiness separately from reservation status.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-adult-client-prepare-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-adult-client-preparation-saved-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-institutional-intake-preparation-before-booking).
+
+### F-275
+
+**Specialty report results can withhold paired measurements or ratings** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked dietitian and acupuncturist ran their separate authorized brand reports. The selected closed month showed Withheld for privacy in the weight report and across the three acupuncture rating categories.
+
+Reader or process impact. A reader may interpret the withheld month as a zero result or use it as a clinic performance conclusion.
+
+Suggested next action. Keep the privacy status visible in each result and make clear how withheld results should be summarized.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-nutrition-report-withheld-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-withheld-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-reports-and-nutrition-rule-scope).
+
+### F-276
+
+**Visit-specific nutrition context and rule release authority use separate workflows** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked dietitian signed a context revision in the assigned Nutrition chart. The rule reviewer showed no eligible brands for that dietitian. The administrator saved the rule draft, and the psychiatrist signed its release and retirement separately.
+
+Reader or process impact. A professional can look for the versioned rule editor from the visit context or confuse its signature with the rule release.
+
+Suggested next action. Keep the visit signature, administrator preparation and reviewer release responsibilities visible at each handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-context-saved-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-dietitian-rule-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-reports-and-nutrition-rule-scope).
+
+### F-277
+
+**Reversing a payment flags the original statutory sale for finance review** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked issued invoice remained visible after the payment reversal. The signed branch register showed Needs review for the same invoice.
+
+Reader or process impact. An administrator can expect the statutory evidence to clear automatically after reversing the original payment.
+
+Suggested next action. Keep the original invoice and the action needed for finance review together in the evidence workflow.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-reversal-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-register-review-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-statutory-sale-and-nutrition-rule-handoffs).
+
+### F-278
+
+**Rule publication and retirement needed screenshots of the reopened release** · Capture finding · Verified in GCP QA. Suggested priority Low.
+
+Observed. The first capture recorded the temporary status text in the page audit while the image itself was blank. Reopening the exact rule showed its stable published or retired release and draft version.
+
+Reader or process impact. A blank image leaves readers without evidence of which rule revision was published or retired.
+
+Suggested next action. Use the reopened release state in training images and compare the captured text with the exact saved result.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-rule-published-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-psychiatrist-psychiatrist-rule-retired-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-nutrition-rule-retirement).
 
 ## 4. Record findings during every remaining walkthrough
 

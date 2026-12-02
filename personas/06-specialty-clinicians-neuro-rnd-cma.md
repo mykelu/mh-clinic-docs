@@ -138,6 +138,15 @@ Check the exact brand and clinical scope before recording evidence from an alrea
 - Neurologist · [Check the controlled prescription records access message](../decks/persona-features/1853-neurologist-check-the-controlled-prescription-records-access-message.md)
 - Lifestyle medicine physician · [Check the controlled prescription records access message](../decks/persona-features/1854-lifestyle-medicine-physician-check-the-controlled-prescription-records-access-message.md)
 
+### Checked specialty reports and nutrition rule scope
+
+Use the specialty report for the authorized brand and closed month. Assigned visit context and nutrition medication rule review have separate controls.
+
+- Registered nutritionist-dietitian · [Run recorded weight changes for a closed month with a privacy-withheld result](../decks/persona-features/1916-dietitian-run-recorded-weight-changes-for-a-closed-month-with-a-privacy-withheld-result.md)
+- Registered nutritionist-dietitian · [Recognize nutrition rule review availability for the dietitian](../decks/persona-features/1918-dietitian-recognize-nutrition-rule-review-availability-for-the-dietitian.md)
+- Registered nutritionist-dietitian · [Sign nutrition review context on the assigned visit](../decks/persona-features/1921-dietitian-sign-nutrition-review-context-on-the-assigned-visit.md)
+- Medical acupuncturist · [Run acupuncture rating changes for a closed month with a privacy-withheld result](../decks/persona-features/1917-acupuncturist-run-acupuncture-rating-changes-for-a-closed-month-with-a-privacy-withheld-resu.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).

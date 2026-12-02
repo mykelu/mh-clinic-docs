@@ -187,6 +187,12 @@ Use the exact clinic account and appointment link. The checked guardian was sign
 - Parent or guardian · [Check direct appointment intake access in an unlinked guardian portal](../decks/persona-features/1908-guardian-check-direct-appointment-intake-access-in-an-unlinked-guardian-portal.md)
 - Parent or guardian · [Check direct preparation access in an unlinked guardian portal](../decks/persona-features/1909-guardian-check-direct-preparation-access-in-an-unlinked-guardian-portal.md)
 
+### Checked institutional intake preparation before booking
+
+Prepare the form for the selected institutional service after reviewing the current consent. The saved answers can be reopened separately from the appointment reservation.
+
+- Adult client · [Save institutional intake preparation before booking](../decks/persona-features/1915-adult-client-save-institutional-intake-preparation-before-booking.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 09** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review portal and helpline details in [Manual 07: Helpline, Learning Hub & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md).

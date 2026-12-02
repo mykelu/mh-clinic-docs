@@ -19696,6 +19696,182 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b54a27a2a6c4b81293c2",
+          "route": "/client/[brand]",
+          "feature": "Save intake preparation — Open your linked client workspace",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]",
+        "feature": "Save institutional intake preparation before booking",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "edc37fc7af6fdeb0114b",
+          "route": "/professional/nutrition-weight-changes",
+          "feature": "Recorded weight changes",
+          "variant": "review"
+        },
+        {
+          "plan_key": "1c1a3e41ad13fcfb9b5e",
+          "route": "/professional/nutrition-weight-changes",
+          "feature": "Run report — Recorded weight changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/nutrition-weight-changes",
+        "feature": "Run recorded weight changes for a closed month with a privacy-withheld result",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1ebe3010dd109aad76f4",
+          "route": "/professional/acupuncture-ratings",
+          "feature": "Acupuncture rating changes",
+          "variant": "review"
+        },
+        {
+          "plan_key": "05b832a4e75e05eb98ce",
+          "route": "/professional/acupuncture-ratings",
+          "feature": "Run report — Acupuncture rating changes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/acupuncture-ratings",
+        "feature": "Run acupuncture rating changes for a closed month with a privacy-withheld result",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e4a425cd3009e87c1586",
+          "route": "/professional/nutrition-medication-rules",
+          "feature": "Review nutrition medication rules",
+          "variant": "review"
+        },
+        {
+          "plan_key": "9777bf94a1a5069657ea",
+          "route": "/professional/nutrition-medication-rules",
+          "feature": "Save rule draft — Review nutrition medication rules",
+          "variant": "action"
+        },
+        {
+          "plan_key": "92a6ada80b6208e8a453",
+          "route": "/professional/nutrition-medication-rules",
+          "feature": "Retire rule — Review nutrition medication rules",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/nutrition-medication-rules",
+        "feature": "Recognize nutrition rule review availability for the dietitian",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "745bcad596ba5fe4e34b",
+          "route": "/admin/configuration/nutrition-medication-rules",
+          "feature": "Save rule draft — Review nutrition medication rules",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/nutrition-medication-rules",
+        "feature": "Save a nutrition medication rule draft for separate clinical review",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "254c8d3383d2feb8195a",
+          "route": "/admin/configuration/nutrition-medication-rules",
+          "feature": "Retire rule — Review nutrition medication rules",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/nutrition-medication-rules",
+        "feature": "Check the administrator handoff for nutrition medication rule retirement",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "db1b2f6d8e2bca7b34a9",
+          "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+          "feature": "Sign nutrition review context — Nutrition chart",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+        "feature": "Sign nutrition review context on the assigned visit",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4ec184608e445d365e51",
+          "route": "/admin/configuration/statutory-sales",
+          "feature": "Record statutory sale — Statutory sales evidence",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/statutory-sales",
+        "feature": "Record issued statutory sale evidence for a settled appointment",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

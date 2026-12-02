@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 63 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 51 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2731,6 +2731,56 @@
       "impact": "A recipient may read the acceptance as final workspace activation and retry the invitation when a role remains absent.",
       "suggested_next_action": "Show the pending access review and the next organization contact after invitation intent is recorded.",
       "evidence": "personas/63-invited-staff-password-entry.md#checked-clinic-team-invitation-intent"
+    },
+    {
+      "id": "F-274",
+      "category": "Saving institutional intake preparation leaves booking and clinical intake separate",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked linked adult accepted the current consent and saved intake preparation for the selected service. The exact answers returned after reload. The save created no appointment hold or clinical intake submission.",
+      "impact": "A client can mistake the saved preparation message for a reservation or a submitted clinical form.",
+      "suggested_next_action": "Explain the next booking step beside the preparation confirmation and label readiness separately from reservation status.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-institutional-intake-preparation-before-booking"
+    },
+    {
+      "id": "F-275",
+      "category": "Specialty report results can withhold paired measurements or ratings",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked dietitian and acupuncturist ran their separate authorized brand reports. The selected closed month showed Withheld for privacy in the weight report and across the three acupuncture rating categories.",
+      "impact": "A reader may interpret the withheld month as a zero result or use it as a clinic performance conclusion.",
+      "suggested_next_action": "Keep the privacy status visible in each result and make clear how withheld results should be summarized.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-reports-and-nutrition-rule-scope"
+    },
+    {
+      "id": "F-276",
+      "category": "Visit-specific nutrition context and rule release authority use separate workflows",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked dietitian signed a context revision in the assigned Nutrition chart. The rule reviewer showed no eligible brands for that dietitian. The administrator saved the rule draft, and the psychiatrist signed its release and retirement separately.",
+      "impact": "A professional can look for the versioned rule editor from the visit context or confuse its signature with the rule release.",
+      "suggested_next_action": "Keep the visit signature, administrator preparation and reviewer release responsibilities visible at each handoff.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-specialty-reports-and-nutrition-rule-scope"
+    },
+    {
+      "id": "F-277",
+      "category": "Reversing a payment flags the original statutory sale for finance review",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked issued invoice remained visible after the payment reversal. The signed branch register showed Needs review for the same invoice.",
+      "impact": "An administrator can expect the statutory evidence to clear automatically after reversing the original payment.",
+      "suggested_next_action": "Keep the original invoice and the action needed for finance review together in the evidence workflow.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-statutory-sale-and-nutrition-rule-handoffs"
+    },
+    {
+      "id": "F-278",
+      "category": "Rule publication and retirement needed screenshots of the reopened release",
+      "status": "Capture finding · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The first capture recorded the temporary status text in the page audit while the image itself was blank. Reopening the exact rule showed its stable published or retired release and draft version.",
+      "impact": "A blank image leaves readers without evidence of which rule revision was published or retired.",
+      "suggested_next_action": "Use the reopened release state in training images and compare the captured text with the exact saved result.",
+      "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-nutrition-rule-retirement"
     }
   ]
 }

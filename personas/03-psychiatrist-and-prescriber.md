@@ -138,6 +138,12 @@ Open Safety follow-up for this client from the exact appointment. Verify the sav
 
 - Psychiatrist · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1857-psychiatrist-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
 
+### Checked nutrition rule retirement
+
+Use the authorized reviewer account and the exact published rule revision. Check the recorded result after signing the retirement.
+
+- Psychiatrist · [Sign retirement of a published nutrition medication rule](../decks/persona-features/1922-psychiatrist-sign-retirement-of-a-published-nutrition-medication-rule.md)
+
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.
 - **Controlled Substances:** S2 license number and validity date are checked at signing time for regulated medications.

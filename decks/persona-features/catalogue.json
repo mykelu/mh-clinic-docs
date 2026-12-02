@@ -86168,6 +86168,340 @@
         "Accept invitation intent",
         "Coordinator invitation intent accepted. The administrator must separately review your access."
       ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1915",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]",
+      "feature": "Save institutional intake preparation before booking",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prepare intake before booking",
+        "Review the current consent",
+        "Select Save intake preparation"
+      ],
+      "steps": [
+        "Select the intended institutional service in your linked clinic account.",
+        "Open Review current consent. After the current consent is accepted, return to the intended service and prepare the intake answers.",
+        "Read the save confirmation. Reopen the same service to check your prepared answers before deciding whether to book."
+      ],
+      "result": "The exact answers were restored after reload. The preparation was recorded separately from appointment reservation and clinical intake submission.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult used their linked institutional account and a service with a reviewed prebooking form.",
+      "ui_labels": [
+        "Prepare intake before booking",
+        "Review current consent",
+        "Save intake preparation",
+        "Intake preparation saved."
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1916",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/nutrition-weight-changes",
+      "feature": "Run recorded weight changes for a closed month with a privacy-withheld result",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Recorded weight changes",
+        "Select Run report for the intended month",
+        "Read the privacy result"
+      ],
+      "steps": [
+        "Use the report link in the authorized professional schedule. Confirm which clinic brand you intend to review.",
+        "Choose the brand and start and end month. Use a closed Manila month for the checked workflow.",
+        "Read Withheld for privacy as a protected result. Use the report’s permitted scope when interpreting the output."
+      ],
+      "result": "The selected follow-up month showed Withheld for privacy. No paired-client count or weight change was displayed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional held the relevant verified specialty and the report was for an authorized brand and synthetic month.",
+      "ui_labels": [
+        "Recorded weight changes",
+        "Run report",
+        "Withheld for privacy"
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1917",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/acupuncture-ratings",
+      "feature": "Run acupuncture rating changes for a closed month with a privacy-withheld result",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Acupuncture rating changes",
+        "Select Run report for the intended month",
+        "Read the privacy result"
+      ],
+      "steps": [
+        "Use the report link in the authorized professional schedule. Confirm which clinic brand you intend to review.",
+        "Choose the brand and start and end month. Use a closed Manila month for the checked workflow.",
+        "Read Withheld for privacy as a protected result. Use the report’s permitted scope when interpreting the output."
+      ],
+      "result": "The selected month showed Withheld for privacy for anxiety or distress, pain, and somatic tension.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional held the relevant verified specialty and the report was for an authorized brand and synthetic month.",
+      "ui_labels": [
+        "Acupuncture rating changes",
+        "Run report",
+        "Withheld for privacy"
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1918",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/nutrition-medication-rules",
+      "feature": "Recognize nutrition rule review availability for the dietitian",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Review nutrition medication rules",
+        "Read the brand availability message",
+        "Use Back to schedule"
+      ],
+      "steps": [
+        "Check the application title and the current professional account.",
+        "In the checked dietitian account, the rule reviewer showed No brands are available for this activity.",
+        "Return to the assigned visit workflow. Use the clinic’s designated reviewer handoff for rule changes."
+      ],
+      "result": "The checked dietitian account had no eligible brands in this rule-review workspace. The rule draft and retirement actions were absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked dietitian could access their assigned practice independently from the separate rule review authority.",
+      "ui_labels": [
+        "Review nutrition medication rules",
+        "No brands are available for this activity.",
+        "Back to schedule"
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1919",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/nutrition-medication-rules",
+      "feature": "Save a nutrition medication rule draft for separate clinical review",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Prepare nutrition medication rules",
+        "Review the source fields",
+        "Select Save rule draft"
+      ],
+      "steps": [
+        "Select the intended brand. Check the rule identification, exact formulary revision and context.",
+        "Enter the recorded source reference, source version and review note.",
+        "Check that the draft was saved for clinical review. Give the exact revision to the designated psychiatrist."
+      ],
+      "result": "The checked administrator saved the exact revision as a draft for clinical review.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked administrator used the brand’s own rule preparation workspace.",
+      "ui_labels": [
+        "Prepare nutrition medication rules",
+        "Prepare a versioned rule for a credentialed psychiatrist to review.",
+        "Save rule draft",
+        "Rule draft saved for clinical review."
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1920",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/nutrition-medication-rules",
+      "feature": "Check the administrator handoff for nutrition medication rule retirement",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended rule in the administrator workspace",
+        "Read the rule preparation scope",
+        "Use the designated clinical reviewer handoff"
+      ],
+      "steps": [
+        "Choose the brand and reviewed rule from the preparation workspace.",
+        "The administrator prepares the versioned draft for clinical review.",
+        "Give the exact rule and its revision to the designated psychiatrist for retirement review."
+      ],
+      "result": "In the checked administrator workspace, a published rule could be selected while the retirement control was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked company administrator opened the same rule after its separate clinical publication.",
+      "ui_labels": [
+        "Prepare nutrition medication rules",
+        "Save rule draft",
+        "Prepare a versioned rule for a credentialed psychiatrist to review."
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1921",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/nutrition-chart",
+      "feature": "Sign nutrition review context on the assigned visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the assigned Nutrition chart",
+        "Complete the visit-specific context",
+        "Select Sign nutrition review context"
+      ],
+      "steps": [
+        "Confirm the appointment and intended chart before opening Record nutrition review context.",
+        "Record the reviewed visit context and reason. Use the expected account name and displayed confirmation fields.",
+        "Reload the same visit and verify the signed revision in the nutrition review panel."
+      ],
+      "result": "The checked dietitian reopened Signed context revision 1 on the exact visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked dietitian held the assigned visit and a verified specialty. Use fictional examples only in the training workspace.",
+      "ui_labels": [
+        "Nutrition chart",
+        "Record nutrition review context",
+        "Sign nutrition review context",
+        "Signed context revision 1 · Food pattern concern"
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1922",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/nutrition-medication-rules",
+      "feature": "Sign retirement of a published nutrition medication rule",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Review nutrition medication rules",
+        "Review Sign rule retirement",
+        "Select Retire rule"
+      ],
+      "steps": [
+        "Select the brand and exact published rule in the authorized reviewer account.",
+        "Confirm the release and enter the reviewed retirement reason. Complete the displayed signature and confirmation fields.",
+        "Reopen the exact rule and check its recorded retirement and release revision."
+      ],
+      "result": "The checked psychiatrist reopened Retired release 2, based on draft 1 after saving.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychiatrist used the separately verified reviewer account and the exact published rule.",
+      "ui_labels": [
+        "Review nutrition medication rules",
+        "Sign rule retirement",
+        "Retire rule",
+        "Retired release 2, based on draft 1."
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1923",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/statutory-sales",
+      "feature": "Record issued statutory sale evidence for a settled appointment",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Statutory sales evidence",
+        "Select Record statutory sale after review",
+        "Check Statutory sale recorded"
+      ],
+      "steps": [
+        "Confirm the intended appointment and the reviewed finance record.",
+        "Enter the issued invoice details, review reason, approver name and displayed confirmation.",
+        "Verify the saved invoice evidence against the intended appointment."
+      ],
+      "result": "The workspace recorded the exact checked invoice and showed a masked eligibility reference.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked appointment already had the required reviewed eligibility and settled payment evidence.",
+      "ui_labels": [
+        "Statutory sales evidence",
+        "Record statutory sale",
+        "Statutory sale recorded"
+      ]
+    },
+    {
+      "key": "institutional-specialty-and-statutory-workflows-visual-guide-1924",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "personas/01-company-and-branch-administrator.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/statutory-sales",
+      "feature": "Review recorded statutory sale evidence after a payment reversal",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the exact statutory sale evidence",
+        "Read the reversal review notice",
+        "Check the invoice in the statutory register"
+      ],
+      "steps": [
+        "Check the originally issued invoice and current settlement history.",
+        "If Payment reversal requires finance review is displayed, follow the clinic’s reviewed finance process.",
+        "Select the intended branch and invoice date. Check the matching invoice’s Needs review status."
+      ],
+      "result": "After the checked payment reversal, the original invoice remained visible and the branch register reported Needs review.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This walkthrough begins after a separately recorded payment reversal.",
+      "ui_labels": [
+        "Statutory sale recorded",
+        "Payment reversal requires finance review",
+        "Needs review"
+      ]
     }
   ],
   "revised": "2 December 2026"
