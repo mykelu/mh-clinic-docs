@@ -6,6 +6,10 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Prescription review signing finding
+
+- Documented the draft review that clears entered fields when signing MFA is missing. The findings register contains 143 entries.
+
 ## 2 December 2026: Expired and shared certificate verification links
 
 - Added four guides for an adult client, the issuer and external verifiers.

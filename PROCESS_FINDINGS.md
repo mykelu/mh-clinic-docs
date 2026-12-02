@@ -162,6 +162,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-140](#f-140) | Certificate status captures lost readability at slide scale | Corrected capture · Documentation | Low |
 | [F-141](#f-141) | Issued certificate links lose their copy and open controls after reload | Observed · Solutions and Design | Medium |
 | [F-142](#f-142) | Expired certificate sharing requests disappear from the client list | Observed · Solutions and Design | Low |
+| [F-143](#f-143) | Prescription review clears fields when signing MFA is missing | Observed · Clinical Solutions and Engineering | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -1868,6 +1869,18 @@ Reader or process impact. A client looking for a previously reviewed request may
 Suggested next action. Consider explaining that the portal shows current requests and tell clients how to ask about an earlier request.
 
 [Current request still visible](assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-client-expiry-current-request-2026-12-02.png) · [Issuer expiry row](assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-request-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-link-expiry-and-unrecognized-links).
+
+### F-143
+
+**Prescription review clears fields when signing MFA is missing** · Observed · Clinical Solutions and Engineering. Suggested priority Medium.
+
+Observed. A qualified synthetic psychiatrist without MFA enrollment could open Draft revision 1 and enter a clinical review. Record clinical review displayed Review access or MFA changed. The local fields were cleared. The review panel offered no verification action. The attempted review did not save.
+
+Reader or process impact. The psychiatrist has to find the signing setup and re-enter the decision and reason before finishing the review.
+
+Suggested next action. Show the signing requirement before entry and provide the account verification path from this panel.
+
+[Review action](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-open-2026-12-02.png) · [Draft revision](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-revision-2026-12-02.png) · [MFA message](assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-mfa-required-2026-12-02.png).
 
 ## 4. Record findings during every remaining walkthrough
 

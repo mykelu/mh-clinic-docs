@@ -1421,6 +1421,16 @@
       "impact": "A client looking for a previously reviewed request may need to ask the clinic why it is no longer on the list.",
       "suggested_next_action": "Consider explaining that the portal shows current requests and tell clients how to ask about an earlier request.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-link-expiry-and-unrecognized-links"
+    },
+    {
+      "id": "F-143",
+      "category": "Prescription review clears fields when signing MFA is missing",
+      "status": "Observed · Clinical Solutions and Engineering",
+      "priority": "Medium",
+      "observed": "A qualified synthetic psychiatrist without MFA enrollment could open Draft revision 1 and enter a clinical review. Record clinical review displayed Review access or MFA changed. The local fields were cleared. The review panel offered no verification action. The attempted review did not save.",
+      "impact": "The psychiatrist has to find the signing setup and re-enter the decision and reason before finishing the review.",
+      "suggested_next_action": "Show the signing requirement before entry and provide the account verification path from this panel.",
+      "evidence": "assets/screenshots/short-guides/professional-psychiatrist-structured-medication-retry-review-mfa-required-2026-12-02.png"
     }
   ]
 }
