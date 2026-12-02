@@ -157,6 +157,14 @@ Open Safety follow-up for this client from the exact appointment. Verify the sav
 - Institutional counselor · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1862-ihc-professional-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
 - Institutional counselor · [Check who can record a structured prescription review](../decks/persona-features/1867-ihc-professional-check-who-can-record-a-structured-prescription-review.md)
 
+### Checked institutional assessment review scope
+
+Open the reviewed institution case under the assigned counselor. Check approval and portability separately from clinical review.
+
+- Institutional counselor · [Open a reviewed assessment within the institutional assignment](../decks/persona-features/1945-ihc-professional-open-a-reviewed-assessment-within-the-institutional-assignment.md)
+- Institutional counselor · [Check whether an institutional draft is available for approval](../decks/persona-features/1946-ihc-professional-check-whether-an-institutional-draft-is-available-for-approval.md)
+- Institutional counselor · [Check revocation access for an institutional review](../decks/persona-features/1947-ihc-professional-check-revocation-access-for-an-institutional-review.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

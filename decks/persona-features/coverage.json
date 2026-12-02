@@ -44597,31 +44597,257 @@
     "exported": true
   },
   {
-    "plan_key": "82b089cbbd8c0b83fd24",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
+    "plan_key": "971f7e01de1da63ce533",
+    "id": "MHD-DCK-1943",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
     "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Sign and queue retry — Prepaid Accounting delivery",
-    "route": "/admin/configuration/prepaid-delivery",
+    "area": "Clinic operations",
+    "feature": "Save a new client in the selected Clinic brand",
+    "route": "/staff/appointments",
     "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1943-coordinator-save-a-new-client-in-the-selected-clinic-brand.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
+  },
+  {
+    "plan_key": "4be42ad085e93c98822e",
+    "id": "MHD-DCK-1944",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Save the exact participants for a couples appointment",
+    "route": "/staff/appointments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1944-coordinator-save-the-exact-participants-for-a-couples-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9defa43821ef8f45082a",
+    "id": "MHD-DCK-1945",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open a reviewed assessment within the institutional assignment",
+    "route": "/professional/assessments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1945-ihc-professional-open-a-reviewed-assessment-within-the-institutional-assignment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2325df670a1d86ac4202",
+    "id": "MHD-DCK-1946",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check whether an institutional draft is available for approval",
+    "route": "/professional/assessments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1946-ihc-professional-check-whether-an-institutional-draft-is-available-for-approval.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a6808687f711edbb5796",
+    "id": "MHD-DCK-1947",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check revocation access for an institutional review",
+    "route": "/professional/assessments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1947-ihc-professional-check-revocation-access-for-an-institutional-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "05219feb5f608463a061",
+    "id": "MHD-DCK-1948",
+    "persona": "finance-officer",
+    "persona_name": "Clinic finance officer",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Preview HMO pricing with the approved Accounting book",
+    "route": "/staff/hmo-pricing",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1948-finance-officer-preview-hmo-pricing-with-the-approved-accounting-book.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "47ee037e329ff56a6f7d",
+    "id": "MHD-DCK-1949",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Sign and queue a reviewed professional fee delivery retry",
+    "route": "/admin/configuration/prepaid-delivery",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1949-company-administrator-sign-and-queue-a-reviewed-professional-fee-delivery-retry.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "690020f84e6f69e1ebcf",
+    "id": "MHD-DCK-1950",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check access to a referral issued by another professional",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1950-neurologist-check-access-to-a-referral-issued-by-another-professional.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ad69c06542e7120ece00",
+    "id": "MHD-DCK-1951",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check access to a referral issued by another professional",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1951-dietitian-check-access-to-a-referral-issued-by-another-professional.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "da792b79bea14689dea6",
+    "id": "MHD-DCK-1952",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check access to a referral issued by another professional",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1952-acupuncturist-check-access-to-a-referral-issued-by-another-professional.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "9a6927b879baccaa63b1",
+    "id": "MHD-DCK-1953",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check access to a referral issued by another professional",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1953-lifestyle-medicine-physician-check-access-to-a-referral-issued-by-another-professional.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
   },
   {
     "plan_key": "f606a495b1aa3bbf7d07",
@@ -44718,133 +44944,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "14bad5521ecb66866970",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fcde2a6d2885c7811bfc",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "4bc1ecd817b19e78e2cd",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2cc2246fe7247b452c5b",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Reviews and drafts",
-    "route": "/professional/assessments",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bc0df172eb4c2f0b1fa5",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Record approval — Reviews and drafts",
-    "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -45121,60 +45220,6 @@
     "exported": false
   },
   {
-    "plan_key": "bc90f9f33172fa3ff70a",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save client in this brand — Appointments",
-    "route": "/staff/appointments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2dc65e43feb95147a000",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save group participants — Appointments",
-    "route": "/staff/appointments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "c270956b3b828630d80b",
     "id": null,
     "persona": "helpline-responder",
@@ -45183,31 +45228,6 @@
     "area": "Clinic operations",
     "feature": "L1–L4 Crisis Helpline Responder Desk",
     "route": "/staff/helpline-desk",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "6b531b5ed9ebeeda1dee",
-    "id": null,
-    "persona": "finance-officer",
-    "persona_name": "Clinic finance officer",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "HMO pricing preview",
-    "route": "/staff/hmo-pricing",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -45258,31 +45278,6 @@
     "area": "Client and guardian access",
     "feature": "Certificate verification",
     "route": "/verify/document/[token]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ee66ec46dd90c2d2566d",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

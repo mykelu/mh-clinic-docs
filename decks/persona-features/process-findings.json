@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 30 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 20 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2881,6 +2881,66 @@
       "impact": "A professional can expect completion to reveal the steps for requesting permission and sharing a verification link.",
       "suggested_next_action": "Confirm the certificate path for each specialty and publish an explicit issuer handoff wherever a served specialty chart and certificate workflows are separate.",
       "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-certificate-verification-availability"
+    },
+    {
+      "id": "F-289",
+      "category": "Saved brand client contact does not supply verified mobile or portal access",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked coordinator added a synthetic client in the selected brand. The application recorded the mobile number as unverified and created no portal link.",
+      "impact": "An operator may assume that saving a client enables portal access or confirms the phone number.",
+      "suggested_next_action": "Keep the current verification status and portal-link step visible where the new client appears.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-client-and-participant-saves"
+    },
+    {
+      "id": "F-290",
+      "category": "The appointment format controls how many participants can be saved",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked group format rejected two participants. The couples option saved the exact two reservations and restored them after reload.",
+      "impact": "A coordinator can select a group type and hit a participant-count error late in the workflow.",
+      "suggested_next_action": "Show the required participant count beside each format and compare it with the selection before saving.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-client-and-participant-saves"
+    },
+    {
+      "id": "F-291",
+      "category": "Institutional assessment history is available separately from approval and portability",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked institutional counselor reopened their assigned reviewed result and clinical history link. The unrelated draft review and portability controls were unavailable. This result had no recorded release.",
+      "impact": "A counselor can assume that owning a clinical review includes approving an instrument draft or revoking a released result.",
+      "suggested_next_action": "Explain which role owns draft approval, clinical review and portability in the institutional workflow. Verify the separate already-released revocation case.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-assessment-review-scope"
+    },
+    {
+      "id": "F-292",
+      "category": "HMO pricing visibility follows the current Accounting grant",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked finance-only account saw the approved Accounting book mapping and draft. After the grant was removed, the pricing draft disappeared and the same journal read was denied.",
+      "impact": "An operator can expect a bookmarked pricing preview to retain access after a mapping changes.",
+      "suggested_next_action": "Show the current Accounting scope in the pricing help and explain how a reviewer can check their grant.",
+      "evidence": "personas/08-hmo-billing-and-finance-officer.md#checked-accounting-book-scope-for-hmo-pricing"
+    },
+    {
+      "id": "F-293",
+      "category": "Signing a prepaid fee retry queues it before any new delivery attempt",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The administrator signed the exact stopped synthetic fee attempt. The reopened fee showed Waiting for delivery, and the checked fixture had no new delivery lease.",
+      "impact": "A signed review can be mistaken for confirmation that Accounting received the fee.",
+      "suggested_next_action": "Keep the queue state and Accounting acknowledgement visible as separate results.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-prepaid-professional-fee-delivery-retry"
+    },
+    {
+      "id": "F-294",
+      "category": "Issued referral print access stayed with the author in the checked specialty handoffs",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The assigned author opened the exact issued packet after client consent. The verified same-brand neurologist, dietitian, acupuncturist and lifestyle medicine physician each saw the generic unavailable page when using that packet link.",
+      "impact": "A referring professional can send the author-only print link as a handoff while the intended clinician has no usable copy.",
+      "suggested_next_action": "Label the author print route at the sharing decision and point recipients to the approved consented handoff.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-referral-packet-access"
     }
   ]
 }

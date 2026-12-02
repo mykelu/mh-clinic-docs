@@ -20232,6 +20232,196 @@
         "variant": "review"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bc90f9f33172fa3ff70a",
+          "route": "/staff/appointments",
+          "feature": "Save client in this brand — Appointments",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/appointments",
+        "feature": "Save a new client in the selected Clinic brand",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2dc65e43feb95147a000",
+          "route": "/staff/appointments",
+          "feature": "Save group participants — Appointments",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/appointments",
+        "feature": "Save the exact participants for a couples appointment",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2cc2246fe7247b452c5b",
+          "route": "/professional/assessments",
+          "feature": "Reviews and drafts",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Open a reviewed assessment within the institutional assignment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bc0df172eb4c2f0b1fa5",
+          "route": "/professional/assessments",
+          "feature": "Record approval — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check whether an institutional draft is available for approval",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "finance-officer",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6b531b5ed9ebeeda1dee",
+          "route": "/staff/hmo-pricing",
+          "feature": "HMO pricing preview",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/hmo-pricing",
+        "feature": "Preview HMO pricing with the approved Accounting book",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "82b089cbbd8c0b83fd24",
+          "route": "/admin/configuration/prepaid-delivery",
+          "feature": "Sign and queue retry — Prepaid Accounting delivery",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/prepaid-delivery",
+        "feature": "Sign and queue a reviewed professional fee delivery retry",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "14bad5521ecb66866970",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Check access to a referral issued by another professional",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fcde2a6d2885c7811bfc",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Check access to a referral issued by another professional",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4bc1ecd817b19e78e2cd",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Check access to a referral issued by another professional",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ee66ec46dd90c2d2566d",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Check access to a referral issued by another professional",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

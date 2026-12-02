@@ -171,6 +171,13 @@ Use the current return link for the original Clinic brand. Ask the clinic admini
 
 - Front desk coordinator · [Return to the scoped Clinic workspace without an active mapping](../decks/persona-features/1939-coordinator-return-to-the-scoped-clinic-workspace-without-an-active-mapping.md)
 
+### Checked client and participant saves
+
+Use the exact Clinic brand when creating a client. When saving the roster, choose the format whose required count matches the participants.
+
+- Front desk coordinator · [Save a new client in the selected Clinic brand](../decks/persona-features/1943-coordinator-save-a-new-client-in-the-selected-clinic-brand.md)
+- Front desk coordinator · [Save the exact participants for a couples appointment](../decks/persona-features/1944-coordinator-save-the-exact-participants-for-a-couples-appointment.md)
+
 ## 4. Do's and Don'ts at Reception
 
 | Do | Don't |

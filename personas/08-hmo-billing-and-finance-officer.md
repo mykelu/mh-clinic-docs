@@ -75,6 +75,12 @@ For the checked appointment, use the workspace to retain reviewed evidence of an
 - Clinic finance officer · [Save and check an additional service on an appointment](../decks/persona-features/1730-finance-officer-save-and-check-an-additional-service-on-an-appointment.md)
 - Clinic finance officer · [Void a previously saved additional service](../decks/persona-features/1731-finance-officer-void-a-previously-saved-additional-service.md)
 
+### Checked Accounting book scope for HMO pricing
+
+Use current Accounting book access for this brand. The checked authorization controlled whether the pricing draft appeared.
+
+- Clinic finance officer · [Preview HMO pricing with the approved Accounting book](../decks/persona-features/1948-finance-officer-preview-hmo-pricing-with-the-approved-accounting-book.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 08** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full billing rules in [Manual 02: Scheduling & HMO Operations](../manuals/02-scheduling-and-hmo-operations.md) and [Manual 08: Accounting, Invoicing & Journal Mapping](../manuals/08-accounting-invoicing-and-payouts.md).

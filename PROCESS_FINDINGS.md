@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,939 / 1,969 checked task paths (98.5%)**, 7,935 reviewed images and 30 pending Clinic candidates. Use the [1,939-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,950 / 1,970 checked task paths (99.0%)**, 7,969 reviewed images and 20 pending Clinic candidates. Use the [1,950-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -308,6 +308,12 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-286](#f-286) | The sponsor directory opens a specific published period and keeps small groups protected | Observed workflow · Verified in GCP QA | Low |
 | [F-287](#f-287) | The Clinic return keeps brand scope even when mappings are unavailable | Observed workflow · Verified in GCP QA | Medium |
 | [F-288](#f-288) | Completing a specialty chart did not unlock the standard certificate author workspace | Observed workflow · Verified in GCP QA | Medium |
+| [F-289](#f-289) | Saved brand client contact does not supply verified mobile or portal access | Observed workflow · Verified in GCP QA | Low |
+| [F-290](#f-290) | The appointment format controls how many participants can be saved | Observed workflow · Verified in GCP QA | Low |
+| [F-291](#f-291) | Institutional assessment history is available separately from approval and portability | Observed workflow · Verified in GCP QA | Medium |
+| [F-292](#f-292) | HMO pricing visibility follows the current Accounting grant | Observed workflow · Verified in GCP QA | Low |
+| [F-293](#f-293) | Signing a prepaid fee retry queues it before any new delivery attempt | Observed workflow · Verified in GCP QA | Medium |
+| [F-294](#f-294) | Issued referral print access stayed with the author in the checked specialty handoffs | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -531,7 +537,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 30 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 20 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3766,6 +3772,78 @@ Reader or process impact. A professional can expect completion to reveal the ste
 Suggested next action. Confirm the certificate path for each specialty and publish an explicit issuer handoff wherever a served specialty chart and certificate workflows are separate.
 
 [Reviewed screenshot](assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-assigned-served-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-notes-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-certificate-verification-availability).
+
+### F-289
+
+**Saved brand client contact does not supply verified mobile or portal access** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked coordinator added a synthetic client in the selected brand. The application recorded the mobile number as unverified and created no portal link.
+
+Reader or process impact. An operator may assume that saving a client enables portal access or confirms the phone number.
+
+Suggested next action. Keep the current verification status and portal-link step visible where the new client appears.
+
+[Reviewed screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-save-client-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-client-saved-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-client-and-participant-saves).
+
+### F-290
+
+**The appointment format controls how many participants can be saved** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked group format rejected two participants. The couples option saved the exact two reservations and restored them after reload.
+
+Reader or process impact. A coordinator can select a group type and hit a participant-count error late in the workflow.
+
+Suggested next action. Show the required participant count beside each format and compare it with the selection before saving.
+
+[Reviewed screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-group-count-validation-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-group-saved-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-client-and-participant-saves).
+
+### F-291
+
+**Institutional assessment history is available separately from approval and portability** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked institutional counselor reopened their assigned reviewed result and clinical history link. The unrelated draft review and portability controls were unavailable. This result had no recorded release.
+
+Reader or process impact. A counselor can assume that owning a clinical review includes approving an instrument draft or revoking a released result.
+
+Suggested next action. Explain which role owns draft approval, clinical review and portability in the institutional workflow. Verify the separate already-released revocation case.
+
+[Reviewed screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-ihc-professional-counselor-assigned-result-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-ihc-professional-counselor-draft-review-unavailable-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-assessment-review-scope).
+
+### F-292
+
+**HMO pricing visibility follows the current Accounting grant** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked finance-only account saw the approved Accounting book mapping and draft. After the grant was removed, the pricing draft disappeared and the same journal read was denied.
+
+Reader or process impact. An operator can expect a bookmarked pricing preview to retain access after a mapping changes.
+
+Suggested next action. Show the current Accounting scope in the pricing help and explain how a reviewer can check their grant.
+
+[Reviewed screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-finance-officer-exact-book-mapping-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-finance-officer-pricing-grant-unavailable-2026-12-02.png) · [Evidence](personas/08-hmo-billing-and-finance-officer.md#checked-accounting-book-scope-for-hmo-pricing).
+
+### F-293
+
+**Signing a prepaid fee retry queues it before any new delivery attempt** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The administrator signed the exact stopped synthetic fee attempt. The reopened fee showed Waiting for delivery, and the checked fixture had no new delivery lease.
+
+Reader or process impact. A signed review can be mistaken for confirmation that Accounting received the fee.
+
+Suggested next action. Keep the queue state and Accounting acknowledgement visible as separate results.
+
+[Reviewed screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-company-administrator-prepaid-retry-signed-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-company-administrator-prepaid-queued-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-prepaid-professional-fee-delivery-retry).
+
+### F-294
+
+**Issued referral print access stayed with the author in the checked specialty handoffs** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The assigned author opened the exact issued packet after client consent. The verified same-brand neurologist, dietitian, acupuncturist and lifestyle medicine physician each saw the generic unavailable page when using that packet link.
+
+Reader or process impact. A referring professional can send the author-only print link as a handoff while the intended clinician has no usable copy.
+
+Suggested next action. Label the author print route at the sharing decision and point recipients to the approved consented handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-neurologist-neurologist-packet-guidance-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-packet-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-referral-packet-access).
 
 ## 4. Record findings during every remaining walkthrough
 

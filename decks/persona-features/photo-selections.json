@@ -229373,5 +229373,989 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-appointments-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a44155717e336e013d6c276b612a8185d38b44c1dbd324ad7a3772e252a01be3",
+    "alt": "Appointments",
+    "guide_features": [
+      "Save a new client in the selected Clinic brand"
+    ],
+    "guide_steps": {
+      "Save a new client in the selected Clinic brand": 1
+    },
+    "guide_phases": {
+      "Save a new client in the selected Clinic brand": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-add-client-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b93873b2cedf6760c17a564c928327edbe623bd97c214b3d3c468f689789fd05",
+    "alt": "+ Add client",
+    "guide_features": [
+      "Save a new client in the selected Clinic brand"
+    ],
+    "guide_steps": {
+      "Save a new client in the selected Clinic brand": 2
+    },
+    "guide_phases": {
+      "Save a new client in the selected Clinic brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-save-client-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41c0aae87d589d99023651b9ff74c6cf2d17104f35eff42c8243dca26f75afc0",
+    "alt": "Save client in this brand",
+    "guide_features": [
+      "Save a new client in the selected Clinic brand"
+    ],
+    "guide_steps": {
+      "Save a new client in the selected Clinic brand": 3
+    },
+    "guide_phases": {
+      "Save a new client in the selected Clinic brand": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-client-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e0442179e11e1f92fda7d94e31bc31f18c61efc909758eee2e88b85ef393037a",
+    "alt": "Client added to this brand. Mobile number is recorded but not OTP-verified.",
+    "guide_features": [
+      "Save a new client in the selected Clinic brand"
+    ],
+    "guide_steps": {
+      "Save a new client in the selected Clinic brand": 0
+    },
+    "guide_phases": {
+      "Save a new client in the selected Clinic brand": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-group-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9651f958316b5e044d3cfee3c2d65bcb78b595396e7a081ea9852f925edd29a",
+    "alt": "Group participants",
+    "guide_features": [
+      "Save the exact participants for a couples appointment"
+    ],
+    "guide_steps": {
+      "Save the exact participants for a couples appointment": 1
+    },
+    "guide_phases": {
+      "Save the exact participants for a couples appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-group-count-validation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5dd2340d11dd9b5782d7e37f8b5cb475528c93dc39152c1e77f1138365ad7aef",
+    "alt": "Select the number of participants required for this encounter type.",
+    "guide_features": [
+      "Save the exact participants for a couples appointment"
+    ],
+    "guide_steps": {
+      "Save the exact participants for a couples appointment": 2
+    },
+    "guide_phases": {
+      "Save the exact participants for a couples appointment": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-group-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4bf809eeef4baea98579bea24aa4e6036d4a104674a3a3a172929dcb59668969",
+    "alt": "Save group participants",
+    "guide_features": [
+      "Save the exact participants for a couples appointment"
+    ],
+    "guide_steps": {
+      "Save the exact participants for a couples appointment": 3
+    },
+    "guide_phases": {
+      "Save the exact participants for a couples appointment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-group-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e00472bb46a8157348815801a9d7438d159e86d5296f9b2d11b35d93d2fcce63",
+    "alt": "Group participants saved and their appointment time reserved.",
+    "guide_features": [
+      "Save the exact participants for a couples appointment"
+    ],
+    "guide_steps": {
+      "Save the exact participants for a couples appointment": 0
+    },
+    "guide_phases": {
+      "Save the exact participants for a couples appointment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-ihc-professional-counselor-workspace-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "15ee22a8ff33ce0f28350bbe18248e92be5d3a7c560cb9477a89ed20e074e008",
+    "alt": "Reviews and drafts",
+    "guide_features": [
+      "Open a reviewed assessment within the institutional assignment",
+      "Check whether an institutional draft is available for approval",
+      "Check revocation access for an institutional review"
+    ],
+    "guide_steps": {
+      "Open a reviewed assessment within the institutional assignment": 1,
+      "Check whether an institutional draft is available for approval": 1,
+      "Check revocation access for an institutional review": 1
+    },
+    "guide_phases": {
+      "Open a reviewed assessment within the institutional assignment": [
+        "entry"
+      ],
+      "Check whether an institutional draft is available for approval": [
+        "entry"
+      ],
+      "Check revocation access for an institutional review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-ihc-professional-counselor-assigned-result-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "122a947bc58844b27f43c9467c4f3f9e133d52feba18d9390a666a62346d0571",
+    "alt": "Demo portability training result",
+    "guide_features": [
+      "Open a reviewed assessment within the institutional assignment",
+      "Check revocation access for an institutional review"
+    ],
+    "guide_steps": {
+      "Open a reviewed assessment within the institutional assignment": 2,
+      "Check revocation access for an institutional review": 2
+    },
+    "guide_phases": {
+      "Open a reviewed assessment within the institutional assignment": [
+        "form",
+        "result"
+      ],
+      "Check revocation access for an institutional review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-ihc-professional-counselor-clinical-history-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "364058c510c00cf7773de8073c7811e395fcf8cf846ebe018c3dfe5eddd3029f",
+    "alt": "Open clinical history",
+    "guide_features": [
+      "Open a reviewed assessment within the institutional assignment",
+      "Check whether an institutional draft is available for approval",
+      "Check revocation access for an institutional review"
+    ],
+    "guide_steps": {
+      "Open a reviewed assessment within the institutional assignment": 3,
+      "Check whether an institutional draft is available for approval": 3,
+      "Check revocation access for an institutional review": 3
+    },
+    "guide_phases": {
+      "Open a reviewed assessment within the institutional assignment": [
+        "action"
+      ],
+      "Check whether an institutional draft is available for approval": [
+        "action"
+      ],
+      "Check revocation access for an institutional review": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-ihc-professional-counselor-draft-review-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/assessments",
+    "guide_routes": [
+      "/professional/assessments"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bbf3eda773467eec27669dc4d65e4cd6c2793b10055b9d831369f65d1ff463c6",
+    "alt": "No draft assessment versions need your review.",
+    "guide_features": [
+      "Check whether an institutional draft is available for approval"
+    ],
+    "guide_steps": {
+      "Check whether an institutional draft is available for approval": 2
+    },
+    "guide_phases": {
+      "Check whether an institutional draft is available for approval": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-finance-officer-pricing-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-pricing",
+    "guide_routes": [
+      "/staff/hmo-pricing"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0997f6f40cae5d0617293c55abb06a26ede6dcac024663ac9969ded744403d08",
+    "alt": "HMO pricing preview",
+    "guide_features": [
+      "Preview HMO pricing with the approved Accounting book"
+    ],
+    "guide_steps": {
+      "Preview HMO pricing with the approved Accounting book": 1
+    },
+    "guide_phases": {
+      "Preview HMO pricing with the approved Accounting book": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-finance-officer-pricing-scenario-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-pricing",
+    "guide_routes": [
+      "/staff/hmo-pricing"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "60b68941ddd72ea38b0d3f5ed8c7e831857858c9f90bc74e9b3fbcc6801548db",
+    "alt": "Saved pricing draft revision 1",
+    "guide_features": [
+      "Preview HMO pricing with the approved Accounting book"
+    ],
+    "guide_steps": {
+      "Preview HMO pricing with the approved Accounting book": 2
+    },
+    "guide_phases": {
+      "Preview HMO pricing with the approved Accounting book": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-finance-officer-exact-book-mapping-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-pricing",
+    "guide_routes": [
+      "/staff/hmo-pricing"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "47c8164f1829354230b8fe5ffa9d034b46f2b9cf8ecd774b59f00f85d0618833",
+    "alt": "Accounting book mapping revision 1",
+    "guide_features": [
+      "Preview HMO pricing with the approved Accounting book"
+    ],
+    "guide_steps": {
+      "Preview HMO pricing with the approved Accounting book": 3
+    },
+    "guide_phases": {
+      "Preview HMO pricing with the approved Accounting book": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-finance-officer-pricing-grant-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/hmo-pricing",
+    "guide_routes": [
+      "/staff/hmo-pricing"
+    ],
+    "persona": "finance-officer",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Clinic finance officer, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5de0d880c68b137fe1a1f8b948f03a785ebac88f218894a21370a809dd3f6d95",
+    "alt": "There are no pricing drafts available under your current Accounting grants.",
+    "guide_features": [
+      "Preview HMO pricing with the approved Accounting book"
+    ],
+    "guide_steps": {
+      "Preview HMO pricing with the approved Accounting book": 0
+    },
+    "guide_phases": {
+      "Preview HMO pricing with the approved Accounting book": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-company-administrator-prepaid-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prepaid-delivery",
+    "guide_routes": [
+      "/admin/configuration/prepaid-delivery"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3fbc17e0bb7f20cff14dbfa0537cad9ee923eac9cc71c7e6cd702f08d6e1bfd3",
+    "alt": "Prepaid Accounting delivery",
+    "guide_features": [
+      "Sign and queue a reviewed professional fee delivery retry"
+    ],
+    "guide_steps": {
+      "Sign and queue a reviewed professional fee delivery retry": 1
+    },
+    "guide_phases": {
+      "Sign and queue a reviewed professional fee delivery retry": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-company-administrator-prepaid-stopped-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prepaid-delivery",
+    "guide_routes": [
+      "/admin/configuration/prepaid-delivery"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00cb986f5052241ad92b13db2a623a9aee468f647fca10a91dc54244a06e61bc",
+    "alt": "Finance review required · attempt 1",
+    "guide_features": [
+      "Sign and queue a reviewed professional fee delivery retry"
+    ],
+    "guide_steps": {
+      "Sign and queue a reviewed professional fee delivery retry": 2
+    },
+    "guide_phases": {
+      "Sign and queue a reviewed professional fee delivery retry": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-company-administrator-prepaid-queue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prepaid-delivery",
+    "guide_routes": [
+      "/admin/configuration/prepaid-delivery"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b1201f9caf699ff0b32b525cc3b2903fb7be2b407ab189492223d05ac9d2026",
+    "alt": "Sign and queue retry",
+    "guide_features": [
+      "Sign and queue a reviewed professional fee delivery retry"
+    ],
+    "guide_steps": {
+      "Sign and queue a reviewed professional fee delivery retry": 3
+    },
+    "guide_phases": {
+      "Sign and queue a reviewed professional fee delivery retry": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-company-administrator-prepaid-queued-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prepaid-delivery",
+    "guide_routes": [
+      "/admin/configuration/prepaid-delivery"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f267f9b11f816acc77c307b4016bdd686f1965a7b2b9fe7c4b94644bf3b5fe63",
+    "alt": "Waiting for delivery · attempt 1",
+    "guide_features": [
+      "Sign and queue a reviewed professional fee delivery retry"
+    ],
+    "guide_steps": {
+      "Sign and queue a reviewed professional fee delivery retry": 0
+    },
+    "guide_phases": {
+      "Sign and queue a reviewed professional fee delivery retry": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-company-administrator-prepaid-condition-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prepaid-delivery",
+    "guide_routes": [
+      "/admin/configuration/prepaid-delivery"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80a834696209301f4bf97598208ad824d67bceba64396dc9507fe163dfa1be60",
+    "alt": "Resolve the issue in Accounting before authorizing another delivery attempt.",
+    "guide_features": [
+      "Sign and queue a reviewed professional fee delivery retry"
+    ],
+    "guide_steps": {
+      "Sign and queue a reviewed professional fee delivery retry": 0
+    },
+    "guide_phases": {
+      "Sign and queue a reviewed professional fee delivery retry": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-company-administrator-prepaid-retry-signed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/prepaid-delivery",
+    "guide_routes": [
+      "/admin/configuration/prepaid-delivery"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7be53de77a7f080eb227d89124dd3822d8dd66f68ff13b3962e0c90f5a487064",
+    "alt": "Signed retry review saved.",
+    "guide_features": [
+      "Sign and queue a reviewed professional fee delivery retry"
+    ],
+    "guide_steps": {
+      "Sign and queue a reviewed professional fee delivery retry": 0
+    },
+    "guide_phases": {
+      "Sign and queue a reviewed professional fee delivery retry": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-neurologist-neurologist-packet-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 1
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-neurologist-neurologist-packet-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 2
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-neurologist-neurologist-packet-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 3
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-dietitian-dietitian-packet-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 1
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-dietitian-dietitian-packet-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 2
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-dietitian-dietitian-packet-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 3
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-acupuncturist-acupuncturist-packet-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 1
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-acupuncturist-acupuncturist-packet-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 2
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-acupuncturist-acupuncturist-packet-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 3
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-packet-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 1
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-packet-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 2
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/staff-booking-and-delivery-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-packet-return-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Check access to a referral issued by another professional"
+    ],
+    "guide_steps": {
+      "Check access to a referral issued by another professional": 3
+    },
+    "guide_phases": {
+      "Check access to a referral issued by another professional": [
+        "action"
+      ]
+    },
+    "layout": "compact"
   }
 ]

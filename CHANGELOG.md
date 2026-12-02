@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Staff booking, assessments and Accounting delivery
+
+Wiki revision `edde16a47130984dac3c57a27237a3be25acc0b1`.
+
+- Added 11 checked guides for brand-scoped client and group booking, institutional assessment access, HMO pricing and prepaid fee retries.
+- Coverage is 1,950 of 1,970 checked paths, with 20 pending. The findings register contains 294 entries.
+
 ## 2 December 2026: Sponsor reports and Clinic access workflows
 
 - Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `cf2e253dcd4cbd0d0cf0b1830d920bce5f654aee`.

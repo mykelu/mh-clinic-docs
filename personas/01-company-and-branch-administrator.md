@@ -195,6 +195,12 @@ The checked return kept the selected company and brand. Current Clinic mappings 
 
 - Company administrator · [Return to the scoped Clinic workspace without an active mapping](../decks/persona-features/1938-company-administrator-return-to-the-scoped-clinic-workspace-without-an-active-mapping.md)
 
+### Checked prepaid professional fee delivery retry
+
+Review the intended stopped fee and resolve the Accounting issue before signing a retry. Check the current delivery status after signing.
+
+- Company administrator · [Sign and queue a reviewed professional fee delivery retry](../decks/persona-features/1949-company-administrator-sign-and-queue-a-reviewed-professional-fee-delivery-retry.md)
+
 ## 4. Visual Workspace Reference
 
 ![Company setup administrator home showing common readiness tasks across all managed clinic brands](../assets/screenshots/admin-home-dashboard.png)
