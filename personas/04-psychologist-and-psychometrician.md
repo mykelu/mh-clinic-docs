@@ -97,6 +97,27 @@ Use a verified session and the exact assigned evaluation. The psychometrician re
 - Psychometrician · [Save the evaluation report draft for the psychometrician](../decks/persona-features/1720-psychometrician-save-the-evaluation-report-draft-for-the-psychometrician.md)
 - Psychometrician · [Sign the exact evaluation testing revision as psychometrician](../decks/persona-features/1721-psychometrician-sign-the-exact-evaluation-testing-revision-as-psychometrician.md)
 
+### Checked instrument governance and turnaround
+
+Use the exact brand approval authority for an instrument release or retirement. Use the assigned case to record approved metrics. The authorized lead can check aggregate turnaround for closed Manila months. Withheld months have no reportable value.
+
+- Psychologist · [Review instrument approval for the authorized brand](../decks/persona-features/1732-psychologist-review-instrument-approval-for-the-authorized-brand.md)
+- Psychologist · [Approve an instrument edition for supervised testing](../decks/persona-features/1733-psychologist-approve-an-instrument-edition-for-supervised-testing.md)
+- Psychologist · [Retire one approved instrument edition from the scorebook picker](../decks/persona-features/1734-psychologist-retire-one-approved-instrument-edition-from-the-scorebook-picker.md)
+- Psychometrician · [Recognize the instrument approval page without brand authority](../decks/persona-features/1735-psychometrician-recognize-the-instrument-approval-page-without-brand-authority.md)
+- Psychologist · [Review the lead psychologist’s score entry and recorded results](../decks/persona-features/1736-psychologist-review-the-lead-psychologist-s-score-entry-and-recorded-results.md)
+- Psychologist · [Record a reviewed standard score as the lead psychologist](../decks/persona-features/1737-psychologist-record-a-reviewed-standard-score-as-the-lead-psychologist.md)
+- Psychologist · [Find aggregate evaluation turnaround for your brand](../decks/persona-features/1738-psychologist-find-aggregate-evaluation-turnaround-for-your-brand.md)
+- Psychologist · [Run the evaluation turnaround report for closed Manila months](../decks/persona-features/1739-psychologist-run-the-evaluation-turnaround-report-for-closed-manila-months.md)
+- Psychometrician · [Recognize when evaluation turnaround is unavailable to an assigned tester](../decks/persona-features/1740-psychometrician-recognize-when-evaluation-turnaround-is-unavailable-to-an-assigned-tester.md)
+
+### Checked professional schedule states
+
+Open My schedule with the verified professional account. Check the assigned visit, its confirmed status and the exact Session notes link.
+
+- Psychologist · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1743-psychologist-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
+- Psychologist · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1744-psychologist-review-a-confirmed-teleconsult-in-my-schedule.md)
+
 ## 4. Compliance Guardrails (`RA 10029`)
 - An `RPm` account **cannot** unilaterally sign and release a final psychological diagnosis or evaluation report; the system enforces `RPsy` co-signature.
 - Test stimuli and raw item-level proprietary protocols are never exported in plain client summaries unless explicitly authorized.

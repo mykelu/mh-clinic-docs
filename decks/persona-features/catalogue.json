@@ -80042,6 +80042,775 @@
         "Confirm void",
         "Additional service voided."
       ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1732",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/instruments",
+      "feature": "Review instrument approval for the authorized brand",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Evaluation instrument approvals",
+        "Find Instrument approval",
+        "Find Record instrument approval"
+      ],
+      "steps": [
+        "Use your verified clinic session. Check that the assessment belongs in the selected brand catalog.",
+        "Use Brand catalog to select the authorized brand, then review the instrument edition, permitted use and approved scales.",
+        "Check that approval authority is available for the brand before recording a new instrument release or revision."
+      ],
+      "result": "The verified lead could select an authorized brand and review the instrument approval form.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist signed in with a verified session and had approval authority for the selected brand.",
+      "ui_labels": [
+        "Evaluation instrument approvals",
+        "Instrument approval",
+        "Record instrument approval"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1733",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/instruments",
+      "feature": "Approve an instrument edition for supervised testing",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Select the authorized brand catalog",
+        "Complete Instrument approval",
+        "Select Record instrument approval"
+      ],
+      "steps": [
+        "Open Evaluation instrument approvals. Confirm the reviewed edition and the intended catalog.",
+        "Record the edition, rights and norm references, the Authorized scoring scope, and permitted scores for each index or subscale. Select Make this approved version available.",
+        "Review the exact details, enter your full account name and the displayed confirmation, then record the approval. Check the new revision."
+      ],
+      "result": "Revision 1 was recorded for the checked edition, and the assigned psychometrician could select the edition in the scorebook.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist signed in with a verified session and had approval authority for the selected brand.",
+      "ui_labels": [
+        "Evaluation instrument approvals",
+        "Instrument approval",
+        "Record instrument approval",
+        "Instrument revision 1 recorded."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1734",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/instruments",
+      "feature": "Retire one approved instrument edition from the scorebook picker",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the approved edition",
+        "Clear Make this approved version available",
+        "Record the new instrument revision"
+      ],
+      "steps": [
+        "In the same brand catalog, use Instrument version to select the exact active edition. Review the currently recorded revision.",
+        "Confirm that retiring the exact edition is the intended change. Leave the other editions as they are.",
+        "Use Record instrument approval and complete the confirmation on the form. Check that the revision changed and that the retired edition no longer appears in the score entry picker."
+      ],
+      "result": "The checked active edition recorded revision 2 and was no longer available in the assigned psychometrician’s approved instrument picker after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist signed in with a verified session and had approval authority for the selected brand.",
+      "ui_labels": [
+        "Evaluation instrument approvals",
+        "Make this approved version available",
+        "Record instrument approval",
+        "Instrument revision 2 recorded."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1735",
+      "revised": "2 December 2026",
+      "persona": "psychometrician",
+      "persona_name": "Psychometrician",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks",
+      "application": "Clinic",
+      "route": "/professional/evaluations/instruments",
+      "feature": "Recognize the instrument approval page without brand authority",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Evaluation instrument approvals",
+        "Read the approval authority message",
+        "Select Back to evaluation cases"
+      ],
+      "steps": [
+        "If you reach this page while reviewing an instrument for testing, check the role and brand availability before making any change.",
+        "The checked assigned psychometrician saw No brand has current approval authority for this account.",
+        "Return to the exact assigned case. Use the approved instrument available in the scorebook and follow your clinic’s approval handoff for a missing edition."
+      ],
+      "result": "The page explained the approval authority limit and offered a link back. The checked psychometrician had no Record instrument approval action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychometrician had an assigned evaluation and a verified session.",
+      "ui_labels": [
+        "Evaluation instrument approvals",
+        "No brand has current approval authority for this account.",
+        "Back to evaluation cases"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1736",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/scorebook",
+      "feature": "Review the lead psychologist’s score entry and recorded results",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Psychometric scorebook",
+        "Find Record an index or subscale",
+        "Find Recorded results"
+      ],
+      "steps": [
+        "Open the exact assigned evaluation and check the case again before reviewing the scorebook.",
+        "Review Approved instrument and Index or subscale before using the permitted score fields.",
+        "Use this section to review recorded scores for the intended case."
+      ],
+      "result": "The lead could see score entry and recorded results for the checked evaluation, including the approved instrument.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist had the assigned case and a verified session.",
+      "ui_labels": [
+        "Psychometric scorebook",
+        "Record an index or subscale",
+        "Recorded results"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1737",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/scorebook",
+      "feature": "Record a reviewed standard score as the lead psychologist",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the assigned Psychometric scorebook",
+        "Select an index or subscale and enter the reviewed score",
+        "Select Record scores"
+      ],
+      "steps": [
+        "Select the intended approved edition in the exact case.",
+        "Use the field available for the authorized metric. The checked index accepted a Standard score.",
+        "Verify the reviewed metric under Recorded results for the same case."
+      ],
+      "result": "The lead saved the checked standard score and the recorded result matched the exact submitted value.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist had the assigned case and a verified session.",
+      "ui_labels": [
+        "Psychometric scorebook",
+        "Record an index or subscale",
+        "Record scores",
+        "Recorded results"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1738",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/turnaround",
+      "feature": "Find aggregate evaluation turnaround for your brand",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "From evaluation cases, select Psychological evaluation turnaround",
+        "Review the brand and month range",
+        "Find Run report"
+      ],
+      "steps": [
+        "Use your verified lead psychologist session and the approved brand scope.",
+        "Choose the intended Brand, Start month and End month. Use closed months in Philippine time.",
+        "Verify the selected brand and month range before running the aggregate report."
+      ],
+      "result": "The checked authorized lead could open the turnaround report from evaluation cases and found the brand and month filters.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist signed in with a verified session and had approval authority for the selected brand.",
+      "ui_labels": [
+        "Psychological evaluation turnaround",
+        "Run report"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1739",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/evaluations/turnaround",
+      "feature": "Run the evaluation turnaround report for closed Manila months",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Psychological evaluation turnaround",
+        "Select the brand and two closed months",
+        "Select Run report"
+      ],
+      "steps": [
+        "Check the intended brand and the purpose of the aggregate review.",
+        "Use Brand, Start month and End month. The checked example used a closed two-month range in Philippine time.",
+        "Review Median elapsed days to first release. If a month says Withheld for privacy, treat the value as unavailable."
+      ],
+      "result": "Both checked months showed Withheld for privacy. The report showed no individual evaluation details.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lead psychologist signed in with a verified session and had approval authority for the selected brand.",
+      "ui_labels": [
+        "Psychological evaluation turnaround",
+        "Run report",
+        "Median elapsed days to first release\nMANILA RELEASE MONTH\tMEDIAN DAYS\n2026-10\tWithheld for privacy\n2026-11\tWithheld for privacy"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1740",
+      "revised": "2 December 2026",
+      "persona": "psychometrician",
+      "persona_name": "Psychometrician",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client, current psychometrician capability and explicitly permitted record-entry tasks",
+      "application": "Clinic",
+      "route": "/professional/evaluations/turnaround",
+      "feature": "Recognize when evaluation turnaround is unavailable to an assigned tester",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the links in your assigned evaluation cases",
+        "Recognize This page isn’t available",
+        "Select Go to home page"
+      ],
+      "steps": [
+        "The checked psychometrician could open their assigned case and its scorebook. The turnaround report link was absent.",
+        "A link passed to the checked tester opened this message instead of a report.",
+        "Return to the signed-in workspace. For an authorized reporting need, use your clinic’s reporting handoff."
+      ],
+      "result": "The checked tester did not have a report link or report results. The assigned case and scorebook were available separately.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychometrician had an assigned evaluation and a verified session.",
+      "ui_labels": [
+        "Assigned psychometrician",
+        "This page isn’t available",
+        "Go to home page",
+        "PAGE NOT FOUND"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1741",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Check My schedule when no upcoming appointments are assigned",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Find Appointments",
+        "Find assigned clients and session history"
+      ],
+      "steps": [
+        "Use the verified professional account for your assigned scope.",
+        "The checked schedule without a future assignment shows No upcoming appointments are assigned to you.",
+        "Use the separate history link if your task is to review assigned clients or earlier sessions."
+      ],
+      "result": "The checked Appointments section had the explicit empty message and no appointment table.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychiatrist had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "Appointments",
+        "View assigned clients and session history →",
+        "No upcoming appointments are assigned to you."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1742",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Review a confirmed teleconsult in My schedule",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Confirm the brand, location and mode",
+        "Check the status on the same row"
+      ],
+      "steps": [
+        "Open Appointments and locate the intended confirmed visit.",
+        "Review the listed brand and location for that row, and verify the visit mode.",
+        "Check Confirmed for the selected visit. Use the row dates and the appropriate assigned workflow for the appointment."
+      ],
+      "result": "The selected visit showed the exact brand and location, Teleconsult and Confirmed. The Session notes link pointed to the exact appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychiatrist had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "MindWell.PH\nOnline",
+        "Confirmed"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1743",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Check My schedule when no upcoming appointments are assigned",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Find Appointments",
+        "Find assigned clients and session history"
+      ],
+      "steps": [
+        "Use the verified professional account for your assigned scope.",
+        "The checked schedule without a future assignment shows No upcoming appointments are assigned to you.",
+        "Use the separate history link if your task is to review assigned clients or earlier sessions."
+      ],
+      "result": "The checked Appointments section had the explicit empty message and no appointment table.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "Appointments",
+        "View assigned clients and session history →",
+        "No upcoming appointments are assigned to you."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1744",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Review a confirmed teleconsult in My schedule",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Confirm the brand, location and mode",
+        "Check the status on the same row"
+      ],
+      "steps": [
+        "Open Appointments and locate the intended confirmed visit.",
+        "Review the listed brand and location for that row, and verify the visit mode.",
+        "Check Confirmed for the selected visit. Use the row dates and the appropriate assigned workflow for the appointment."
+      ],
+      "result": "The selected visit showed the exact brand and location, Teleconsult and Confirmed. The Session notes link pointed to the exact appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychologist had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "MindWell.PH\nOnline",
+        "Confirmed"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1745",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Check My schedule when no upcoming appointments are assigned",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Find Appointments",
+        "Find assigned clients and session history"
+      ],
+      "steps": [
+        "Use the verified professional account for your assigned scope.",
+        "The checked schedule without a future assignment shows No upcoming appointments are assigned to you.",
+        "Use the separate history link if your task is to review assigned clients or earlier sessions."
+      ],
+      "result": "The checked Appointments section had the explicit empty message and no appointment table.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked counselor had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "Appointments",
+        "View assigned clients and session history →",
+        "No upcoming appointments are assigned to you."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1746",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Review a confirmed teleconsult in My schedule",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Confirm the brand, location and mode",
+        "Check the status on the same row"
+      ],
+      "steps": [
+        "Open Appointments and locate the intended confirmed visit.",
+        "Review the listed brand and location for that row, and verify the visit mode.",
+        "Check Confirmed for the selected visit. Use the row dates and the appropriate assigned workflow for the appointment."
+      ],
+      "result": "The selected visit showed the exact brand and location, Teleconsult and Confirmed. The Session notes link pointed to the exact appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked counselor had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "MindWell.PH\nOnline",
+        "Confirmed"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1747",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Check My schedule when no upcoming appointments are assigned",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Find Appointments",
+        "Find assigned clients and session history"
+      ],
+      "steps": [
+        "Use the verified professional account for your assigned scope.",
+        "The checked schedule without a future assignment shows No upcoming appointments are assigned to you.",
+        "Use the separate history link if your task is to review assigned clients or earlier sessions."
+      ],
+      "result": "The checked Appointments section had the explicit empty message and no appointment table.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked coach had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "Appointments",
+        "View assigned clients and session history →",
+        "No upcoming appointments are assigned to you."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1748",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Review a confirmed teleconsult in My schedule",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Confirm the brand, location and mode",
+        "Check the status on the same row"
+      ],
+      "steps": [
+        "Open Appointments and locate the intended confirmed visit.",
+        "Review the listed brand and location for that row, and verify the visit mode.",
+        "Check Confirmed for the selected visit. Use the row dates and the appropriate assigned workflow for the appointment."
+      ],
+      "result": "The selected visit showed the exact brand and location, Teleconsult and Confirmed. The Session notes link pointed to the exact appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked coach had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "MindWell.PH\nOnline",
+        "Confirmed"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1749",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Check My schedule when no upcoming appointments are assigned",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Find Appointments",
+        "Find assigned clients and session history"
+      ],
+      "steps": [
+        "Use the verified professional account for your assigned scope.",
+        "The checked schedule without a future assignment shows No upcoming appointments are assigned to you.",
+        "Use the separate history link if your task is to review assigned clients or earlier sessions."
+      ],
+      "result": "The checked Appointments section had the explicit empty message and no appointment table.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychotherapist had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "Appointments",
+        "View assigned clients and session history →",
+        "No upcoming appointments are assigned to you."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1750",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Review a confirmed teleconsult in My schedule",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Confirm the brand, location and mode",
+        "Check the status on the same row"
+      ],
+      "steps": [
+        "Open Appointments and locate the intended confirmed visit.",
+        "Review the listed brand and location for that row, and verify the visit mode.",
+        "Check Confirmed for the selected visit. Use the row dates and the appropriate assigned workflow for the appointment."
+      ],
+      "result": "The selected visit showed the exact brand and location, Teleconsult and Confirmed. The Session notes link pointed to the exact appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked psychotherapist had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "MindWell.PH\nOnline",
+        "Confirmed"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1751",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Check My schedule when no upcoming appointments are assigned",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Find Appointments",
+        "Find assigned clients and session history"
+      ],
+      "steps": [
+        "Use the verified professional account for your assigned scope.",
+        "The checked schedule without a future assignment shows No upcoming appointments are assigned to you.",
+        "Use the separate history link if your task is to review assigned clients or earlier sessions."
+      ],
+      "result": "The checked Appointments section had the explicit empty message and no appointment table.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "Appointments",
+        "View assigned clients and session history →",
+        "No upcoming appointments are assigned to you."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1752",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Review a confirmed teleconsult in My schedule",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Confirm the brand, location and mode",
+        "Check the status on the same row"
+      ],
+      "steps": [
+        "Open Appointments and locate the intended confirmed visit.",
+        "Review the listed brand and location for that row, and verify the visit mode.",
+        "Check Confirmed for the selected visit. Use the row dates and the appropriate assigned workflow for the appointment."
+      ],
+      "result": "The selected visit showed the exact brand and location, Teleconsult and Confirmed. The Session notes link pointed to the exact appointment. The separate Open IHC Today link was visible for the institutional account.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "ADB\nOnline",
+        "Confirmed"
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1753",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Check My schedule when no upcoming appointments are assigned",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Find Appointments",
+        "Find assigned clients and session history"
+      ],
+      "steps": [
+        "Use the verified professional account for your assigned scope.",
+        "The checked schedule without a future assignment shows No upcoming appointments are assigned to you.",
+        "Use the separate history link if your task is to review assigned clients or earlier sessions."
+      ],
+      "result": "The checked Appointments section had the explicit empty message and no appointment table.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lifestyle medicine physician had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "Appointments",
+        "View assigned clients and session history →",
+        "No upcoming appointments are assigned to you."
+      ]
+    },
+    {
+      "key": "governance-and-professional-schedules-visual-guide-1754",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/schedule",
+      "feature": "Review a confirmed teleconsult in My schedule",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open My schedule",
+        "Confirm the brand, location and mode",
+        "Check the status on the same row"
+      ],
+      "steps": [
+        "Open Appointments and locate the intended confirmed visit.",
+        "Review the listed brand and location for that row, and verify the visit mode.",
+        "Check Confirmed for the selected visit. Use the row dates and the appropriate assigned workflow for the appointment."
+      ],
+      "result": "The selected visit showed the exact brand and location, Teleconsult and Confirmed. The checked lifestyle appointment row did not include the ordinary Session notes action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked lifestyle medicine physician had one active professional assignment in the selected brand.",
+      "ui_labels": [
+        "My schedule",
+        "MindWell.PH\nOnline",
+        "Confirmed"
+      ]
     }
   ],
   "revised": "2 December 2026"

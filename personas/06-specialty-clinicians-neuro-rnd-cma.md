@@ -99,6 +99,13 @@ The checked Neurologist and Lifestyle medicine physician accounts could open Rev
 - Neurologist · [Recognize when a formulary review brand is unavailable](../decks/persona-features/1700-neurologist-recognize-when-a-formulary-review-brand-is-unavailable.md)
 - Lifestyle medicine physician · [Recognize when a formulary review brand is unavailable](../decks/persona-features/1701-lifestyle-medicine-physician-recognize-when-a-formulary-review-brand-is-unavailable.md)
 
+### Checked professional schedule states
+
+For the checked lifestyle medicine teleconsult, My schedule shows the selected brand, online location, mode and confirmed status. Use the appropriate specialty workflow for the next clinical task.
+
+- Lifestyle medicine physician · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1753-lifestyle-medicine-physician-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
+- Lifestyle medicine physician · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1754-lifestyle-medicine-physician-review-a-confirmed-teleconsult-in-my-schedule.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).

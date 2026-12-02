@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Instrument governance and professional schedule guides
+
+- Added 23 checked guides covering approved instrument editions, authorized turnaround reporting, and verified schedule states for seven professional personas.
+- Coverage is 1,751 of 1,960 checked paths, with 209 pending. The findings register contains 226 entries.
+
 ## 2 December 2026: Evaluation sign-off and payment evidence guides
 
 - Added 20 checked guides covering evaluation assignments, reports and signatures, and appointment payment evidence and add-ons.

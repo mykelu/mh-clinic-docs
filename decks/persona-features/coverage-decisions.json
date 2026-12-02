@@ -17028,6 +17028,303 @@
         "variant": "action"
       },
       "reason": "The exact account verified the action, assignment and readback in the intended scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0ca47324571e457c6b7c",
+          "route": "/professional/evaluations/instruments",
+          "feature": "Review an evaluation instrument release",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/instruments",
+        "feature": "Review instrument approval for the authorized brand",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "32d9b0ce565542a35eab",
+          "route": "/professional/evaluations/instruments",
+          "feature": "Record instrument approval — Review an evaluation instrument release",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/instruments",
+        "feature": "Approve an instrument edition for supervised testing",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychometrician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e8a9467d48af8d824b3a",
+          "route": "/professional/evaluations/instruments",
+          "feature": "Review an evaluation instrument release",
+          "variant": "review"
+        },
+        {
+          "plan_key": "658d666f28bb5c563f07",
+          "route": "/professional/evaluations/instruments",
+          "feature": "Record instrument approval — Review an evaluation instrument release",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/instruments",
+        "feature": "Recognize the instrument approval page without brand authority",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "522709d9039d2170ca5d",
+          "route": "/professional/evaluations/scorebook",
+          "feature": "Record reviewed evaluation scores",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/scorebook",
+        "feature": "Review the lead psychologist’s score entry and recorded results",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9835fae5b4aa93cd50c2",
+          "route": "/professional/evaluations/scorebook",
+          "feature": "Record scores — Record reviewed evaluation scores",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/scorebook",
+        "feature": "Record a reviewed standard score as the lead psychologist",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "eb1c8019cfd8855ae156",
+          "route": "/professional/evaluations/turnaround",
+          "feature": "Psychological evaluation turnaround",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/turnaround",
+        "feature": "Find aggregate evaluation turnaround for your brand",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b353608bd0c0f14e7cc9",
+          "route": "/professional/evaluations/turnaround",
+          "feature": "Run report — Psychological evaluation turnaround",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/turnaround",
+        "feature": "Run the evaluation turnaround report for closed Manila months",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychometrician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "82010a3f841701d0766c",
+          "route": "/professional/evaluations/turnaround",
+          "feature": "Psychological evaluation turnaround",
+          "variant": "review"
+        },
+        {
+          "plan_key": "6a9db3bb7c8e30318e62",
+          "route": "/professional/evaluations/turnaround",
+          "feature": "Run report — Psychological evaluation turnaround",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/evaluations/turnaround",
+        "feature": "Recognize when evaluation turnaround is unavailable to an assigned tester",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "42df9c7fbdaf529791de",
+          "route": "/professional/schedule",
+          "feature": "My schedule",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/schedule",
+        "feature": "Check My schedule when no upcoming appointments are assigned",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "befc8b0bb49d8a88432f",
+          "route": "/professional/schedule",
+          "feature": "My schedule",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/schedule",
+        "feature": "Check My schedule when no upcoming appointments are assigned",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0b2da3a4b8b3c7daf8d9",
+          "route": "/professional/schedule",
+          "feature": "My schedule",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/schedule",
+        "feature": "Check My schedule when no upcoming appointments are assigned",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "48b9b2a2434d98f99cde",
+          "route": "/professional/schedule",
+          "feature": "My schedule",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/schedule",
+        "feature": "Check My schedule when no upcoming appointments are assigned",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "95804734ff47534d230b",
+          "route": "/professional/schedule",
+          "feature": "My schedule",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/schedule",
+        "feature": "Check My schedule when no upcoming appointments are assigned",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2823cea3b6e2645cee75",
+          "route": "/professional/schedule",
+          "feature": "My schedule",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/schedule",
+        "feature": "Check My schedule when no upcoming appointments are assigned",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2ebfc54acbc1ccf4f31d",
+          "route": "/professional/schedule",
+          "feature": "My schedule",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/schedule",
+        "feature": "Check My schedule when no upcoming appointments are assigned",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

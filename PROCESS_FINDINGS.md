@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,728 / 1,954 checked task paths (88.4%)**, 7,090 reviewed images and 226 pending Clinic candidates. Use the [1,728-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,751 / 1,960 checked task paths (89.3%)**, 7,169 reviewed images and 209 pending Clinic candidates. Use the [1,751-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -240,6 +240,12 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-218](#f-218) | Recording payment evidence leaves external settlement unverified | Observed workflow · Verified in GCP QA | High |
 | [F-219](#f-219) | Payment corrections add a reversal and retain the original entry | Observed workflow · Verified in GCP QA | Medium |
 | [F-220](#f-220) | Voiding an additional service removes it from the active total | Observed workflow · Verified in GCP QA | Medium |
+| [F-221](#f-221) | Instrument approvals opens for an assigned tester without approval authority | Observed workflow · Verified in GCP QA | Medium |
+| [F-222](#f-222) | Approving and retiring an instrument use the same record button | Observed workflow · Verified in GCP QA | Medium |
+| [F-223](#f-223) | The turnaround report distinguishes restricted aggregate values and access | Observed workflow · Verified in GCP QA | Medium |
+| [F-224](#f-224) | My schedule keeps upcoming assignments separate from client history | Observed workflow · Verified in GCP QA | Low |
+| [F-225](#f-225) | Institutional counselor has two distinct ways to continue from My schedule | Observed workflow · Verified in GCP QA | Medium |
+| [F-226](#f-226) | Confirmed lifestyle medicine schedule row lacks the ordinary Session notes link | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -463,7 +469,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 226 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 209 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2882,6 +2888,78 @@ Reader or process impact. A learner could keep using a copy printed before the c
 Suggested next action. Surface the changed additional-services total and its effect on a previously printed statement at the point of correction.
 
 [Reviewed screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-confirmed-total-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-voided-2026-12-02.png) · [Evidence](personas/08-hmo-billing-and-finance-officer.md#checked-appointment-payment-evidence-and-add-ons).
+
+### F-221
+
+**Instrument approvals opens for an assigned tester without approval authority** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The assigned psychometrician saw the instrument approval heading, an explicit no-brand authority message and a return link. Only the checked lead with brand approval authority had the record action.
+
+Reader or process impact. The approvals title can suggest that a tester is expected to update the catalog before opening the scorebook.
+
+Suggested next action. Label the tester entry with the role’s actual task and show a clear handoff for a missing approved edition.
+
+[Reviewed screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-tester-instrument-no-authority-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-tester-instrument-back-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-instrument-governance-and-turnaround).
+
+### F-222
+
+**Approving and retiring an instrument use the same record button** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The lead used Record instrument approval to publish revision 1 and to record retirement in revision 2. Clearing the availability checkbox removed the edition from the assigned tester’s scorebook picker. At the checked desktop width, the checkbox appeared above and well to the right of its label.
+
+Reader or process impact. The button label alone does not tell the approver that a revision will remove the edition from future score entry.
+
+Suggested next action. Place the checkbox beside its label. Show whether the revision is an approval or retirement and give the expected picker result beside the confirmation.
+
+[Reviewed screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-unchecked-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-retired-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-instrument-governance-and-turnaround).
+
+### F-223
+
+**The turnaround report distinguishes restricted aggregate values and access** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The authorized lead ran the report for two closed Manila months and both showed Withheld for privacy. The assigned psychometrician had no report link and received the generic unavailable page from a direct link. The checked administrator also received the unavailable page.
+
+Reader or process impact. A withheld measure may be mistaken for zero, and an assigned tester may mistake the direct-link result for a broken report.
+
+Suggested next action. Explain the withheld state near the report results and point assigned testers to the clinic’s authorized reporting handoff without exposing report contents.
+
+[Reviewed screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-lead-turnaround-two-months-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-tester-turnaround-unavailable-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-instrument-governance-and-turnaround).
+
+### F-224
+
+**My schedule keeps upcoming assignments separate from client history** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked professional schedule displayed an explicit empty message before an upcoming assignment. The separate link to assigned clients and session history was visible in the empty state. A confirmed teleconsult later displayed its brand, location, mode and status.
+
+Reader or process impact. A clinician who sees an empty schedule may conclude that there are no assigned clients or past sessions.
+
+Suggested next action. Keep the date scope in the empty message and position the client and session history link nearby.
+
+[Reviewed screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-empty-confirmed-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-assigned-client-history-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-professional-schedule-states).
+
+### F-225
+
+**Institutional counselor has two distinct ways to continue from My schedule** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked ADB institutional counselor had both the exact confirmed appointment row’s Session notes link and a separate Open IHC Today link.
+
+Reader or process impact. The same page can send the learner into the appointment note or the institutional queue, which serve different tasks.
+
+Suggested next action. Distinguish appointment-level notes from the institutional queue in the link descriptions and role onboarding.
+
+[Reviewed screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-visit-session-notes-link-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-institutional-today-link-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-professional-schedule-states).
+
+### F-226
+
+**Confirmed lifestyle medicine schedule row lacks the ordinary Session notes link** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked lifestyle medicine physician could see the confirmed online teleconsult in My schedule. The row did not show the Session notes link present in the six checked general or institutional schedule roles.
+
+Reader or process impact. A lifestyle physician using a general schedule guide could assume the appointment is unavailable when its confirmed row is visible.
+
+Suggested next action. Label the next supported clinical workflow for this appointment type from the same row where appropriate. Confirm the intended handoff with Solutions.
+
+[Reviewed screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-visit-status-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-visit-session-notes-link-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-professional-schedule-states).
 
 ## 4. Record findings during every remaining walkthrough
 

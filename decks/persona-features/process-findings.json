@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 226 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 209 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2201,6 +2201,66 @@
       "impact": "A learner could keep using a copy printed before the correction or assume the void changed the separate payment evidence.",
       "suggested_next_action": "Surface the changed additional-services total and its effect on a previously printed statement at the point of correction.",
       "evidence": "personas/08-hmo-billing-and-finance-officer.md#checked-appointment-payment-evidence-and-add-ons"
+    },
+    {
+      "id": "F-221",
+      "category": "Instrument approvals opens for an assigned tester without approval authority",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The assigned psychometrician saw the instrument approval heading, an explicit no-brand authority message and a return link. Only the checked lead with brand approval authority had the record action.",
+      "impact": "The approvals title can suggest that a tester is expected to update the catalog before opening the scorebook.",
+      "suggested_next_action": "Label the tester entry with the role’s actual task and show a clear handoff for a missing approved edition.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-instrument-governance-and-turnaround"
+    },
+    {
+      "id": "F-222",
+      "category": "Approving and retiring an instrument use the same record button",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The lead used Record instrument approval to publish revision 1 and to record retirement in revision 2. Clearing the availability checkbox removed the edition from the assigned tester’s scorebook picker. At the checked desktop width, the checkbox appeared above and well to the right of its label.",
+      "impact": "The button label alone does not tell the approver that a revision will remove the edition from future score entry.",
+      "suggested_next_action": "Place the checkbox beside its label. Show whether the revision is an approval or retirement and give the expected picker result beside the confirmation.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-instrument-governance-and-turnaround"
+    },
+    {
+      "id": "F-223",
+      "category": "The turnaround report distinguishes restricted aggregate values and access",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The authorized lead ran the report for two closed Manila months and both showed Withheld for privacy. The assigned psychometrician had no report link and received the generic unavailable page from a direct link. The checked administrator also received the unavailable page.",
+      "impact": "A withheld measure may be mistaken for zero, and an assigned tester may mistake the direct-link result for a broken report.",
+      "suggested_next_action": "Explain the withheld state near the report results and point assigned testers to the clinic’s authorized reporting handoff without exposing report contents.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-instrument-governance-and-turnaround"
+    },
+    {
+      "id": "F-224",
+      "category": "My schedule keeps upcoming assignments separate from client history",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked professional schedule displayed an explicit empty message before an upcoming assignment. The separate link to assigned clients and session history was visible in the empty state. A confirmed teleconsult later displayed its brand, location, mode and status.",
+      "impact": "A clinician who sees an empty schedule may conclude that there are no assigned clients or past sessions.",
+      "suggested_next_action": "Keep the date scope in the empty message and position the client and session history link nearby.",
+      "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-professional-schedule-states"
+    },
+    {
+      "id": "F-225",
+      "category": "Institutional counselor has two distinct ways to continue from My schedule",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked ADB institutional counselor had both the exact confirmed appointment row’s Session notes link and a separate Open IHC Today link.",
+      "impact": "The same page can send the learner into the appointment note or the institutional queue, which serve different tasks.",
+      "suggested_next_action": "Distinguish appointment-level notes from the institutional queue in the link descriptions and role onboarding.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-professional-schedule-states"
+    },
+    {
+      "id": "F-226",
+      "category": "Confirmed lifestyle medicine schedule row lacks the ordinary Session notes link",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked lifestyle medicine physician could see the confirmed online teleconsult in My schedule. The row did not show the Session notes link present in the six checked general or institutional schedule roles.",
+      "impact": "A lifestyle physician using a general schedule guide could assume the appointment is unavailable when its confirmed row is visible.",
+      "suggested_next_action": "Label the next supported clinical workflow for this appointment type from the same row where appropriate. Confirm the intended handoff with Solutions.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-professional-schedule-states"
     }
   ]
 }

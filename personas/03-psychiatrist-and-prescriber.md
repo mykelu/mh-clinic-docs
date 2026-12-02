@@ -85,6 +85,13 @@ Open **Formulary review** in the professional workspace. Check the exact prepare
 - Psychiatrist · [Review the exact prepared formulary entry](../decks/persona-features/1698-psychiatrist-review-the-exact-prepared-formulary-entry.md)
 - Psychiatrist · [Publish a reviewed formulary version for the selected brand](../decks/persona-features/1699-psychiatrist-publish-a-reviewed-formulary-version-for-the-selected-brand.md)
 
+### Checked professional schedule states
+
+Open My schedule to check assigned appointments. Use the separate assigned-client history link for earlier care. Check the exact visit before using its Session notes link.
+
+- Psychiatrist · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1741-psychiatrist-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
+- Psychiatrist · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1742-psychiatrist-review-a-confirmed-teleconsult-in-my-schedule.md)
+
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.
 - **Controlled Substances:** S2 license number and validity date are checked at signing time for regulated medications.

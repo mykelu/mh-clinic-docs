@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [ABC Bank IHC & Case Management](../manuals/05-ihc-and-case-management.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-05` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-05` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -50,6 +50,17 @@ The **Counselor & In-House Counselor (`IHC`) Specialist** (`COUNSELOR` / `IHC_SP
 *Synthetic administrator-training capture, November 2026. Employee names and birth dates stay out of institutional roster files.*
 
 ---
+
+### Checked professional schedule states
+
+Open My schedule to review the upcoming appointment assignment. In the checked institutional scope, Open IHC Today leads into the institutional workflow and Session notes refers to the specific appointment.
+
+- Counselor · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1745-counselor-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
+- Counselor · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1746-counselor-review-a-confirmed-teleconsult-in-my-schedule.md)
+- Coach · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1747-coach-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
+- Coach · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1748-coach-review-a-confirmed-teleconsult-in-my-schedule.md)
+- Institutional counselor · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1751-ihc-professional-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
+- Institutional counselor · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1752-ihc-professional-review-a-confirmed-teleconsult-in-my-schedule.md)
 
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.

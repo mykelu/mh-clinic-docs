@@ -95,6 +95,13 @@ The assigned Neurologist, Registered nutritionist-dietitian and Medical acupunct
 
 *Synthetic clinician-training capture, November 2026. Compare the retained local draft with the current saved version before discarding or re-entering changes. A disabled save control does not mean the local changes were saved.*
 
+### Checked professional schedule states
+
+The psychotherapist’s checked My schedule shows either the explicit upcoming empty state or the exact confirmed appointment with its own Session notes link.
+
+- Psychotherapist · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1749-psychotherapist-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
+- Psychotherapist · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1750-psychotherapist-review-a-confirmed-teleconsult-in-my-schedule.md)
+
 ## 2. Rapid 14-Domain Chip-to-Prose MSE & Cognitive Screens (`WP-21`)
 - Apply **"Normal Baseline (WNL)"** in 1 click, then toggle domain-specific chips across all 14 MSE domains (`Appearance`, `Behavior`, `Engagement`, `Orientation`, `Speech`, `Reported Mood`, `Observed Affect`, `Thought Process`, `Thought Content`, `Perception`, `Attention & Cognition`, `Insight`, `Judgment`, `Context & Limitations`).
 - Scored cognitive screens (`MMSE` `/30`, `MoCA` `/30`, `Mini-Cog` `/5`) auto-calculate totals and plot longitudinal trends.

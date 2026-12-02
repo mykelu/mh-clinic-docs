@@ -205088,5 +205088,2313 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1cb70d04c6aaa5ace881ec7c259fc3e0162e5cfca74d2881e6d6c81f73c1195a",
+    "alt": "Evaluation instrument approvals",
+    "guide_features": [
+      "Review instrument approval for the authorized brand",
+      "Approve an instrument edition for supervised testing",
+      "Retire one approved instrument edition from the scorebook picker"
+    ],
+    "guide_steps": {
+      "Review instrument approval for the authorized brand": 1,
+      "Approve an instrument edition for supervised testing": 1,
+      "Retire one approved instrument edition from the scorebook picker": 1
+    },
+    "guide_phases": {
+      "Review instrument approval for the authorized brand": [
+        "entry"
+      ],
+      "Approve an instrument edition for supervised testing": [
+        "entry"
+      ],
+      "Retire one approved instrument edition from the scorebook picker": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-approval-form-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6dde42881667bc25c5dca9d15eeb43e765c3918e1d8a47b61e99a28319b3b58e",
+    "alt": "Instrument approval",
+    "guide_features": [
+      "Review instrument approval for the authorized brand",
+      "Approve an instrument edition for supervised testing"
+    ],
+    "guide_steps": {
+      "Review instrument approval for the authorized brand": 2,
+      "Approve an instrument edition for supervised testing": 2
+    },
+    "guide_phases": {
+      "Review instrument approval for the authorized brand": [
+        "form",
+        "result"
+      ],
+      "Approve an instrument edition for supervised testing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-approve-instrument-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "05763c865eecdcc4e6b42b27d69f4d771ea77da1fba92ca6e4de1b7c2590795d",
+    "alt": "Record instrument approval",
+    "guide_features": [
+      "Review instrument approval for the authorized brand",
+      "Approve an instrument edition for supervised testing"
+    ],
+    "guide_steps": {
+      "Review instrument approval for the authorized brand": 3,
+      "Approve an instrument edition for supervised testing": 3
+    },
+    "guide_phases": {
+      "Review instrument approval for the authorized brand": [
+        "action"
+      ],
+      "Approve an instrument edition for supervised testing": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-approved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dcc1ca25f3c8f4647c1010c6f67e93af22fd583eafc6dd3a5c79aa4869702391",
+    "alt": "Instrument revision 1 recorded.",
+    "guide_features": [
+      "Approve an instrument edition for supervised testing"
+    ],
+    "guide_steps": {
+      "Approve an instrument edition for supervised testing": 0
+    },
+    "guide_phases": {
+      "Approve an instrument edition for supervised testing": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-unchecked-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1557ec3d978408bfd71df5a829a7a5ad44cf32d1a1eb2448e7a716cba08df686",
+    "alt": "Make this approved version available",
+    "guide_features": [
+      "Retire one approved instrument edition from the scorebook picker"
+    ],
+    "guide_steps": {
+      "Retire one approved instrument edition from the scorebook picker": 2
+    },
+    "guide_phases": {
+      "Retire one approved instrument edition from the scorebook picker": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-retire-instrument-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "05763c865eecdcc4e6b42b27d69f4d771ea77da1fba92ca6e4de1b7c2590795d",
+    "alt": "Record instrument approval",
+    "guide_features": [
+      "Retire one approved instrument edition from the scorebook picker"
+    ],
+    "guide_steps": {
+      "Retire one approved instrument edition from the scorebook picker": 3
+    },
+    "guide_phases": {
+      "Retire one approved instrument edition from the scorebook picker": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-retired-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d5010e91b304ce944ecb5d50694a058d51d15e6f3b60163afd53497fa483d508",
+    "alt": "Instrument revision 2 recorded.",
+    "guide_features": [
+      "Retire one approved instrument edition from the scorebook picker"
+    ],
+    "guide_steps": {
+      "Retire one approved instrument edition from the scorebook picker": 0
+    },
+    "guide_phases": {
+      "Retire one approved instrument edition from the scorebook picker": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-tester-instrument-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1cb70d04c6aaa5ace881ec7c259fc3e0162e5cfca74d2881e6d6c81f73c1195a",
+    "alt": "Evaluation instrument approvals",
+    "guide_features": [
+      "Recognize the instrument approval page without brand authority"
+    ],
+    "guide_steps": {
+      "Recognize the instrument approval page without brand authority": 1
+    },
+    "guide_phases": {
+      "Recognize the instrument approval page without brand authority": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-tester-instrument-no-authority-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4dd84cd76f9b0613fc8ce5d9e39a93121ee7bf3590bc966b71d630fc3f0fa906",
+    "alt": "No brand has current approval authority for this account.",
+    "guide_features": [
+      "Recognize the instrument approval page without brand authority"
+    ],
+    "guide_steps": {
+      "Recognize the instrument approval page without brand authority": 2
+    },
+    "guide_phases": {
+      "Recognize the instrument approval page without brand authority": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-tester-instrument-back-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/instruments",
+    "guide_routes": [
+      "/professional/evaluations/instruments"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "386a08cfdbe68f943c1e554829a5a022c6718e40655f716355fa291b3d6606b2",
+    "alt": "Back to evaluation cases",
+    "guide_features": [
+      "Recognize the instrument approval page without brand authority"
+    ],
+    "guide_steps": {
+      "Recognize the instrument approval page without brand authority": 3
+    },
+    "guide_phases": {
+      "Recognize the instrument approval page without brand authority": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/scorebook",
+    "guide_routes": [
+      "/professional/evaluations/scorebook"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1c4699f75df5fbe7e2d0922ea08831bfff610fd25b1df21cc6f41f37ae7bb5a6",
+    "alt": "Psychometric scorebook",
+    "guide_features": [
+      "Review the lead psychologist’s score entry and recorded results",
+      "Record a reviewed standard score as the lead psychologist"
+    ],
+    "guide_steps": {
+      "Review the lead psychologist’s score entry and recorded results": 1,
+      "Record a reviewed standard score as the lead psychologist": 1
+    },
+    "guide_phases": {
+      "Review the lead psychologist’s score entry and recorded results": [
+        "entry"
+      ],
+      "Record a reviewed standard score as the lead psychologist": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/scorebook",
+    "guide_routes": [
+      "/professional/evaluations/scorebook"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "521e27dee755556d52b2778e52b236bc08bc673ca5c72219ef00e130a471b582",
+    "alt": "Record an index or subscale",
+    "guide_features": [
+      "Review the lead psychologist’s score entry and recorded results",
+      "Record a reviewed standard score as the lead psychologist"
+    ],
+    "guide_steps": {
+      "Review the lead psychologist’s score entry and recorded results": 2,
+      "Record a reviewed standard score as the lead psychologist": 2
+    },
+    "guide_phases": {
+      "Review the lead psychologist’s score entry and recorded results": [
+        "form"
+      ],
+      "Record a reviewed standard score as the lead psychologist": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/scorebook",
+    "guide_routes": [
+      "/professional/evaluations/scorebook"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dfa85591f5f82ec82ce9afb86c1d13a5a0234ecf6aada6241a16a62ab7c5b09d",
+    "alt": "Recorded results",
+    "guide_features": [
+      "Review the lead psychologist’s score entry and recorded results",
+      "Record a reviewed standard score as the lead psychologist"
+    ],
+    "guide_steps": {
+      "Review the lead psychologist’s score entry and recorded results": 3,
+      "Record a reviewed standard score as the lead psychologist": 0
+    },
+    "guide_phases": {
+      "Review the lead psychologist’s score entry and recorded results": [
+        "action",
+        "result"
+      ],
+      "Record a reviewed standard score as the lead psychologist": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-save-score-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/scorebook",
+    "guide_routes": [
+      "/professional/evaluations/scorebook"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fa94e59cbf082e2055db1c7eedb176c568c0aeae16d4e17e8e38f0c58f712991",
+    "alt": "Record scores",
+    "guide_features": [
+      "Record a reviewed standard score as the lead psychologist"
+    ],
+    "guide_steps": {
+      "Record a reviewed standard score as the lead psychologist": 3
+    },
+    "guide_phases": {
+      "Record a reviewed standard score as the lead psychologist": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-open-turnaround-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ce87b582eb1b00bedbcdc4f43589444b104610bd05f8ac1e372f9cba4ec908a9",
+    "alt": "Psychological evaluation turnaround",
+    "guide_features": [
+      "Find aggregate evaluation turnaround for your brand",
+      "Run the evaluation turnaround report for closed Manila months"
+    ],
+    "guide_steps": {
+      "Find aggregate evaluation turnaround for your brand": 1,
+      "Run the evaluation turnaround report for closed Manila months": 2
+    },
+    "guide_phases": {
+      "Find aggregate evaluation turnaround for your brand": [
+        "entry"
+      ],
+      "Run the evaluation turnaround report for closed Manila months": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-turnaround-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/turnaround",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ea3d81c20d9c88d91a1a371cad0fac52c8afcd264d6b2393976570373f81415",
+    "alt": "Psychological evaluation turnaround",
+    "guide_features": [
+      "Find aggregate evaluation turnaround for your brand",
+      "Run the evaluation turnaround report for closed Manila months"
+    ],
+    "guide_steps": {
+      "Find aggregate evaluation turnaround for your brand": 2,
+      "Run the evaluation turnaround report for closed Manila months": 1
+    },
+    "guide_phases": {
+      "Find aggregate evaluation turnaround for your brand": [
+        "form",
+        "result"
+      ],
+      "Run the evaluation turnaround report for closed Manila months": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-run-turnaround-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/turnaround",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "36165cd8773c831f68cc18d0c2bbaf98217b1563036696a7f0c32d0569cb31e7",
+    "alt": "Run report",
+    "guide_features": [
+      "Find aggregate evaluation turnaround for your brand",
+      "Run the evaluation turnaround report for closed Manila months"
+    ],
+    "guide_steps": {
+      "Find aggregate evaluation turnaround for your brand": 3,
+      "Run the evaluation turnaround report for closed Manila months": 3
+    },
+    "guide_phases": {
+      "Find aggregate evaluation turnaround for your brand": [
+        "action"
+      ],
+      "Run the evaluation turnaround report for closed Manila months": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-turnaround-two-months-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/turnaround",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8bf007b76a19bf8eb97418857bdc0c1d285ca4bd9aa26d3e2856f38e62cb683d",
+    "alt": "Median elapsed days to first release MANILA RELEASE MONTH MEDIAN DAYS 2026-10 Withheld for privacy 2026-11 Withheld for privacy",
+    "guide_features": [
+      "Run the evaluation turnaround report for closed Manila months"
+    ],
+    "guide_steps": {
+      "Run the evaluation turnaround report for closed Manila months": 0
+    },
+    "guide_phases": {
+      "Run the evaluation turnaround report for closed Manila months": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lead-turnaround-withheld-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/turnaround",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cd5769742c07f90ab6d49b979a8314cf60eea26f8cca78e3b815fef33f68c1b9",
+    "alt": "Withheld for privacy",
+    "guide_features": [
+      "Run the evaluation turnaround report for closed Manila months"
+    ],
+    "guide_steps": {
+      "Run the evaluation turnaround report for closed Manila months": 0
+    },
+    "guide_phases": {
+      "Run the evaluation turnaround report for closed Manila months": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-tester-case-assignment-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "afca7c1c5d35b3ef61c9686e6cf865514fa99bfb1c6dd78a746bb236573582e3",
+    "alt": "Assigned psychometrician",
+    "guide_features": [
+      "Recognize when evaluation turnaround is unavailable to an assigned tester"
+    ],
+    "guide_steps": {
+      "Recognize when evaluation turnaround is unavailable to an assigned tester": 1
+    },
+    "guide_phases": {
+      "Recognize when evaluation turnaround is unavailable to an assigned tester": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-tester-turnaround-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/turnaround",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize when evaluation turnaround is unavailable to an assigned tester"
+    ],
+    "guide_steps": {
+      "Recognize when evaluation turnaround is unavailable to an assigned tester": 2
+    },
+    "guide_phases": {
+      "Recognize when evaluation turnaround is unavailable to an assigned tester": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-tester-turnaround-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/turnaround",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize when evaluation turnaround is unavailable to an assigned tester"
+    ],
+    "guide_steps": {
+      "Recognize when evaluation turnaround is unavailable to an assigned tester": 3
+    },
+    "guide_phases": {
+      "Recognize when evaluation turnaround is unavailable to an assigned tester": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-tester-turnaround-not-found-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/evaluations/turnaround",
+    "guide_routes": [
+      "/professional/evaluations/turnaround"
+    ],
+    "persona": "psychometrician",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychometrician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab3a8e118fbf1c8d07e38d60a0ddd0bc4747c315d7223d98450d9195ebf5d08c",
+    "alt": "PAGE NOT FOUND",
+    "guide_features": [
+      "Recognize when evaluation turnaround is unavailable to an assigned tester"
+    ],
+    "guide_steps": {
+      "Recognize when evaluation turnaround is unavailable to an assigned tester": 0
+    },
+    "guide_phases": {
+      "Recognize when evaluation turnaround is unavailable to an assigned tester": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned",
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 1,
+      "Review a confirmed teleconsult in My schedule": 1
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "entry"
+      ],
+      "Review a confirmed teleconsult in My schedule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-appointments-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "110893192ef35d7db3a826fbdff10e9722729e90d0b10d164ef332dc72f9e9ad",
+    "alt": "Appointments",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 2
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-assigned-client-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bea32b4d8b456d453b357699d9069126e969903a73ad7884bcb65e80a952d2e5",
+    "alt": "View assigned clients and session history →",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 3
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-empty-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3dfbe8b7ba36934c9f535ce59264fd6ae78a574ce758c1cc657151ae611251d5",
+    "alt": "No upcoming appointments are assigned to you.",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 0
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-visit-brand-location-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8cc4f88dcab30a907c5877a6ec9f6c0c1df154db789afa798a52c0a9265c14ba",
+    "alt": "MindWell.PH Online",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 2
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-visit-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8b767e1508b2411f6fb2a1080777a183ec82963438177b21115e6da0bfd591f7",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 3
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-visit-mode-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "007047b9ed0f2ff437168b5bd9eaf6406e070cb0b7cc195a60c458709a5bdd09",
+    "alt": "Teleconsult",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-visit-session-notes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0365858a23026256813627a6a25bce658a4384b6ef3b0b65459913cb628f772c",
+    "alt": "Session notes",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned",
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 1,
+      "Review a confirmed teleconsult in My schedule": 1
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "entry"
+      ],
+      "Review a confirmed teleconsult in My schedule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-appointments-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "110893192ef35d7db3a826fbdff10e9722729e90d0b10d164ef332dc72f9e9ad",
+    "alt": "Appointments",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 2
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-assigned-client-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bea32b4d8b456d453b357699d9069126e969903a73ad7884bcb65e80a952d2e5",
+    "alt": "View assigned clients and session history →",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 3
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-empty-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3dfbe8b7ba36934c9f535ce59264fd6ae78a574ce758c1cc657151ae611251d5",
+    "alt": "No upcoming appointments are assigned to you.",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 0
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-visit-brand-location-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80f5043dd345af64b5db2f0213e007629bbe131eb939486cd851d047fd66ec2c",
+    "alt": "MindWell.PH Online",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 2
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-visit-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8b767e1508b2411f6fb2a1080777a183ec82963438177b21115e6da0bfd591f7",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 3
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-visit-mode-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "007047b9ed0f2ff437168b5bd9eaf6406e070cb0b7cc195a60c458709a5bdd09",
+    "alt": "Teleconsult",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-visit-session-notes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fc53fafb0a9934a690551745cef070716be08218db357ddd2f577fd5a2dec4cb",
+    "alt": "Session notes",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-counselor-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned",
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 1,
+      "Review a confirmed teleconsult in My schedule": 1
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "entry"
+      ],
+      "Review a confirmed teleconsult in My schedule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-counselor-appointments-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "110893192ef35d7db3a826fbdff10e9722729e90d0b10d164ef332dc72f9e9ad",
+    "alt": "Appointments",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 2
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-counselor-assigned-client-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bea32b4d8b456d453b357699d9069126e969903a73ad7884bcb65e80a952d2e5",
+    "alt": "View assigned clients and session history →",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 3
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-counselor-empty-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3dfbe8b7ba36934c9f535ce59264fd6ae78a574ce758c1cc657151ae611251d5",
+    "alt": "No upcoming appointments are assigned to you.",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 0
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-counselor-visit-brand-location-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2965c720600fa18165905fda64f7018cda564dc70d80f803228db3e744bc0593",
+    "alt": "MindWell.PH Online",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 2
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-counselor-visit-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "df86bf131875eaf3f8b7549ff34666e66562104095729d869a62db0d7abbf323",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 3
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-counselor-visit-mode-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4536ccec4a67aeef82a22a6b6fc24122e9ce7e9c32fac48a123b9545a3867674",
+    "alt": "Teleconsult",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-counselor-visit-session-notes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f7df86d2108c744a5401e32b051558fbce592a921d8567bd69f9c737fa3ec067",
+    "alt": "Session notes",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-coach-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned",
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 1,
+      "Review a confirmed teleconsult in My schedule": 1
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "entry"
+      ],
+      "Review a confirmed teleconsult in My schedule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-coach-appointments-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "110893192ef35d7db3a826fbdff10e9722729e90d0b10d164ef332dc72f9e9ad",
+    "alt": "Appointments",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 2
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-coach-assigned-client-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bea32b4d8b456d453b357699d9069126e969903a73ad7884bcb65e80a952d2e5",
+    "alt": "View assigned clients and session history →",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 3
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-coach-empty-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3dfbe8b7ba36934c9f535ce59264fd6ae78a574ce758c1cc657151ae611251d5",
+    "alt": "No upcoming appointments are assigned to you.",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 0
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-coach-visit-brand-location-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "be7e36c7d07371725368231176847c0034a60d4325b7305118d99c992938101a",
+    "alt": "MindWell.PH Online",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 2
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-coach-visit-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8b767e1508b2411f6fb2a1080777a183ec82963438177b21115e6da0bfd591f7",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 3
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-coach-visit-mode-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "007047b9ed0f2ff437168b5bd9eaf6406e070cb0b7cc195a60c458709a5bdd09",
+    "alt": "Teleconsult",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-coach-visit-session-notes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aefe1039dbb82ea80c25a7ec30ccae3b8267049064eb68382b7a5e3afbafa971",
+    "alt": "Session notes",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychotherapist-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned",
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 1,
+      "Review a confirmed teleconsult in My schedule": 1
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "entry"
+      ],
+      "Review a confirmed teleconsult in My schedule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychotherapist-appointments-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "110893192ef35d7db3a826fbdff10e9722729e90d0b10d164ef332dc72f9e9ad",
+    "alt": "Appointments",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 2
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychotherapist-assigned-client-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bea32b4d8b456d453b357699d9069126e969903a73ad7884bcb65e80a952d2e5",
+    "alt": "View assigned clients and session history →",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 3
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychotherapist-empty-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3dfbe8b7ba36934c9f535ce59264fd6ae78a574ce758c1cc657151ae611251d5",
+    "alt": "No upcoming appointments are assigned to you.",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 0
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychotherapist-visit-brand-location-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "accbabf079bbf45087f723bf703fb198158a5cc7a7ecc4dd42d542d8cf24ddbf",
+    "alt": "MindWell.PH Online",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 2
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychotherapist-visit-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8b767e1508b2411f6fb2a1080777a183ec82963438177b21115e6da0bfd591f7",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 3
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychotherapist-visit-mode-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "007047b9ed0f2ff437168b5bd9eaf6406e070cb0b7cc195a60c458709a5bdd09",
+    "alt": "Teleconsult",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-psychotherapist-visit-session-notes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c0d81491871789dc5aa823390d30f6e5d36f8f2040ce89807b48af6be800bab3",
+    "alt": "Session notes",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned",
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 1,
+      "Review a confirmed teleconsult in My schedule": 1
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "entry"
+      ],
+      "Review a confirmed teleconsult in My schedule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-appointments-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ded034da098e11fe760af82621d122060e3458fab41a735d4616c993834ce5fa",
+    "alt": "Appointments",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 2
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-assigned-client-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bea32b4d8b456d453b357699d9069126e969903a73ad7884bcb65e80a952d2e5",
+    "alt": "View assigned clients and session history →",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 3
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-empty-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4ea78b46dc5590b4ed234155d9d35bda148539f00004b240974b1dbfcdd70988",
+    "alt": "No upcoming appointments are assigned to you.",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 0
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-visit-brand-location-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7578d695b64a3cf5bd638c3c9033f73c53b95ecb837b58efa94115729621d163",
+    "alt": "ADB Online",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 2
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-visit-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e6f437570b4bff0d1c155d56aad03071e73989a993955d88e5b4b5b6e3754c9f",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 3
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-visit-mode-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "007047b9ed0f2ff437168b5bd9eaf6406e070cb0b7cc195a60c458709a5bdd09",
+    "alt": "Teleconsult",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-visit-session-notes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65d49ff1e74d0ba7e5ecdac5b108bfa267e395eb39c825f253eeefb7bc039b1b",
+    "alt": "Session notes",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-institutional-today-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9925e16f820a2d06c8755bf02d7ccf11943386abab4ac20bd59da0a91b42d3fe",
+    "alt": "Open IHC Today",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned",
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 1,
+      "Review a confirmed teleconsult in My schedule": 1
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "entry"
+      ],
+      "Review a confirmed teleconsult in My schedule": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-appointments-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "110893192ef35d7db3a826fbdff10e9722729e90d0b10d164ef332dc72f9e9ad",
+    "alt": "Appointments",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 2
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-assigned-client-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bea32b4d8b456d453b357699d9069126e969903a73ad7884bcb65e80a952d2e5",
+    "alt": "View assigned clients and session history →",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 3
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-empty-confirmed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3dfbe8b7ba36934c9f535ce59264fd6ae78a574ce758c1cc657151ae611251d5",
+    "alt": "No upcoming appointments are assigned to you.",
+    "guide_features": [
+      "Check My schedule when no upcoming appointments are assigned"
+    ],
+    "guide_steps": {
+      "Check My schedule when no upcoming appointments are assigned": 0
+    },
+    "guide_phases": {
+      "Check My schedule when no upcoming appointments are assigned": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-visit-brand-location-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7aaea9e104f8898a9cdba5519d9e080592c10bfd9064c68ef79b2a0866dd3183",
+    "alt": "MindWell.PH Online",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 2
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-visit-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8b767e1508b2411f6fb2a1080777a183ec82963438177b21115e6da0bfd591f7",
+    "alt": "Confirmed",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 3
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-visit-mode-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/schedule"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "007047b9ed0f2ff437168b5bd9eaf6406e070cb0b7cc195a60c458709a5bdd09",
+    "alt": "Teleconsult",
+    "guide_features": [
+      "Review a confirmed teleconsult in My schedule"
+    ],
+    "guide_steps": {
+      "Review a confirmed teleconsult in My schedule": 0
+    },
+    "guide_phases": {
+      "Review a confirmed teleconsult in My schedule": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]
