@@ -37513,6 +37513,236 @@
     "exported": true
   },
   {
+    "plan_key": "b15ed0bad6741dcf3b27",
+    "id": "MHD-DCK-1635",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Find the booking panel in your linked adult clinic account",
+    "route": "/client/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1635-adult-client-find-the-booking-panel-in-your-linked-adult-clinic-account.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8f142fa66e75fe0db470",
+    "id": "MHD-DCK-1636",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Decline booking conditions without reserving the time",
+    "route": "/client/[brand]",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1636-adult-client-decline-booking-conditions-without-reserving-the-time.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f191b249b3d30718fd8c",
+    "id": "MHD-DCK-1637",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Return and request the same time after declining booking conditions",
+    "route": "/client/[brand]",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1637-adult-client-return-and-request-the-same-time-after-declining-booking-conditions.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4d1d90d88387a8d61322",
+    "id": "MHD-DCK-1638",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check whether an evaluation report has been shared",
+    "route": "/client/[brand]/evaluation-reports",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1638-adult-client-check-whether-an-evaluation-report-has-been-shared.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f21652a27a23e260e7a8",
+    "id": "MHD-DCK-1639",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check whether group appointments have been shared",
+    "route": "/client/[brand]/group-appointments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1639-adult-client-check-whether-group-appointments-have-been-shared.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "737a342cd5bbbb87df2a",
+    "id": "MHD-DCK-1640",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Find lifestyle plans before your clinician shares one",
+    "route": "/client/[brand]/lifestyle-rx",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1640-adult-client-find-lifestyle-plans-before-your-clinician-shares-one.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "db427a62a82c5b42566f",
+    "id": "MHD-DCK-1641",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check whether a nutrition summary has been shared",
+    "route": "/client/[brand]/nutrition-summary",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1641-adult-client-check-whether-a-nutrition-summary-has-been-shared.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3e32c9dccd342f6bea4c",
+    "id": "MHD-DCK-1642",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Find the request form for a copy of your records",
+    "route": "/client/[brand]/portability",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1642-adult-client-find-the-request-form-for-a-copy-of-your-records.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "31fddb5e5a113b325b49",
+    "id": "MHD-DCK-1643",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check Referral sharing for requests",
+    "route": "/client/[brand]/referral-consents",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1643-adult-client-check-referral-sharing-for-requests.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3004ba9cbb90ffadf0fe",
+    "id": "MHD-DCK-1644",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Handle an unavailable post-session feedback page",
+    "route": "/client/[brand]/post-session-survey",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1644-adult-client-handle-an-unavailable-post-session-feedback-page.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -38585,33 +38815,6 @@
     "exported": false
   },
   {
-    "plan_key": "8cea1d01b81504ca4176",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Record decline — Complete appointment intake",
-    "route": "/client/[brand]/appointments/[appointmentId]/intake",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "f606a495b1aa3bbf7d07",
     "id": null,
     "persona": "guardian",
@@ -38743,56 +38946,6 @@
     "exported": false
   },
   {
-    "plan_key": "d8b6b7b401b642d0b306",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Group appointments",
-    "route": "/client/[brand]/group-appointments",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "787059d7fd00f8a8bc43",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "My lifestyle plans",
-    "route": "/client/[brand]/lifestyle-rx",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "3bb049ef88863a3aa282",
     "id": null,
     "persona": "adult-client",
@@ -38828,83 +38981,6 @@
     "area": "Client and guardian access",
     "feature": "Save weekly check-in — My lifestyle plans",
     "route": "/client/[brand]/lifestyle-rx",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fabcfb07acb0d895e093",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Nutrition summary",
-    "route": "/client/[brand]/nutrition-summary",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "dfec39c2ce4fb5ffa6a1",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Open your linked client workspace",
-    "route": "/client/[brand]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "9a11900d5ace8d89536b",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Record decline — Open your linked client workspace",
-    "route": "/client/[brand]",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -39059,31 +39135,6 @@
     "exported": false
   },
   {
-    "plan_key": "842829f8429b61444c14",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Request a copy of my records",
-    "route": "/client/[brand]/portability",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "210c989c0ac14f90f6ab",
     "id": null,
     "persona": "adult-client",
@@ -39146,31 +39197,6 @@
     "area": "Client and guardian access",
     "feature": "Post-session feedback",
     "route": "/client/[brand]/post-session-survey",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ccb1ebf545fdd2f8e1b2",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Referral sharing",
-    "route": "/client/[brand]/referral-consents",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

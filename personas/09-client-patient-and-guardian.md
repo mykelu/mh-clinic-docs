@@ -79,6 +79,27 @@ In your linked clinic portal, open **Appointment offers** while the offered time
 - Adult client · [Open an active appointment offer in the adult client portal](../decks/persona-features/1633-adult-client-open-an-active-appointment-offer-in-the-adult-client-portal.md)
 - Adult client · [Request a waitlist time and verify the clinic confirmation status](../decks/persona-features/1634-adult-client-request-a-waitlist-time-and-verify-the-clinic-confirmation-status.md)
 
+#### Checked booking decisions in the linked adult portal
+
+In **Choose a service and time**, select the intended service, professional and time. If you decline the booking conditions, the portal records your decision and says no time was reserved. You can return and check availability again. When you accept and reserve a time, check whether the clinic still needs to confirm it. For a booked visit’s questionnaire, follow the separate appointment intake guide.
+
+- Adult client · [Find the booking panel in your linked adult clinic account](../decks/persona-features/1635-adult-client-find-the-booking-panel-in-your-linked-adult-clinic-account.md)
+- Adult client · [Decline booking conditions without reserving the time](../decks/persona-features/1636-adult-client-decline-booking-conditions-without-reserving-the-time.md)
+- Adult client · [Return and request the same time after declining booking conditions](../decks/persona-features/1637-adult-client-return-and-request-the-same-time-after-declining-booking-conditions.md)
+- [Review and submit the assigned appointment intake](../decks/persona-features/1566-adult-client-review-and-submit-the-assigned-appointment-intake.md)
+
+#### Checked resources in the linked adult portal
+
+These guides show the sections offered to the linked adult and the messages displayed before the clinic shares the corresponding resources.
+
+- Adult client · [Check whether an evaluation report has been shared](../decks/persona-features/1638-adult-client-check-whether-an-evaluation-report-has-been-shared.md)
+- Adult client · [Check whether group appointments have been shared](../decks/persona-features/1639-adult-client-check-whether-group-appointments-have-been-shared.md)
+- Adult client · [Find lifestyle plans before your clinician shares one](../decks/persona-features/1640-adult-client-find-lifestyle-plans-before-your-clinician-shares-one.md)
+- Adult client · [Check whether a nutrition summary has been shared](../decks/persona-features/1641-adult-client-check-whether-a-nutrition-summary-has-been-shared.md)
+- Adult client · [Find the request form for a copy of your records](../decks/persona-features/1642-adult-client-find-the-request-form-for-a-copy-of-your-records.md)
+- Adult client · [Check Referral sharing for requests](../decks/persona-features/1643-adult-client-check-referral-sharing-for-requests.md)
+- Adult client · [Handle an unavailable post-session feedback page](../decks/persona-features/1644-adult-client-handle-an-unavailable-post-session-feedback-page.md)
+
 ### 2.5 Anonymous Helpline & Learning Hub (`/helpline`, `/learn`)
 - **Check helpline availability at `/helpline`** (`WP-31`). If the page says the helpline is unavailable, it shows public crisis-support information and has no passcode form. Where anonymous sessions are enabled, an issued corporate passcode or blinded member token opens the entitlement flow.
 - **Want self-guided psychoeducation?** Browse **`/learn`** for evidence-based articles, breathing/grounding exercises, and Filipino/English mental health resources. The library does not require a clinic login.

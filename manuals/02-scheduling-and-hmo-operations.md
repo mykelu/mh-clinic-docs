@@ -36,6 +36,12 @@ On the linked client checklist, find the correct appointment and select Open int
 - Adult client · [Open the intake assigned to an appointment](../decks/persona-features/1565-adult-client-open-the-intake-assigned-to-an-appointment.md)
 - Adult client · [Review and submit the assigned appointment intake](../decks/persona-features/1566-adult-client-review-and-submit-the-assigned-appointment-intake.md)
 
+### Checked booking consent and time reservation
+
+In the checked linked adult portal, **Record decline** saved the consent decision without holding the time. **Accept and reserve selected time** created a request that showed **Awaiting clinic confirmation**. The booked visit’s assigned intake is a separate step.
+
+[Linked adult booking decision guides](../personas/09-client-patient-and-guardian.md#checked-booking-decisions-in-the-linked-adult-portal).
+
 ### Reviewing an appointment detail panel
 
 ![Appointment detail drawer showing MindWell.PH brand, booking channel, inherited policy rules, and confirm, reschedule, and cancel actions](../assets/screenshots/appointment-details-panel.png)

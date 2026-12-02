@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 299 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 291 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1771,6 +1771,36 @@
       "impact": "A coordinator following the role inventory may expect the event workspace to open and may have no clear route to the authorized organizer.",
       "suggested_next_action": "Show which role owns event planning and where a coordinator should send event requests. Check action guides against the appropriate authorized role.",
       "evidence": "personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits"
+    },
+    {
+      "id": "F-178",
+      "category": "Declining booking conditions is a separate step from appointment intake",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "In the linked adult booking panel, Record decline saved the decision without holding the selected time. The same time was available after reloading. Accept and reserve selected time opened a request marked Awaiting clinic confirmation. The checked booked appointment intake used Review your answers and Submit intake.",
+      "impact": "A client following directions that place Record decline on the booked intake screen could miss the booking decision or assume a time was held.",
+      "suggested_next_action": "Place the decline action under booking conditions. Keep the no-time-reserved message visible and use a separate label for submitted appointment intake.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-booking-decisions-in-the-linked-adult-portal"
+    },
+    {
+      "id": "F-179",
+      "category": "The navigation crop for Nutrition summary included adjacent links",
+      "status": "Capture issue · Corrected",
+      "priority": "Low",
+      "observed": "At the checked viewport, the Nutrition summary link broke across a line. The focused screenshot also included neighboring links. The guide now shows the linked account and the dedicated Nutrition summary heading in separate steps.",
+      "impact": "A learner could mistake the extra links for part of the Nutrition summary control.",
+      "suggested_next_action": "Use the account and destination heading when a link wraps in the capture. Check the link layout at the supported widths before choosing a replacement.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal"
+    },
+    {
+      "id": "F-180",
+      "category": "The generic feedback address gives little guidance when no link is shown",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked linked adult without a feedback item in this fixture had no feedback link from the account. The generic feedback address showed This page isn’t available and Go to home page.",
+      "impact": "A client with a generic feedback address may be unsure which visit it relates to or where to get help.",
+      "suggested_next_action": "Review how feedback links identify the eligible visit and how an unavailable or old link directs the client to the appropriate clinic.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal"
     }
   ]
 }

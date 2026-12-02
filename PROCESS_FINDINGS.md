@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,631 / 1,930 checked task paths (84.5%)**, 6,753 reviewed images and 299 pending Clinic candidates. Use the [1,631-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,641 / 1,932 checked task paths (84.9%)**, 6,792 reviewed images and 291 pending Clinic candidates. Use the [1,641-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -197,6 +197,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-175](#f-175) | The professional directory checks type and brand while booking has its own checks | Observed workflow · Verified in GCP QA | Medium |
 | [F-176](#f-176) | The coordinator can read Assessment library while a separate measure workspace is unavailable | Observed workflow · Verified in GCP QA | Low |
 | [F-177](#f-177) | Corporate events was unavailable to the selected front desk account | Observed workflow · Verified in GCP QA | Medium |
+| [F-178](#f-178) | Declining booking conditions is a separate step from appointment intake | Observed workflow · Verified in GCP QA | Medium |
+| [F-179](#f-179) | The navigation crop for Nutrition summary included adjacent links | Capture issue · Corrected | Low |
+| [F-180](#f-180) | The generic feedback address gives little guidance when no link is shown | Observed workflow · Verified in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -420,7 +423,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 299 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 291 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2323,6 +2326,42 @@ Reader or process impact. A coordinator following the role inventory may expect 
 Suggested next action. Show which role owns event planning and where a coordinator should send event requests. Check action guides against the appropriate authorized role.
 
 [Reviewed screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-home-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/coordinator-operations-and-waitlist-events-unavailable-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-coordinator-workspaces-and-reference-limits).
+
+### F-178
+
+**Declining booking conditions is a separate step from appointment intake** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. In the linked adult booking panel, Record decline saved the decision without holding the selected time. The same time was available after reloading. Accept and reserve selected time opened a request marked Awaiting clinic confirmation. The checked booked appointment intake used Review your answers and Submit intake.
+
+Reader or process impact. A client following directions that place Record decline on the booked intake screen could miss the booking decision or assume a time was held.
+
+Suggested next action. Place the decline action under booking conditions. Keep the no-time-reserved message visible and use a separate label for submitted appointment intake.
+
+[Reviewed screenshot](assets/screenshots/short-guides/adult-portal-and-booking-consent-decline-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/adult-portal-and-booking-booking-pending-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-booking-decisions-in-the-linked-adult-portal).
+
+### F-179
+
+**The navigation crop for Nutrition summary included adjacent links** · Capture issue · Corrected. Suggested priority Low.
+
+Observed. At the checked viewport, the Nutrition summary link broke across a line. The focused screenshot also included neighboring links. The guide now shows the linked account and the dedicated Nutrition summary heading in separate steps.
+
+Reader or process impact. A learner could mistake the extra links for part of the Nutrition summary control.
+
+Suggested next action. Use the account and destination heading when a link wraps in the capture. Check the link layout at the supported widths before choosing a replacement.
+
+[Reviewed screenshot](assets/screenshots/short-guides/adult-portal-and-booking-account-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/adult-portal-and-booking-nutrition-heading-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal).
+
+### F-180
+
+**The generic feedback address gives little guidance when no link is shown** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked linked adult without a feedback item in this fixture had no feedback link from the account. The generic feedback address showed This page isn’t available and Go to home page.
+
+Reader or process impact. A client with a generic feedback address may be unsure which visit it relates to or where to get help.
+
+Suggested next action. Review how feedback links identify the eligible visit and how an unavailable or old link directs the client to the appropriate clinic.
+
+[Reviewed screenshot](assets/screenshots/short-guides/adult-portal-and-booking-feedback-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/adult-portal-and-booking-feedback-cue-3-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -195344,5 +195344,1116 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-linked-portal-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30056adaeb0157818c58f666d8711a999073b01aab25f944754445b805b263dd",
+    "alt": "Welcome to your MindWell.PH account.",
+    "guide_features": [
+      "Find the booking panel in your linked adult clinic account"
+    ],
+    "guide_steps": {
+      "Find the booking panel in your linked adult clinic account": 1
+    },
+    "guide_phases": {
+      "Find the booking panel in your linked adult clinic account": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-booking-panel-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3f85277e0dfb3f6bfc9910d75a71e1e76da0d8df12b4470ae461d59a3d00333e",
+    "alt": "Choose a service and time",
+    "guide_features": [
+      "Find the booking panel in your linked adult clinic account",
+      "Return and request the same time after declining booking conditions"
+    ],
+    "guide_steps": {
+      "Find the booking panel in your linked adult clinic account": 2,
+      "Return and request the same time after declining booking conditions": 1
+    },
+    "guide_phases": {
+      "Find the booking panel in your linked adult clinic account": [
+        "form"
+      ],
+      "Return and request the same time after declining booking conditions": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-request-selected-time-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f949fbf4c41487abb67ee7993c42551ab59dbcdf0a89a261290af906b28b3f34",
+    "alt": "Request selected time",
+    "guide_features": [
+      "Find the booking panel in your linked adult clinic account"
+    ],
+    "guide_steps": {
+      "Find the booking panel in your linked adult clinic account": 3
+    },
+    "guide_phases": {
+      "Find the booking panel in your linked adult clinic account": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-consent-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4ecf15e2575fddbf50d0ee5bcc00f220b117ba66e0aa5b0c62f02841c1c48e8b",
+    "alt": "Synthetic portal booking consent",
+    "guide_features": [
+      "Find the booking panel in your linked adult clinic account",
+      "Decline booking conditions without reserving the time"
+    ],
+    "guide_steps": {
+      "Find the booking panel in your linked adult clinic account": 0,
+      "Decline booking conditions without reserving the time": 1
+    },
+    "guide_phases": {
+      "Find the booking panel in your linked adult clinic account": [
+        "result"
+      ],
+      "Decline booking conditions without reserving the time": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-decline-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e8637479a3223769719efadac70480a8c7ad1e5c4c8cf3a3548e412bc3689bef",
+    "alt": "I decline these conditions",
+    "guide_features": [
+      "Decline booking conditions without reserving the time"
+    ],
+    "guide_steps": {
+      "Decline booking conditions without reserving the time": 2
+    },
+    "guide_phases": {
+      "Decline booking conditions without reserving the time": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-record-decline-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9dc3ceb047d2a02fd89ea0b3c05c4230995f2161a2e450a790a028f1693aa320",
+    "alt": "Record decline",
+    "guide_features": [
+      "Decline booking conditions without reserving the time"
+    ],
+    "guide_steps": {
+      "Decline booking conditions without reserving the time": 3
+    },
+    "guide_phases": {
+      "Decline booking conditions without reserving the time": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-consent-decline-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dd4ffcd173759e0473748200ad97d56d3f23e87e45b81f20aa69a0f500040dfe",
+    "alt": "Your DECLINE decision was recorded. No time was reserved. Contact the clinic if you have questions.",
+    "guide_features": [
+      "Decline booking conditions without reserving the time"
+    ],
+    "guide_steps": {
+      "Decline booking conditions without reserving the time": 0
+    },
+    "guide_phases": {
+      "Decline booking conditions without reserving the time": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-type-decline-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "477902bedfa30e26073801fcd711e826a3f8dd626c506ba0227da71f1deadea0",
+    "alt": "Type DECLINE to confirm",
+    "guide_features": [
+      "Decline booking conditions without reserving the time"
+    ],
+    "guide_steps": {
+      "Decline booking conditions without reserving the time": 0
+    },
+    "guide_phases": {
+      "Decline booking conditions without reserving the time": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-request-same-time-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f949fbf4c41487abb67ee7993c42551ab59dbcdf0a89a261290af906b28b3f34",
+    "alt": "Request selected time",
+    "guide_features": [
+      "Return and request the same time after declining booking conditions"
+    ],
+    "guide_steps": {
+      "Return and request the same time after declining booking conditions": 2
+    },
+    "guide_phases": {
+      "Return and request the same time after declining booking conditions": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-accept-and-reserve-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2ff1561d1314272d59f262213e5ff29b076379073b17b346721a6155fa2f355f",
+    "alt": "Accept and reserve selected time",
+    "guide_features": [
+      "Return and request the same time after declining booking conditions"
+    ],
+    "guide_steps": {
+      "Return and request the same time after declining booking conditions": 3
+    },
+    "guide_phases": {
+      "Return and request the same time after declining booking conditions": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-booking-pending-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4f7f227592289712d333dd526eb9668c31269729884a286d18a0d410ddbd5f02",
+    "alt": "Awaiting clinic confirmation",
+    "guide_features": [
+      "Return and request the same time after declining booking conditions"
+    ],
+    "guide_steps": {
+      "Return and request the same time after declining booking conditions": 0
+    },
+    "guide_phases": {
+      "Return and request the same time after declining booking conditions": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-reports-portal-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4cf5d106f23c2eae42d04dbb29f47a5d46e15df3d99fcaf5f4a02b47382b7141",
+    "alt": "Evaluation reports",
+    "guide_features": [
+      "Check whether an evaluation report has been shared"
+    ],
+    "guide_steps": {
+      "Check whether an evaluation report has been shared": 1
+    },
+    "guide_phases": {
+      "Check whether an evaluation report has been shared": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-reports-cue-2-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0a2b7d96f068e11a6d843551e25fe1552bb7ab2e5accfe6c290f7356eac257f",
+    "alt": "No evaluation reports are available yet.",
+    "guide_features": [
+      "Check whether an evaluation report has been shared"
+    ],
+    "guide_steps": {
+      "Check whether an evaluation report has been shared": 2
+    },
+    "guide_phases": {
+      "Check whether an evaluation report has been shared": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-reports-cue-1-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "af439c619c19a6fa4a0deea3909224799656613197934555ca1cc594145c58c8",
+    "alt": "Back to my account",
+    "guide_features": [
+      "Check whether an evaluation report has been shared"
+    ],
+    "guide_steps": {
+      "Check whether an evaluation report has been shared": 3
+    },
+    "guide_phases": {
+      "Check whether an evaluation report has been shared": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-reports-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/evaluation-reports",
+    "guide_routes": [
+      "/client/[brand]/evaluation-reports"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3d96eea357ed5a7519b4f7cc7c9ee5e93f9d8ddb613d1c92db859fc683fc05c8",
+    "alt": "Evaluation reports",
+    "guide_features": [
+      "Check whether an evaluation report has been shared"
+    ],
+    "guide_steps": {
+      "Check whether an evaluation report has been shared": 0
+    },
+    "guide_phases": {
+      "Check whether an evaluation report has been shared": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-group-portal-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/group-appointments"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "15fe7add2ecf5c5b0dc160914259e349bc3371a0c19a1049e0470da55b68e968",
+    "alt": "Group appointments",
+    "guide_features": [
+      "Check whether group appointments have been shared"
+    ],
+    "guide_steps": {
+      "Check whether group appointments have been shared": 1
+    },
+    "guide_phases": {
+      "Check whether group appointments have been shared": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-group-cue-2-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/group-appointments",
+    "guide_routes": [
+      "/client/[brand]/group-appointments"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0f9b2a1fad821ac724ab5cb6de8242ec67ad473ee332eb8bc638cf218b2a602b",
+    "alt": "You have no recent or upcoming group appointments shared here.",
+    "guide_features": [
+      "Check whether group appointments have been shared"
+    ],
+    "guide_steps": {
+      "Check whether group appointments have been shared": 2
+    },
+    "guide_phases": {
+      "Check whether group appointments have been shared": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-group-cue-1-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/group-appointments",
+    "guide_routes": [
+      "/client/[brand]/group-appointments"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d1abc9cf616487b5c57718e42506b74f69dbf04aa9affad5872565d57b86da54",
+    "alt": "Back to my clinic account",
+    "guide_features": [
+      "Check whether group appointments have been shared"
+    ],
+    "guide_steps": {
+      "Check whether group appointments have been shared": 3
+    },
+    "guide_phases": {
+      "Check whether group appointments have been shared": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-group-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/group-appointments",
+    "guide_routes": [
+      "/client/[brand]/group-appointments"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "329418a95db2b903e17b5700c09d1cd7560af0c00a83853d687778fd4a98251b",
+    "alt": "Group appointments",
+    "guide_features": [
+      "Check whether group appointments have been shared"
+    ],
+    "guide_steps": {
+      "Check whether group appointments have been shared": 0
+    },
+    "guide_phases": {
+      "Check whether group appointments have been shared": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-lifestyle-portal-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5898d6dd96fb7cfc42dbf953eae14288d1f1800ec17813df71f90ef8df085150",
+    "alt": "Lifestyle plans",
+    "guide_features": [
+      "Find lifestyle plans before your clinician shares one"
+    ],
+    "guide_steps": {
+      "Find lifestyle plans before your clinician shares one": 1
+    },
+    "guide_phases": {
+      "Find lifestyle plans before your clinician shares one": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-lifestyle-cue-2-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eed7b568acceac5007a63e5d5cbe17e5aead1e84c04b4d56592bc1538c32ee57",
+    "alt": "Your clinician hasn’t shared a lifestyle plan here yet.",
+    "guide_features": [
+      "Find lifestyle plans before your clinician shares one"
+    ],
+    "guide_steps": {
+      "Find lifestyle plans before your clinician shares one": 2
+    },
+    "guide_phases": {
+      "Find lifestyle plans before your clinician shares one": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-lifestyle-cue-1-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d1abc9cf616487b5c57718e42506b74f69dbf04aa9affad5872565d57b86da54",
+    "alt": "Back to my clinic account",
+    "guide_features": [
+      "Find lifestyle plans before your clinician shares one"
+    ],
+    "guide_steps": {
+      "Find lifestyle plans before your clinician shares one": 3
+    },
+    "guide_phases": {
+      "Find lifestyle plans before your clinician shares one": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-lifestyle-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/lifestyle-rx",
+    "guide_routes": [
+      "/client/[brand]/lifestyle-rx"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "18414e09e3f18bea94eb459cf3a665bbd6dedd4fb9c49b546dd10309701d1e77",
+    "alt": "My lifestyle plans",
+    "guide_features": [
+      "Find lifestyle plans before your clinician shares one"
+    ],
+    "guide_steps": {
+      "Find lifestyle plans before your clinician shares one": 0
+    },
+    "guide_phases": {
+      "Find lifestyle plans before your clinician shares one": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-account-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/nutrition-summary",
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30056adaeb0157818c58f666d8711a999073b01aab25f944754445b805b263dd",
+    "alt": "Welcome to your MindWell.PH account.",
+    "guide_features": [
+      "Check whether a nutrition summary has been shared",
+      "Handle an unavailable post-session feedback page"
+    ],
+    "guide_steps": {
+      "Check whether a nutrition summary has been shared": 1,
+      "Handle an unavailable post-session feedback page": 1
+    },
+    "guide_phases": {
+      "Check whether a nutrition summary has been shared": [
+        "entry"
+      ],
+      "Handle an unavailable post-session feedback page": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-nutrition-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/nutrition-summary",
+    "guide_routes": [
+      "/client/[brand]/nutrition-summary"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3426ea49a26be49ca3c0440a198a98ad59dc6092c25fb93f98138c9779949ed3",
+    "alt": "Nutrition summary",
+    "guide_features": [
+      "Check whether a nutrition summary has been shared"
+    ],
+    "guide_steps": {
+      "Check whether a nutrition summary has been shared": 2
+    },
+    "guide_phases": {
+      "Check whether a nutrition summary has been shared": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-nutrition-cue-1-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/nutrition-summary",
+    "guide_routes": [
+      "/client/[brand]/nutrition-summary"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d1abc9cf616487b5c57718e42506b74f69dbf04aa9affad5872565d57b86da54",
+    "alt": "Back to my clinic account",
+    "guide_features": [
+      "Check whether a nutrition summary has been shared"
+    ],
+    "guide_steps": {
+      "Check whether a nutrition summary has been shared": 3
+    },
+    "guide_phases": {
+      "Check whether a nutrition summary has been shared": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-nutrition-cue-2-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/nutrition-summary",
+    "guide_routes": [
+      "/client/[brand]/nutrition-summary"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6a99bec97599817de08b55796eed0596c972fcc67fce366c89dfb149f328c95a",
+    "alt": "No nutrition summary has been shared for your latest visit.",
+    "guide_features": [
+      "Check whether a nutrition summary has been shared"
+    ],
+    "guide_steps": {
+      "Check whether a nutrition summary has been shared": 0
+    },
+    "guide_phases": {
+      "Check whether a nutrition summary has been shared": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-portability-portal-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d993e52950d6aa597e6af339181a35ff2176a8903cdda6e473fe507540d82f95",
+    "alt": "Request a copy of my records",
+    "guide_features": [
+      "Find the request form for a copy of your records"
+    ],
+    "guide_steps": {
+      "Find the request form for a copy of your records": 1
+    },
+    "guide_phases": {
+      "Find the request form for a copy of your records": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-portability-cue-2-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4d94522c1b5f5dc0fb0e9a548119269bcc0d0ba69bdd977350e810660e03aa92",
+    "alt": "Your clinic reviews the request for this branch.",
+    "guide_features": [
+      "Find the request form for a copy of your records"
+    ],
+    "guide_steps": {
+      "Find the request form for a copy of your records": 2
+    },
+    "guide_phases": {
+      "Find the request form for a copy of your records": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-portability-cue-3-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a1945b52ca2a7439607d35327faa2ab74e094d43cba673fec113ef3720e11acb",
+    "alt": "Request my records",
+    "guide_features": [
+      "Find the request form for a copy of your records"
+    ],
+    "guide_steps": {
+      "Find the request form for a copy of your records": 3
+    },
+    "guide_phases": {
+      "Find the request form for a copy of your records": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-portability-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "70fd4b491fec15b83b007df5578c3e89292a3f65371a7b5b84372d89a6e5f717",
+    "alt": "Request a copy of my records",
+    "guide_features": [
+      "Find the request form for a copy of your records"
+    ],
+    "guide_steps": {
+      "Find the request form for a copy of your records": 0
+    },
+    "guide_phases": {
+      "Find the request form for a copy of your records": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-portability-cue-1-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/portability",
+    "guide_routes": [
+      "/client/[brand]/portability"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "af439c619c19a6fa4a0deea3909224799656613197934555ca1cc594145c58c8",
+    "alt": "Back to my account",
+    "guide_features": [
+      "Find the request form for a copy of your records"
+    ],
+    "guide_steps": {
+      "Find the request form for a copy of your records": 0
+    },
+    "guide_phases": {
+      "Find the request form for a copy of your records": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-referrals-portal-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f12b173b7122903a66cbb05b707dfd1d560eeadc3779f9acbd8eb4f44970b0ac",
+    "alt": "Referral sharing",
+    "guide_features": [
+      "Check Referral sharing for requests"
+    ],
+    "guide_steps": {
+      "Check Referral sharing for requests": 1
+    },
+    "guide_phases": {
+      "Check Referral sharing for requests": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-referrals-cue-2-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "01c72c243e0dc04b5d8a70231726c9c770f4f8451a793aa03d035c7df8df2c63",
+    "alt": "You have no referral requests.",
+    "guide_features": [
+      "Check Referral sharing for requests"
+    ],
+    "guide_steps": {
+      "Check Referral sharing for requests": 2
+    },
+    "guide_phases": {
+      "Check Referral sharing for requests": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-referrals-cue-1-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "af439c619c19a6fa4a0deea3909224799656613197934555ca1cc594145c58c8",
+    "alt": "Back to my account",
+    "guide_features": [
+      "Check Referral sharing for requests"
+    ],
+    "guide_steps": {
+      "Check Referral sharing for requests": 3
+    },
+    "guide_phases": {
+      "Check Referral sharing for requests": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-referrals-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f2e01654e0b38a478fab091379a71b1e698b68d5a4ea70d35bf7990ad84ad5db",
+    "alt": "Referral sharing",
+    "guide_features": [
+      "Check Referral sharing for requests"
+    ],
+    "guide_steps": {
+      "Check Referral sharing for requests": 0
+    },
+    "guide_phases": {
+      "Check Referral sharing for requests": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-feedback-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Handle an unavailable post-session feedback page"
+    ],
+    "guide_steps": {
+      "Handle an unavailable post-session feedback page": 2
+    },
+    "guide_phases": {
+      "Handle an unavailable post-session feedback page": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-feedback-cue-3-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5fbcf1f3cedeafbf4673873419a028b39723b3f25623b8386e738df9b4b52c4a",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Handle an unavailable post-session feedback page"
+    ],
+    "guide_steps": {
+      "Handle an unavailable post-session feedback page": 3
+    },
+    "guide_phases": {
+      "Handle an unavailable post-session feedback page": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-portal-and-booking-feedback-cue-2-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/post-session-survey",
+    "guide_routes": [
+      "/client/[brand]/post-session-survey"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Handle an unavailable post-session feedback page"
+    ],
+    "guide_steps": {
+      "Handle an unavailable post-session feedback page": 0
+    },
+    "guide_phases": {
+      "Handle an unavailable post-session feedback page": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

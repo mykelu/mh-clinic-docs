@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Linked adult portal and booking decisions
+
+- Added 10 checked guides for the linked adult portal, including how to decline booking conditions and revisit availability.
+- Coverage is 1,641 of 1,932 checked paths, with 291 pending. The findings register contains 180 entries.
+
 ## 2 December 2026: Coordinator workspaces and waiting-list handoffs
 
 - Added 21 guides for the Front desk coordinator and linked adult. The waitlist walkthrough covers preferences, the offer window, the client request and the separate clinic confirmation.

@@ -15797,6 +15797,145 @@
         "variant": "review"
       },
       "reason": "The exact synthetic role verified this workspace or the illustrated availability and saved outcome under the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "dfec39c2ce4fb5ffa6a1",
+          "route": "/client/[brand]",
+          "feature": "Open your linked client workspace",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]",
+        "feature": "Find the booking panel in your linked adult clinic account",
+        "variant": "review"
+      },
+      "reason": "The linked adult verified this exact action or resource scope in the synthetic account."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "9a11900d5ace8d89536b",
+          "route": "/client/[brand]",
+          "feature": "Record decline — Open your linked client workspace",
+          "variant": "action"
+        },
+        {
+          "plan_key": "8cea1d01b81504ca4176",
+          "route": "/client/[brand]/appointments/[appointmentId]/intake",
+          "feature": "Record decline — Complete appointment intake",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]",
+        "feature": "Decline booking conditions without reserving the time",
+        "variant": "action"
+      },
+      "reason": "The booking panel contains Record decline. The separately verified booked appointment intake uses Review your answers and Submit intake."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d8b6b7b401b642d0b306",
+          "route": "/client/[brand]/group-appointments",
+          "feature": "Group appointments",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/group-appointments",
+        "feature": "Check whether group appointments have been shared",
+        "variant": "review"
+      },
+      "reason": "The linked adult verified this exact action or resource scope in the synthetic account."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "787059d7fd00f8a8bc43",
+          "route": "/client/[brand]/lifestyle-rx",
+          "feature": "My lifestyle plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/lifestyle-rx",
+        "feature": "Find lifestyle plans before your clinician shares one",
+        "variant": "review"
+      },
+      "reason": "The linked adult verified this exact action or resource scope in the synthetic account."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fabcfb07acb0d895e093",
+          "route": "/client/[brand]/nutrition-summary",
+          "feature": "Nutrition summary",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/nutrition-summary",
+        "feature": "Check whether a nutrition summary has been shared",
+        "variant": "review"
+      },
+      "reason": "The linked adult verified this exact action or resource scope in the synthetic account."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "842829f8429b61444c14",
+          "route": "/client/[brand]/portability",
+          "feature": "Request a copy of my records",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/portability",
+        "feature": "Find the request form for a copy of your records",
+        "variant": "review"
+      },
+      "reason": "The linked adult verified this exact action or resource scope in the synthetic account."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ccb1ebf545fdd2f8e1b2",
+          "route": "/client/[brand]/referral-consents",
+          "feature": "Referral sharing",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/referral-consents",
+        "feature": "Check Referral sharing for requests",
+        "variant": "review"
+      },
+      "reason": "The linked adult verified this exact action or resource scope in the synthetic account."
     }
   ]
 }
