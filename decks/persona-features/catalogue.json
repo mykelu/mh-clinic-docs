@@ -73724,6 +73724,62 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You are the assigned specialty professional for a confirmed sponsored visit before the attendance outcome is recorded."
+    },
+    {
+      "key": "adult-booked-intake-visual-guide-1565",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "manuals/02-scheduling-and-hmo-operations.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/intake",
+      "feature": "Open the intake assigned to an appointment",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find Open intake on the matching appointment",
+        "Check the Appointment intake heading",
+        "Check the assigned form title"
+      ],
+      "steps": [
+        "On your client checklist, find the correct appointment and select Open intake.",
+        "The link opens the Appointment intake page for that visit.",
+        "Read the form title before entering answers. The checked visit opened its assigned return form."
+      ],
+      "result": "The appointment checklist opened the exact assigned intake form.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to your linked adult client portal and have an appointment with an assigned intake. The checked client had already accepted the required current consent."
+    },
+    {
+      "key": "adult-booked-intake-visual-guide-1566",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "manuals/02-scheduling-and-hmo-operations.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/intake",
+      "feature": "Review and submit the assigned appointment intake",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Enter the information requested by the assigned form",
+        "Select Review your answers",
+        "Select Submit intake"
+      ],
+      "steps": [
+        "Use the fields on the form linked to your appointment. The checked form included an optional name field.",
+        "Review the information before sending it to the clinic.",
+        "After reviewing the answers, use Submit intake and look for the saved response confirmation."
+      ],
+      "result": "The portal showed Your intake response was saved. Clinic staff confirmed the appointment separately using the saved intake.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in to your linked adult client portal and have an appointment with an assigned intake. The checked client had already accepted the required current consent."
     }
   ],
   "revised": "2 December 2026"

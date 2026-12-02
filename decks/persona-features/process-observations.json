@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1561 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1563 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -21855,6 +21855,34 @@
       "walkthrough_steps": "Open Consultations to attest for the assigned sponsored visit. | Check Booking: confirmed and Current outcome: not recorded before acting on the visit. | Find Open acupuncture chart for this visit. The checked specialty workspace had no general presenting-concern editor.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1564-acupuncturist-find-the-specialty-chart-on-a-confirmed-sponsored-visit.md"
+    },
+    {
+      "key": "adult-booked-intake-visual-guide-1565",
+      "persona": "Adult client",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/intake",
+      "feature": "Open the intake assigned to an appointment",
+      "variant": "review",
+      "observation_type": "Verified adult client appointment intake",
+      "recorded_context_and_limits": "You are signed in to your linked adult client portal and have an appointment with an assigned intake. The checked client had already accepted the required current consent.",
+      "checked_expected_result": "The appointment checklist opened the exact assigned intake form.",
+      "walkthrough_steps": "On your client checklist, find the correct appointment and select Open intake. | The link opens the Appointment intake page for that visit. | Read the form title before entering answers. The checked visit opened its assigned return form.",
+      "persona_guide": "manuals/02-scheduling-and-hmo-operations.md",
+      "deck": "decks/persona-features/1565-adult-client-open-the-intake-assigned-to-an-appointment.md"
+    },
+    {
+      "key": "adult-booked-intake-visual-guide-1566",
+      "persona": "Adult client",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/intake",
+      "feature": "Review and submit the assigned appointment intake",
+      "variant": "action",
+      "observation_type": "Verified adult client appointment intake",
+      "recorded_context_and_limits": "You are signed in to your linked adult client portal and have an appointment with an assigned intake. The checked client had already accepted the required current consent.",
+      "checked_expected_result": "The portal showed Your intake response was saved. Clinic staff confirmed the appointment separately using the saved intake.",
+      "walkthrough_steps": "Use the fields on the form linked to your appointment. The checked form included an optional name field. | Review the information before sending it to the clinic. | After reviewing the answers, use Submit intake and look for the saved response confirmation.",
+      "persona_guide": "manuals/02-scheduling-and-hmo-operations.md",
+      "deck": "decks/persona-features/1566-adult-client-review-and-submit-the-assigned-appointment-intake.md"
     }
   ]
 }

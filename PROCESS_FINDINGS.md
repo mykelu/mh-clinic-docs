@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,561 / 1,911 checked task paths (81.7%)**, 6,547 reviewed images and 350 pending Clinic candidates. Use the [1,561-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,563 / 1,911 checked task paths (81.8%)**, 6,554 reviewed images and 348 pending Clinic candidates. Use the [1,563-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -181,6 +181,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-159](#f-159) | The sign-in instructions did not show what pre-approved acceptance activates | Resolved for the verified pre-approval flow · Documentation | Medium |
 | [F-160](#f-160) | Reviewed assessment stays visible when its portability actions are unavailable | Observed workflow · Verified in GCP QA | Medium |
 | [F-161](#f-161) | The generic concern task is listed for specialty charts where it is unavailable | Observed workflow · Verified in GCP QA | Medium |
+| [F-162](#f-162) | The intake checklist, page heading and form title use different wording | Observed workflow · Verified in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -404,7 +405,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 350 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 348 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2115,6 +2116,18 @@ Reader or process impact. The general instructions for a sponsored visit can sen
 Suggested next action. Drive the documentation and in-app guidance from the actual chart type. If a program requires a presenting concern on a specialty visit, confirm where that category should be recorded before adding a step.
 
 [Neurology chart entry](assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-clinical-chart-link-2026-12-02.png) · [Acupuncture chart entry](assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-acupuncturist-clinical-chart-link-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits).
+
+### F-162
+
+**The intake checklist, page heading and form title use different wording** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The inventory called the route Complete appointment intake. The checked client selected Open intake on the appointment checklist, reached a page titled Appointment intake and saw the title of the assigned return form. The portal confirmed the submitted intake before the clinic completed its separate confirmation.
+
+Reader or process impact. A client searching for the inventory wording can miss the actual link or wonder whether the returned form belongs to the selected appointment.
+
+Suggested next action. Use the visible Open intake and Appointment intake labels in guidance. Clarify that the title below the page heading comes from the form assigned to the visit.
+
+[Checklist entry](assets/screenshots/short-guides/adult-booked-appointment-intake-open-intake-2026-12-02.png) · [Appointment intake heading](assets/screenshots/short-guides/adult-booked-appointment-intake-intake-heading-2026-12-02.png) · [Evidence](manuals/02-scheduling-and-hmo-operations.md#checked-appointment-intake-for-an-adult-client).
 
 ## 4. Record findings during every remaining walkthrough
 

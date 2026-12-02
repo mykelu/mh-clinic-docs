@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 350 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 348 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1611,6 +1611,16 @@
       "impact": "The general instructions for a sponsored visit can send these specialty professionals looking for a control their encounter page does not offer.",
       "suggested_next_action": "Drive the documentation and in-app guidance from the actual chart type. If a program requires a presenting concern on a specialty visit, confirm where that category should be recorded before adding a step.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-specialty-charts-for-confirmed-sponsored-visits"
+    },
+    {
+      "id": "F-162",
+      "category": "The intake checklist, page heading and form title use different wording",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The inventory called the route Complete appointment intake. The checked client selected Open intake on the appointment checklist, reached a page titled Appointment intake and saw the title of the assigned return form. The portal confirmed the submitted intake before the clinic completed its separate confirmation.",
+      "impact": "A client searching for the inventory wording can miss the actual link or wonder whether the returned form belongs to the selected appointment.",
+      "suggested_next_action": "Use the visible Open intake and Appointment intake labels in guidance. Clarify that the title below the page heading comes from the form assigned to the visit.",
+      "evidence": "manuals/02-scheduling-and-hmo-operations.md#checked-appointment-intake-for-an-adult-client"
     }
   ]
 }

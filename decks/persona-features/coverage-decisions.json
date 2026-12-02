@@ -14828,6 +14828,44 @@
         "variant": "review"
       },
       "reason": "The exact specialty account opened its own confirmed sponsored visit and retained the specialty chart entry after reload. The generic concern control was absent."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bb1c39b9d86315e04667",
+          "route": "/client/[brand]/appointments/[appointmentId]/intake",
+          "feature": "Complete appointment intake",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/intake",
+        "feature": "Open the intake assigned to an appointment",
+        "variant": "review"
+      },
+      "reason": "The exact linked adult client opened their own scheduled appointment and reached the illustrated intake workflow."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "123baf298c9534409cf9",
+          "route": "/client/[brand]/appointments/[appointmentId]/intake",
+          "feature": "Review and submit — Complete appointment intake",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/intake",
+        "feature": "Review and submit the assigned appointment intake",
+        "variant": "action"
+      },
+      "reason": "The exact linked adult client opened their own scheduled appointment and reached the illustrated intake workflow."
     }
   ]
 }

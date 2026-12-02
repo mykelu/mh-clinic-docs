@@ -29,6 +29,13 @@ Administrators can promote draft planned hours to bookable calendar capacity in 
 
 The GCP example used an authorized staff operator with company administrator and coordinator grants. After the staff member recorded the synthetic no-show, **Sponsored benefit review** offered the benefit decision. The selected unexcused decision counted one visit in the fictional benefit balance. The alternate excused outcome needs its own walkthrough. [Saved staff outcome](../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-benefit-reload-2026-12-02.png) · [Record an unexcused sponsored no-show decision](../decks/persona-features/1084-company-administrator-record-an-unexcused-sponsored-no-show-decision.md).
 
+### Checked appointment intake for an adult client
+
+On the linked client checklist, find the correct appointment and select Open intake. On Appointment intake, check the assigned form title. After entering the required information, select Review your answers and then Submit intake. The checked adult client saw Your intake response was saved. The clinic completed appointment confirmation separately using that saved response.
+
+- Adult client · [Open the intake assigned to an appointment](../decks/persona-features/1565-adult-client-open-the-intake-assigned-to-an-appointment.md)
+- Adult client · [Review and submit the assigned appointment intake](../decks/persona-features/1566-adult-client-review-and-submit-the-assigned-appointment-intake.md)
+
 ### Reviewing an appointment detail panel
 
 ![Appointment detail drawer showing MindWell.PH brand, booking channel, inherited policy rules, and confirm, reschedule, and cancel actions](../assets/screenshots/appointment-details-panel.png)

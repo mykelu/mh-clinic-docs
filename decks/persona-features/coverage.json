@@ -35903,6 +35903,52 @@
     "exported": true
   },
   {
+    "plan_key": "6002b528ba16e8ef0ebb",
+    "id": "MHD-DCK-1565",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Open the intake assigned to an appointment",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1565-adult-client-open-the-intake-assigned-to-an-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "6b3402b27fdbce720cd4",
+    "id": "MHD-DCK-1566",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Review and submit the assigned appointment intake",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1566-adult-client-review-and-submit-the-assigned-appointment-intake.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -36950,31 +36996,6 @@
     "exported": false
   },
   {
-    "plan_key": "bb1c39b9d86315e04667",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Complete appointment intake",
-    "route": "/client/[brand]/appointments/[appointmentId]/intake",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "6917f9f175271b0b8a50",
     "id": null,
     "persona": "guardian",
@@ -37034,33 +37055,6 @@
     "application": "Clinic",
     "area": "Client and guardian access",
     "feature": "Record decline — Complete appointment intake",
-    "route": "/client/[brand]/appointments/[appointmentId]/intake",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "123baf298c9534409cf9",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Review and submit — Complete appointment intake",
     "route": "/client/[brand]/appointments/[appointmentId]/intake",
     "variant": "action",
     "content_review": "pending",

@@ -189229,5 +189229,202 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-booked-appointment-intake-open-intake-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult appointment intake, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b2a199a27fa5d3ff189e00da5b9bef58ee733fcbb6fcf4b4f60837c72393d418",
+    "alt": "Open intake",
+    "guide_features": [
+      "Open the intake assigned to an appointment"
+    ],
+    "guide_steps": {
+      "Open the intake assigned to an appointment": 1
+    },
+    "guide_phases": {
+      "Open the intake assigned to an appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-booked-appointment-intake-intake-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult appointment intake, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "61b27a75e7e231b0121eaf656b57158e6043b212212ac4a25dfba22358e826c6",
+    "alt": "Appointment intake",
+    "guide_features": [
+      "Open the intake assigned to an appointment"
+    ],
+    "guide_steps": {
+      "Open the intake assigned to an appointment": 2
+    },
+    "guide_phases": {
+      "Open the intake assigned to an appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-booked-appointment-intake-booked-form-title-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult appointment intake, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e12904814c1d29975ba913f4044fdfa755b09fbf3aeaee717f9058b9c6a9fc00",
+    "alt": "Synthetic booked return form",
+    "guide_features": [
+      "Open the intake assigned to an appointment"
+    ],
+    "guide_steps": {
+      "Open the intake assigned to an appointment": 3
+    },
+    "guide_phases": {
+      "Open the intake assigned to an appointment": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-booked-appointment-intake-synthetic-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult appointment intake, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "79a23fff53111af37874ad29be26fb59b902ba05b3c7d1d282c5972deccc3dcf",
+    "alt": "Name you would like us to use (optional) Optional. Your registered full name remains linked to your account.",
+    "guide_features": [
+      "Review and submit the assigned appointment intake"
+    ],
+    "guide_steps": {
+      "Review and submit the assigned appointment intake": 1
+    },
+    "guide_phases": {
+      "Review and submit the assigned appointment intake": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-booked-appointment-intake-review-answers-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult appointment intake, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "871ad02db5045d4442a77d2672cd2cf005fb5ce795a834b19a70e4df06f11902",
+    "alt": "Review your answers",
+    "guide_features": [
+      "Review and submit the assigned appointment intake"
+    ],
+    "guide_steps": {
+      "Review and submit the assigned appointment intake": 2
+    },
+    "guide_phases": {
+      "Review and submit the assigned appointment intake": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-booked-appointment-intake-submit-intake-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult appointment intake, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "536a2f729618a352d9347d67477443c55ef5b97b2006f7f7322d4f29e2dd2128",
+    "alt": "Submit intake",
+    "guide_features": [
+      "Review and submit the assigned appointment intake"
+    ],
+    "guide_steps": {
+      "Review and submit the assigned appointment intake": 3
+    },
+    "guide_phases": {
+      "Review and submit the assigned appointment intake": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/adult-booked-appointment-intake-saved-intake-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult appointment intake, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "448ef638b8d793acc8936a2775e201688b6a472ea2a1c1d42c52b7b873665e3f",
+    "alt": "Your intake response was saved.",
+    "guide_features": [
+      "Review and submit the assigned appointment intake"
+    ],
+    "guide_steps": {
+      "Review and submit the assigned appointment intake": 0
+    },
+    "guide_phases": {
+      "Review and submit the assigned appointment intake": [
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]

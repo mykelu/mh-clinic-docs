@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Adult appointment intake
+
+- Added 2 guides for finding, reviewing and submitting an adult client appointment intake.
+- Coverage is 1,563 of 1,911 checked paths, with 348 pending. The findings register contains 162 entries.
+
 ## 2 December 2026: Specialty charts for sponsored encounters
 
 - Added 3 guides for specialty chart access on confirmed sponsored visits.
