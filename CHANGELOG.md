@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Institutional couples chart and roster
+
+- Added 5 guides for institutional couples rosters, counselor chart access, signing readiness and individual addenda.
+- Coverage is 1,610 of 1,928 checked paths, with 318 pending. The findings register contains 172 entries.
+
 ## 2 December 2026: Group chart and care assignment availability
 
 - Added 19 guides for specialty group-chart and addenda availability, administrator care checks and the Coach’s couples-chart prerequisites.

@@ -36915,6 +36915,121 @@
     "exported": true
   },
   {
+    "plan_key": "2d13be3b29f99c20f73d",
+    "id": "MHD-DCK-1609",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the institutional couples chart after the roster care review",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1609-ihc-professional-open-the-institutional-couples-chart-after-the-roster-care-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0b8e3449e50e2de34011",
+    "id": "MHD-DCK-1610",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the served prerequisite before institutional group signing",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1610-ihc-professional-check-the-served-prerequisite-before-institutional-group-signing.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "be5f4a585fe2ec8389dc",
+    "id": "MHD-DCK-1611",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Read the empty institutional group addenda before a signature",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1611-ihc-professional-read-the-empty-institutional-group-addenda-before-a-signature.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5c99eadaa83899b28064",
+    "id": "MHD-DCK-1612",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize a refused institutional couples chart signature",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1612-ihc-professional-recognize-a-refused-institutional-couples-chart-signature.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b8e15be82cc719913f28",
+    "id": "MHD-DCK-1613",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Save the couples roster for an institutional appointment",
+    "route": "/staff/appointments",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1613-coordinator-save-the-couples-roster-for-an-institutional-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -38967,31 +39082,6 @@
     "exported": false
   },
   {
-    "plan_key": "1feb0926667de54cc8b5",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Group session chart",
-    "route": "/professional/appointments/[appointmentId]/group-chart",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "4182d2a48c9e17671b3a",
     "id": null,
     "persona": "psychiatrist",
@@ -40877,31 +40967,6 @@
     "id": null,
     "persona": "counselor",
     "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Group session addenda",
-    "route": "/professional/clients/[clientId]/group-chart",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e81cf850b4fe9e080ced",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Group session addenda",

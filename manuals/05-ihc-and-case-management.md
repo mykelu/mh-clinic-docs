@@ -39,6 +39,16 @@ On a confirmed appointment, select Prepare for this appointment. Duty station st
 - Adult client · [Find the published support links on appointment preparation](../decks/persona-features/1570-adult-client-find-the-published-support-links-on-appointment-preparation.md)
 - Institutional counselor · [Read the client’s appointment preparation in the institutional profile](../decks/persona-features/1571-ihc-professional-read-the-client-s-appointment-preparation-in-the-institutional-profile.md)
 
+### Checked institutional couples chart and roster
+
+On a confirmed institutional appointment, the Front desk coordinator saves the exact couples roster. The assigned counselor can open the group chart after both participants have current care access. Check the served outcome before signing. Before signing, the individual addenda can open with an account-specific empty message. The example signing attempt returned a generic checklist and saved no group signature.
+
+- Institutional counselor · [Open the institutional couples chart after the roster care review](../decks/persona-features/1609-ihc-professional-open-the-institutional-couples-chart-after-the-roster-care-review.md)
+- Institutional counselor · [Check the served prerequisite before institutional group signing](../decks/persona-features/1610-ihc-professional-check-the-served-prerequisite-before-institutional-group-signing.md)
+- Institutional counselor · [Read the empty institutional group addenda before a signature](../decks/persona-features/1611-ihc-professional-read-the-empty-institutional-group-addenda-before-a-signature.md)
+- Institutional counselor · [Recognize a refused institutional couples chart signature](../decks/persona-features/1612-ihc-professional-recognize-a-refused-institutional-couples-chart-signature.md)
+- Front desk coordinator · [Save the couples roster for an institutional appointment](../decks/persona-features/1613-coordinator-save-the-couples-roster-for-an-institutional-appointment.md)
+
 ## 2. Institutional Client Codes & Demographics
 - **Client Code Format:** `MMDDYYYY+Initials+MMDDYYYY` (normalized Unicode initials, generated in `/professional/appointments/[appointmentId]/institutional-code`).
 - **6-Band Demographics (`/professional/appointments/[appointmentId]/institutional-profile`):** Records `genderIdentity`, `geographicOrigin`, `dutyStation` (`headquarters` vs. `field_office`), `tenure`, `staffCategory`, and `gradeBand` (`levels_1_to_6` vs. `levels_7_plus`), feeding `R16`.

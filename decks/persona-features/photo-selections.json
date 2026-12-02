@@ -192711,5 +192711,579 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-exact-institutional-notes-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "40382a68f8ce901072af1e30b8ef6dd97e767a81dd10d9f3276a95971d8a5e43",
+    "alt": "Session notes",
+    "guide_features": [
+      "Open the institutional couples chart after the roster care review"
+    ],
+    "guide_steps": {
+      "Open the institutional couples chart after the roster care review": 1
+    },
+    "guide_phases": {
+      "Open the institutional couples chart after the roster care review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-group-chart-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5733d9321a83eccf72ae4fbc60c468b66f89c32b41a777774be80a826c6005ad",
+    "alt": "Group session chart",
+    "guide_features": [
+      "Open the institutional couples chart after the roster care review"
+    ],
+    "guide_steps": {
+      "Open the institutional couples chart after the roster care review": 2
+    },
+    "guide_phases": {
+      "Open the institutional couples chart after the roster care review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-group-chart-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e2c90f975a6828fb9bfabc0f614e459b17d3158ab184a06c3e117007906ae68b",
+    "alt": "Group session chart",
+    "guide_features": [
+      "Open the institutional couples chart after the roster care review"
+    ],
+    "guide_steps": {
+      "Open the institutional couples chart after the roster care review": 3
+    },
+    "guide_phases": {
+      "Open the institutional couples chart after the roster care review": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-two-participant-chart-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart",
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "56505441dc861f7543cbb837b194d19407b66eacefc3d58297babdac77a9d0e3",
+    "alt": "Couples · 2 participants",
+    "guide_features": [
+      "Open the institutional couples chart after the roster care review",
+      "Check the served prerequisite before institutional group signing",
+      "Read the empty institutional group addenda before a signature"
+    ],
+    "guide_steps": {
+      "Open the institutional couples chart after the roster care review": 0,
+      "Check the served prerequisite before institutional group signing": 1,
+      "Read the empty institutional group addenda before a signature": 1
+    },
+    "guide_phases": {
+      "Open the institutional couples chart after the roster care review": [
+        "result"
+      ],
+      "Check the served prerequisite before institutional group signing": [
+        "entry"
+      ],
+      "Read the empty institutional group addenda before a signature": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-schedule-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/schedule",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4b632efd0248b103568fa4c74c94e061ced278223a2d84d8d9ddf3cb9ffe6d27",
+    "alt": "My schedule",
+    "guide_features": [
+      "Open the institutional couples chart after the roster care review"
+    ],
+    "guide_steps": {
+      "Open the institutional couples chart after the roster care review": 0
+    },
+    "guide_phases": {
+      "Open the institutional couples chart after the roster care review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-session-notes-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c035ccda83ae85c23e7f062fc3b828412535009426b2f4d3ed179a87eb18a6fc",
+    "alt": "Session notes",
+    "guide_features": [
+      "Open the institutional couples chart after the roster care review"
+    ],
+    "guide_steps": {
+      "Open the institutional couples chart after the roster care review": 0
+    },
+    "guide_phases": {
+      "Open the institutional couples chart after the roster care review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-group-chart-before-secondary-care-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Open the institutional couples chart after the roster care review"
+    ],
+    "guide_steps": {
+      "Open the institutional couples chart after the roster care review": 0
+    },
+    "guide_phases": {
+      "Open the institutional couples chart after the roster care review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-session-served-prerequisite-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6000adb4f3fa8917465a5fd61c9713a450c144e1d13c208ec163cd6c05974d86",
+    "alt": "Attest the consultation as served before signing the group chart.",
+    "guide_features": [
+      "Check the served prerequisite before institutional group signing"
+    ],
+    "guide_steps": {
+      "Check the served prerequisite before institutional group signing": 2
+    },
+    "guide_phases": {
+      "Check the served prerequisite before institutional group signing": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-served-attestation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "07224978b1972fdcb1c4e5e6d4cc163247dd03ee15f1e5423cbf4b7b97580c8b",
+    "alt": "Dec 2, 2026, 12:18 PM · Booking: confirmed · Current outcome: served",
+    "guide_features": [
+      "Check the served prerequisite before institutional group signing"
+    ],
+    "guide_steps": {
+      "Check the served prerequisite before institutional group signing": 3
+    },
+    "guide_phases": {
+      "Check the served prerequisite before institutional group signing": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-sign-section-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "71e045e6a508e89bba60a155fc08368d125a814ff8b70c796ece67640317f9c1",
+    "alt": "Sign group session",
+    "guide_features": [
+      "Check the served prerequisite before institutional group signing"
+    ],
+    "guide_steps": {
+      "Check the served prerequisite before institutional group signing": 0
+    },
+    "guide_phases": {
+      "Check the served prerequisite before institutional group signing": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-individual-addenda-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0ebcae42f68afb9eea286acb4d2e55fbd74196a64c9f2d1246629ae94aab5e04",
+    "alt": "Group session addenda",
+    "guide_features": [
+      "Read the empty institutional group addenda before a signature"
+    ],
+    "guide_steps": {
+      "Read the empty institutional group addenda before a signature": 2
+    },
+    "guide_phases": {
+      "Read the empty institutional group addenda before a signature": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-empty-addenda-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/group-chart",
+    "guide_routes": [
+      "/professional/clients/[clientId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e17ab79bc1f9b0d6a5452efa75b5279e4495cb46d11c7792b6b10a734fad26c0",
+    "alt": "There are no signed group addenda from your account in this chart.",
+    "guide_features": [
+      "Read the empty institutional group addenda before a signature"
+    ],
+    "guide_steps": {
+      "Read the empty institutional group addenda before a signature": 3
+    },
+    "guide_phases": {
+      "Read the empty institutional group addenda before a signature": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-attended-addendum-rule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9d51aef00352a6558cef3d816ad391b7564c7e7abc142d65bd2a7d700e0abd08",
+    "alt": "Enter an addendum for each participant who attended. Each addendum appears only in that participant’s chart.",
+    "guide_features": [
+      "Recognize a refused institutional couples chart signature"
+    ],
+    "guide_steps": {
+      "Recognize a refused institutional couples chart signature": 1
+    },
+    "guide_phases": {
+      "Recognize a refused institutional couples chart signature": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-signature-controls-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "282e030b2fc8436699ef44ca35476375531f733a42c70b513d644799ba168090",
+    "alt": "Your full account name, Type SIGN GROUP SESSION and Sign group chart",
+    "guide_features": [
+      "Recognize a refused institutional couples chart signature"
+    ],
+    "guide_steps": {
+      "Recognize a refused institutional couples chart signature": 2
+    },
+    "guide_phases": {
+      "Recognize a refused institutional couples chart signature": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-signing-needs-review-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e20ab0a7ec1ca1efd6b033b34c4afe9524d67cc78186de365a9d14883f53560d",
+    "alt": "Check current care access, attendance, each attended participant’s addendum and your signature.",
+    "guide_features": [
+      "Recognize a refused institutional couples chart signature"
+    ],
+    "guide_steps": {
+      "Recognize a refused institutional couples chart signature": 3
+    },
+    "guide_phases": {
+      "Recognize a refused institutional couples chart signature": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-signer-confirmation-label-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "407dfb9395d467dd28721cca372e8ea826e41743c2c82bad5ede9327facacd6a",
+    "alt": "Type SIGN GROUP SESSION",
+    "guide_features": [
+      "Recognize a refused institutional couples chart signature"
+    ],
+    "guide_steps": {
+      "Recognize a refused institutional couples chart signature": 0
+    },
+    "guide_phases": {
+      "Recognize a refused institutional couples chart signature": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-signer-name-label-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/group-chart",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/group-chart"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "65dfb4e85e2784cf4c1da9096504984503beb0dfd80b088adb76308077a89c89",
+    "alt": "Your full account name",
+    "guide_features": [
+      "Recognize a refused institutional couples chart signature"
+    ],
+    "guide_steps": {
+      "Recognize a refused institutional couples chart signature": 0
+    },
+    "guide_phases": {
+      "Recognize a refused institutional couples chart signature": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-staff-roster-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9651f958316b5e044d3cfee3c2d65bcb78b595396e7a081ea9852f925edd29a",
+    "alt": "Group participants",
+    "guide_features": [
+      "Save the couples roster for an institutional appointment"
+    ],
+    "guide_steps": {
+      "Save the couples roster for an institutional appointment": 1
+    },
+    "guide_phases": {
+      "Save the couples roster for an institutional appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-staff-save-roster-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4bf809eeef4baea98579bea24aa4e6036d4a104674a3a3a172929dcb59668969",
+    "alt": "Save group participants",
+    "guide_features": [
+      "Save the couples roster for an institutional appointment"
+    ],
+    "guide_steps": {
+      "Save the couples roster for an institutional appointment": 2
+    },
+    "guide_phases": {
+      "Save the couples roster for an institutional appointment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-couples-chart-staff-roster-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/appointments",
+    "guide_routes": [
+      "/staff/appointments"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "22a89d8888b33cd9761d7561d51adc6f7b295eb05ed7626d715649baecbf3cb3",
+    "alt": "Group participants saved and their appointment time reserved.",
+    "guide_features": [
+      "Save the couples roster for an institutional appointment"
+    ],
+    "guide_steps": {
+      "Save the couples roster for an institutional appointment": 3
+    },
+    "guide_phases": {
+      "Save the couples roster for an institutional appointment": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

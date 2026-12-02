@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1605 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1610 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -22471,6 +22471,76 @@
       "walkthrough_steps": "After the visit is recorded as served, review the group narrative and the attendance and individual addendum for each participant. | Review the name, typed confirmation and Sign group chart action before submitting. | The checked session lacked the required identity verification. The signing form showed a general checklist and saved no revision.",
       "persona_guide": "manuals/03-clinical-workflows-and-prescribing.md",
       "deck": "decks/persona-features/1608-coach-recognize-a-refused-couples-chart-signature-as-coach.md"
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1609",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Open the institutional couples chart after the roster care review",
+      "variant": "review",
+      "observation_type": "Verified institutional couples roster, chart or signing availability",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor for a confirmed no-charge couples appointment.",
+      "checked_expected_result": "The assigned counselor opened the couples group chart after the clinic recorded current care for both participants.",
+      "walkthrough_steps": "In My schedule, open Session notes for the clinic-confirmed couples appointment. | After the clinic saves the roster, find Group session chart on the exact Session notes page. | The checked link first displayed This page isn’t available. It opened Group session chart after authorized staff confirmed current care for both participants.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1609-ihc-professional-open-the-institutional-couples-chart-after-the-roster-care-review.md"
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1610",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check the served prerequisite before institutional group signing",
+      "variant": "review",
+      "observation_type": "Verified institutional couples roster, chart or signing availability",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor for a confirmed no-charge couples appointment.",
+      "checked_expected_result": "The checked visit displayed Sign group session after the served outcome was recorded.",
+      "walkthrough_steps": "Open the chart for the exact couples appointment after reviewing the roster care relationships. | The chart displayed Attest the consultation as served before signing the group chart. | Record the appropriate outcome for the appointment. The fictional checked visit displayed Current outcome: served.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1610-ihc-professional-check-the-served-prerequisite-before-institutional-group-signing.md"
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1611",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/group-chart",
+      "feature": "Read the empty institutional group addenda before a signature",
+      "variant": "review",
+      "observation_type": "Verified institutional couples roster, chart or signing availability",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor for a confirmed no-charge couples appointment.",
+      "checked_expected_result": "The assigned counselor could open Group session addenda before any signed individual entry appeared.",
+      "walkthrough_steps": "Check the exact group visit before opening the appropriate participant record. | Use the participant chart entry to find Group session addenda. | The checked chart said There are no signed group addenda from your account in this chart. The wording describes this account’s entries.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1611-ihc-professional-read-the-empty-institutional-group-addenda-before-a-signature.md"
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1612",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize a refused institutional couples chart signature",
+      "variant": "review",
+      "observation_type": "Verified institutional couples roster, chart or signing availability",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor for a confirmed no-charge couples appointment.",
+      "checked_expected_result": "The checked attempt saved no group chart signature. Continue through the clinic’s supported verification and signing process.",
+      "walkthrough_steps": "For a served appointment, review the shared narrative and the required separate addendum for each attendee. | Check the account name, typed confirmation and Sign group chart button before submitting. | The checked session had no enrolled authenticator or recent verification. The form showed a generic checklist and saved no revision.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1612-ihc-professional-recognize-a-refused-institutional-couples-chart-signature.md"
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1613",
+      "persona": "Front desk coordinator",
+      "application": "Clinic",
+      "route": "/staff/appointments",
+      "feature": "Save the couples roster for an institutional appointment",
+      "variant": "action",
+      "observation_type": "Verified institutional couples roster, chart or signing availability",
+      "recorded_context_and_limits": "You are the Front desk coordinator for the institutional clinic brand.",
+      "checked_expected_result": "The checked roster contained exactly two reserved participants on the institutional appointment.",
+      "walkthrough_steps": "In Appointments, open Group participants for the confirmed appointment in the institutional brand. | Select the exact second participant, choose Couples and select Save group participants. | Read Group participants saved and their appointment time reserved. Check that the visit shows the intended roster.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1613-coordinator-save-the-couples-roster-for-an-institutional-appointment.md"
     }
   ]
 }

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,605 / 1,925 checked task paths (83.4%)**, 6,661 reviewed images and 320 pending Clinic candidates. Use the [1,605-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,610 / 1,928 checked task paths (83.5%)**, 6,681 reviewed images and 318 pending Clinic candidates. Use the [1,610-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -191,6 +191,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-169](#f-169) | The full held case capture included an unnecessary fictional contact line | Capture gap · Corrected in GCP QA | Low |
 | [F-170](#f-170) | A confirmed specialty visit can lack ongoing care and group chart access | Observed workflow · Verified in GCP QA | Medium |
 | [F-171](#f-171) | The Coach signature button crop obscured part of the label | Capture gap · Corrected in GCP QA | Low |
+| [F-172](#f-172) | The first institutional addenda capture omitted the account-specific empty state | Capture gap · Corrected in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -414,7 +415,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 320 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 318 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1182,7 +1183,7 @@ Suggested next action. Consider a scope-appropriate return link or a neutral exp
 
 **The couples chart link appears before all roster care access is ready** · Observed · Engineering and Solutions. Suggested priority Medium.
 
-Observed. In the synthetic couples visit, Session notes offered Group session chart while the Psychotherapist had current care access for the primary participant only. The link opened This page isn’t available. After authorized staff enabled current care for the second participant, the same link opened the chart and showed the separate served-attestation prerequisite. The same current-care transition was verified in the Psychologist, Psychiatrist, Counselor and Coach training cases.
+Observed. In the synthetic couples visit, Session notes offered Group session chart while the Psychotherapist had current care access for the primary participant only. The link opened This page isn’t available. After authorized staff enabled current care for the second participant, the same link opened the chart and showed the separate served-attestation prerequisite. The same current-care transition was verified in the Psychologist, Psychiatrist, Counselor and Coach training cases. The Institutional counselor case showed the same transition after the coordinator saved both participants on the no-charge roster.
 
 Reader or process impact. The generic page gives the assigned clinician no indication which care or encounter prerequisite should be checked.
 
@@ -1194,7 +1195,7 @@ Suggested next action. Consider explaining that the group chart requires current
 
 **Group signing gives a generic refusal when signing MFA is missing** · Observed · Engineering and Solutions. Suggested priority Medium.
 
-Observed. The synthetic Psychologist, Psychiatrist, Counselor and Coach could open a served couples chart after both participants were in current care. Their sessions had no MFA enrollment or recent verification. Signing displayed a generic checklist and saved no revision. The generic MFA setup address returned each active session to My schedule.
+Observed. The synthetic Psychologist, Psychiatrist, Counselor and Coach could open a served couples chart after both participants were in current care. Their sessions had no MFA enrollment or recent verification. Signing displayed a generic checklist and saved no revision. The generic MFA setup address returned each active session to My schedule. An Institutional counselor account also lacked enrolled and recent verification and received the same generic signing refusal after a served couples visit.
 
 Reader or process impact. The clinician has no indication that signing requires MFA or how to reach the supported verification flow.
 
@@ -2238,13 +2239,25 @@ Suggested next action. Clarify which current-care and group workflows each revie
 
 **The Coach signature button crop obscured part of the label** · Capture gap · Corrected in GCP QA. Suggested priority Low.
 
-Observed. A narrow strip crossed the first letter in the individually captured Sign group chart button. A separate capture of the same form shows the complete name, typed confirmation and signature button controls.
+Observed. A narrow strip crossed the first letter in the individually captured Sign group chart button. A separate capture of the same form shows the complete name, typed confirmation and signature button controls. A focused capture of the Institutional counselor’s complete controls likewise replaced an obstructed button crop.
 
 Reader or process impact. The isolated crop gives a poor visual cue for the action used in the signing walkthrough.
 
 Suggested next action. Show the full signature controls when an isolated button crop obscures the label.
 
 [Reviewed screenshot](assets/screenshots/short-guides/group-chart-care-and-signing-coach-signature-controls-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-couples-chart-signing-refusal).
+
+### F-172
+
+**The first institutional addenda capture omitted the account-specific empty state** · Capture gap · Corrected in GCP QA. Suggested priority Low.
+
+Observed. The first checked institutional chart captured the Group session addenda title. A repeat capture included There are no signed group addenda from your account in this chart before any group signature was recorded.
+
+Reader or process impact. The heading alone leaves the reader without the result that distinguishes an open empty chart from an unavailable page.
+
+Suggested next action. Keep the complete empty-state wording with the addenda walkthrough. Use the same account and participant for follow-up checks.
+
+[Reviewed empty addenda screenshot](assets/screenshots/short-guides/institutional-couples-chart-empty-addenda-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-institutional-couples-chart-and-roster).
 
 ## 4. Record findings during every remaining walkthrough
 

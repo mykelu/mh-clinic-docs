@@ -75281,6 +75281,211 @@
         "Sign group chart",
         "Current outcome: served"
       ]
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1609",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Open the institutional couples chart after the roster care review",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find Session notes for the appointment",
+        "Select Group session chart",
+        "Reopen the chart after current care is confirmed"
+      ],
+      "steps": [
+        "In My schedule, open Session notes for the clinic-confirmed couples appointment.",
+        "After the clinic saves the roster, find Group session chart on the exact Session notes page.",
+        "The checked link first displayed This page isn’t available. It opened Group session chart after authorized staff confirmed current care for both participants."
+      ],
+      "result": "The assigned counselor opened the couples group chart after the clinic recorded current care for both participants.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned Institutional counselor for a confirmed no-charge couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Sign group chart",
+        "Current outcome: served",
+        "Session notes",
+        "Group participants",
+        "Save group participants"
+      ]
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1610",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Check the served prerequisite before institutional group signing",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the couples chart scope",
+        "Read the served prerequisite",
+        "Check the recorded outcome"
+      ],
+      "steps": [
+        "Open the chart for the exact couples appointment after reviewing the roster care relationships.",
+        "The chart displayed Attest the consultation as served before signing the group chart.",
+        "Record the appropriate outcome for the appointment. The fictional checked visit displayed Current outcome: served."
+      ],
+      "result": "The checked visit displayed Sign group session after the served outcome was recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned Institutional counselor for a confirmed no-charge couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Sign group chart",
+        "Current outcome: served",
+        "Session notes",
+        "Group participants",
+        "Save group participants"
+      ]
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1611",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/group-chart",
+      "feature": "Read the empty institutional group addenda before a signature",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Verify the couples appointment",
+        "Open Group session addenda",
+        "Read the empty-state guidance"
+      ],
+      "steps": [
+        "Check the exact group visit before opening the appropriate participant record.",
+        "Use the participant chart entry to find Group session addenda.",
+        "The checked chart said There are no signed group addenda from your account in this chart. The wording describes this account’s entries."
+      ],
+      "result": "The assigned counselor could open Group session addenda before any signed individual entry appeared.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned Institutional counselor for a confirmed no-charge couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Sign group chart",
+        "Current outcome: served",
+        "Session notes",
+        "Group participants",
+        "Save group participants"
+      ]
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1612",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/group-chart",
+      "feature": "Recognize a refused institutional couples chart signature",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read the attendance and addendum rule",
+        "Review the signature controls",
+        "Read the signing response"
+      ],
+      "steps": [
+        "For a served appointment, review the shared narrative and the required separate addendum for each attendee.",
+        "Check the account name, typed confirmation and Sign group chart button before submitting.",
+        "The checked session had no enrolled authenticator or recent verification. The form showed a generic checklist and saved no revision."
+      ],
+      "result": "The checked attempt saved no group chart signature. Continue through the clinic’s supported verification and signing process.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the assigned Institutional counselor for a confirmed no-charge couples appointment.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Sign group chart",
+        "Current outcome: served",
+        "Session notes",
+        "Group participants",
+        "Save group participants"
+      ]
+    },
+    {
+      "key": "institutional-couples-chart-visual-guide-1613",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "manuals/05-ihc-and-case-management.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/appointments",
+      "feature": "Save the couples roster for an institutional appointment",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Group participants",
+        "Choose the couples roster and save",
+        "Check the reservation confirmation"
+      ],
+      "steps": [
+        "In Appointments, open Group participants for the confirmed appointment in the institutional brand.",
+        "Select the exact second participant, choose Couples and select Save group participants.",
+        "Read Group participants saved and their appointment time reserved. Check that the visit shows the intended roster."
+      ],
+      "result": "The checked roster contained exactly two reserved participants on the institutional appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are the Front desk coordinator for the institutional clinic brand.",
+      "ui_labels": [
+        "Group session chart",
+        "This page isn’t available",
+        "Group session addenda",
+        "My schedule",
+        "Client care access",
+        "No verified brand specialty",
+        "Sign group chart",
+        "Current outcome: served",
+        "Session notes",
+        "Group participants",
+        "Save group participants"
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -15398,6 +15398,44 @@
         "variant": "review"
       },
       "reason": "The actual assigned role checked this exact group chart, signing or participant addenda outcome in the illustrated synthetic case."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1feb0926667de54cc8b5",
+          "route": "/professional/appointments/[appointmentId]/group-chart",
+          "feature": "Group session chart",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/group-chart",
+        "feature": "Open the institutional couples chart after the roster care review",
+        "variant": "review"
+      },
+      "reason": "The actual assigned role checked this exact group chart, signing or participant addenda outcome in the illustrated synthetic case."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e81cf850b4fe9e080ced",
+          "route": "/professional/clients/[clientId]/group-chart",
+          "feature": "Group session addenda",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/group-chart",
+        "feature": "Read the empty institutional group addenda before a signature",
+        "variant": "review"
+      },
+      "reason": "The actual assigned role checked this exact group chart, signing or participant addenda outcome in the illustrated synthetic case."
     }
   ]
 }
