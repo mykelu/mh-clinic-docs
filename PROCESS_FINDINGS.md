@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,641 / 1,932 checked task paths (84.9%)**, 6,792 reviewed images and 291 pending Clinic candidates. Use the [1,641-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,653 / 1,936 checked task paths (85.4%)**, 6,840 reviewed images and 283 pending Clinic candidates. Use the [1,653-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -200,6 +200,13 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-178](#f-178) | Declining booking conditions is a separate step from appointment intake | Observed workflow · Verified in GCP QA | Medium |
 | [F-179](#f-179) | The navigation crop for Nutrition summary included adjacent links | Capture issue · Corrected | Low |
 | [F-180](#f-180) | The generic feedback address gives little guidance when no link is shown | Observed workflow · Verified in GCP QA | Low |
+| [F-181](#f-181) | The signed-in catalog continuation still shows a Google icon | Observed workflow · Verified in GCP QA | Low |
+| [F-182](#f-182) | The empty service catalog asks a signed-in adult to sign in | Observed workflow · Verified in GCP QA | Low |
+| [F-183](#f-183) | The administrator MSE form records external review and the clinician reviews a narrative separately | Observed workflow · Verified in GCP QA | Medium |
+| [F-184](#f-184) | Saved supervision setup leaves MFA enrollment as a separate step | Observed workflow · Verified in GCP QA | Medium |
+| [F-185](#f-185) | An internal payout packet has separate admission, preparation and release steps | Observed workflow · Verified in GCP QA | Medium |
+| [F-186](#f-186) | The co-sign review shows a proposed change and the saved requirement has its own readback | Observed workflow · Verified in GCP QA | Low |
+| [F-187](#f-187) | The cropped catalog continuations cut off part of each button | Capture issue · Corrected | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -423,7 +430,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 291 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 283 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2362,6 +2369,90 @@ Reader or process impact. A client with a generic feedback address may be unsure
 Suggested next action. Review how feedback links identify the eligible visit and how an unavailable or old link directs the client to the appropriate clinic.
 
 [Reviewed screenshot](assets/screenshots/short-guides/adult-portal-and-booking-feedback-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/adult-portal-and-booking-feedback-cue-3-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal).
+
+### F-181
+
+**The signed-in catalog continuation still shows a Google icon** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. In the signed-in test, Continue to available times displayed a Google G and carried the selected service, session type and location to the linked account. It skipped a separate sign-in prompt and created no new appointment.
+
+Reader or process impact. A signed-in client may read the icon as a request to sign in again or may expect a booking to be made immediately.
+
+Suggested next action. Give the signed-in continuation an icon or label that matches the booking handoff. Keep the separate sign-in action clear for signed-out visitors.
+
+[Reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-continue-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-linked-booking-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times).
+
+### F-182
+
+**The empty service catalog asks a signed-in adult to sign in** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The signed-in adult saw No online-bookable services are published for this brand yet and a sentence telling them to sign in. The action was Open your client account and opened the same linked account.
+
+Reader or process impact. The empty message may make a signed-in client think their session ended or that their clinic records are unavailable.
+
+Suggested next action. Use the existing sign-in state to show matching guidance. Let people know how to open their account and how to contact the clinic about scheduling.
+
+[Reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-message-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-open-account-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times).
+
+### F-183
+
+**The administrator MSE form records external review and the clinician reviews a narrative separately** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The Company administrator opened Guided MSE form. Its guidance says to record externally completed clinical review for each brand and that the administrative record grants no clinical authority. Review MSE narrative was absent.
+
+Reader or process impact. Assigning the clinician’s narrative review to the administrator creates a dead end and may make the administrative record look like a clinical review.
+
+Suggested next action. Label the administrative and clinician tasks separately in navigation, training and the workflow inventory. Keep instructions for the clinical narrative in the professional workspace.
+
+[Reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-mse-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-mse-admin-purpose-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons).
+
+### F-184
+
+**Saved supervision setup leaves MFA enrollment as a separate step** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The exact Company administrator confirmed the supervisor designation and named assignment. Both showed Saved. Current protected records loaded. The synthetic supervisor had yet to enroll in MFA after those saves.
+
+Reader or process impact. A saved setup can be mistaken for immediate access to supervision work, which can delay the first review.
+
+Suggested next action. Show the supervisor’s enrollment or readiness state next to the saved designation and assignment. Explain the remaining action in the handoff.
+
+[Reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-designation-saved-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-assignment-saved-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons).
+
+### F-185
+
+**An internal payout packet has separate admission, preparation and release steps** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked administrator admitted one served visit, prepared a packet, and separately confirmed internal release. Before release the packet download was unavailable. After release an internal CSV was available. The workspace describes a separate payment process.
+
+Reader or process impact. A Prepared or Released label can be mistaken for payment status or for permission to skip a review step.
+
+Suggested next action. Label each packet stage and explain when the internal download becomes available. Keep the transfer or payment status separate from the internal release.
+
+[Reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-review-release-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-released-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons).
+
+### F-186
+
+**The co-sign review shows a proposed change and the saved requirement has its own readback** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked administrator opened Review co-sign requirement and saw Optional change to Required in the proposed setting. A separate save produced Co-sign requirement saved. Reopening the exact professional showed Required.
+
+Reader or process impact. Operators may treat the review as a completed setting change or confuse the setting with a co-sign on a clinical record.
+
+Suggested next action. Keep the proposed and current setting labels distinct. Point to the separate clinical co-sign workflow for a specific record.
+
+[Reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-review-change-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-required-after-reload-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons).
+
+### F-187
+
+**The cropped catalog continuations cut off part of each button** · Capture issue · Corrected. Suggested priority Low.
+
+Observed. The initial close crops in the populated and empty catalog slides cut off the right edge of both full-width actions. The revised decks show both controls at their full width.
+
+Reader or process impact. The cropped images made it harder to recognize the full button and how it appears within the page.
+
+Suggested next action. Keep the full control when the native button spans the form. Review the rendered slide for clipped edges before publishing.
+
+[First reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-continue-2026-12-02.png) · [Second reviewed screenshot](assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-open-account-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times).
 
 ## 4. Record findings during every remaining walkthrough
 

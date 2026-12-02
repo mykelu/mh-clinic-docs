@@ -37743,6 +37743,282 @@
     "exported": true
   },
   {
+    "plan_key": "59627009dc5ee79661b7",
+    "id": "MHD-DCK-1645",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Carry a clinic service selection to available times",
+    "route": "/client-access/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1645-adult-client-carry-a-clinic-service-selection-to-available-times.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c1e16f0e7ccf7b59e3f3",
+    "id": "MHD-DCK-1646",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Open your linked account when the clinic publishes no bookable services",
+    "route": "/client-access/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1646-adult-client-open-your-linked-account-when-the-clinic-publishes-no-bookable-services.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f6da2823240d707bebc8",
+    "id": "MHD-DCK-1647",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Check the prerequisites for a clinical supervisor designation",
+    "route": "/admin/supervision",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1647-company-administrator-check-the-prerequisites-for-a-clinical-supervisor-designation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5d76b913a36c86a2ba91",
+    "id": "MHD-DCK-1648",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a consult reason to Company defaults",
+    "route": "/admin/configuration/clinical-catalog",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 7,
+    "file": "decks/persona-features/1648-company-administrator-save-a-consult-reason-to-company-defaults.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a662d6ecbd5c7a5bf056",
+    "id": "MHD-DCK-1649",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Find the administrative Guided MSE configuration record",
+    "route": "/admin/mse-tools",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1649-company-administrator-find-the-administrative-guided-mse-configuration-record.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ee07e41775598b0864e8",
+    "id": "MHD-DCK-1650",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review and save a clinical supervisor designation",
+    "route": "/admin/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1650-company-administrator-review-and-save-a-clinical-supervisor-designation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "42c44ebd43fd07c1b702",
+    "id": "MHD-DCK-1651",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review and save a named supervision assignment",
+    "route": "/admin/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1651-company-administrator-review-and-save-a-named-supervision-assignment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "95765cbefcfbee347c93",
+    "id": "MHD-DCK-1652",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review and admit a served visit for internal payout preparation",
+    "route": "/admin/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1652-company-administrator-review-and-admit-a-served-visit-for-internal-payout-preparation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1f075e58f2586e213a97",
+    "id": "MHD-DCK-1653",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review and prepare an internal payout packet",
+    "route": "/admin/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1653-company-administrator-review-and-prepare-an-internal-payout-packet.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "116f7a8830bc828965c9",
+    "id": "MHD-DCK-1654",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Release an internal payout packet after review",
+    "route": "/admin/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1654-company-administrator-release-an-internal-payout-packet-after-review.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "025386c9f8ce7aa6bdb3",
+    "id": "MHD-DCK-1655",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Review a proposed co-sign requirement for a named professional",
+    "route": "/admin/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 5,
+    "file": "decks/persona-features/1655-company-administrator-review-a-proposed-co-sign-requirement-for-a-named-professional.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "270674a979d910167552",
+    "id": "MHD-DCK-1656",
+    "persona": "company-administrator",
+    "persona_name": "Company administrator",
+    "application": "Clinic",
+    "area": "Administration and configuration",
+    "feature": "Save a reviewed co-sign requirement and verify the current setting",
+    "route": "/admin/supervision",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1656-company-administrator-save-a-reviewed-co-sign-requirement-and-verify-the-current-setting.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -37778,33 +38054,6 @@
     "area": "Administration and configuration",
     "feature": "Download encrypted trust pack — Compliance exports",
     "route": "/admin/compliance-exports",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a71cca8129716eb0d0b2",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Save reason — Consult reason catalog",
-    "route": "/admin/configuration/clinical-catalog",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -38416,58 +38665,6 @@
     "exported": false
   },
   {
-    "plan_key": "c980a5c02d092e33579b",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Guided MSE form",
-    "route": "/admin/mse-tools",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3be60a60f0646866208d",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review MSE narrative — Guided MSE form",
-    "route": "/admin/mse-tools",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "35c4e83a44fd92c23be4",
     "id": null,
     "persona": "company-administrator",
@@ -38665,112 +38862,6 @@
     "area": "Administration and configuration",
     "feature": "Review channel policy — Service and booking channels",
     "route": "/admin/service-channel-policies",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e7f3a25af5802883f38d",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Clinical supervision setup",
-    "route": "/admin/supervision",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "84ef99d88f5dffc1c3b5",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Confirm reviewed supervision change — Clinical supervision setup",
-    "route": "/admin/supervision",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5906a01331426fa61c40",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Review co-sign requirement — Clinical supervision setup",
-    "route": "/admin/supervision",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "26af5ad946f760cac914",
-    "id": null,
-    "persona": "company-administrator",
-    "persona_name": "Company administrator",
-    "application": "Clinic",
-    "area": "Administration and configuration",
-    "feature": "Confirm internal release — Clinical supervision setup",
-    "route": "/admin/supervision",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",
@@ -39247,31 +39338,6 @@
     "area": "Client and guardian access",
     "feature": "Confirm your work email",
     "route": "/client/[brand]/work-email/confirm",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c37e9786d9c571ee2f63",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "access.chooseServiceTitle",
-    "route": "/client-access/[brand]",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 291 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 283 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1801,6 +1801,76 @@
       "impact": "A client with a generic feedback address may be unsure which visit it relates to or where to get help.",
       "suggested_next_action": "Review how feedback links identify the eligible visit and how an unavailable or old link directs the client to the appropriate clinic.",
       "evidence": "personas/09-client-patient-and-guardian.md#checked-resources-in-the-linked-adult-portal"
+    },
+    {
+      "id": "F-181",
+      "category": "The signed-in catalog continuation still shows a Google icon",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "In the signed-in test, Continue to available times displayed a Google G and carried the selected service, session type and location to the linked account. It skipped a separate sign-in prompt and created no new appointment.",
+      "impact": "A signed-in client may read the icon as a request to sign in again or may expect a booking to be made immediately.",
+      "suggested_next_action": "Give the signed-in continuation an icon or label that matches the booking handoff. Keep the separate sign-in action clear for signed-out visitors.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times"
+    },
+    {
+      "id": "F-182",
+      "category": "The empty service catalog asks a signed-in adult to sign in",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The signed-in adult saw No online-bookable services are published for this brand yet and a sentence telling them to sign in. The action was Open your client account and opened the same linked account.",
+      "impact": "The empty message may make a signed-in client think their session ended or that their clinic records are unavailable.",
+      "suggested_next_action": "Use the existing sign-in state to show matching guidance. Let people know how to open their account and how to contact the clinic about scheduling.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times"
+    },
+    {
+      "id": "F-183",
+      "category": "The administrator MSE form records external review and the clinician reviews a narrative separately",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The Company administrator opened Guided MSE form. Its guidance says to record externally completed clinical review for each brand and that the administrative record grants no clinical authority. Review MSE narrative was absent.",
+      "impact": "Assigning the clinician’s narrative review to the administrator creates a dead end and may make the administrative record look like a clinical review.",
+      "suggested_next_action": "Label the administrative and clinician tasks separately in navigation, training and the workflow inventory. Keep instructions for the clinical narrative in the professional workspace.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons"
+    },
+    {
+      "id": "F-184",
+      "category": "Saved supervision setup leaves MFA enrollment as a separate step",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The exact Company administrator confirmed the supervisor designation and named assignment. Both showed Saved. Current protected records loaded. The synthetic supervisor had yet to enroll in MFA after those saves.",
+      "impact": "A saved setup can be mistaken for immediate access to supervision work, which can delay the first review.",
+      "suggested_next_action": "Show the supervisor’s enrollment or readiness state next to the saved designation and assignment. Explain the remaining action in the handoff.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons"
+    },
+    {
+      "id": "F-185",
+      "category": "An internal payout packet has separate admission, preparation and release steps",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked administrator admitted one served visit, prepared a packet, and separately confirmed internal release. Before release the packet download was unavailable. After release an internal CSV was available. The workspace describes a separate payment process.",
+      "impact": "A Prepared or Released label can be mistaken for payment status or for permission to skip a review step.",
+      "suggested_next_action": "Label each packet stage and explain when the internal download becomes available. Keep the transfer or payment status separate from the internal release.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons"
+    },
+    {
+      "id": "F-186",
+      "category": "The co-sign review shows a proposed change and the saved requirement has its own readback",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked administrator opened Review co-sign requirement and saw Optional change to Required in the proposed setting. A separate save produced Co-sign requirement saved. Reopening the exact professional showed Required.",
+      "impact": "Operators may treat the review as a completed setting change or confuse the setting with a co-sign on a clinical record.",
+      "suggested_next_action": "Keep the proposed and current setting labels distinct. Point to the separate clinical co-sign workflow for a specific record.",
+      "evidence": "personas/01-company-and-branch-administrator.md#checked-clinical-administration-and-consult-reasons"
+    },
+    {
+      "id": "F-187",
+      "category": "The cropped catalog continuations cut off part of each button",
+      "status": "Capture issue · Corrected",
+      "priority": "Low",
+      "observed": "The initial close crops in the populated and empty catalog slides cut off the right edge of both full-width actions. The revised decks show both controls at their full width.",
+      "impact": "The cropped images made it harder to recognize the full button and how it appears within the page.",
+      "suggested_next_action": "Keep the full control when the native button spans the form. Review the rendered slide for clipped edges before publishing.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-service-catalog-and-available-times"
     }
   ]
 }

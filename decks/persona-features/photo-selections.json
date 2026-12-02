@@ -196455,5 +196455,1374 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/client-access/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab7eb2701bc18f0ea7146f4fb14682f96b7a1186ea6050be2a5a7b553c23732a",
+    "alt": "Choose a service to continue",
+    "guide_features": [
+      "Carry a clinic service selection to available times"
+    ],
+    "guide_steps": {
+      "Carry a clinic service selection to available times": 1
+    },
+    "guide_phases": {
+      "Carry a clinic service selection to available times": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-schedule-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/client-access/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "55e7a14f3e4b4497386078f450314c836c7bb9d5a1d72b048f02d50826005494",
+    "alt": "Schedule times use Asia/Manila. Booking policy: at least 24 hours ahead, up to 30 days.",
+    "guide_features": [
+      "Carry a clinic service selection to available times"
+    ],
+    "guide_steps": {
+      "Carry a clinic service selection to available times": 2
+    },
+    "guide_phases": {
+      "Carry a clinic service selection to available times": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-continue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/client-access/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2faf338b6c49bc472ef5648a450447c88c9e39fbd3fa4fd9accdbe7d74ca8620",
+    "alt": "G Continue to available times",
+    "guide_features": [
+      "Carry a clinic service selection to available times"
+    ],
+    "guide_steps": {
+      "Carry a clinic service selection to available times": 3
+    },
+    "guide_phases": {
+      "Carry a clinic service selection to available times": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-linked-booking-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client-access/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3f85277e0dfb3f6bfc9910d75a71e1e76da0d8df12b4470ae461d59a3d00333e",
+    "alt": "Choose a service and time",
+    "guide_features": [
+      "Carry a clinic service selection to available times"
+    ],
+    "guide_steps": {
+      "Carry a clinic service selection to available times": 0
+    },
+    "guide_phases": {
+      "Carry a clinic service selection to available times": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/client-access/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "dcb26f60baa7edcd719341813fdaff14e3fce714edd3f63aef1bb6731bb36be0",
+    "alt": "A secure place for your appointments.",
+    "guide_features": [
+      "Open your linked account when the clinic publishes no bookable services"
+    ],
+    "guide_steps": {
+      "Open your linked account when the clinic publishes no bookable services": 1
+    },
+    "guide_phases": {
+      "Open your linked account when the clinic publishes no bookable services": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/client-access/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9b6acbb8ad5611ddb18702396c53978108252e4b1500cbff412edf127f6e9833",
+    "alt": "No online-bookable services are published for this brand yet. Sign in to access your linked account.",
+    "guide_features": [
+      "Open your linked account when the clinic publishes no bookable services"
+    ],
+    "guide_steps": {
+      "Open your linked account when the clinic publishes no bookable services": 2
+    },
+    "guide_phases": {
+      "Open your linked account when the clinic publishes no bookable services": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-open-account-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client-access/[brand]",
+    "guide_routes": [
+      "/client-access/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0646601a4cc4717c64c5a77442a4505023c759b44edf80532ae06420d0baa906",
+    "alt": "G Open your client account",
+    "guide_features": [
+      "Open your linked account when the clinic publishes no bookable services"
+    ],
+    "guide_steps": {
+      "Open your linked account when the clinic publishes no bookable services": 3
+    },
+    "guide_phases": {
+      "Open your linked account when the clinic publishes no bookable services": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-linked-account-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client-access/[brand]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "30056adaeb0157818c58f666d8711a999073b01aab25f944754445b805b263dd",
+    "alt": "Welcome to your MindWell.PH account.",
+    "guide_features": [
+      "Open your linked account when the clinic publishes no bookable services"
+    ],
+    "guide_steps": {
+      "Open your linked account when the clinic publishes no bookable services": 0
+    },
+    "guide_phases": {
+      "Open your linked account when the clinic publishes no bookable services": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4252ce87e206d7295584c6e5b386f2f6827abe6f9bc26bfeb2a2f29812277585",
+    "alt": "Clinical supervision setup",
+    "guide_features": [
+      "Check the prerequisites for a clinical supervisor designation"
+    ],
+    "guide_steps": {
+      "Check the prerequisites for a clinical supervisor designation": 1
+    },
+    "guide_phases": {
+      "Check the prerequisites for a clinical supervisor designation": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-designation-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f17e02d72918ca2e6fa2d439b1c49abe963aded54c1887dd487d7a6e481468ce",
+    "alt": "Designate a verified psychologist with a supervision-competence reference, then assign named professionals and a reviewed agreement. Qualification or an administrator title alone does not grant supervision access.",
+    "guide_features": [
+      "Check the prerequisites for a clinical supervisor designation"
+    ],
+    "guide_steps": {
+      "Check the prerequisites for a clinical supervisor designation": 2
+    },
+    "guide_phases": {
+      "Check the prerequisites for a clinical supervisor designation": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-designation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "67b8069156720a6fc8f73fbbde405a5362949f8899028d45fd2769eca015e6e7",
+    "alt": "Supervisor designation",
+    "guide_features": [
+      "Check the prerequisites for a clinical supervisor designation"
+    ],
+    "guide_steps": {
+      "Check the prerequisites for a clinical supervisor designation": 3
+    },
+    "guide_phases": {
+      "Check the prerequisites for a clinical supervisor designation": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-access-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "91834be300e14061ce474e909581725aec98c2b08671921d2413738c49c7e597",
+    "alt": "No supervisor is configured automatically. A saved membership can be pending MFA enrollment; current verified MFA and qualification are checked on every protected read. Configuration changes require authors to create newly reviewed requests; old note shares never revive automatically.",
+    "guide_features": [
+      "Check the prerequisites for a clinical supervisor designation"
+    ],
+    "guide_steps": {
+      "Check the prerequisites for a clinical supervisor designation": 0
+    },
+    "guide_phases": {
+      "Check the prerequisites for a clinical supervisor designation": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6dcac228f304774f990fd28cc1e6cfff290c0e3adcf1938ee10f7377a0f4a552",
+    "alt": "Catalog scope",
+    "guide_features": [
+      "Save a consult reason to Company defaults"
+    ],
+    "guide_steps": {
+      "Save a consult reason to Company defaults": 1
+    },
+    "guide_phases": {
+      "Save a consult reason to Company defaults": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-add-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "697e27a322ccc8fe4d56d0c8291289dcfb81c0990df615d3576a56ae3bc43a08",
+    "alt": "Add reason",
+    "guide_features": [
+      "Save a consult reason to Company defaults"
+    ],
+    "guide_steps": {
+      "Save a consult reason to Company defaults": 2
+    },
+    "guide_phases": {
+      "Save a consult reason to Company defaults": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "222f1f39c09372db17456da8c2b242c29aeed4aa8c60632bb14ce2be20225c09",
+    "alt": "Save reason",
+    "guide_features": [
+      "Save a consult reason to Company defaults"
+    ],
+    "guide_steps": {
+      "Save a consult reason to Company defaults": 3
+    },
+    "guide_phases": {
+      "Save a consult reason to Company defaults": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d36c04e975dc8d997ee237501f2d69104aa0f51a470b2d759a13eb063ce6180d",
+    "alt": "Reason saved.",
+    "guide_features": [
+      "Save a consult reason to Company defaults"
+    ],
+    "guide_steps": {
+      "Save a consult reason to Company defaults": 0
+    },
+    "guide_phases": {
+      "Save a consult reason to Company defaults": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1d2871046fdb5499d0b1df631d3d3fa03424bc4df6b4f36aa3a3d90afbbc619d",
+    "alt": "Consult reason catalog",
+    "guide_features": [
+      "Save a consult reason to Company defaults"
+    ],
+    "guide_steps": {
+      "Save a consult reason to Company defaults": 0
+    },
+    "guide_phases": {
+      "Save a consult reason to Company defaults": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-new-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3b3fe79b039ebedcb395bae815f6bc5a19ba5ac5555c035097fcbd103a1fce1d",
+    "alt": "New consult reason",
+    "guide_features": [
+      "Save a consult reason to Company defaults"
+    ],
+    "guide_steps": {
+      "Save a consult reason to Company defaults": 0
+    },
+    "guide_phases": {
+      "Save a consult reason to Company defaults": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-available-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d4d85527400e74c737373a361fd1dbce3295ec1564c521fe5f8067ba661c9e4e",
+    "alt": "Available",
+    "guide_features": [
+      "Save a consult reason to Company defaults"
+    ],
+    "guide_steps": {
+      "Save a consult reason to Company defaults": 0
+    },
+    "guide_phases": {
+      "Save a consult reason to Company defaults": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-mse-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/mse-tools",
+    "guide_routes": [
+      "/admin/mse-tools"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "669a23606a6abc71b9a8f1973cfe4b155a6bf249e6e5c53c0829bde51a927532",
+    "alt": "Guided MSE form",
+    "guide_features": [
+      "Find the administrative Guided MSE configuration record"
+    ],
+    "guide_steps": {
+      "Find the administrative Guided MSE configuration record": 1
+    },
+    "guide_phases": {
+      "Find the administrative Guided MSE configuration record": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-mse-review-outside-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/mse-tools",
+    "guide_routes": [
+      "/admin/mse-tools"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0a7e1bfc2fae9780ad879f344a2701b242dc1bd958d1f4b930f98f6aa65e615",
+    "alt": "Complete clinical review outside this administrative screen.",
+    "guide_features": [
+      "Find the administrative Guided MSE configuration record"
+    ],
+    "guide_steps": {
+      "Find the administrative Guided MSE configuration record": 2
+    },
+    "guide_phases": {
+      "Find the administrative Guided MSE configuration record": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-mse-record-evidence-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/mse-tools",
+    "guide_routes": [
+      "/admin/mse-tools"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3b53c21123057fb93cfdebd711bf02592c044eaa71b1cbe8124a7f8ac75528b7",
+    "alt": "Record the named reviewer, evidence reference and approved practice types.",
+    "guide_features": [
+      "Find the administrative Guided MSE configuration record"
+    ],
+    "guide_steps": {
+      "Find the administrative Guided MSE configuration record": 3
+    },
+    "guide_phases": {
+      "Find the administrative Guided MSE configuration record": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-mse-admin-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/mse-tools",
+    "guide_routes": [
+      "/admin/mse-tools"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b6575e29104519dfa3501f87a9ef97dc113dfa60d887193f47052efffd464d7a",
+    "alt": "Review the draft wording and record externally completed clinical review for each brand. This administrative record grants no professional qualification or clinical authority.",
+    "guide_features": [
+      "Find the administrative Guided MSE configuration record"
+    ],
+    "guide_steps": {
+      "Find the administrative Guided MSE configuration record": 0
+    },
+    "guide_phases": {
+      "Find the administrative Guided MSE configuration record": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-mse-readback-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/mse-tools",
+    "guide_routes": [
+      "/admin/mse-tools"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cb6c5868a234af506d4071c6963b790ed5f0df7ea6572507798ef7f9b59e6321",
+    "alt": "Check the current saved policy after recording.",
+    "guide_features": [
+      "Find the administrative Guided MSE configuration record"
+    ],
+    "guide_steps": {
+      "Find the administrative Guided MSE configuration record": 0
+    },
+    "guide_phases": {
+      "Find the administrative Guided MSE configuration record": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-start-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4252ce87e206d7295584c6e5b386f2f6827abe6f9bc26bfeb2a2f29812277585",
+    "alt": "Clinical supervision setup",
+    "guide_features": [
+      "Review and save a clinical supervisor designation",
+      "Review and save a named supervision assignment"
+    ],
+    "guide_steps": {
+      "Review and save a clinical supervisor designation": 1,
+      "Review and save a named supervision assignment": 1
+    },
+    "guide_phases": {
+      "Review and save a clinical supervisor designation": [
+        "entry"
+      ],
+      "Review and save a named supervision assignment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-review-designation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "380eb4ec9e9ff583eeb065217ad822d502b18e3869d8dff99961d8516c1b7922",
+    "alt": "Review supervisor designation",
+    "guide_features": [
+      "Review and save a clinical supervisor designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical supervisor designation": 2
+    },
+    "guide_phases": {
+      "Review and save a clinical supervisor designation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-confirm-designation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "11167c3e3ab8698c61b7cd2a7373f4cf9bb18e0eb2e98d3b4486bb064be3909c",
+    "alt": "Confirm reviewed supervision change",
+    "guide_features": [
+      "Review and save a clinical supervisor designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical supervisor designation": 3
+    },
+    "guide_phases": {
+      "Review and save a clinical supervisor designation": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-designation-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2d1b702e0fbbf9bdcb99ee66ef81eac616f5ad4f05c2a47cae6365a8519070d5",
+    "alt": "Saved. Current protected records loaded.",
+    "guide_features": [
+      "Review and save a clinical supervisor designation"
+    ],
+    "guide_steps": {
+      "Review and save a clinical supervisor designation": 0
+    },
+    "guide_phases": {
+      "Review and save a clinical supervisor designation": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-review-assignment-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9556bb0c613157879538931d2ffcb01fc69ff6a258d9f74a98645de2b7902958",
+    "alt": "Review supervision assignment",
+    "guide_features": [
+      "Review and save a named supervision assignment"
+    ],
+    "guide_steps": {
+      "Review and save a named supervision assignment": 2
+    },
+    "guide_phases": {
+      "Review and save a named supervision assignment": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-confirm-assignment-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "11167c3e3ab8698c61b7cd2a7373f4cf9bb18e0eb2e98d3b4486bb064be3909c",
+    "alt": "Confirm reviewed supervision change",
+    "guide_features": [
+      "Review and save a named supervision assignment"
+    ],
+    "guide_steps": {
+      "Review and save a named supervision assignment": 3
+    },
+    "guide_phases": {
+      "Review and save a named supervision assignment": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-assignment-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2d1b702e0fbbf9bdcb99ee66ef81eac616f5ad4f05c2a47cae6365a8519070d5",
+    "alt": "Saved. Current protected records loaded.",
+    "guide_features": [
+      "Review and save a named supervision assignment"
+    ],
+    "guide_steps": {
+      "Review and save a named supervision assignment": 0
+    },
+    "guide_phases": {
+      "Review and save a named supervision assignment": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-open-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5966c52facf5b48ba7d56810fec3721fdd66e9edcdf6c8ac6ac5b06664fdabf7",
+    "alt": "Open payout preparation",
+    "guide_features": [
+      "Review and admit a served visit for internal payout preparation",
+      "Review and prepare an internal payout packet",
+      "Release an internal payout packet after review"
+    ],
+    "guide_steps": {
+      "Review and admit a served visit for internal payout preparation": 1,
+      "Review and prepare an internal payout packet": 1,
+      "Release an internal payout packet after review": 1
+    },
+    "guide_phases": {
+      "Review and admit a served visit for internal payout preparation": [
+        "entry"
+      ],
+      "Review and prepare an internal payout packet": [
+        "entry"
+      ],
+      "Release an internal payout packet after review": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-review-admission-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7fd4bbabaf7167ee35f5dc6faa25e55a8ed034e1256c71c2650fefc10f7c421b",
+    "alt": "Review admission",
+    "guide_features": [
+      "Review and admit a served visit for internal payout preparation"
+    ],
+    "guide_steps": {
+      "Review and admit a served visit for internal payout preparation": 2
+    },
+    "guide_phases": {
+      "Review and admit a served visit for internal payout preparation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-admit-payout-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a87d731ccf96a8764a4a6951df1821bf08544991bb1e2a3b1478b9a4195be3e7",
+    "alt": "Confirm admission",
+    "guide_features": [
+      "Review and admit a served visit for internal payout preparation"
+    ],
+    "guide_steps": {
+      "Review and admit a served visit for internal payout preparation": 3
+    },
+    "guide_phases": {
+      "Review and admit a served visit for internal payout preparation": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-review-preparation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "823dcb4b8027d910ad99bc6db5498d36676372efafbbd94772ff01c6bb0317a2",
+    "alt": "Review packet preparation",
+    "guide_features": [
+      "Review and admit a served visit for internal payout preparation",
+      "Review and prepare an internal payout packet"
+    ],
+    "guide_steps": {
+      "Review and admit a served visit for internal payout preparation": 0,
+      "Review and prepare an internal payout packet": 2
+    },
+    "guide_phases": {
+      "Review and admit a served visit for internal payout preparation": [
+        "result"
+      ],
+      "Review and prepare an internal payout packet": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-prepare-payout-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "47ee961d32d816279391bf6a031f37f60219a6cdbdffdd16f5ef7c026d62db40",
+    "alt": "Confirm preparation",
+    "guide_features": [
+      "Review and prepare an internal payout packet"
+    ],
+    "guide_steps": {
+      "Review and prepare an internal payout packet": 3
+    },
+    "guide_phases": {
+      "Review and prepare an internal payout packet": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-review-release-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f291c49643ef67695b63d4f6068c7550bb390468838dc0b3195d256c9d318a6e",
+    "alt": "Review internal release",
+    "guide_features": [
+      "Review and prepare an internal payout packet",
+      "Release an internal payout packet after review"
+    ],
+    "guide_steps": {
+      "Review and prepare an internal payout packet": 0,
+      "Release an internal payout packet after review": 2
+    },
+    "guide_phases": {
+      "Review and prepare an internal payout packet": [
+        "result"
+      ],
+      "Release an internal payout packet after review": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-release-payout-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f8d81c8e3ef077ed2310734ca9c7538c2eaa1df5f5534c38f6c322f8894b2819",
+    "alt": "Confirm internal release",
+    "guide_features": [
+      "Release an internal payout packet after review"
+    ],
+    "guide_steps": {
+      "Release an internal payout packet after review": 3
+    },
+    "guide_phases": {
+      "Release an internal payout packet after review": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-released-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0ba3798c7cd4b86871186b5033a031edbfd26f3455aba515ace813e6a086c06",
+    "alt": "Internal payout packet released.",
+    "guide_features": [
+      "Release an internal payout packet after review"
+    ],
+    "guide_steps": {
+      "Release an internal payout packet after review": 0
+    },
+    "guide_phases": {
+      "Release an internal payout packet after review": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-requirement-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aff42c1a11774daa3b3f29a5b9d6b4b19ad10d984119cde7d34ba6daab3ec21c",
+    "alt": "Professional co-sign requirement",
+    "guide_features": [
+      "Review a proposed co-sign requirement for a named professional"
+    ],
+    "guide_steps": {
+      "Review a proposed co-sign requirement for a named professional": 1
+    },
+    "guide_phases": {
+      "Review a proposed co-sign requirement for a named professional": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-optional-before-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1ff443a7589981ccec954386283d6f22a6f3db71fb9228d90b5f8b7dfd3b3dcb",
+    "alt": "Saved setting: Optional · Revision 0",
+    "guide_features": [
+      "Review a proposed co-sign requirement for a named professional"
+    ],
+    "guide_steps": {
+      "Review a proposed co-sign requirement for a named professional": 2
+    },
+    "guide_phases": {
+      "Review a proposed co-sign requirement for a named professional": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-review-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fbec97199fd1d46df1ac885402303d4d11fe8236ffe2332f8bf266f9f4a8c13a",
+    "alt": "Review co-sign requirement",
+    "guide_features": [
+      "Review a proposed co-sign requirement for a named professional"
+    ],
+    "guide_steps": {
+      "Review a proposed co-sign requirement for a named professional": 3
+    },
+    "guide_phases": {
+      "Review a proposed co-sign requirement for a named professional": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-review-change-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "06cd8489f71c522dd2be12704b33fc218017d953bd076be7b2c092aefcc7e484",
+    "alt": "Optional → Required · Revision 0",
+    "guide_features": [
+      "Review a proposed co-sign requirement for a named professional"
+    ],
+    "guide_steps": {
+      "Review a proposed co-sign requirement for a named professional": 0
+    },
+    "guide_phases": {
+      "Review a proposed co-sign requirement for a named professional": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4252ce87e206d7295584c6e5b386f2f6827abe6f9bc26bfeb2a2f29812277585",
+    "alt": "Clinical supervision setup",
+    "guide_features": [
+      "Review a proposed co-sign requirement for a named professional"
+    ],
+    "guide_steps": {
+      "Review a proposed co-sign requirement for a named professional": 0
+    },
+    "guide_phases": {
+      "Review a proposed co-sign requirement for a named professional": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-review-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5b5849b32f5987914dd0550ca60777bb2332273a7ca296ab1ce0888b6fdef933",
+    "alt": "Review co-sign requirement",
+    "guide_features": [
+      "Save a reviewed co-sign requirement and verify the current setting"
+    ],
+    "guide_steps": {
+      "Save a reviewed co-sign requirement and verify the current setting": 1
+    },
+    "guide_phases": {
+      "Save a reviewed co-sign requirement and verify the current setting": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ff6d98929a9bd90ef538fc7578f2270f0f8069553588572f3124fbe8f5a37e10",
+    "alt": "Save co-sign requirement",
+    "guide_features": [
+      "Save a reviewed co-sign requirement and verify the current setting"
+    ],
+    "guide_steps": {
+      "Save a reviewed co-sign requirement and verify the current setting": 2
+    },
+    "guide_phases": {
+      "Save a reviewed co-sign requirement and verify the current setting": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-required-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d793fb764b88dbfbe0fc58d58ecfcae2c6738b232b4dcc26e094807a1f054d8f",
+    "alt": "Saved setting: Required · Revision 1",
+    "guide_features": [
+      "Save a reviewed co-sign requirement and verify the current setting"
+    ],
+    "guide_steps": {
+      "Save a reviewed co-sign requirement and verify the current setting": 3
+    },
+    "guide_phases": {
+      "Save a reviewed co-sign requirement and verify the current setting": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/supervision",
+    "guide_routes": [
+      "/admin/supervision"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Company administrator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "54a4da7793fc483173406b855c8114d0109860b4c6fc0f0edecd48a5e3911542",
+    "alt": "Co-sign requirement saved.",
+    "guide_features": [
+      "Save a reviewed co-sign requirement and verify the current setting"
+    ],
+    "guide_steps": {
+      "Save a reviewed co-sign requirement and verify the current setting": 0
+    },
+    "guide_phases": {
+      "Save a reviewed co-sign requirement and verify the current setting": [
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

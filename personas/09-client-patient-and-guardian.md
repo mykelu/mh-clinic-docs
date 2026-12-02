@@ -79,6 +79,13 @@ In your linked clinic portal, open **Appointment offers** while the offered time
 - Adult client · [Open an active appointment offer in the adult client portal](../decks/persona-features/1633-adult-client-open-an-active-appointment-offer-in-the-adult-client-portal.md)
 - Adult client · [Request a waitlist time and verify the clinic confirmation status](../decks/persona-features/1634-adult-client-request-a-waitlist-time-and-verify-the-clinic-confirmation-status.md)
 
+#### Checked service catalog and available times
+
+If the clinic shows services, choose the service, session type and location before selecting **Continue to available times**. If none are published, a signed-in adult can still choose **Open your client account**. In either example, opening the account left existing appointments as they were.
+
+- Adult client · [Carry a clinic service selection to available times](../decks/persona-features/1645-adult-client-carry-a-clinic-service-selection-to-available-times.md)
+- Adult client · [Open your linked account when the clinic publishes no bookable services](../decks/persona-features/1646-adult-client-open-your-linked-account-when-the-clinic-publishes-no-bookable-services.md)
+
 #### Checked booking decisions in the linked adult portal
 
 In **Choose a service and time**, select the intended service, professional and time. If you decline the booking conditions, the portal records your decision and says no time was reserved. You can return and check availability again. When you accept and reserve a time, check whether the clinic still needs to confirm it. For a booked visit’s questionnaire, follow the separate appointment intake guide.

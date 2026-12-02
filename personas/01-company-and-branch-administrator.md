@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Getting Started & MFA](../manuals/01-getting-started-and-mfa.md) · [Reporting & Analytics](../manuals/06-reporting-and-analytics-guide.md) · [Onboarding Checklist](../training/02-content-and-data-onboarding-checklist.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-01` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-01` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -71,6 +71,22 @@ flowchart LR
 3. When sharing aggregate outcomes with corporate sponsors or HR (`WP-20`), enforce **minimum cell size $k \ge 5$** so no individual client can be re-identified.
 
 ---
+
+### Checked clinical administration and consult reasons
+
+Check the intended company and brand before reviewing a supervisor designation. For **Consult reason catalog**, check **Catalog scope** before using **Save reason**. The **Guided MSE form** records an external clinical review. A clinician reviews an MSE narrative in the professional workspace.
+
+- Company administrator · [Check the prerequisites for a clinical supervisor designation](../decks/persona-features/1647-company-administrator-check-the-prerequisites-for-a-clinical-supervisor-designation.md)
+- Company administrator · [Save a consult reason to Company defaults](../decks/persona-features/1648-company-administrator-save-a-consult-reason-to-company-defaults.md)
+- Company administrator · [Find the administrative Guided MSE configuration record](../decks/persona-features/1649-company-administrator-find-the-administrative-guided-mse-configuration-record.md)
+- Company administrator · [Review and save a clinical supervisor designation](../decks/persona-features/1650-company-administrator-review-and-save-a-clinical-supervisor-designation.md)
+- Company administrator · [Review and save a named supervision assignment](../decks/persona-features/1651-company-administrator-review-and-save-a-named-supervision-assignment.md)
+- Company administrator · [Review and admit a served visit for internal payout preparation](../decks/persona-features/1652-company-administrator-review-and-admit-a-served-visit-for-internal-payout-preparation.md)
+- Company administrator · [Review and prepare an internal payout packet](../decks/persona-features/1653-company-administrator-review-and-prepare-an-internal-payout-packet.md)
+- Company administrator · [Release an internal payout packet after review](../decks/persona-features/1654-company-administrator-release-an-internal-payout-packet-after-review.md)
+- Company administrator · [Review a proposed co-sign requirement for a named professional](../decks/persona-features/1655-company-administrator-review-a-proposed-co-sign-requirement-for-a-named-professional.md)
+- Company administrator · [Save a reviewed co-sign requirement and verify the current setting](../decks/persona-features/1656-company-administrator-save-a-reviewed-co-sign-requirement-and-verify-the-current-setting.md)
+- Psychologist · [Review a guided MSE narrative before inserting it](../decks/persona-features/1088-psychologist-review-a-guided-mse-narrative-before-inserting-it.md)
 
 ## 4. Visual Workspace Reference
 

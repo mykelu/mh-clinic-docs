@@ -15936,6 +15936,145 @@
         "variant": "review"
       },
       "reason": "The linked adult verified this exact action or resource scope in the synthetic account."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c37e9786d9c571ee2f63",
+          "route": "/client-access/[brand]",
+          "feature": "access.chooseServiceTitle",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client-access/[brand]",
+        "feature": "Carry a clinic service selection to available times",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified the native workflow in the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e7f3a25af5802883f38d",
+          "route": "/admin/supervision",
+          "feature": "Clinical supervision setup",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/supervision",
+        "feature": "Check the prerequisites for a clinical supervisor designation",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic role verified the native workflow in the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a71cca8129716eb0d0b2",
+          "route": "/admin/configuration/clinical-catalog",
+          "feature": "Save reason — Consult reason catalog",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/clinical-catalog",
+        "feature": "Save a consult reason to Company defaults",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic role verified the native workflow in the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c980a5c02d092e33579b",
+          "route": "/admin/mse-tools",
+          "feature": "Guided MSE form",
+          "variant": "review"
+        },
+        {
+          "plan_key": "3be60a60f0646866208d",
+          "route": "/admin/mse-tools",
+          "feature": "Review MSE narrative — Guided MSE form",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/mse-tools",
+        "feature": "Find the administrative Guided MSE configuration record",
+        "variant": "review"
+      },
+      "reason": "The administrative workspace records external review. The clinical narrative button belongs to separately illustrated professional tasks."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "84ef99d88f5dffc1c3b5",
+          "route": "/admin/supervision",
+          "feature": "Confirm reviewed supervision change — Clinical supervision setup",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/supervision",
+        "feature": "Review and save a clinical supervisor designation",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic role verified the native workflow in the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "26af5ad946f760cac914",
+          "route": "/admin/supervision",
+          "feature": "Confirm internal release — Clinical supervision setup",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/supervision",
+        "feature": "Release an internal payout packet after review",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic role verified the native workflow in the documented scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5906a01331426fa61c40",
+          "route": "/admin/supervision",
+          "feature": "Review co-sign requirement — Clinical supervision setup",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/supervision",
+        "feature": "Review a proposed co-sign requirement for a named professional",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic role verified the native workflow in the documented scope."
     }
   ]
 }

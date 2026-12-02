@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Service catalog and clinical administration
+
+- Added 12 native guides for the linked adult service catalog and Company administrator workflows.
+- Coverage is 1,653 of 1,936 checked paths, with 283 pending. The findings register contains 187 entries.
+
 ## 2 December 2026: Linked adult portal and booking decisions
 
 - Added 10 checked guides for the linked adult portal, including how to decline booking conditions and revisit availability.
