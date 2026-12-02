@@ -42,6 +42,12 @@ Open Certificate sharing to read the requested recipient and purpose. Decline th
 - [Decline a certificate verification request](../decks/persona-features/1427-adult-client-decline-a-certificate-verification-request.md)
 - [Allow certificate verification after declining the request](../decks/persona-features/1428-adult-client-allow-certificate-verification-after-declining-the-request.md)
 
+#### Checked certificate links shared with an adult client
+
+A linked adult client opened a verification link through the browser and saw the limited proof of issuance. Certificate sharing displayed current requests in the checked account.
+
+- [Check a certificate verification link shared with you](../decks/persona-features/1431-adult-client-check-a-certificate-verification-link-shared-with-you.md)
+
 ### 2.4 Guardian / Proxy Access Rules
 - Parents or legal guardians linked via verified **Guardian Relationship** can manage scheduling, consents, and pediatric/guardian assessments for minors.
 - Adolescent confidentiality rules allow age-appropriate privacy boundaries where clinically and legally required.

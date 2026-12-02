@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,427 / 1,876 checked task paths (76.1%)**, 6,132 reviewed images and 449 pending Clinic candidates. Use the [1,427-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,431 / 1,879 checked task paths (76.2%)**, 6,142 reviewed images and 448 pending Clinic candidates. Use the [1,431-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -161,6 +161,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-139](#f-139) | The certificate request shows only part of longer recipient and purpose values before signing | Observed · Design and Engineering | Medium |
 | [F-140](#f-140) | Certificate status captures lost readability at slide scale | Corrected capture · Documentation | Low |
 | [F-141](#f-141) | Issued certificate links lose their copy and open controls after reload | Observed · Solutions and Design | Medium |
+| [F-142](#f-142) | Expired certificate sharing requests disappear from the client list | Observed · Solutions and Design | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -384,7 +385,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 449 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 448 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1855,6 +1856,18 @@ Reader or process impact. An issuer who leaves before copying the link has no re
 Suggested next action. Keep the copy-before-leaving instruction prominent and explain the authorized next step on the issued row when the link was never retained.
 
 [Copy-before-leaving instruction](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-copy-warning-2026-12-02.png) · [Clipboard confirmation](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issuer-copy-confirmed-2026-12-02.png) · [Reloaded result](assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-author-issued-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status).
+
+### F-142
+
+**Expired certificate sharing requests disappear from the client list** · Observed · Solutions and Design. Suggested priority Low.
+
+Observed. On the checked adult client account, Certificate sharing kept a current request visible but excluded the expired request. The issuer could see Request expired for the same aged synthetic request.
+
+Reader or process impact. A client looking for a previously reviewed request may need to ask the clinic why it is no longer on the list.
+
+Suggested next action. Consider explaining that the portal shows current requests and tell clients how to ask about an earlier request.
+
+[Current request still visible](assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-client-expiry-current-request-2026-12-02.png) · [Issuer expiry row](assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-request-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-link-expiry-and-unrecognized-links).
 
 ## 4. Record findings during every remaining walkthrough
 

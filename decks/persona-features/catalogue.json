@@ -69972,6 +69972,118 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "Use an issued certificate for your assigned client. Signing actions require recent verified MFA."
+    },
+    {
+      "key": "certificate-verification-expiry-1431",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/verify/document/[token]",
+      "feature": "Check a certificate verification link shared with you",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the link shared with you",
+        "Read the issuance result",
+        "Read the scope of the check"
+      ],
+      "steps": [
+        "Open the certificate verification link you received.",
+        "Look for Valid issuance on the Certificate verification page.",
+        "Read the message about verifying the contents of a copy with the clinic."
+      ],
+      "result": "Valid issuance appeared while the client was signed in. The page showed a limited proof of issuance.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Use a link the issuer has shared with you. You can open it while signed in to your client account."
+    },
+    {
+      "key": "certificate-verification-expiry-1432",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Recognize an expired certificate verification request",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Certificate verification",
+        "Find Previous requests",
+        "Read Request expired"
+      ],
+      "steps": [
+        "Open the certificate verification workspace for the issued certificate.",
+        "Find the section that lists recipients, purposes and permission windows.",
+        "Find the recipient and review the status and end of the permission window."
+      ],
+      "result": "The issuer saw Request expired. The row offered no Issue verification link action after the window closed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open Certificate verification for an issued certificate that has a previous request."
+    },
+    {
+      "key": "certificate-verification-expiry-1433",
+      "revised": "2 December 2026",
+      "persona": "external-certificate-verifier",
+      "persona_name": "External certificate verifier",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "the verification status link the certificate issuer shared with you",
+      "application": "Clinic",
+      "route": "/verify/document/[token]",
+      "feature": "Recognize an expired certificate verification link",
+      "area": "Client and public self-service",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Certificate verification",
+        "Read the expiry message",
+        "Check what the page shows"
+      ],
+      "steps": [
+        "Open the received link in your browser.",
+        "Look for This verification link expired.",
+        "Check that only the expiry result appears. Follow your authorized process for any further verification."
+      ],
+      "result": "The expired link displayed an expiry message. Issuer and issue-date fields were absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the verification link shared with you through an authorized channel."
+    },
+    {
+      "key": "certificate-verification-expiry-1434",
+      "revised": "2 December 2026",
+      "persona": "external-certificate-verifier",
+      "persona_name": "External certificate verifier",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "the verification status link the certificate issuer shared with you",
+      "application": "Clinic",
+      "route": "/verify/document/[token]",
+      "feature": "Recognize an unrecognized certificate verification link",
+      "area": "Client and public self-service",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Certificate verification",
+        "Read the availability message",
+        "Check the link with its sender"
+      ],
+      "steps": [
+        "Open the received link in your browser.",
+        "Look for No verification is available for this link.",
+        "Use your authorized process to confirm you received the intended link."
+      ],
+      "result": "The unrecognized link showed an availability message. The page displayed no proof of issuance.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Open the verification link shared with you through an authorized channel."
     }
   ],
   "revised": "2 December 2026"

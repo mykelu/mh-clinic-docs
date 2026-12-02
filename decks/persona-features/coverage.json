@@ -32821,6 +32821,98 @@
     "exported": true
   },
   {
+    "plan_key": "be23a1d5c62ba91c544f",
+    "id": "MHD-DCK-1431",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check a certificate verification link shared with you",
+    "route": "/verify/document/[token]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1431-adult-client-check-a-certificate-verification-link-shared-with-you.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "2950ae0240ab32d36953",
+    "id": "MHD-DCK-1432",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize an expired certificate verification request",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1432-psychotherapist-recognize-an-expired-certificate-verification-request.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "eeb9d2c3578d6a663555",
+    "id": "MHD-DCK-1433",
+    "persona": "external-certificate-verifier",
+    "persona_name": "External certificate verifier",
+    "application": "Clinic",
+    "area": "Client and public self-service",
+    "feature": "Recognize an expired certificate verification link",
+    "route": "/verify/document/[token]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/1433-external-certificate-verifier-recognize-an-expired-certificate-verification-link.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "4ec1e042384eea4a88a1",
+    "id": "MHD-DCK-1434",
+    "persona": "external-certificate-verifier",
+    "persona_name": "External certificate verifier",
+    "application": "Clinic",
+    "area": "Client and public self-service",
+    "feature": "Recognize an unrecognized certificate verification link",
+    "route": "/verify/document/[token]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 2,
+    "file": "decks/persona-features/1434-external-certificate-verifier-recognize-an-unrecognized-certificate-verification-link.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -42481,31 +42573,6 @@
     "area": "Sign-in and invitations",
     "feature": "Accept your clinic team invitation",
     "route": "/team-invitation",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2e618534a111519719c9",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Certificate verification",
-    "route": "/verify/document/[token]",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

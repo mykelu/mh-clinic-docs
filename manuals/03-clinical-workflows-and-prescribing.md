@@ -211,6 +211,14 @@ The issuer first requests permission. After the client allows verification, the 
 
 The [adult client walkthroughs](../personas/09-client-patient-and-guardian.md#checked-certificate-sharing-for-an-adult-client) show allowing and withdrawing verification permission.
 
+### Checked certificate link expiry and unrecognized links
+
+The issuer could see Request expired. The public page distinguished an expired verification link from an unrecognized link. QA used an aged synthetic request to check the expiry date.
+
+- [Recognize an expired certificate verification request](../decks/persona-features/1432-psychotherapist-recognize-an-expired-certificate-verification-request.md)
+- [Recognize an expired certificate verification link](../decks/persona-features/1433-external-certificate-verifier-recognize-an-expired-certificate-verification-link.md)
+- [Recognize an unrecognized certificate verification link](../decks/persona-features/1434-external-certificate-verifier-recognize-an-unrecognized-certificate-verification-link.md)
+
 ## 4. Philippine Generic-First Psychiatric `eRx` (`WP-23`)
 - **RA 6675 Compliance:** Prescriptions render as `Generic Name (Brand Name)` from the brand's clinically approved formulary.
 - **1-Click Starter Formulary:** Admins open `/admin/configuration/formulary` $\rightarrow$ **Prepare several products** $\rightarrow$ click **Load Philippine Psychiatric Starter Formulary (17 items)** (`13` `standard_rx` + `4` `ddb_s2_yellow_rx`), then approve in `/admin/configuration/prescription-authority`.

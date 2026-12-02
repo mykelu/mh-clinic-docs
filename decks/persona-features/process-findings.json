@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 449 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 448 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1411,6 +1411,16 @@
       "impact": "An issuer who leaves before copying the link has no recovery action on the issued request row.",
       "suggested_next_action": "Keep the copy-before-leaving instruction prominent and explain the authorized next step on the issued row when the link was never retained.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-verification-permission-and-link-status"
+    },
+    {
+      "id": "F-142",
+      "category": "Expired certificate sharing requests disappear from the client list",
+      "status": "Observed · Solutions and Design",
+      "priority": "Low",
+      "observed": "On the checked adult client account, Certificate sharing kept a current request visible but excluded the expired request. The issuer could see Request expired for the same aged synthetic request.",
+      "impact": "A client looking for a previously reviewed request may need to ask the clinic why it is no longer on the list.",
+      "suggested_next_action": "Consider explaining that the portal shows current requests and tell clients how to ask about an earlier request.",
+      "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-certificate-link-expiry-and-unrecognized-links"
     }
   ]
 }

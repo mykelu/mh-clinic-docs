@@ -13064,6 +13064,25 @@
         "variant": "review"
       },
       "reason": "The native walkthrough checks the issued certificate and this exact permission or verification outcome."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2e618534a111519719c9",
+          "route": "/verify/document/[token]",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/verify/document/[token]",
+        "feature": "Check a certificate verification link shared with you",
+        "variant": "review"
+      },
+      "reason": "The walkthrough verifies this exact role and outcome after the issuer shares an available link."
     }
   ]
 }

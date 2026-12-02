@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Expired and shared certificate verification links
+
+- Added four guides for an adult client, the issuer and external verifiers.
+- Documented that the client’s current request list left out an expired request.
+- Coverage is 1,431 of 1,879 checked paths, with 448 pending. The findings register contains 142 entries.
+
 ## 2 December 2026: Certificate verification permission and link status
 
 - Added eleven guides for the issuer, adult client and external verifier, including decline, reconsideration, link copy and the QR print view.

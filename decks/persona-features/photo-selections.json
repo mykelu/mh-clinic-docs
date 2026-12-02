@@ -177208,5 +177208,291 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-adult-recipient-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "00e256aa02cfb42fa2cd182facfd4fcbf2e12a4f3e053356ea4ba78d48017fc1",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Check a certificate verification link shared with you"
+    ],
+    "guide_steps": {
+      "Check a certificate verification link shared with you": 1
+    },
+    "guide_phases": {
+      "Check a certificate verification link shared with you": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-adult-recipient-valid-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab823f1f7bcfe19e97a68126504b88297b12184af602403a31673d64ea8053dd",
+    "alt": "Valid issuance",
+    "guide_features": [
+      "Check a certificate verification link shared with you"
+    ],
+    "guide_steps": {
+      "Check a certificate verification link shared with you": 2
+    },
+    "guide_phases": {
+      "Check a certificate verification link shared with you": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-adult-recipient-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6c7ced702d239ff642c864d17edde445614855c0f7e9581e14744368fd2a2242",
+    "alt": "This page confirms the recorded issuance. Contact the clinic to verify the contents of a copy.",
+    "guide_features": [
+      "Check a certificate verification link shared with you"
+    ],
+    "guide_steps": {
+      "Check a certificate verification link shared with you": 3
+    },
+    "guide_phases": {
+      "Check a certificate verification link shared with you": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d1a5a114f23e59664c442d3a99dbcbfe70222aeec7e83260b14fe4807c82bb81",
+    "alt": "Certificate verification",
+    "guide_features": [
+      "Recognize an expired certificate verification request"
+    ],
+    "guide_steps": {
+      "Recognize an expired certificate verification request": 1
+    },
+    "guide_phases": {
+      "Recognize an expired certificate verification request": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-list-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f3112b8f08bf57fd3842b0496a1fa0a3ae33ba72765d87cf083bc2d5a52fc53",
+    "alt": "Previous requests",
+    "guide_features": [
+      "Recognize an expired certificate verification request"
+    ],
+    "guide_steps": {
+      "Recognize an expired certificate verification request": 2
+    },
+    "guide_phases": {
+      "Recognize an expired certificate verification request": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-request-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "guide_routes": [
+      "/professional/clients/[clientId]/documents/[documentId]/verification"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9866140ee5ed360477192758e7543ca71b241a03b7265747a71681637bbcea50",
+    "alt": "Fictional expired certificate recipient · Request expired Fictional expired verification for training Permission window ends Dec 1, 2026, 11:00 AM Manila time",
+    "guide_features": [
+      "Recognize an expired certificate verification request"
+    ],
+    "guide_steps": {
+      "Recognize an expired certificate verification request": 3
+    },
+    "guide_phases": {
+      "Recognize an expired certificate verification request": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-expired-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c23cb36755c27bb2cf8275ec5b2b025bc10ef768d27e71369a0035258498716d",
+    "alt": "This verification link expired.",
+    "guide_features": [
+      "Recognize an expired certificate verification link"
+    ],
+    "guide_steps": {
+      "Recognize an expired certificate verification link": 2
+    },
+    "guide_phases": {
+      "Recognize an expired certificate verification link": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-expired-page-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e7763d3e6c7c36fb441ca2933b99e060dbda361d57e935c312be59daf937bc5f",
+    "alt": "Certificate verification This verification link expired.",
+    "guide_features": [
+      "Recognize an expired certificate verification link"
+    ],
+    "guide_steps": {
+      "Recognize an expired certificate verification link": 1
+    },
+    "guide_phases": {
+      "Recognize an expired certificate verification link": [
+        "entry",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-unrecognized-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c208dca272521a2ab347489d9d4f2ae9b1469c7c87686bab67bdae77e02f4f84",
+    "alt": "No verification is available for this link.",
+    "guide_features": [
+      "Recognize an unrecognized certificate verification link"
+    ],
+    "guide_steps": {
+      "Recognize an unrecognized certificate verification link": 2
+    },
+    "guide_phases": {
+      "Recognize an unrecognized certificate verification link": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-unrecognized-page-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/verify/document/[token]",
+    "guide_routes": [
+      "/verify/document/[token]"
+    ],
+    "persona": "external-certificate-verifier",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "certificate verification expiry walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "285d32da70e339e6782441158a782a0f4034e000b58500bc536a434db64d1c31",
+    "alt": "Certificate verification No verification is available for this link.",
+    "guide_features": [
+      "Recognize an unrecognized certificate verification link"
+    ],
+    "guide_steps": {
+      "Recognize an unrecognized certificate verification link": 1
+    },
+    "guide_phases": {
+      "Recognize an unrecognized certificate verification link": [
+        "entry",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
   }
 ]
