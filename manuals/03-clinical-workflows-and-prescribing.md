@@ -102,6 +102,14 @@ The psychotherapist’s checked My schedule shows either the explicit upcoming e
 - Psychotherapist · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1749-psychotherapist-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
 - Psychotherapist · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1750-psychotherapist-review-a-confirmed-teleconsult-in-my-schedule.md)
 
+### Checked professional shared care plan access
+
+Open Shared care plans for the selected client. Check the coordination goal, the current stages, and your own assigned task.
+
+- Psychotherapist · [Check Shared care plans when a plan has yet to be shared](../decks/persona-features/1758-psychotherapist-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md)
+- Psychotherapist · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1759-psychotherapist-read-an-explicitly-shared-plan-and-your-coordination-task.md)
+- Psychotherapist · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1760-psychotherapist-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
+
 ## 2. Rapid 14-Domain Chip-to-Prose MSE & Cognitive Screens (`WP-21`)
 - Apply **"Normal Baseline (WNL)"** in 1 click, then toggle domain-specific chips across all 14 MSE domains (`Appearance`, `Behavior`, `Engagement`, `Orientation`, `Speech`, `Reported Mood`, `Observed Affect`, `Thought Process`, `Thought Content`, `Perception`, `Attention & Cognition`, `Insight`, `Judgment`, `Context & Limitations`).
 - Scored cognitive screens (`MMSE` `/30`, `MoCA` `/30`, `Mini-Cog` `/5`) auto-calculate totals and plot longitudinal trends.

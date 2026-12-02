@@ -80811,6 +80811,804 @@
         "MindWell.PH\nOnline",
         "Confirmed"
       ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1755",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check Shared care plans when a plan has yet to be shared",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the selected client’s Shared care plans",
+        "Read the sharing status",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "From the intended client’s Clinical history, select Shared care plans.",
+        "The checked account saw There are no care plans shared with you for this client before the case manager shared a plan.",
+        "Use the separate link for the same client’s clinical history. Follow your case management handoff if a plan was expected."
+      ],
+      "result": "The checked account could open Shared care plans and saw the empty message for the selected client.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1756",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Read an explicitly shared plan and your coordination task",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Shared care plans from the selected client",
+        "Review the coordination goal and current stages",
+        "Find Coordination tasks"
+      ],
+      "steps": [
+        "Use Clinical history for the intended client. Find the plan shared with your professional account.",
+        "Check the plan’s objective, hardship assignment stage and return-to-work status as applicable.",
+        "Check the task status. Assigned to you identifies the task assigned to your account."
+      ],
+      "result": "The checked professional could read the case manager’s saved plan and assigned task, with no Save care plan action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "Demo coordination check-in",
+        "Coordination tasks",
+        "Confirm the next follow-up · Open · Assigned to you"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1757",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check the plan after the case manager removes your sharing access",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Reopen the same Shared care plans page",
+        "Read the current sharing message",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "Check the intended client after the case manager has confirmed the sharing change.",
+        "The checked account saw There are no care plans shared with you for this client. The previously shared plan and task were absent.",
+        "Use the return link for the same client. Check with case management if you still expect a shared coordination task."
+      ],
+      "result": "The plan was no longer visible after the case manager removed the account from the plan. The separate client care assignment stayed active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1758",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check Shared care plans when a plan has yet to be shared",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the selected client’s Shared care plans",
+        "Read the sharing status",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "From the intended client’s Clinical history, select Shared care plans.",
+        "The checked account saw There are no care plans shared with you for this client before the case manager shared a plan.",
+        "Use the separate link for the same client’s clinical history. Follow your case management handoff if a plan was expected."
+      ],
+      "result": "The checked account could open Shared care plans and saw the empty message for the selected client.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1759",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Read an explicitly shared plan and your coordination task",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Shared care plans from the selected client",
+        "Review the coordination goal and current stages",
+        "Find Coordination tasks"
+      ],
+      "steps": [
+        "Use Clinical history for the intended client. Find the plan shared with your professional account.",
+        "Check the plan’s objective, hardship assignment stage and return-to-work status as applicable.",
+        "Check the task status. Assigned to you identifies the task assigned to your account."
+      ],
+      "result": "The checked professional could read the case manager’s saved plan and assigned task, with no Save care plan action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "Demo coordination check-in",
+        "Coordination tasks",
+        "Confirm the next follow-up · Open · Assigned to you"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1760",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check the plan after the case manager removes your sharing access",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Reopen the same Shared care plans page",
+        "Read the current sharing message",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "Check the intended client after the case manager has confirmed the sharing change.",
+        "The checked account saw There are no care plans shared with you for this client. The previously shared plan and task were absent.",
+        "Use the return link for the same client. Check with case management if you still expect a shared coordination task."
+      ],
+      "result": "The plan was no longer visible after the case manager removed the account from the plan. The separate client care assignment stayed active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1761",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check Shared care plans when a plan has yet to be shared",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the selected client’s Shared care plans",
+        "Read the sharing status",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "From the intended client’s Clinical history, select Shared care plans.",
+        "The checked account saw There are no care plans shared with you for this client before the case manager shared a plan.",
+        "Use the separate link for the same client’s clinical history. Follow your case management handoff if a plan was expected."
+      ],
+      "result": "The checked account could open Shared care plans and saw the empty message for the selected client.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1762",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Read an explicitly shared plan and your coordination task",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Shared care plans from the selected client",
+        "Review the coordination goal and current stages",
+        "Find Coordination tasks"
+      ],
+      "steps": [
+        "Use Clinical history for the intended client. Find the plan shared with your professional account.",
+        "Check the plan’s objective, hardship assignment stage and return-to-work status as applicable.",
+        "Check the task status. Assigned to you identifies the task assigned to your account."
+      ],
+      "result": "The checked professional could read the case manager’s saved plan and assigned task, with no Save care plan action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "Demo coordination check-in",
+        "Coordination tasks",
+        "Confirm the next follow-up · Open · Assigned to you"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1763",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check the plan after the case manager removes your sharing access",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Reopen the same Shared care plans page",
+        "Read the current sharing message",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "Check the intended client after the case manager has confirmed the sharing change.",
+        "The checked account saw There are no care plans shared with you for this client. The previously shared plan and task were absent.",
+        "Use the return link for the same client. Check with case management if you still expect a shared coordination task."
+      ],
+      "result": "The plan was no longer visible after the case manager removed the account from the plan. The separate client care assignment stayed active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1764",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check Shared care plans when a plan has yet to be shared",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the selected client’s Shared care plans",
+        "Read the sharing status",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "From the intended client’s Clinical history, select Shared care plans.",
+        "The checked account saw There are no care plans shared with you for this client before the case manager shared a plan.",
+        "Use the separate link for the same client’s clinical history. Follow your case management handoff if a plan was expected."
+      ],
+      "result": "The checked account could open Shared care plans and saw the empty message for the selected client.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1765",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Read an explicitly shared plan and your coordination task",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Shared care plans from the selected client",
+        "Review the coordination goal and current stages",
+        "Find Coordination tasks"
+      ],
+      "steps": [
+        "Use Clinical history for the intended client. Find the plan shared with your professional account.",
+        "Check the plan’s objective, hardship assignment stage and return-to-work status as applicable.",
+        "Check the task status. Assigned to you identifies the task assigned to your account."
+      ],
+      "result": "The checked professional could read the case manager’s saved plan and assigned task, with no Save care plan action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "Demo coordination check-in",
+        "Coordination tasks",
+        "Confirm the next follow-up · Open · Assigned to you"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1766",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check the plan after the case manager removes your sharing access",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Reopen the same Shared care plans page",
+        "Read the current sharing message",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "Check the intended client after the case manager has confirmed the sharing change.",
+        "The checked account saw There are no care plans shared with you for this client. The previously shared plan and task were absent.",
+        "Use the return link for the same client. Check with case management if you still expect a shared coordination task."
+      ],
+      "result": "The plan was no longer visible after the case manager removed the account from the plan. The separate client care assignment stayed active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1767",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check Shared care plans when a plan has yet to be shared",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the selected client’s Shared care plans",
+        "Read the sharing status",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "From the intended client’s Clinical history, select Shared care plans.",
+        "The checked account saw There are no care plans shared with you for this client before the case manager shared a plan.",
+        "Use the separate link for the same client’s clinical history. Follow your case management handoff if a plan was expected."
+      ],
+      "result": "The checked account could open Shared care plans and saw the empty message for the selected client.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1768",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Read an explicitly shared plan and your coordination task",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Shared care plans from the selected client",
+        "Review the coordination goal and current stages",
+        "Find Coordination tasks"
+      ],
+      "steps": [
+        "Use Clinical history for the intended client. Find the plan shared with your professional account.",
+        "Check the plan’s objective, hardship assignment stage and return-to-work status as applicable.",
+        "Check the task status. Assigned to you identifies the task assigned to your account."
+      ],
+      "result": "The checked professional could read the case manager’s saved plan and assigned task, with no Save care plan action.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "Demo coordination check-in",
+        "Coordination tasks",
+        "Confirm the next follow-up · Open · Assigned to you"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1769",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Check the plan after the case manager removes your sharing access",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Reopen the same Shared care plans page",
+        "Read the current sharing message",
+        "Return to Clinical history"
+      ],
+      "steps": [
+        "Check the intended client after the case manager has confirmed the sharing change.",
+        "The checked account saw There are no care plans shared with you for this client. The previously shared plan and task were absent.",
+        "Use the return link for the same client. Check with case management if you still expect a shared coordination task."
+      ],
+      "result": "The plan was no longer visible after the case manager removed the account from the plan. The separate client care assignment stayed active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional already had current care for the selected client.",
+      "ui_labels": [
+        "Shared care plans",
+        "There are no care plans shared with you for this client.",
+        "← Clinical history"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1770",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check which page opened from the link",
+        "Read This page isn’t available",
+        "Select Go to home page"
+      ],
+      "steps": [
+        "If Page not found appears, check the intended appointment. The checked specialty account had a confirmed visit with no separate current care assignment.",
+        "If a shared care plan link was passed to you, check for this message.",
+        "Use the permitted appointment workflow. Ask the clinic whether a separate current care and sharing assignment is intended."
+      ],
+      "result": "The checked specialty appointment by itself did not open Shared care plans or reveal any plan contents.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The professional role and the confirmed specialty appointment were checked in the allowed QA scope.",
+      "ui_labels": [
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1771",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check which page opened from the link",
+        "Read This page isn’t available",
+        "Select Go to home page"
+      ],
+      "steps": [
+        "If Page not found appears, check the intended appointment. The checked specialty account had a confirmed visit with no separate current care assignment.",
+        "If a shared care plan link was passed to you, check for this message.",
+        "Use the permitted appointment workflow. Ask the clinic whether a separate current care and sharing assignment is intended."
+      ],
+      "result": "The checked specialty appointment by itself did not open Shared care plans or reveal any plan contents.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The professional role and the confirmed specialty appointment were checked in the allowed QA scope.",
+      "ui_labels": [
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1772",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check which page opened from the link",
+        "Read This page isn’t available",
+        "Select Go to home page"
+      ],
+      "steps": [
+        "If Page not found appears, check the intended appointment. The checked specialty account had a confirmed visit with no separate current care assignment.",
+        "If a shared care plan link was passed to you, check for this message.",
+        "Use the permitted appointment workflow. Ask the clinic whether a separate current care and sharing assignment is intended."
+      ],
+      "result": "The checked specialty appointment by itself did not open Shared care plans or reveal any plan contents.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The professional role and the confirmed specialty appointment were checked in the allowed QA scope.",
+      "ui_labels": [
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1773",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/shared-care-plan",
+      "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check which page opened from the link",
+        "Read This page isn’t available",
+        "Select Go to home page"
+      ],
+      "steps": [
+        "If Page not found appears, check the intended appointment. The checked specialty account had a confirmed visit with no separate current care assignment.",
+        "If a shared care plan link was passed to you, check for this message.",
+        "Use the permitted appointment workflow. Ask the clinic whether a separate current care and sharing assignment is intended."
+      ],
+      "result": "The checked specialty appointment by itself did not open Shared care plans or reveal any plan contents.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The professional role and the confirmed specialty appointment were checked in the allowed QA scope.",
+      "ui_labels": [
+        "PAGE NOT FOUND",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1774",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review a sponsored specialty no-show and its chart entry",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest",
+        "Check Current outcome",
+        "Find Open neurological exam"
+      ],
+      "steps": [
+        "Open the intended sponsored specialty appointment.",
+        "The checked appointment displayed no show after staff recorded the operational outcome.",
+        "Use the specialty chart link for the assigned clinical record. Direct any benefit decision to authorized clinic staff."
+      ],
+      "result": "The checked account could view the no-show and exact specialty chart link. Save benefit decision and the generic presenting concern controls were absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The coordinator recorded the sponsored no-show before the assigned specialist reopened it.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Booking: confirmed · Current outcome: no show",
+        "Open neurological exam"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1775",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review a sponsored specialty no-show and its chart entry",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest",
+        "Check Current outcome",
+        "Find Open nutrition chart"
+      ],
+      "steps": [
+        "Open the intended sponsored specialty appointment.",
+        "The checked appointment displayed no show after staff recorded the operational outcome.",
+        "Use the specialty chart link for the assigned clinical record. Direct any benefit decision to authorized clinic staff."
+      ],
+      "result": "The checked account could view the no-show and exact specialty chart link. Save benefit decision and the generic presenting concern controls were absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The coordinator recorded the sponsored no-show before the assigned specialist reopened it.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Booking: confirmed · Current outcome: no show",
+        "Open nutrition chart"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1776",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Review a sponsored specialty no-show and its chart entry",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest",
+        "Check Current outcome",
+        "Find Open acupuncture chart"
+      ],
+      "steps": [
+        "Open the intended sponsored specialty appointment.",
+        "The checked appointment displayed no show after staff recorded the operational outcome.",
+        "Use the specialty chart link for the assigned clinical record. Direct any benefit decision to authorized clinic staff."
+      ],
+      "result": "The checked account could view the no-show and exact specialty chart link. Save benefit decision and the generic presenting concern controls were absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The coordinator recorded the sponsored no-show before the assigned specialist reopened it.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Booking: confirmed · Current outcome: no show",
+        "Open acupuncture chart"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1777",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the intended consultation record",
+        "Read the current encounter access message",
+        "Select Back to My schedule"
+      ],
+      "steps": [
+        "The checked staff coordinator had already recorded the no-show for the confirmed specialty appointment.",
+        "The checked clinician saw Current encounter access could not be verified. Check the intended account and appointment scope.",
+        "Return to the professional schedule and use your clinic’s handoff for a needed access review. Staff handles the sponsored benefit decision."
+      ],
+      "result": "The checked lifestyle medicine account saw the access alert. The appointment selector, concern action and benefit decision were unavailable in this encounter view.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked confirmed appointment had no separate current care assignment for the exact specialty account.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Current encounter access could not be verified. Sign in again or contact the clinic administrator.",
+        "Back to My schedule"
+      ]
+    },
+    {
+      "key": "shared-care-and-encounter-handoffs-visual-guide-1778",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/encounters",
+      "feature": "Record and count an unexcused sponsored specialty no-show",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Record no-show for the correct appointment",
+        "Open Sponsored benefit review",
+        "Select Save benefit decision"
+      ],
+      "steps": [
+        "Check the branch and selected appointment. Enter the operational reason and use Record no-show when the action becomes available.",
+        "Review the sponsor terms. Select the reviewed unexcused decision and enter the reason.",
+        "Check the outcome on the same appointment after reload. The checked decision showed Unexcused. The sponsored visit was counted."
+      ],
+      "result": "The checked branch coordinator recorded the no-show and the separate benefit decision. The sponsor balance showed one consumed visit. The clinical concern action was absent from the staff view.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The exact coordinator role checked the same operational handoff in four specialty appointment scenarios.",
+      "ui_labels": [
+        "Record no-show",
+        "Benefit decision",
+        "Save benefit decision",
+        "Unexcused. The sponsored visit was counted."
+      ]
     }
   ],
   "revised": "2 December 2026"

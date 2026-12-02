@@ -40273,6 +40273,558 @@
     "exported": true
   },
   {
+    "plan_key": "92d0bafab178862f304f",
+    "id": "MHD-DCK-1755",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check Shared care plans when a plan has yet to be shared",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1755-psychiatrist-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fe13fefdaacc6b81d6e3",
+    "id": "MHD-DCK-1756",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Read an explicitly shared plan and your coordination task",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1756-psychiatrist-read-an-explicitly-shared-plan-and-your-coordination-task.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0219470a4f9551fea99b",
+    "id": "MHD-DCK-1757",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the plan after the case manager removes your sharing access",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1757-psychiatrist-check-the-plan-after-the-case-manager-removes-your-sharing-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "467bbf5752cc744db5bd",
+    "id": "MHD-DCK-1758",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check Shared care plans when a plan has yet to be shared",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1758-psychotherapist-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "ad284c5023d972f175a8",
+    "id": "MHD-DCK-1759",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Read an explicitly shared plan and your coordination task",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1759-psychotherapist-read-an-explicitly-shared-plan-and-your-coordination-task.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "daa34fb943e746812746",
+    "id": "MHD-DCK-1760",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the plan after the case manager removes your sharing access",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1760-psychotherapist-check-the-plan-after-the-case-manager-removes-your-sharing-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "a40951c7c16d0160db0e",
+    "id": "MHD-DCK-1761",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check Shared care plans when a plan has yet to be shared",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1761-counselor-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f66f280204dc1c610879",
+    "id": "MHD-DCK-1762",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Read an explicitly shared plan and your coordination task",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1762-counselor-read-an-explicitly-shared-plan-and-your-coordination-task.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "91bcebbae342c5b19741",
+    "id": "MHD-DCK-1763",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the plan after the case manager removes your sharing access",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1763-counselor-check-the-plan-after-the-case-manager-removes-your-sharing-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5b66628661790f39ff17",
+    "id": "MHD-DCK-1764",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check Shared care plans when a plan has yet to be shared",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1764-coach-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3cadbf26552cea605f9c",
+    "id": "MHD-DCK-1765",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Read an explicitly shared plan and your coordination task",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1765-coach-read-an-explicitly-shared-plan-and-your-coordination-task.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f340dec94ff9639cfb5b",
+    "id": "MHD-DCK-1766",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the plan after the case manager removes your sharing access",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1766-coach-check-the-plan-after-the-case-manager-removes-your-sharing-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7bd13144d3b13a06f19a",
+    "id": "MHD-DCK-1767",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check Shared care plans when a plan has yet to be shared",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1767-ihc-professional-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7e870df3cda7d58b41cc",
+    "id": "MHD-DCK-1768",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Read an explicitly shared plan and your coordination task",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1768-ihc-professional-read-an-explicitly-shared-plan-and-your-coordination-task.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1350682e5e37baa8eb11",
+    "id": "MHD-DCK-1769",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the plan after the case manager removes your sharing access",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1769-ihc-professional-check-the-plan-after-the-case-manager-removes-your-sharing-access.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "702b608d4d6eb2f4d6e8",
+    "id": "MHD-DCK-1770",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1770-neurologist-recognize-when-a-confirmed-specialty-appointment-leaves-shared-care-plans-unavai.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f3d33436cf45112ccd4a",
+    "id": "MHD-DCK-1771",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1771-dietitian-recognize-when-a-confirmed-specialty-appointment-leaves-shared-care-plans-unavaila.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "66cb8dd43ea61db7cd59",
+    "id": "MHD-DCK-1772",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1772-acupuncturist-recognize-when-a-confirmed-specialty-appointment-leaves-shared-care-plans-unav.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0129086b72e6f5168a59",
+    "id": "MHD-DCK-1773",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1773-lifestyle-medicine-physician-recognize-when-a-confirmed-specialty-appointment-leaves-shared-.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "180c294ce40fc7bcf4f1",
+    "id": "MHD-DCK-1774",
+    "persona": "neurologist",
+    "persona_name": "Neurologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review a sponsored specialty no-show and its chart entry",
+    "route": "/professional/encounters",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1774-neurologist-review-a-sponsored-specialty-no-show-and-its-chart-entry.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0c318322a28d90dd44d0",
+    "id": "MHD-DCK-1775",
+    "persona": "dietitian",
+    "persona_name": "Registered nutritionist-dietitian",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review a sponsored specialty no-show and its chart entry",
+    "route": "/professional/encounters",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1775-dietitian-review-a-sponsored-specialty-no-show-and-its-chart-entry.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d00f4791b8798117b93a",
+    "id": "MHD-DCK-1776",
+    "persona": "acupuncturist",
+    "persona_name": "Medical acupuncturist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Review a sponsored specialty no-show and its chart entry",
+    "route": "/professional/encounters",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1776-acupuncturist-review-a-sponsored-specialty-no-show-and-its-chart-entry.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f881fe2c0af20cef3a9a",
+    "id": "MHD-DCK-1777",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show",
+    "route": "/professional/encounters",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1777-lifestyle-medicine-physician-recognize-unavailable-encounter-access-after-a-sponsored-lifest.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "35b68b67fc791f3fd1c6",
+    "id": "MHD-DCK-1778",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Record and count an unexcused sponsored specialty no-show",
+    "route": "/staff/encounters",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 9,
+    "file": "decks/persona-features/1778-coordinator-record-and-count-an-unexcused-sponsored-specialty-no-show.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -43472,156 +44024,6 @@
     "exported": false
   },
   {
-    "plan_key": "cc43c4aad4f74520d6a3",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "26a8d02c5c0cf2ad3a9a",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7693592fe74ca3202fcb",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a8faa6938a6fee64d735",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "05864d58946827a4ca2c",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "071b4e5201653a42b089",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "5ab093a07f457ae70f45",
     "id": null,
     "persona": "ihc-professional",
@@ -43653,87 +44055,6 @@
     "id": null,
     "persona": "ihc-professional",
     "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save benefit decision — Consultations to attest",
-    "route": "/professional/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "848f52b455e3e84d4012",
-    "id": null,
-    "persona": "neurologist",
-    "persona_name": "Neurologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save benefit decision — Consultations to attest",
-    "route": "/professional/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8d942d526c797e3128ae",
-    "id": null,
-    "persona": "dietitian",
-    "persona_name": "Registered nutritionist-dietitian",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save benefit decision — Consultations to attest",
-    "route": "/professional/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "983d8321e0bff85cfc81",
-    "id": null,
-    "persona": "acupuncturist",
-    "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Professional and clinical work",
     "feature": "Save benefit decision — Consultations to attest",
@@ -44410,60 +44731,6 @@
     "exported": false
   },
   {
-    "plan_key": "b7aadc0e1b919221392d",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save concern category — Attendance and service outcomes",
-    "route": "/staff/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0ca6a48269390fe5cf0a",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Save benefit decision — Attendance and service outcomes",
-    "route": "/staff/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "c270956b3b828630d80b",
     "id": null,
     "persona": "helpline-responder",
@@ -44710,31 +44977,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "959a5d40d0cd4966427f",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -45028,31 +45270,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fbabd7c97f413a57305d",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -45690,85 +45907,6 @@
     "area": "Professional and clinical work",
     "feature": "Review MSE narrative — Clinical history",
     "route": "/professional/clients/[clientId]/notes",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "fe2bebebacf818af5f37",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Shared care plans",
-    "route": "/professional/clients/[clientId]/shared-care-plan",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5ba95893346f7e342179",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save concern category — Consultations to attest",
-    "route": "/professional/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "8e13f0303e23fb9cd6bb",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save benefit decision — Consultations to attest",
-    "route": "/professional/encounters",
     "variant": "action",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 209 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 193 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2261,6 +2261,56 @@
       "impact": "A lifestyle physician using a general schedule guide could assume the appointment is unavailable when its confirmed row is visible.",
       "suggested_next_action": "Label the next supported clinical workflow for this appointment type from the same row where appropriate. Confirm the intended handoff with Solutions.",
       "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-professional-schedule-states"
+    },
+    {
+      "id": "F-227",
+      "category": "The same shared care plan empty message follows two different states",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Five checked treating roles saw the same empty message before the case manager shared a plan and after the case manager removed their plan membership. The underlying current care assignment stayed active.",
+      "impact": "A clinician who was expecting a coordination task may be unable to tell whether it has yet to be shared or whether a previous sharing decision changed.",
+      "suggested_next_action": "Review whether the page can safely indicate the current sharing status or provide a case management handoff without exposing plan contents.",
+      "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-professional-shared-care-plan-access"
+    },
+    {
+      "id": "F-228",
+      "category": "Shared care plan tasks belong to the case manager’s coordination workflow",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked treating roles saw the saved goal, hardship assignment stage, return-to-work status and their assigned task. Their professional pages contained no Save care plan action.",
+      "impact": "Assigned to you can imply a task completion control on the same page. The checked professional view presents the task for review.",
+      "suggested_next_action": "Give the treating role an explicit route to report task progress to the case manager, and say where the authoritative status is maintained.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-professional-shared-care-plan-access"
+    },
+    {
+      "id": "F-229",
+      "category": "A confirmed specialty appointment does not grant shared care plan access",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Four checked specialty accounts had their own confirmed appointment and no separate current care assignment. Each received This page isn’t available when opening the shared plan route.",
+      "impact": "The generic page makes a missing sharing or care scope hard to distinguish from an incorrect link.",
+      "suggested_next_action": "Give the referring team a clear handoff for cases where the specialist needs continuing care or shared plan access, without revealing plan contents.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-professional-shared-care-plan-access"
+    },
+    {
+      "id": "F-230",
+      "category": "Specialty no-show has a coordinator decision and a separate clinical chart link",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The exact coordinator recorded the sponsored no-show and then saved the unexcused benefit decision. The exact neurologist, nutritionist-dietitian and acupuncturist could see the same operational outcome and their own chart entry. The benefit decision and generic concern controls were absent in the specialist view.",
+      "impact": "The appointment outcome and the sponsor balance can be confused, especially when the professional and coordinator see different actions.",
+      "suggested_next_action": "Show the staff handoff and clarify which workspace records the benefit decision. Describe the specialist’s chart entry on the same workflow page.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-sponsored-no-show-handoff"
+    },
+    {
+      "id": "F-231",
+      "category": "The checked sponsored lifestyle encounter opens to an access alert",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Staff recorded an unexcused no-show and the sponsored visit was counted. The checked assigned lifestyle physician had no separate current care assignment and saw a generic current encounter access alert for the same appointment.",
+      "impact": "A sign-in message can send the already signed-in clinician back through authentication when the next person to contact may be the clinic coordinator.",
+      "suggested_next_action": "Confirm the intended lifestyle medicine handoff for sponsored no-shows. Where the clinic can distinguish the cause, direct the clinician to the appropriate scope review.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-sponsored-no-show-handoff"
     }
   ]
 }

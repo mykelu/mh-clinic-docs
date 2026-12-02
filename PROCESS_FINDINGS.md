@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,751 / 1,960 checked task paths (89.3%)**, 7,169 reviewed images and 209 pending Clinic candidates. Use the [1,751-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,775 / 1,968 checked task paths (90.2%)**, 7,250 reviewed images and 193 pending Clinic candidates. Use the [1,775-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -246,6 +246,11 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-224](#f-224) | My schedule keeps upcoming assignments separate from client history | Observed workflow · Verified in GCP QA | Low |
 | [F-225](#f-225) | Institutional counselor has two distinct ways to continue from My schedule | Observed workflow · Verified in GCP QA | Medium |
 | [F-226](#f-226) | Confirmed lifestyle medicine schedule row lacks the ordinary Session notes link | Observed workflow · Verified in GCP QA | Medium |
+| [F-227](#f-227) | The same shared care plan empty message follows two different states | Observed workflow · Verified in GCP QA | Medium |
+| [F-228](#f-228) | Shared care plan tasks belong to the case manager’s coordination workflow | Observed workflow · Verified in GCP QA | Medium |
+| [F-229](#f-229) | A confirmed specialty appointment does not grant shared care plan access | Observed workflow · Verified in GCP QA | Medium |
+| [F-230](#f-230) | Specialty no-show has a coordinator decision and a separate clinical chart link | Observed workflow · Verified in GCP QA | Medium |
+| [F-231](#f-231) | The checked sponsored lifestyle encounter opens to an access alert | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -469,7 +474,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 209 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 193 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2960,6 +2965,66 @@ Reader or process impact. A lifestyle physician using a general schedule guide c
 Suggested next action. Label the next supported clinical workflow for this appointment type from the same row where appropriate. Confirm the intended handoff with Solutions.
 
 [Reviewed screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-lifestyle-medicine-physician-visit-status-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/governance-and-professional-schedules-psychologist-visit-session-notes-link-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-professional-schedule-states).
+
+### F-227
+
+**The same shared care plan empty message follows two different states** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Five checked treating roles saw the same empty message before the case manager shared a plan and after the case manager removed their plan membership. The underlying current care assignment stayed active.
+
+Reader or process impact. A clinician who was expecting a coordination task may be unable to tell whether it has yet to be shared or whether a previous sharing decision changed.
+
+Suggested next action. Review whether the page can safely indicate the current sharing status or provide a case management handoff without exposing plan contents.
+
+[Reviewed screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-empty-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-removed-membership-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-professional-shared-care-plan-access).
+
+### F-228
+
+**Shared care plan tasks belong to the case manager’s coordination workflow** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked treating roles saw the saved goal, hardship assignment stage, return-to-work status and their assigned task. Their professional pages contained no Save care plan action.
+
+Reader or process impact. Assigned to you can imply a task completion control on the same page. The checked professional view presents the task for review.
+
+Suggested next action. Give the treating role an explicit route to report task progress to the case manager, and say where the authoritative status is maintained.
+
+[Reviewed screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-tasks-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-assigned-task-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-professional-shared-care-plan-access).
+
+### F-229
+
+**A confirmed specialty appointment does not grant shared care plan access** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Four checked specialty accounts had their own confirmed appointment and no separate current care assignment. Each received This page isn’t available when opening the shared plan route.
+
+Reader or process impact. The generic page makes a missing sharing or care scope hard to distinguish from an incorrect link.
+
+Suggested next action. Give the referring team a clear handoff for cases where the specialist needs continuing care or shared plan access, without revealing plan contents.
+
+[Reviewed screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-generic-unavailable-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-generic-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-professional-shared-care-plan-access).
+
+### F-230
+
+**Specialty no-show has a coordinator decision and a separate clinical chart link** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The exact coordinator recorded the sponsored no-show and then saved the unexcused benefit decision. The exact neurologist, nutritionist-dietitian and acupuncturist could see the same operational outcome and their own chart entry. The benefit decision and generic concern controls were absent in the specialist view.
+
+Reader or process impact. The appointment outcome and the sponsor balance can be confused, especially when the professional and coordinator see different actions.
+
+Suggested next action. Show the staff handoff and clarify which workspace records the benefit decision. Describe the specialist’s chart entry on the same workflow page.
+
+[Reviewed screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-specialty-chart-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-staff-benefit-reload-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-sponsored-no-show-handoff).
+
+### F-231
+
+**The checked sponsored lifestyle encounter opens to an access alert** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Staff recorded an unexcused no-show and the sponsored visit was counted. The checked assigned lifestyle physician had no separate current care assignment and saw a generic current encounter access alert for the same appointment.
+
+Reader or process impact. A sign-in message can send the already signed-in clinician back through authentication when the next person to contact may be the clinic coordinator.
+
+Suggested next action. Confirm the intended lifestyle medicine handoff for sponsored no-shows. Where the clinic can distinguish the cause, direct the clinician to the appropriate scope review.
+
+[Reviewed screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-access-alert-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-staff-benefit-saved-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-sponsored-no-show-handoff).
 
 ## 4. Record findings during every remaining walkthrough
 

@@ -62,6 +62,20 @@ Open My schedule to review the upcoming appointment assignment. In the checked i
 - Institutional counselor · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1751-ihc-professional-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
 - Institutional counselor · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1752-ihc-professional-review-a-confirmed-teleconsult-in-my-schedule.md)
 
+### Checked professional shared care plan access
+
+The five-role check confirmed that a plan appears only after a case manager shares it with the exact professional. The same empty message can appear after sharing ends.
+
+- Counselor · [Check Shared care plans when a plan has yet to be shared](../decks/persona-features/1761-counselor-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md)
+- Counselor · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1762-counselor-read-an-explicitly-shared-plan-and-your-coordination-task.md)
+- Counselor · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1763-counselor-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
+- Coach · [Check Shared care plans when a plan has yet to be shared](../decks/persona-features/1764-coach-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md)
+- Coach · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1765-coach-read-an-explicitly-shared-plan-and-your-coordination-task.md)
+- Coach · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1766-coach-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
+- Institutional counselor · [Check Shared care plans when a plan has yet to be shared](../decks/persona-features/1767-ihc-professional-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md)
+- Institutional counselor · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1768-ihc-professional-read-an-explicitly-shared-plan-and-your-coordination-task.md)
+- Institutional counselor · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1769-ihc-professional-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

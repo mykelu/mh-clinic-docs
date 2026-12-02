@@ -92,6 +92,14 @@ Open My schedule to check assigned appointments. Use the separate assigned-clien
 - Psychiatrist · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1741-psychiatrist-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
 - Psychiatrist · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1742-psychiatrist-review-a-confirmed-teleconsult-in-my-schedule.md)
 
+### Checked professional shared care plan access
+
+Open Shared care plans from the selected client’s Clinical history. The case manager controls sharing and plan updates. The treating role can review the current shared plan.
+
+- Psychiatrist · [Check Shared care plans when a plan has yet to be shared](../decks/persona-features/1755-psychiatrist-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md)
+- Psychiatrist · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1756-psychiatrist-read-an-explicitly-shared-plan-and-your-coordination-task.md)
+- Psychiatrist · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1757-psychiatrist-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
+
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.
 - **Controlled Substances:** S2 license number and validity date are checked at signing time for regulated medications.

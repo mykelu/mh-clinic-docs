@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Shared care plan and sponsored no-show guides
+
+- Added 24 checked guides covering shared plan access and the sponsored no-show handoff between coordinators and specialty professionals.
+- Coverage is 1,775 of 1,968 checked paths, with 193 pending. The findings register contains 231 entries.
+
 ## 2 December 2026: Instrument governance and professional schedule guides
 
 - Added 23 checked guides covering approved instrument editions, authorized turnaround reporting, and verified schedule states for seven professional personas.

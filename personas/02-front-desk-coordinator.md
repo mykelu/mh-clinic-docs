@@ -116,6 +116,12 @@ Select the intended appointment and branch. Use **Record evidence** for an exter
 - Front desk coordinator · [Save and check an additional service on an appointment](../decks/persona-features/1726-coordinator-save-and-check-an-additional-service-on-an-appointment.md)
 - Front desk coordinator · [Void a previously saved additional service](../decks/persona-features/1727-coordinator-void-a-previously-saved-additional-service.md)
 
+### Checked sponsored no-show handoff
+
+Use the intended appointment to record attendance first. Then save the reviewed sponsor decision and reopen the same record to confirm whether the visit was counted.
+
+- Front desk coordinator · [Record and count an unexcused sponsored specialty no-show](../decks/persona-features/1778-coordinator-record-and-count-an-unexcused-sponsored-specialty-no-show.md)
+
 ## 3. Visual Workspace Reference
 
 ![8-Gate Booking Simulator and 7-Step Aventus HMO Workflow](../assets/visuals/eight-gate-booking-flow.svg)

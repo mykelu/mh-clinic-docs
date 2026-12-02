@@ -106,6 +106,24 @@ For the checked lifestyle medicine teleconsult, My schedule shows the selected b
 - Lifestyle medicine physician · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1753-lifestyle-medicine-physician-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
 - Lifestyle medicine physician · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1754-lifestyle-medicine-physician-review-a-confirmed-teleconsult-in-my-schedule.md)
 
+### Checked professional shared care plan access
+
+A confirmed specialty appointment may be separate from an ongoing shared care relationship. The four checked appointment-only accounts received the unavailable page for Shared care plans.
+
+- Neurologist · [Recognize when a confirmed specialty appointment leaves shared care plans unavailable](../decks/persona-features/1770-neurologist-recognize-when-a-confirmed-specialty-appointment-leaves-shared-care-plans-unavai.md)
+- Registered nutritionist-dietitian · [Recognize when a confirmed specialty appointment leaves shared care plans unavailable](../decks/persona-features/1771-dietitian-recognize-when-a-confirmed-specialty-appointment-leaves-shared-care-plans-unavaila.md)
+- Medical acupuncturist · [Recognize when a confirmed specialty appointment leaves shared care plans unavailable](../decks/persona-features/1772-acupuncturist-recognize-when-a-confirmed-specialty-appointment-leaves-shared-care-plans-unav.md)
+- Lifestyle medicine physician · [Recognize when a confirmed specialty appointment leaves shared care plans unavailable](../decks/persona-features/1773-lifestyle-medicine-physician-recognize-when-a-confirmed-specialty-appointment-leaves-shared-.md)
+
+### Checked sponsored no-show handoff
+
+Staff handles the unexcused benefit decision. The checked neurologist, nutritionist-dietitian and acupuncturist saw their own specialty chart entry after the no-show. The checked lifestyle medicine appointment opened to an encounter access alert.
+
+- Neurologist · [Review a sponsored specialty no-show and its chart entry](../decks/persona-features/1774-neurologist-review-a-sponsored-specialty-no-show-and-its-chart-entry.md)
+- Registered nutritionist-dietitian · [Review a sponsored specialty no-show and its chart entry](../decks/persona-features/1775-dietitian-review-a-sponsored-specialty-no-show-and-its-chart-entry.md)
+- Medical acupuncturist · [Review a sponsored specialty no-show and its chart entry](../decks/persona-features/1776-acupuncturist-review-a-sponsored-specialty-no-show-and-its-chart-entry.md)
+- Lifestyle medicine physician · [Recognize unavailable encounter access after a sponsored lifestyle medicine no-show](../decks/persona-features/1777-lifestyle-medicine-physician-recognize-unavailable-encounter-access-after-a-sponsored-lifest.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).

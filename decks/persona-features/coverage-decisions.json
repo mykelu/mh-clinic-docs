@@ -17325,6 +17325,284 @@
         "variant": "review"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cc43c4aad4f74520d6a3",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Read an explicitly shared plan and your coordination task",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "959a5d40d0cd4966427f",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Read an explicitly shared plan and your coordination task",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "26a8d02c5c0cf2ad3a9a",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Read an explicitly shared plan and your coordination task",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fbabd7c97f413a57305d",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Read an explicitly shared plan and your coordination task",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7693592fe74ca3202fcb",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Read an explicitly shared plan and your coordination task",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a8faa6938a6fee64d735",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "05864d58946827a4ca2c",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "071b4e5201653a42b089",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "fe2bebebacf818af5f37",
+          "route": "/professional/clients/[clientId]/shared-care-plan",
+          "feature": "Shared care plans",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/shared-care-plan",
+        "feature": "Recognize when a confirmed specialty appointment leaves shared care plans unavailable",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "848f52b455e3e84d4012",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review a sponsored specialty no-show and its chart entry",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8d942d526c797e3128ae",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review a sponsored specialty no-show and its chart entry",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "983d8321e0bff85cfc81",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Review a sponsored specialty no-show and its chart entry",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5ba95893346f7e342179",
+          "route": "/professional/encounters",
+          "feature": "Save concern category — Consultations to attest",
+          "variant": "action"
+        },
+        {
+          "plan_key": "8e13f0303e23fb9cd6bb",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0ca6a48269390fe5cf0a",
+          "route": "/staff/encounters",
+          "feature": "Save benefit decision — Attendance and service outcomes",
+          "variant": "action"
+        },
+        {
+          "plan_key": "b7aadc0e1b919221392d",
+          "route": "/staff/encounters",
+          "feature": "Save concern category — Attendance and service outcomes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/encounters",
+        "feature": "Record and count an unexcused sponsored specialty no-show",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

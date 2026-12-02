@@ -207396,5 +207396,2366 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd69eea6f860595ad282dc61702662ae7fe8a012de0b8a12156b4d3b37bc3c88",
+    "alt": "Shared care plans",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Read an explicitly shared plan and your coordination task",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 1,
+      "Read an explicitly shared plan and your coordination task": 1,
+      "Check the plan after the case manager removes your sharing access": 1
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "entry"
+      ],
+      "Read an explicitly shared plan and your coordination task": [
+        "entry"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 2
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d70982a05378ea9d8717411c4b4583cfe3adabbc0c720a833e30de3c21daff5c",
+    "alt": "← Clinical history",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 3,
+      "Check the plan after the case manager removes your sharing access": 3
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "action"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-shared-goal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "badc35376a9bc192be1dbf6474c0dde6a24a6e3e5632ac8d0bb913e71a527e06",
+    "alt": "Demo coordination check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 2
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-tasks-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9467b1e87dbfa87b911d640e94350761108abfdd3a6fa552e21a2199f4d4b35",
+    "alt": "Coordination tasks",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 3
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-assigned-task-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87b37f57841a1ac774adb22ebb5954b2c141df2c2c7888577718b2d713383328",
+    "alt": "Confirm the next follow-up · Open · Assigned to you",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-hardship-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c983b7113f0e1209379fded9466910446271c462d4806d2e5cd268f406125473",
+    "alt": "During-assignment check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-reintegration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae83ead864ee301ea8e391221fc430738a2c91672e775b20f186ae8e37593ab1",
+    "alt": "Ongoing reintegration",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychiatrist-removed-membership-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check the plan after the case manager removes your sharing access": 2
+    },
+    "guide_phases": {
+      "Check the plan after the case manager removes your sharing access": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd69eea6f860595ad282dc61702662ae7fe8a012de0b8a12156b4d3b37bc3c88",
+    "alt": "Shared care plans",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Read an explicitly shared plan and your coordination task",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 1,
+      "Read an explicitly shared plan and your coordination task": 1,
+      "Check the plan after the case manager removes your sharing access": 1
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "entry"
+      ],
+      "Read an explicitly shared plan and your coordination task": [
+        "entry"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 2
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d70982a05378ea9d8717411c4b4583cfe3adabbc0c720a833e30de3c21daff5c",
+    "alt": "← Clinical history",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 3,
+      "Check the plan after the case manager removes your sharing access": 3
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "action"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-shared-goal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "badc35376a9bc192be1dbf6474c0dde6a24a6e3e5632ac8d0bb913e71a527e06",
+    "alt": "Demo coordination check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 2
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-tasks-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9467b1e87dbfa87b911d640e94350761108abfdd3a6fa552e21a2199f4d4b35",
+    "alt": "Coordination tasks",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 3
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-assigned-task-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87b37f57841a1ac774adb22ebb5954b2c141df2c2c7888577718b2d713383328",
+    "alt": "Confirm the next follow-up · Open · Assigned to you",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-hardship-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c983b7113f0e1209379fded9466910446271c462d4806d2e5cd268f406125473",
+    "alt": "During-assignment check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-reintegration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae83ead864ee301ea8e391221fc430738a2c91672e775b20f186ae8e37593ab1",
+    "alt": "Ongoing reintegration",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-removed-membership-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check the plan after the case manager removes your sharing access": 2
+    },
+    "guide_phases": {
+      "Check the plan after the case manager removes your sharing access": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd69eea6f860595ad282dc61702662ae7fe8a012de0b8a12156b4d3b37bc3c88",
+    "alt": "Shared care plans",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Read an explicitly shared plan and your coordination task",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 1,
+      "Read an explicitly shared plan and your coordination task": 1,
+      "Check the plan after the case manager removes your sharing access": 1
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "entry"
+      ],
+      "Read an explicitly shared plan and your coordination task": [
+        "entry"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 2
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d70982a05378ea9d8717411c4b4583cfe3adabbc0c720a833e30de3c21daff5c",
+    "alt": "← Clinical history",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 3,
+      "Check the plan after the case manager removes your sharing access": 3
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "action"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-shared-goal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "badc35376a9bc192be1dbf6474c0dde6a24a6e3e5632ac8d0bb913e71a527e06",
+    "alt": "Demo coordination check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 2
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-tasks-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9467b1e87dbfa87b911d640e94350761108abfdd3a6fa552e21a2199f4d4b35",
+    "alt": "Coordination tasks",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 3
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-assigned-task-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87b37f57841a1ac774adb22ebb5954b2c141df2c2c7888577718b2d713383328",
+    "alt": "Confirm the next follow-up · Open · Assigned to you",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-hardship-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c983b7113f0e1209379fded9466910446271c462d4806d2e5cd268f406125473",
+    "alt": "During-assignment check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-reintegration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae83ead864ee301ea8e391221fc430738a2c91672e775b20f186ae8e37593ab1",
+    "alt": "Ongoing reintegration",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-counselor-removed-membership-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check the plan after the case manager removes your sharing access": 2
+    },
+    "guide_phases": {
+      "Check the plan after the case manager removes your sharing access": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd69eea6f860595ad282dc61702662ae7fe8a012de0b8a12156b4d3b37bc3c88",
+    "alt": "Shared care plans",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Read an explicitly shared plan and your coordination task",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 1,
+      "Read an explicitly shared plan and your coordination task": 1,
+      "Check the plan after the case manager removes your sharing access": 1
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "entry"
+      ],
+      "Read an explicitly shared plan and your coordination task": [
+        "entry"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 2
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d70982a05378ea9d8717411c4b4583cfe3adabbc0c720a833e30de3c21daff5c",
+    "alt": "← Clinical history",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 3,
+      "Check the plan after the case manager removes your sharing access": 3
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "action"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-shared-goal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "badc35376a9bc192be1dbf6474c0dde6a24a6e3e5632ac8d0bb913e71a527e06",
+    "alt": "Demo coordination check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 2
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-tasks-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9467b1e87dbfa87b911d640e94350761108abfdd3a6fa552e21a2199f4d4b35",
+    "alt": "Coordination tasks",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 3
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-assigned-task-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87b37f57841a1ac774adb22ebb5954b2c141df2c2c7888577718b2d713383328",
+    "alt": "Confirm the next follow-up · Open · Assigned to you",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-hardship-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c983b7113f0e1209379fded9466910446271c462d4806d2e5cd268f406125473",
+    "alt": "During-assignment check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-reintegration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae83ead864ee301ea8e391221fc430738a2c91672e775b20f186ae8e37593ab1",
+    "alt": "Ongoing reintegration",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-removed-membership-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check the plan after the case manager removes your sharing access": 2
+    },
+    "guide_phases": {
+      "Check the plan after the case manager removes your sharing access": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fd69eea6f860595ad282dc61702662ae7fe8a012de0b8a12156b4d3b37bc3c88",
+    "alt": "Shared care plans",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Read an explicitly shared plan and your coordination task",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 1,
+      "Read an explicitly shared plan and your coordination task": 1,
+      "Check the plan after the case manager removes your sharing access": 1
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "entry"
+      ],
+      "Read an explicitly shared plan and your coordination task": [
+        "entry"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-empty-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 2
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-clinical-history-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d70982a05378ea9d8717411c4b4583cfe3adabbc0c720a833e30de3c21daff5c",
+    "alt": "← Clinical history",
+    "guide_features": [
+      "Check Shared care plans when a plan has yet to be shared",
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check Shared care plans when a plan has yet to be shared": 3,
+      "Check the plan after the case manager removes your sharing access": 3
+    },
+    "guide_phases": {
+      "Check Shared care plans when a plan has yet to be shared": [
+        "action"
+      ],
+      "Check the plan after the case manager removes your sharing access": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-shared-goal-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "badc35376a9bc192be1dbf6474c0dde6a24a6e3e5632ac8d0bb913e71a527e06",
+    "alt": "Demo coordination check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 2
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-tasks-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9467b1e87dbfa87b911d640e94350761108abfdd3a6fa552e21a2199f4d4b35",
+    "alt": "Coordination tasks",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 3
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-assigned-task-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "87b37f57841a1ac774adb22ebb5954b2c141df2c2c7888577718b2d713383328",
+    "alt": "Confirm the next follow-up · Open · Assigned to you",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-hardship-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c983b7113f0e1209379fded9466910446271c462d4806d2e5cd268f406125473",
+    "alt": "During-assignment check-in",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-reintegration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ae83ead864ee301ea8e391221fc430738a2c91672e775b20f186ae8e37593ab1",
+    "alt": "Ongoing reintegration",
+    "guide_features": [
+      "Read an explicitly shared plan and your coordination task"
+    ],
+    "guide_steps": {
+      "Read an explicitly shared plan and your coordination task": 0
+    },
+    "guide_phases": {
+      "Read an explicitly shared plan and your coordination task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-ihc-professional-removed-membership-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f9b71a995dc27980a7fc323d304b109dc8fa0d17a2969a5b7a564298fdfaa89",
+    "alt": "There are no care plans shared with you for this client.",
+    "guide_features": [
+      "Check the plan after the case manager removes your sharing access"
+    ],
+    "guide_steps": {
+      "Check the plan after the case manager removes your sharing access": 2
+    },
+    "guide_phases": {
+      "Check the plan after the case manager removes your sharing access": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-generic-not-found-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab3a8e118fbf1c8d07e38d60a0ddd0bc4747c315d7223d98450d9195ebf5d08c",
+    "alt": "PAGE NOT FOUND",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 1
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-generic-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 2
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-back-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 3
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-generic-not-found-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab3a8e118fbf1c8d07e38d60a0ddd0bc4747c315d7223d98450d9195ebf5d08c",
+    "alt": "PAGE NOT FOUND",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 1
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-generic-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 2
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-back-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 3
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-generic-not-found-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab3a8e118fbf1c8d07e38d60a0ddd0bc4747c315d7223d98450d9195ebf5d08c",
+    "alt": "PAGE NOT FOUND",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 1
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-generic-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 2
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-back-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 3
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-generic-not-found-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ab3a8e118fbf1c8d07e38d60a0ddd0bc4747c315d7223d98450d9195ebf5d08c",
+    "alt": "PAGE NOT FOUND",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 1
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-generic-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 2
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-back-home-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/clients/[clientId]/shared-care-plan",
+    "guide_routes": [
+      "/professional/clients/[clientId]/shared-care-plan"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable"
+    ],
+    "guide_steps": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": 3
+    },
+    "guide_phases": {
+      "Recognize when a confirmed specialty appointment leaves shared care plans unavailable": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 1
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-no-show-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6483a3fdf73f90a8147a599f1cadaec12cc920a90bcd125b1633f41506293d86",
+    "alt": "Booking: confirmed · Current outcome: no show",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 2
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-specialty-chart-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e9c4741f8bd8f8e3acece4c2d1a5c4f926f9017cc1f4a93189c7a9082ab18cb6",
+    "alt": "Open neurological exam",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 3
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-back-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "neurologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Neurologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1a95843b265f4eb86258e2d2f26ce58ecc58ed735b27bc44440aa13cce06c02",
+    "alt": "Back to My schedule",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 0
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-sponsor-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 1
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-sponsor-professional-no-show-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6483a3fdf73f90a8147a599f1cadaec12cc920a90bcd125b1633f41506293d86",
+    "alt": "Booking: confirmed · Current outcome: no show",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 2
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-sponsor-professional-specialty-chart-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "cd894dabf84ef1db4392bc95aab2b660dace90530115532796793f7874fd0e84",
+    "alt": "Open nutrition chart",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 3
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-sponsor-professional-back-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "dietitian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Registered nutritionist-dietitian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1a95843b265f4eb86258e2d2f26ce58ecc58ed735b27bc44440aa13cce06c02",
+    "alt": "Back to My schedule",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 0
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-sponsor-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 1
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-sponsor-professional-no-show-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bbe2c82c1ba9ac1edd75d13829af1adf263ae0c636aa86166afad1c4788ce6c6",
+    "alt": "Booking: confirmed · Current outcome: no show",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 2
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-sponsor-professional-specialty-chart-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ee7d312131eae321e047a08f691a2108165ed367ce60a8b04b096507da166ebc",
+    "alt": "Open acupuncture chart",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 3
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-sponsor-professional-back-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "acupuncturist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Medical acupuncturist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1a95843b265f4eb86258e2d2f26ce58ecc58ed735b27bc44440aa13cce06c02",
+    "alt": "Back to My schedule",
+    "guide_features": [
+      "Review a sponsored specialty no-show and its chart entry"
+    ],
+    "guide_steps": {
+      "Review a sponsored specialty no-show and its chart entry": 0
+    },
+    "guide_phases": {
+      "Review a sponsored specialty no-show and its chart entry": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-header-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8e842b0727c250c355412c650f79144a4826ec028a5d6c9635b5e9d19747ae64",
+    "alt": "Consultations to attest",
+    "guide_features": [
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show"
+    ],
+    "guide_steps": {
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show": 1
+    },
+    "guide_phases": {
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-access-alert-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c2716d3fe0b04fbf168be03fd2c5508e9d1932642a1f5032fc9dcdc3ed78e588",
+    "alt": "Current encounter access could not be verified. Sign in again or contact the clinic administrator.",
+    "guide_features": [
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show"
+    ],
+    "guide_steps": {
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show": 2
+    },
+    "guide_phases": {
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-back-schedule-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/encounters",
+    "guide_routes": [
+      "/professional/encounters"
+    ],
+    "persona": "lifestyle-medicine-physician",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Lifestyle medicine physician, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b1a95843b265f4eb86258e2d2f26ce58ecc58ed735b27bc44440aa13cce06c02",
+    "alt": "Back to My schedule",
+    "guide_features": [
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show"
+    ],
+    "guide_steps": {
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show": 3
+    },
+    "guide_phases": {
+      "Recognize unavailable encounter access after a sponsored lifestyle medicine no-show": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-staff-no-show-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2a692a2f378637afed056692ced86482bf3615ddd425d8e7d44b21a5dfb0b952",
+    "alt": "Record no-show",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 1
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-staff-benefit-choices-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "40d6f6b7ac08e0be29d1f94b29acf57ba5893fed45da584dceb3ee0476fab713",
+    "alt": "Benefit decision",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 2
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-staff-benefit-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "32a54a9472aff9193ffe8e4184e526e3207fe0f9d3e4b3c31322855d6a783c46",
+    "alt": "Save benefit decision",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 3
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-staff-benefit-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f94223841168450f20f4a94dd8364e6c2eb3d31802ddf88ff37a1f819e27c328",
+    "alt": "Unexcused. The sponsored visit was counted.",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 0
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-staff-benefit-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b7e01f25702971f53e24289e08681766f778e85a683eb3cbdee91616eaae65d9",
+    "alt": "Sponsored benefit review",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 0
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-staff-benefit-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5ce7f14540bd1a6c3455defce95663d985a66f8167e4f0333b1601919f60daf",
+    "alt": "Unexcused. The sponsored visit was counted.",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 0
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-dietitian-sponsor-staff-benefit-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5ce7f14540bd1a6c3455defce95663d985a66f8167e4f0333b1601919f60daf",
+    "alt": "Unexcused. The sponsored visit was counted.",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 0
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-sponsor-staff-benefit-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5ce7f14540bd1a6c3455defce95663d985a66f8167e4f0333b1601919f60daf",
+    "alt": "Unexcused. The sponsored visit was counted.",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 0
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-staff-benefit-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/encounters",
+    "guide_routes": [
+      "/staff/encounters"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f5ce7f14540bd1a6c3455defce95663d985a66f8167e4f0333b1601919f60daf",
+    "alt": "Unexcused. The sponsored visit was counted.",
+    "guide_features": [
+      "Record and count an unexcused sponsored specialty no-show"
+    ],
+    "guide_steps": {
+      "Record and count an unexcused sponsored specialty no-show": 0
+    },
+    "guide_phases": {
+      "Record and count an unexcused sponsored specialty no-show": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]
