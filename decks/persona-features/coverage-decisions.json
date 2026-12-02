@@ -18482,6 +18482,120 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e76d885821728ebebde2",
+          "route": "/professional/appointments/[appointmentId]/notes",
+          "feature": "Save draft — Session notes",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/notes",
+        "feature": "Start and save a private institutional SOAP draft",
+        "variant": "action"
+      },
+      "reason": "The verified institutional SOAP path uses Save current draft, preserves the note on reload and retains the current-appointment version."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "70cfa98c0f4c78d404c0",
+          "route": "/professional/appointments/[appointmentId]/institutional-profile",
+          "feature": "Review an institutional client profile",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/institutional-profile",
+        "feature": "Review the institutional profile for the assigned visit",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f09f1c962fc9d3c6326a",
+          "route": "/professional/appointments/[appointmentId]/institutional-profile",
+          "feature": "Save profile for this visit — Review an institutional client profile",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/institutional-profile",
+        "feature": "Save the institutional profile for this visit",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "55d07f36f4d347828c69",
+          "route": "/professional/appointments/[appointmentId]/institutional-profile",
+          "feature": "Download intake PDF — Review an institutional client profile",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/institutional-profile",
+        "feature": "Download an available institutional intake PDF",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f9325c5c720dfb8be8de",
+          "route": "/professional/appointments/[appointmentId]/institutional-code",
+          "feature": "Protected client code",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/institutional-code",
+        "feature": "Open the protected client code workspace",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "832d657121f238977a0b",
+          "route": "/professional/appointments/[appointmentId]/institutional-code",
+          "feature": "Record client code — Protected client code",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/institutional-code",
+        "feature": "Record the protected code for the served institutional visit",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

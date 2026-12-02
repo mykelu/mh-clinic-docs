@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,828 / 1,959 checked task paths (93.3%)**, 7,469 reviewed images and 131 pending Clinic candidates. Use the [1,828-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,835 / 1,960 checked task paths (93.6%)**, 7,488 reviewed images and 125 pending Clinic candidates. Use the [1,835-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -261,6 +261,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-239](#f-239) | The clinician sees the same declined status after withdrawal and initial decline | Observed workflow · Verified in GCP QA | Medium |
 | [F-240](#f-240) | A served couples chart can still require current signature verification | Observed workflow · Verified in GCP QA | Medium |
 | [F-241](#f-241) | The shared group narrative and each participant’s signed addendum have different views | Observed workflow · Verified in GCP QA | Medium |
+| [F-242](#f-242) | Institutional profile save creates a snapshot for the selected visit | Observed workflow · Verified in GCP QA | Medium |
+| [F-243](#f-243) | The counselor must refresh the institutional intake attachment status | Observed workflow · Verified in GCP QA | Medium |
+| [F-244](#f-244) | Institutional intake has separate attachment and structured records | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -484,7 +487,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 131 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 125 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3155,6 +3158,42 @@ Reader or process impact. A learner following a general group-chart guide may se
 Suggested next action. Keep the intended participant and the scope of the addendum visible beside the individual-chart links, and teach the separate shared-chart entry.
 
 [Reviewed screenshot](assets/screenshots/short-guides/signed-couples-charts-counselor-first-addendum-only-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/signed-couples-charts-counselor-second-addendum-only-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-couples-chart-signature-and-addenda).
+
+### F-242
+
+**Institutional profile save creates a snapshot for the selected visit** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The assigned counselor selected Save profile for this visit. Reloading the same appointment displayed the checked category below Last recorded for this visit. A separate coordinator session could not open the same protected profile.
+
+Reader or process impact. A counselor may expect the save to update the whole client record, or ask a coordinator to check a snapshot the coordinator cannot open.
+
+Suggested next action. Keep the visit scope beside the saved snapshot and describe the permitted handoff when someone without clinical access needs to confirm completion.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-profile-files-and-code-profile-save-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-profile-files-and-code-profile-retained-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code).
+
+### F-243
+
+**The counselor must refresh the institutional intake attachment status** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked counselor saw the pending safety-check notice and no download action. After approval and Refresh file status, the counselor downloaded the exact PDF. After the client withdrew it, refreshing showed the withdrawal notice and the download action was absent.
+
+Reader or process impact. A counselor who leaves the profile open may rely on the previously displayed status.
+
+Suggested next action. Consider refreshing the visible state when the file changes, or show when the status was last checked beside Refresh file status.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-profile-files-and-code-refresh-file-status-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-profile-files-and-code-pdf-withdrawn-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code).
+
+### F-244
+
+**Institutional intake has separate attachment and structured records** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The intake attachment says that the PDF is supporting material and structured intake and consent are recorded separately. The checked upload and exact download did not create a structured intake submission.
+
+Reader or process impact. A visible PDF can be mistaken for completion of structured intake or consent.
+
+Suggested next action. Keep each item’s status near the preparation handoff so counselors can tell which parts remain outstanding.
+
+[Reviewed screenshot](assets/screenshots/short-guides/institutional-profile-files-and-code-intake-separate-record-message-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/institutional-profile-files-and-code-download-intake-pdf-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code).
 
 ## 4. Record findings during every remaining walkthrough
 

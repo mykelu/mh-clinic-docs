@@ -216013,5 +216013,587 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-profile-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a37981456bdcdb84d65e3a9b80e660c850384aab8c8a861b2db830f1ea364b5a",
+    "alt": "Institutional profile",
+    "guide_features": [
+      "Review the institutional profile for the assigned visit"
+    ],
+    "guide_steps": {
+      "Review the institutional profile for the assigned visit": 1
+    },
+    "guide_phases": {
+      "Review the institutional profile for the assigned visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-profile-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-code",
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7e6c89636091181cc1d06838499d38f267ad71dbcb2255abc3004ea1afa16576",
+    "alt": "Institutional profile",
+    "guide_features": [
+      "Review the institutional profile for the assigned visit",
+      "Save the institutional profile for this visit",
+      "Open the protected client code workspace"
+    ],
+    "guide_steps": {
+      "Review the institutional profile for the assigned visit": 2,
+      "Save the institutional profile for this visit": 1,
+      "Open the protected client code workspace": 1
+    },
+    "guide_phases": {
+      "Review the institutional profile for the assigned visit": [
+        "form"
+      ],
+      "Save the institutional profile for this visit": [
+        "entry"
+      ],
+      "Open the protected client code workspace": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-profile-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ec7aeb80e4e0a1b8f02d85c999526940e99b6743b9e59aa3d185a94398d461de",
+    "alt": "Last recorded for this visit",
+    "guide_features": [
+      "Review the institutional profile for the assigned visit",
+      "Save the institutional profile for this visit"
+    ],
+    "guide_steps": {
+      "Review the institutional profile for the assigned visit": 3,
+      "Save the institutional profile for this visit": 0
+    },
+    "guide_phases": {
+      "Review the institutional profile for the assigned visit": [
+        "action",
+        "result"
+      ],
+      "Save the institutional profile for this visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-years-service-field-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6aefede3df536293623b21f76777944cfa84cc1ace5a264ae10d831646e47ab3",
+    "alt": "Years of service",
+    "guide_features": [
+      "Save the institutional profile for this visit"
+    ],
+    "guide_steps": {
+      "Save the institutional profile for this visit": 2
+    },
+    "guide_phases": {
+      "Save the institutional profile for this visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-profile-save-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a2bd56dfda2c72742fd2e97a51752202920b3533486c94a7457e183aecc7c2ca",
+    "alt": "Save profile for this visit",
+    "guide_features": [
+      "Save the institutional profile for this visit"
+    ],
+    "guide_steps": {
+      "Save the institutional profile for this visit": 3
+    },
+    "guide_phases": {
+      "Save the institutional profile for this visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-profile-value-retained-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4cffae63e8a477d9ab1f70373282b6d961e0bcbd5ec7284fb73abacaeb211a73",
+    "alt": "Exactly five years",
+    "guide_features": [
+      "Save the institutional profile for this visit"
+    ],
+    "guide_steps": {
+      "Save the institutional profile for this visit": 0
+    },
+    "guide_phases": {
+      "Save the institutional profile for this visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-intake-attachment-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "627c8e3fd0a4ec4cfa63844937c920489162459647cb0e01539c35a9e9b2a011",
+    "alt": "Institutional intake attachment",
+    "guide_features": [
+      "Check an institutional intake PDF during the safety check",
+      "Download an available institutional intake PDF",
+      "Check a withdrawn institutional intake PDF"
+    ],
+    "guide_steps": {
+      "Check an institutional intake PDF during the safety check": 1,
+      "Download an available institutional intake PDF": 1,
+      "Check a withdrawn institutional intake PDF": 1
+    },
+    "guide_phases": {
+      "Check an institutional intake PDF during the safety check": [
+        "entry"
+      ],
+      "Download an available institutional intake PDF": [
+        "entry"
+      ],
+      "Check a withdrawn institutional intake PDF": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-pdf-safety-check-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f3be350a34e0611221b26f7d6fe8d28f310aa1ca3c14eb2c033a06b8d4167a11",
+    "alt": "The PDF is undergoing a file safety check.",
+    "guide_features": [
+      "Check an institutional intake PDF during the safety check"
+    ],
+    "guide_steps": {
+      "Check an institutional intake PDF during the safety check": 2
+    },
+    "guide_phases": {
+      "Check an institutional intake PDF during the safety check": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-refresh-file-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f1af17afdb5865eb1b1a5b81b2dc415d6e2cdd7ed8ae84d48ee00ab83108a0ba",
+    "alt": "Refresh file status",
+    "guide_features": [
+      "Check an institutional intake PDF during the safety check",
+      "Check a withdrawn institutional intake PDF"
+    ],
+    "guide_steps": {
+      "Check an institutional intake PDF during the safety check": 3,
+      "Check a withdrawn institutional intake PDF": 2
+    },
+    "guide_phases": {
+      "Check an institutional intake PDF during the safety check": [
+        "action"
+      ],
+      "Check a withdrawn institutional intake PDF": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-pdf-ready-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6100630ecab19d48cb54dd36f51b9e632ea48439089a73b9540972f7d09444d8",
+    "alt": "The PDF is ready to download.",
+    "guide_features": [
+      "Check an institutional intake PDF during the safety check",
+      "Download an available institutional intake PDF"
+    ],
+    "guide_steps": {
+      "Check an institutional intake PDF during the safety check": 0,
+      "Download an available institutional intake PDF": 2
+    },
+    "guide_phases": {
+      "Check an institutional intake PDF during the safety check": [
+        "result"
+      ],
+      "Download an available institutional intake PDF": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-intake-separate-record-message-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ef0ed05073829a8e5faeeb738ecec301a10682c2eda48cb214fefb777b1411f1",
+    "alt": "This PDF is supporting material. Structured intake and consent are recorded separately.",
+    "guide_features": [
+      "Check an institutional intake PDF during the safety check",
+      "Download an available institutional intake PDF"
+    ],
+    "guide_steps": {
+      "Check an institutional intake PDF during the safety check": 0,
+      "Download an available institutional intake PDF": 0
+    },
+    "guide_phases": {
+      "Check an institutional intake PDF during the safety check": [
+        "form"
+      ],
+      "Download an available institutional intake PDF": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-download-intake-pdf-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "9b73df703e63f83c4cc7269172615108741c55e4bd7c6b380bd7dc65debf6c89",
+    "alt": "Download intake PDF",
+    "guide_features": [
+      "Download an available institutional intake PDF"
+    ],
+    "guide_steps": {
+      "Download an available institutional intake PDF": 3
+    },
+    "guide_phases": {
+      "Download an available institutional intake PDF": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-pdf-withdrawn-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c5b51c3c3a313d815421a65a269e0792d45086d0bee20547e5ffa5210b2124f9",
+    "alt": "This PDF has been withdrawn.",
+    "guide_features": [
+      "Check a withdrawn institutional intake PDF"
+    ],
+    "guide_steps": {
+      "Check a withdrawn institutional intake PDF": 3
+    },
+    "guide_phases": {
+      "Check a withdrawn institutional intake PDF": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-code-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-code"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "169a73e6108163c78340eb75f618793ce13db14d7816199480f042d6b6d536c1",
+    "alt": "Protected client code",
+    "guide_features": [
+      "Open the protected client code workspace"
+    ],
+    "guide_steps": {
+      "Open the protected client code workspace": 2
+    },
+    "guide_phases": {
+      "Open the protected client code workspace": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-code-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-code",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-code"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "05bf9762d4a70bab82e0d7616f58087d000fe80ec305d154ff4551d86ab57556",
+    "alt": "Protected client code",
+    "guide_features": [
+      "Open the protected client code workspace",
+      "Record the protected code for the served institutional visit"
+    ],
+    "guide_steps": {
+      "Open the protected client code workspace": 3,
+      "Record the protected code for the served institutional visit": 1
+    },
+    "guide_phases": {
+      "Open the protected client code workspace": [
+        "action",
+        "result"
+      ],
+      "Record the protected code for the served institutional visit": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-reviewed-source-label-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-code",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-code"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1434312d3ee2ae613bcf600fc74b9b8200dcf7fbe25223dda82e218935634383",
+    "alt": "Reviewed source",
+    "guide_features": [
+      "Record the protected code for the served institutional visit"
+    ],
+    "guide_steps": {
+      "Record the protected code for the served institutional visit": 2
+    },
+    "guide_phases": {
+      "Record the protected code for the served institutional visit": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-record-protected-code-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-code",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-code"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2e3d48ddad1fb0c1b9098a8ef385ab5ff627b3d9eb86855b31e487dbab441287",
+    "alt": "Record client code",
+    "guide_features": [
+      "Record the protected code for the served institutional visit"
+    ],
+    "guide_steps": {
+      "Record the protected code for the served institutional visit": 3
+    },
+    "guide_phases": {
+      "Record the protected code for the served institutional visit": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-protected-code-recorded-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-code",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-code"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c73d9c950a32e29d35bda4983d5084a0a61509076fc90a18ae5b986bb29a6301",
+    "alt": "Client code recorded.",
+    "guide_features": [
+      "Record the protected code for the served institutional visit"
+    ],
+    "guide_steps": {
+      "Record the protected code for the served institutional visit": 0
+    },
+    "guide_phases": {
+      "Record the protected code for the served institutional visit": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/institutional-profile-files-and-code-reviewed-confirmation-copy-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-code",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-code"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b87f458c08efc0176d14e7628ee9cda7be19aca11d1f512f8d41a61c9f3fd875",
+    "alt": "I reviewed this source and confirmed these details for this client.",
+    "guide_features": [
+      "Record the protected code for the served institutional visit"
+    ],
+    "guide_steps": {
+      "Record the protected code for the served institutional visit": 0
+    },
+    "guide_phases": {
+      "Record the protected code for the served institutional visit": [
+        "form"
+      ]
+    },
+    "layout": "wide"
   }
 ]

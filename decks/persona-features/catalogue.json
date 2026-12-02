@@ -83390,6 +83390,238 @@
         "Signed revision 1",
         "Synthetic first participant addendum."
       ]
+    },
+    {
+      "key": "institutional-profile-files-and-code-visual-guide-1832",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/institutional-profile",
+      "feature": "Review the institutional profile for the assigned visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Institutional profile from Session notes",
+        "Locate the appointment profile",
+        "Find Last recorded for this visit"
+      ],
+      "steps": [
+        "Check that Session notes belongs to the intended institutional visit, then select Institutional profile.",
+        "Use the profile section to review the information for this visit. Check the field labels before making changes.",
+        "If a visit snapshot has been saved, check it under Last recorded for this visit."
+      ],
+      "result": "The assigned institutional counselor opened the exact appointment profile and could review its visit snapshot after a save.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor was assigned to the exact institutional appointment.",
+      "ui_labels": [
+        "Institutional profile",
+        "Last recorded for this visit"
+      ]
+    },
+    {
+      "key": "institutional-profile-files-and-code-visual-guide-1833",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/institutional-profile",
+      "feature": "Save the institutional profile for this visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the assigned Institutional profile",
+        "Review Years of service and other applicable fields",
+        "Select Save profile for this visit"
+      ],
+      "steps": [
+        "Confirm the intended appointment and review the profile values with an approved source.",
+        "Use the category that matches the reviewed information. The synthetic check used exactly five years.",
+        "Reopen the same appointment profile and look for Last recorded for this visit."
+      ],
+      "result": "The checked entry reopened as Exactly five years in Last recorded for this visit.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor was assigned to the exact institutional appointment.",
+      "ui_labels": [
+        "Institutional profile",
+        "Years of service",
+        "Save profile for this visit",
+        "Exactly five years"
+      ]
+    },
+    {
+      "key": "institutional-profile-files-and-code-visual-guide-1834",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/institutional-profile",
+      "feature": "Check an institutional intake PDF during the safety check",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Institutional intake attachment",
+        "Read the safety-check status",
+        "Select Refresh file status"
+      ],
+      "steps": [
+        "In the intended Institutional profile, find Institutional intake attachment.",
+        "When the status says that the PDF is undergoing a file safety check, wait for processing.",
+        "Check the current outcome after refreshing. Wait if the safety check is still in progress."
+      ],
+      "result": "When the PDF was under review, the download action was absent. In the checked example, it appeared after the file passed the safety check and the counselor refreshed.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor was assigned to the exact institutional appointment.",
+      "ui_labels": [
+        "Institutional intake attachment",
+        "The PDF is undergoing a file safety check.",
+        "Refresh file status",
+        "The PDF is ready to download."
+      ]
+    },
+    {
+      "key": "institutional-profile-files-and-code-visual-guide-1835",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/institutional-profile",
+      "feature": "Download an available institutional intake PDF",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Institutional intake attachment",
+        "Confirm the PDF is ready",
+        "Select Download intake PDF"
+      ],
+      "steps": [
+        "Confirm that the attachment belongs to the intended appointment.",
+        "Look for The PDF is ready to download. Refresh file status if the information may have changed.",
+        "Check your browser downloads for institutional-intake.pdf. Follow your clinic’s handling rules for downloaded records."
+      ],
+      "result": "The browser downloaded the checked appointment’s exact PDF as institutional-intake.pdf. The separate structured intake remained unsubmitted.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor was assigned to the exact institutional appointment.",
+      "ui_labels": [
+        "Institutional intake attachment",
+        "The PDF is ready to download.",
+        "Download intake PDF"
+      ]
+    },
+    {
+      "key": "institutional-profile-files-and-code-visual-guide-1836",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/institutional-profile",
+      "feature": "Check a withdrawn institutional intake PDF",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Institutional intake attachment",
+        "Select Refresh file status",
+        "Read the withdrawal notice"
+      ],
+      "steps": [
+        "Confirm you are in the intended appointment profile.",
+        "Refresh before relying on a previously displayed download status.",
+        "If you see This PDF has been withdrawn, follow your clinic’s handoff for missing intake material."
+      ],
+      "result": "After the client withdrew the attachment, refreshing displayed This PDF has been withdrawn. The download action was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor was assigned to the exact institutional appointment.",
+      "ui_labels": [
+        "Institutional intake attachment",
+        "Refresh file status",
+        "This PDF has been withdrawn."
+      ]
+    },
+    {
+      "key": "institutional-profile-files-and-code-visual-guide-1837",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/institutional-code",
+      "feature": "Open the protected client code workspace",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Institutional profile for the intended visit",
+        "Select Protected client code",
+        "Confirm the Protected client code heading"
+      ],
+      "steps": [
+        "Use the appointment’s Institutional profile.",
+        "Check the client and the served appointment before opening the protected workspace.",
+        "Review any existing record only in the permitted workspace. Use the separate recording guide if a code is required."
+      ],
+      "result": "The assigned counselor reached the protected code workspace from the appointment profile. Access to the code remained restricted.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked assigned counselor had a served appointment. The initials, birth date and code are omitted from the illustrations.",
+      "ui_labels": [
+        "Institutional profile",
+        "Protected client code"
+      ]
+    },
+    {
+      "key": "institutional-profile-files-and-code-visual-guide-1838",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/institutional-code",
+      "feature": "Record the protected code for the served institutional visit",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Protected client code",
+        "Select Reviewed source and confirm the details",
+        "Select Record client code"
+      ],
+      "steps": [
+        "Confirm the intended client and served appointment. Obtain the initials and birth date from a clinic-approved source.",
+        "Enter the verified details, select the reviewed source and confirm that you checked it for this client.",
+        "Look for Client code recorded. Reopen the same protected record if you need to verify the saved code."
+      ],
+      "result": "The checked workspace displayed Client code recorded. The same protected record showed the exact saved code after reload.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked assigned counselor had a served appointment. The initials, birth date and code are omitted from the illustrations.",
+      "ui_labels": [
+        "Protected client code",
+        "Reviewed source",
+        "Record client code",
+        "Client code recorded."
+      ]
     }
   ],
   "revised": "2 December 2026"

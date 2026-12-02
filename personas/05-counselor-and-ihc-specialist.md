@@ -117,6 +117,19 @@ Check the intended couples roster and your care assignment for both participants
 - Institutional counselor · [Sign the couples group chart after the served attestation](../decks/persona-features/1830-ihc-professional-sign-the-couples-group-chart-after-the-served-attestation.md)
 - Institutional counselor · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1831-ihc-professional-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
 
+### Checked institutional profile, intake PDF and client code
+
+Open the exact institutional appointment. The profile saves a snapshot for that visit. The intake PDF has its own availability states, and the protected code requires the separate served-visit path.
+
+- Institutional counselor · [Review the institutional profile for the assigned visit](../decks/persona-features/1832-ihc-professional-review-the-institutional-profile-for-the-assigned-visit.md)
+- Institutional counselor · [Save the institutional profile for this visit](../decks/persona-features/1833-ihc-professional-save-the-institutional-profile-for-this-visit.md)
+- Institutional counselor · [Check an institutional intake PDF during the safety check](../decks/persona-features/1834-ihc-professional-check-an-institutional-intake-pdf-during-the-safety-check.md)
+- Institutional counselor · [Download an available institutional intake PDF](../decks/persona-features/1835-ihc-professional-download-an-available-institutional-intake-pdf.md)
+- Institutional counselor · [Check a withdrawn institutional intake PDF](../decks/persona-features/1836-ihc-professional-check-a-withdrawn-institutional-intake-pdf.md)
+- Institutional counselor · [Open the protected client code workspace](../decks/persona-features/1837-ihc-professional-open-the-protected-client-code-workspace.md)
+- Institutional counselor · [Record the protected code for the served institutional visit](../decks/persona-features/1838-ihc-professional-record-the-protected-code-for-the-served-institutional-visit.md)
+- Institutional counselor · [Start and save a private institutional SOAP draft](../decks/persona-features/1511-ihc-professional-start-and-save-a-private-institutional-soap-draft.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

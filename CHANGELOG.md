@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Institutional profile, intake PDF and protected code
+
+- Added 7 checked guides for institutional profile review and save, three intake PDF availability states and the protected client code workspace.
+- Linked the overlapping institutional session-note draft action to the existing checked SOAP guide.
+- Coverage is 1,835 of 1,960 checked paths, with 125 pending. The findings register contains 244 entries.
+
 ## 2 December 2026: Signed couples charts and individual addenda
 
 - Added 10 checked guides covering couples chart signatures and the separate participant addenda.

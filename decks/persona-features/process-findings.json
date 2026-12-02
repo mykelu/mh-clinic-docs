@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 131 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 125 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2411,6 +2411,36 @@
       "impact": "A learner following a general group-chart guide may search the individual history for shared notes or accidentally include the other participant’s details in their own addendum.",
       "suggested_next_action": "Keep the intended participant and the scope of the addendum visible beside the individual-chart links, and teach the separate shared-chart entry.",
       "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-couples-chart-signature-and-addenda"
+    },
+    {
+      "id": "F-242",
+      "category": "Institutional profile save creates a snapshot for the selected visit",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The assigned counselor selected Save profile for this visit. Reloading the same appointment displayed the checked category below Last recorded for this visit. A separate coordinator session could not open the same protected profile.",
+      "impact": "A counselor may expect the save to update the whole client record, or ask a coordinator to check a snapshot the coordinator cannot open.",
+      "suggested_next_action": "Keep the visit scope beside the saved snapshot and describe the permitted handoff when someone without clinical access needs to confirm completion.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code"
+    },
+    {
+      "id": "F-243",
+      "category": "The counselor must refresh the institutional intake attachment status",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked counselor saw the pending safety-check notice and no download action. After approval and Refresh file status, the counselor downloaded the exact PDF. After the client withdrew it, refreshing showed the withdrawal notice and the download action was absent.",
+      "impact": "A counselor who leaves the profile open may rely on the previously displayed status.",
+      "suggested_next_action": "Consider refreshing the visible state when the file changes, or show when the status was last checked beside Refresh file status.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code"
+    },
+    {
+      "id": "F-244",
+      "category": "Institutional intake has separate attachment and structured records",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The intake attachment says that the PDF is supporting material and structured intake and consent are recorded separately. The checked upload and exact download did not create a structured intake submission.",
+      "impact": "A visible PDF can be mistaken for completion of structured intake or consent.",
+      "suggested_next_action": "Keep each item’s status near the preparation handoff so counselors can tell which parts remain outstanding.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-profile-intake-pdf-and-client-code"
     }
   ]
 }
