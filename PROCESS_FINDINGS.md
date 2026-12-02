@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,480 / 1,886 checked task paths (78.5%)**, 6,306 reviewed images and 406 pending Clinic candidates. Use the [1,480-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,496 / 1,885 checked task paths (79.4%)**, 6,348 reviewed images and 389 pending Clinic candidates. Use the [1,496-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -170,6 +170,8 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-148](#f-148) | Independent certificate draft confirmation refers to sharing | Observed · Clinical Solutions and Engineering | Low |
 | [F-149](#f-149) | Full-width certificate status captures rendered with very small text | Fixed in guide · Documentation | Low |
 | [F-150](#f-150) | Certificate signing MFA link returned both checked accounts to My schedule | Observed · Identity and Clinical Solutions | Medium |
+| [F-151](#f-151) | Sandbox training setup gives a generic unavailable message on the operational installation | Verified installation boundary · Operations and Documentation | Low |
+| [F-152](#f-152) | Workspace previews require Platform Master access | Verified role boundary · Platform Solutions and Documentation | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -393,7 +395,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 406 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 389 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -1972,6 +1974,30 @@ Reader or process impact. The in-context link leaves the professional away from 
 Suggested next action. Route eligible accounts to actual MFA enrollment or show the precise prerequisite and supported recovery route. Give the professional a clear way to return to the exact unsigned certificate.
 
 [Coach appointment MFA link](assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-complete-signing-mfa-2026-12-02.png) · [Coach returned to My schedule](assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-coach-signing-handoff-destination-2026-12-02.png) · [Counselor Clinical history recovery](assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-counselor-history-signing-recovery-2026-12-02.png) · [Evidence](manuals/03-clinical-workflows-and-prescribing.md#checked-counselor-and-coach-appointment-certificate-paths).
+
+### F-151
+
+**Sandbox training setup gives a generic unavailable message on the operational installation** · Verified installation boundary · Operations and Documentation. Suggested priority Low.
+
+Observed. The checked Company administrator could open Company setup. The operational installation’s Sandbox training page showed This page isn’t available. The setup page requires a sandbox installation.
+
+Reader or process impact. Someone looking for the training setup may read the unavailable page as a missing Company administrator grant.
+
+Suggested next action. Point Company administrators to the approved training installation in onboarding and use its separate entry link where configured.
+
+[Unavailable result](assets/screenshots/short-guides/company-administrator-native-setup-navigation-training-unavailable-or-redirect-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access).
+
+### F-152
+
+**Workspace previews require Platform Master access** · Verified role boundary · Platform Solutions and Documentation. Suggested priority Low.
+
+Observed. The checked Company administrator could open Company setup. Preview staff workspaces showed This page isn’t available. The preview is scoped to Platform Master access.
+
+Reader or process impact. Company administrators who expect the preview can reach a generic unavailable page without finding who can provide the preview.
+
+Suggested next action. Document the Platform Master requirement in the navigation and provide the approved route to request or arrange a preview.
+
+[Unavailable result](assets/screenshots/short-guides/company-administrator-native-setup-navigation-workspace-preview-unavailable-or-redirect-2026-12-02.png) · [Evidence](manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access).
 
 ## 4. Record findings during every remaining walkthrough
 

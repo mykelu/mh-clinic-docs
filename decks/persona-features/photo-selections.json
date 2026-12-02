@@ -182238,5 +182238,1223 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-company-setup-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin",
+    "guide_routes": [
+      "/admin",
+      "/admin/training",
+      "/admin/workspace-preview"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7583aca9ba23689b2cb98afde08d1918117d01fb105c750cb7764e07c208b74f",
+    "alt": "Company setup",
+    "guide_features": [
+      "Choose the next administration task",
+      "Recognize when Sandbox training needs a separate installation",
+      "Recognize the Platform Master requirement for workspace previews"
+    ],
+    "guide_steps": {
+      "Choose the next administration task": 1,
+      "Recognize when Sandbox training needs a separate installation": 1,
+      "Recognize the Platform Master requirement for workspace previews": 1
+    },
+    "guide_phases": {
+      "Choose the next administration task": [
+        "entry"
+      ],
+      "Recognize when Sandbox training needs a separate installation": [
+        "entry"
+      ],
+      "Recognize the Platform Master requirement for workspace previews": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-company-setup-common-tasks-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin",
+    "guide_routes": [
+      "/admin"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "62bfb5c86da18ef4e877a32f7fefc4c60746868a9afc84599cdb214fe83f83d7",
+    "alt": "Common setup tasks",
+    "guide_features": [
+      "Choose the next administration task"
+    ],
+    "guide_steps": {
+      "Choose the next administration task": 2
+    },
+    "guide_phases": {
+      "Choose the next administration task": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-company-setup-onboard-task-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin",
+    "guide_routes": [
+      "/admin"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1860cbed10888b1930cd072077d746b6ffb3e43ec6fb7878a36baf301850a9e6",
+    "alt": "Onboard and activate a professional",
+    "guide_features": [
+      "Choose the next administration task"
+    ],
+    "guide_steps": {
+      "Choose the next administration task": 3
+    },
+    "guide_phases": {
+      "Choose the next administration task": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-organization-hub-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/[hub]",
+    "guide_routes": [
+      "/admin/hubs/[hub]"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "428616762da76026820bb2452cb0c2d4e97835385793c34cb679f343e7294c0c",
+    "alt": "Organization & brands",
+    "guide_features": [
+      "Find organization and brand administration tools"
+    ],
+    "guide_steps": {
+      "Find organization and brand administration tools": 1
+    },
+    "guide_phases": {
+      "Find organization and brand administration tools": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-organization-hub-organization-tool-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/[hub]",
+    "guide_routes": [
+      "/admin/hubs/[hub]",
+      "/admin/organization-structure"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "11163baeec37e4888b79f6d08fe15c89b77c1ea100a20c52f5a6e4b26f1b7307",
+    "alt": "Organization structure",
+    "guide_features": [
+      "Find organization and brand administration tools",
+      "Locate child branch setup in Organization structure"
+    ],
+    "guide_steps": {
+      "Find organization and brand administration tools": 2,
+      "Locate child branch setup in Organization structure": 1
+    },
+    "guide_phases": {
+      "Find organization and brand administration tools": [
+        "form"
+      ],
+      "Locate child branch setup in Organization structure": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-organization-hub-landing-pages-tool-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/hubs/[hub]",
+    "guide_routes": [
+      "/admin/hubs/[hub]",
+      "/admin/landing-pages"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "62e7fce511c9c758bbc2038fd45906fbf868833788dbf54917b719355e4d1b76",
+    "alt": "Landing pages and domains",
+    "guide_features": [
+      "Find organization and brand administration tools",
+      "Find landing-page settings and read the domain scope"
+    ],
+    "guide_steps": {
+      "Find organization and brand administration tools": 3,
+      "Find landing-page settings and read the domain scope": 1
+    },
+    "guide_phases": {
+      "Find organization and brand administration tools": [
+        "action"
+      ],
+      "Find landing-page settings and read the domain scope": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-configuration-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aa7497edae69addd7374b54be6e9801ab83ccd251e910f6cf3740f4e2fbebd04",
+    "alt": "Configuration and permissions",
+    "guide_features": [
+      "Find configuration settings and role permissions"
+    ],
+    "guide_steps": {
+      "Find configuration settings and role permissions": 1
+    },
+    "guide_phases": {
+      "Find configuration settings and role permissions": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-configuration-consult-catalog-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "584461279ecb94273d3c49ce70ea6bfd69d971b1881c5f55906c86243821101f",
+    "alt": "Consult reason catalog",
+    "guide_features": [
+      "Find configuration settings and role permissions"
+    ],
+    "guide_steps": {
+      "Find configuration settings and role permissions": 2
+    },
+    "guide_phases": {
+      "Find configuration settings and role permissions": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-configuration-role-permissions-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration",
+    "guide_routes": [
+      "/admin/configuration"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4d690ca3f94319d729f857beff1b2df300ff2caea3c374f73a06b68f749b08a0",
+    "alt": "Role permissions",
+    "guide_features": [
+      "Find configuration settings and role permissions"
+    ],
+    "guide_steps": {
+      "Find configuration settings and role permissions": 3
+    },
+    "guide_phases": {
+      "Find configuration settings and role permissions": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-consult-reason-catalog-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c5292512329ffcc4723b257c0191b4d4959716d99e62254fcf2898f0c93c63ea",
+    "alt": "Consult reason catalog",
+    "guide_features": [
+      "Open the Consult reason catalog and read its scope"
+    ],
+    "guide_steps": {
+      "Open the Consult reason catalog and read its scope": 1
+    },
+    "guide_phases": {
+      "Open the Consult reason catalog and read its scope": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-consult-reason-catalog-prior-note-impact-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0cc89020de099983c476ee57bee8b2e371bad306c34a1eab06f85102d470a0fd",
+    "alt": "Change which reasons clinicians can select in new notes. Retiring a reason keeps previous notes intact.",
+    "guide_features": [
+      "Open the Consult reason catalog and read its scope"
+    ],
+    "guide_steps": {
+      "Open the Consult reason catalog and read its scope": 2
+    },
+    "guide_phases": {
+      "Open the Consult reason catalog and read its scope": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-consult-reason-catalog-return-configuration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/clinical-catalog",
+    "guide_routes": [
+      "/admin/configuration/clinical-catalog"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7f84fa06bddab20b19ddd1d83b435972622f93e7be8ce103f3e975310a22e43b",
+    "alt": "Back to configuration",
+    "guide_features": [
+      "Open the Consult reason catalog and read its scope"
+    ],
+    "guide_steps": {
+      "Open the Consult reason catalog and read its scope": 3
+    },
+    "guide_phases": {
+      "Open the Consult reason catalog and read its scope": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-calendar-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-calendar-resources",
+    "guide_routes": [
+      "/admin/professional-calendar-resources"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "5ec27da5f336d8fdcaade0067f66fd02ab565535d624f00df481434140b14c99",
+    "alt": "Professional physical calendar",
+    "guide_features": [
+      "Find the registered identity review for physical calendars"
+    ],
+    "guide_steps": {
+      "Find the registered identity review for physical calendars": 1
+    },
+    "guide_phases": {
+      "Find the registered identity review for physical calendars": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-calendar-registered-identities-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-calendar-resources",
+    "guide_routes": [
+      "/admin/professional-calendar-resources"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bdf10f8536f4fa20170fa695112f3119d63149a0be7486ccd2d02fcd3175ccb5",
+    "alt": "Review exact registered identities",
+    "guide_features": [
+      "Find the registered identity review for physical calendars"
+    ],
+    "guide_steps": {
+      "Find the registered identity review for physical calendars": 2
+    },
+    "guide_phases": {
+      "Find the registered identity review for physical calendars": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-calendar-return-administration-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-calendar-resources",
+    "guide_routes": [
+      "/admin/professional-calendar-resources"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7c533426fdabeaba26f4f3ad71dbee5c2cdf836237ce6e14b3ff5f257acb6801",
+    "alt": "← Administration",
+    "guide_features": [
+      "Find the registered identity review for physical calendars"
+    ],
+    "guide_steps": {
+      "Find the registered identity review for physical calendars": 3
+    },
+    "guide_phases": {
+      "Find the registered identity review for physical calendars": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-schedules",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a28478064ed148d8f33a19bb6b51f187bd5822275204f15f0b384a901ac79e3f",
+    "alt": "Professional assignments",
+    "guide_features": [
+      "Check Professional assignments when no eligible accounts appear"
+    ],
+    "guide_steps": {
+      "Check Professional assignments when no eligible accounts appear": 1
+    },
+    "guide_phases": {
+      "Check Professional assignments when no eligible accounts appear": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-assignment-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-schedules",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7cecdec90b9fe3941d1c2268e7e1f9f6451458c447b3ec9bdd15d186c5b904f8",
+    "alt": "Set brand specializations, available locations, rates, shared weekly hours, and company-wide time off for each professional.",
+    "guide_features": [
+      "Check Professional assignments when no eligible accounts appear"
+    ],
+    "guide_steps": {
+      "Check Professional assignments when no eligible accounts appear": 2
+    },
+    "guide_phases": {
+      "Check Professional assignments when no eligible accounts appear": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-schedule-state-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-schedules",
+    "guide_routes": [
+      "/admin/professional-schedules"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e860af77df49d903163fb8e545d8efbbf51d6f7f8bfa7ab6dca53e3e40493c2d",
+    "alt": "No eligible professional accounts",
+    "guide_features": [
+      "Check Professional assignments when no eligible accounts appear"
+    ],
+    "guide_steps": {
+      "Check Professional assignments when no eligible accounts appear": 3
+    },
+    "guide_phases": {
+      "Check Professional assignments when no eligible accounts appear": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-coordinator-access-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/team-access",
+    "guide_routes": [
+      "/admin/team-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "20981369e5501e9c0863685c6096ad9e05740cad2edd1135ce19ead465f534a5",
+    "alt": "Coordinator access",
+    "guide_features": [
+      "Review where coordinator brand access is configured"
+    ],
+    "guide_steps": {
+      "Review where coordinator brand access is configured": 1
+    },
+    "guide_phases": {
+      "Review where coordinator brand access is configured": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-coordinator-access-coordinator-access-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/team-access",
+    "guide_routes": [
+      "/admin/team-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8ccf302279395b692752f9dc0b7db486e15d8eb342e740707cb318be3cee6015",
+    "alt": "Grant coordinator access",
+    "guide_features": [
+      "Review where coordinator brand access is configured"
+    ],
+    "guide_steps": {
+      "Review where coordinator brand access is configured": 2
+    },
+    "guide_phases": {
+      "Review where coordinator brand access is configured": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-coordinator-access-brands-legend-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/team-access",
+    "guide_routes": [
+      "/admin/team-access"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "c7824f131cb9e47f767feb2b4a2e63d1fe71391bed85edbe284d08a5b618b32e",
+    "alt": "Coordinator brands",
+    "guide_features": [
+      "Review where coordinator brand access is configured"
+    ],
+    "guide_steps": {
+      "Review where coordinator brand access is configured": 3
+    },
+    "guide_phases": {
+      "Review where coordinator brand access is configured": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-staff-invitations-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/staff-invitations",
+    "guide_routes": [
+      "/admin/staff-invitations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0193f94c006356607348b9ec6a9a95bc40d960c66d6132b9f987d974dd8b82eb",
+    "alt": "Invite a team member",
+    "guide_features": [
+      "Find where to prepare a company-scoped staff invitation"
+    ],
+    "guide_steps": {
+      "Find where to prepare a company-scoped staff invitation": 1
+    },
+    "guide_phases": {
+      "Find where to prepare a company-scoped staff invitation": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-staff-invitations-prepare-invitation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/staff-invitations",
+    "guide_routes": [
+      "/admin/staff-invitations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4f3765775f04ca257affeaa6b3dbb4131bd3e6f9b47c9cfc472b7169180a1f52",
+    "alt": "Prepare an invitation",
+    "guide_features": [
+      "Find where to prepare a company-scoped staff invitation"
+    ],
+    "guide_steps": {
+      "Find where to prepare a company-scoped staff invitation": 2
+    },
+    "guide_phases": {
+      "Find where to prepare a company-scoped staff invitation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-staff-invitations-company-scoped-intent-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/staff-invitations",
+    "guide_routes": [
+      "/admin/staff-invitations"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a45eca288f7d708f9882da05a64855aa869781c92260b602803c75f720e2dd05",
+    "alt": "Company-scoped intent",
+    "guide_features": [
+      "Find where to prepare a company-scoped staff invitation"
+    ],
+    "guide_steps": {
+      "Find where to prepare a company-scoped staff invitation": 3
+    },
+    "guide_phases": {
+      "Find where to prepare a company-scoped staff invitation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-organization-structure-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/organization-structure",
+    "guide_routes": [
+      "/admin/organization-structure"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2f200489746c9b16d3017d256411b332b4f6a848c8e4fc47efc91cf38657679b",
+    "alt": "Branches and parent organizations",
+    "guide_features": [
+      "Locate child branch setup in Organization structure"
+    ],
+    "guide_steps": {
+      "Locate child branch setup in Organization structure": 2
+    },
+    "guide_phases": {
+      "Locate child branch setup in Organization structure": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-organization-structure-add-child-branch-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/organization-structure",
+    "guide_routes": [
+      "/admin/organization-structure"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1c38c72e099e1f410001fc3499e5a65f6146a6bad96f5f21cd808ca2862deb74",
+    "alt": "Add a child branch",
+    "guide_features": [
+      "Locate child branch setup in Organization structure"
+    ],
+    "guide_steps": {
+      "Locate child branch setup in Organization structure": 3
+    },
+    "guide_phases": {
+      "Locate child branch setup in Organization structure": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-training-unavailable-or-redirect-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/training",
+    "guide_routes": [
+      "/admin/training"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4e2c2c656d8836a1128d52a7f73f49c97692252686791bc6363ea1ceabb50c97",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize when Sandbox training needs a separate installation"
+    ],
+    "guide_steps": {
+      "Recognize when Sandbox training needs a separate installation": 2
+    },
+    "guide_phases": {
+      "Recognize when Sandbox training needs a separate installation": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-setup-navigation-workspace-preview-unavailable-or-redirect-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/workspace-preview",
+    "guide_routes": [
+      "/admin/workspace-preview"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4e2c2c656d8836a1128d52a7f73f49c97692252686791bc6363ea1ceabb50c97",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize the Platform Master requirement for workspace previews"
+    ],
+    "guide_steps": {
+      "Recognize the Platform Master requirement for workspace previews": 2
+    },
+    "guide_phases": {
+      "Recognize the Platform Master requirement for workspace previews": [
+        "form",
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-credential-validity-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-credential-validity",
+    "guide_routes": [
+      "/admin/professional-credential-validity"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "be2ffc7a5ad68c87c544883708e3a36419ef8cbc0c227e94bd0923ec0a01703b",
+    "alt": "Credential validity and review",
+    "guide_features": [
+      "Review credential limits and reminders before changing validity"
+    ],
+    "guide_steps": {
+      "Review credential limits and reminders before changing validity": 1
+    },
+    "guide_phases": {
+      "Review credential limits and reminders before changing validity": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-credential-validity-review-and-validity-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-credential-validity",
+    "guide_routes": [
+      "/admin/professional-credential-validity"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b547f7f35fc770d75f40802cab789c5189c61ba6977f301fad0895b7d2c13391",
+    "alt": "Record verified limits separately from role grants and credential verification. A review date is a reminder. A validity limit prevents new appointments beyond that instant and new signatures after expiry. Existing bookings remain for staff review.",
+    "guide_features": [
+      "Review credential limits and reminders before changing validity"
+    ],
+    "guide_steps": {
+      "Review credential limits and reminders before changing validity": 2
+    },
+    "guide_phases": {
+      "Review credential limits and reminders before changing validity": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-credential-validity-qualification-state-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professional-credential-validity",
+    "guide_routes": [
+      "/admin/professional-credential-validity"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "eeb32f294d819677b800f3178d04baa244e92b84574510b4c19600ec84cdf92e",
+    "alt": "No existing qualifications in your companies. Prepare and verify the professional profile first.",
+    "guide_features": [
+      "Review credential limits and reminders before changing validity"
+    ],
+    "guide_steps": {
+      "Review credential limits and reminders before changing validity": 3
+    },
+    "guide_phases": {
+      "Review credential limits and reminders before changing validity": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-professional-profiles-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "80283980cc2fa612c54580aacc4fed611c472033f06fd1457f68d5df514b936d",
+    "alt": "Professional profiles",
+    "guide_features": [
+      "Find professional profiles and the link to assignments"
+    ],
+    "guide_steps": {
+      "Find professional profiles and the link to assignments": 1
+    },
+    "guide_phases": {
+      "Find professional profiles and the link to assignments": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-professional-profiles-profile-purpose-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7b3ccd1adc99716436063785392b88a0cce778f4643fa6d3ac3950a413fb94f1",
+    "alt": "Set professional access and verified types, then configure brand assignments, rates, and shared availability.",
+    "guide_features": [
+      "Find professional profiles and the link to assignments"
+    ],
+    "guide_steps": {
+      "Find professional profiles and the link to assignments": 2
+    },
+    "guide_phases": {
+      "Find professional profiles and the link to assignments": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-professional-profiles-assignments-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/professionals",
+    "guide_routes": [
+      "/admin/professionals"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4f951afb0c8d5088e89d7358ebcc70c28ad5275e888c259d80a13607937f54c5",
+    "alt": "Configure professional assignments and schedules →",
+    "guide_features": [
+      "Find professional profiles and the link to assignments"
+    ],
+    "guide_steps": {
+      "Find professional profiles and the link to assignments": 3
+    },
+    "guide_phases": {
+      "Find professional profiles and the link to assignments": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/statutory-sales",
+    "guide_routes": [
+      "/admin/configuration/statutory-sales"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "aadafddc1278bff47cb5d90065e87e0101283adfa5aefc08a77859334f00ae4e",
+    "alt": "Statutory sales evidence",
+    "guide_features": [
+      "Open statutory sales evidence before selecting a checkout"
+    ],
+    "guide_steps": {
+      "Open statutory sales evidence before selecting a checkout": 1
+    },
+    "guide_phases": {
+      "Open statutory sales evidence before selecting a checkout": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-settled-checkout-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/statutory-sales",
+    "guide_routes": [
+      "/admin/configuration/statutory-sales"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4fb85f25446a3acb5d1e7a0c6b0171f5ff4b430b7dbc651be8c4a01b217b6ef9",
+    "alt": "Record the issued invoice against a settled statutory checkout.",
+    "guide_features": [
+      "Open statutory sales evidence before selecting a checkout"
+    ],
+    "guide_steps": {
+      "Open statutory sales evidence before selecting a checkout": 2
+    },
+    "guide_phases": {
+      "Open statutory sales evidence before selecting a checkout": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-select-billing-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/configuration/statutory-sales",
+    "guide_routes": [
+      "/admin/configuration/statutory-sales"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7a9901a44a0844a88e7a2d39747152e8604da2a45f76cc438bfa454ebc057227",
+    "alt": "Select a statutory-priced appointment in billing to continue.",
+    "guide_features": [
+      "Open statutory sales evidence before selecting a checkout"
+    ],
+    "guide_steps": {
+      "Open statutory sales evidence before selecting a checkout": 3
+    },
+    "guide_phases": {
+      "Open statutory sales evidence before selecting a checkout": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-landing-pages-domain-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/landing-pages",
+    "guide_routes": [
+      "/admin/landing-pages"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "493581f9e08ec38cc66ba16cfdc4ae35daacbd0f75962e302768f1ef740d92aa",
+    "alt": "Edit a company or branch page, preview it, then publish. Domain assignment controls the public entrance; it never changes account access.",
+    "guide_features": [
+      "Find landing-page settings and read the domain scope"
+    ],
+    "guide_steps": {
+      "Find landing-page settings and read the domain scope": 2
+    },
+    "guide_phases": {
+      "Find landing-page settings and read the domain scope": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-landing-pages-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/landing-pages",
+    "guide_routes": [
+      "/admin/landing-pages"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f32127ff7630b9852d92eb2cfe82271fb086804219c9b35abd1486580ca36813",
+    "alt": "Landing pages and domains",
+    "guide_features": [
+      "Find landing-page settings and read the domain scope"
+    ],
+    "guide_steps": {
+      "Find landing-page settings and read the domain scope": 3
+    },
+    "guide_phases": {
+      "Find landing-page settings and read the domain scope": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-company-oversight-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/company-oversight",
+    "guide_routes": [
+      "/admin/company-oversight"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6284ec9ba6f8e51b485682708b124c49672c74b4130d39e63e179519541cb4ea",
+    "alt": "Company oversight access",
+    "guide_features": [
+      "Find the read-only company oversight grant settings"
+    ],
+    "guide_steps": {
+      "Find the read-only company oversight grant settings": 1
+    },
+    "guide_phases": {
+      "Find the read-only company oversight grant settings": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/company-oversight",
+    "guide_routes": [
+      "/admin/company-oversight"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6e6a829a5e5a2d5fb90119dc2c31dfd9f456ea5eb68094a619068e86142a7bae",
+    "alt": "Company oversight access",
+    "guide_features": [
+      "Find the read-only company oversight grant settings"
+    ],
+    "guide_steps": {
+      "Find the read-only company oversight grant settings": 2
+    },
+    "guide_phases": {
+      "Find the read-only company oversight grant settings": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-oversight-entry-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/admin/company-oversight",
+    "guide_routes": [
+      "/admin/company-oversight"
+    ],
+    "persona": "company-administrator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Company administrator setup walkthrough, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6db43b384a51cc0601fb746821e0781259fb1fbd5e5b62ed805f3713a3405900",
+    "alt": "Grant company oversight access",
+    "guide_features": [
+      "Find the read-only company oversight grant settings"
+    ],
+    "guide_steps": {
+      "Find the read-only company oversight grant settings": 3
+    },
+    "guide_phases": {
+      "Find the read-only company oversight grant settings": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
   }
 ]

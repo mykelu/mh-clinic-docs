@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Company administrator setup navigation
+
+- Added 16 guides for Company administrator setup, reference screens and access requirements.
+- Coverage is 1,496 of 1,885 checked paths, with 389 pending. The findings register contains 152 entries.
+
 ## 2 December 2026: Counselor and Coach appointment certificate paths
 
 - Added 8 guides showing the served-visit prerequisite, unsigned draft, and signing verification requirement for 2 roles.

@@ -13777,6 +13777,316 @@
         "variant": "action"
       },
       "reason": "The exact role saved and reopened the appointment certificate draft. Signing is tracked as a separate task."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "92d1dfd7d4bc1905aba4",
+          "route": "/admin",
+          "feature": "Choose an administration task",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin",
+        "feature": "Choose the next administration task",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f80f5591e9923afc1d5f",
+          "route": "/admin/hubs/[hub]",
+          "feature": "Choose an administration hub",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/hubs/[hub]",
+        "feature": "Find organization and brand administration tools",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0f89e6da91429968ebd6",
+          "route": "/admin/configuration",
+          "feature": "Configuration and permissions",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration",
+        "feature": "Find configuration settings and role permissions",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d71de59ffa97c2a4822f",
+          "route": "/admin/configuration/clinical-catalog",
+          "feature": "Consult reason catalog",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/clinical-catalog",
+        "feature": "Open the Consult reason catalog and read its scope",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "7c4c79bdecba4c3f9664",
+          "route": "/admin/professional-calendar-resources",
+          "feature": "Professional physical calendar",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/professional-calendar-resources",
+        "feature": "Find the registered identity review for physical calendars",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a3a016c1fe8cad6279c4",
+          "route": "/admin/professional-schedules",
+          "feature": "Professional assignments",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/professional-schedules",
+        "feature": "Check Professional assignments when no eligible accounts appear",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "34b486336f1f60d49447",
+          "route": "/admin/team-access",
+          "feature": "Coordinator access",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/team-access",
+        "feature": "Review where coordinator brand access is configured",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d263ffce9593f616a5dc",
+          "route": "/admin/staff-invitations",
+          "feature": "Invite a team member",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/staff-invitations",
+        "feature": "Find where to prepare a company-scoped staff invitation",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "99c781f1c8eac62f2bab",
+          "route": "/admin/organization-structure",
+          "feature": "Branches and parent organizations",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/organization-structure",
+        "feature": "Locate child branch setup in Organization structure",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "009bfbbbd937540cf243",
+          "route": "/admin/training",
+          "feature": "Sandbox training",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/training",
+        "feature": "Recognize when Sandbox training needs a separate installation",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "4437da0faca7b2795007",
+          "route": "/admin/workspace-preview",
+          "feature": "Preview staff workspaces",
+          "variant": "review"
+        },
+        {
+          "plan_key": "e5ab6ca9f16a3ec9f108",
+          "route": "/admin/workspace-preview",
+          "feature": "Preview only — Preview staff workspaces",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/admin/workspace-preview",
+        "feature": "Recognize the Platform Master requirement for workspace previews",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "68f2da528d054a896b2c",
+          "route": "/admin/professional-credential-validity",
+          "feature": "Credential validity and review",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/professional-credential-validity",
+        "feature": "Review credential limits and reminders before changing validity",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "12fb6ad913c982c43a6c",
+          "route": "/admin/professionals",
+          "feature": "Professional profiles",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/professionals",
+        "feature": "Find professional profiles and the link to assignments",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "db065e2da345a3b1b624",
+          "route": "/admin/configuration/statutory-sales",
+          "feature": "Statutory sales evidence",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/configuration/statutory-sales",
+        "feature": "Open statutory sales evidence before selecting a checkout",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "436de231fc41cd514302",
+          "route": "/admin/landing-pages",
+          "feature": "Landing pages and domains",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/landing-pages",
+        "feature": "Find landing-page settings and read the domain scope",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
+    },
+    {
+      "application": "Clinic",
+      "persona": "company-administrator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "8f1b77a2a04c6ff9767b",
+          "route": "/admin/company-oversight",
+          "feature": "Review company oversight grants",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/admin/company-oversight",
+        "feature": "Find the read-only company oversight grant settings",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic Company administrator observed the documented workspace or access result."
     }
   ]
 }

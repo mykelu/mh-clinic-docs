@@ -170,6 +170,27 @@ The Company administrator saved and reopened drafts for Full intake, Returning c
 - [Publish Teen intake](../decks/persona-features/1339-company-administrator-publish-teen-intake.md)
 - [Select a question before publishing an intake version](../decks/persona-features/1340-company-administrator-select-a-question-before-publishing-an-intake-version.md)
 
+### Checked Company administrator setup and access
+
+Use these guides to find company setup controls and read the checked account’s scope. Sandbox scenario setup needs the approved sandbox installation. Workspace previews require Platform Master access.
+
+- [Choose the next administration task](../decks/persona-features/1484-company-administrator-choose-the-next-administration-task.md)
+- [Find organization and brand administration tools](../decks/persona-features/1485-company-administrator-find-organization-and-brand-administration-tools.md)
+- [Find configuration settings and role permissions](../decks/persona-features/1486-company-administrator-find-configuration-settings-and-role-permissions.md)
+- [Open the Consult reason catalog and read its scope](../decks/persona-features/1487-company-administrator-open-the-consult-reason-catalog-and-read-its-scope.md)
+- [Find the registered identity review for physical calendars](../decks/persona-features/1488-company-administrator-find-the-registered-identity-review-for-physical-calendars.md)
+- [Check Professional assignments when no eligible accounts appear](../decks/persona-features/1489-company-administrator-check-professional-assignments-when-no-eligible-accounts-appear.md)
+- [Review where coordinator brand access is configured](../decks/persona-features/1490-company-administrator-review-where-coordinator-brand-access-is-configured.md)
+- [Find where to prepare a company-scoped staff invitation](../decks/persona-features/1491-company-administrator-find-where-to-prepare-a-company-scoped-staff-invitation.md)
+- [Locate child branch setup in Organization structure](../decks/persona-features/1492-company-administrator-locate-child-branch-setup-in-organization-structure.md)
+- [Recognize when Sandbox training needs a separate installation](../decks/persona-features/1493-company-administrator-recognize-when-sandbox-training-needs-a-separate-installation.md)
+- [Recognize the Platform Master requirement for workspace previews](../decks/persona-features/1494-company-administrator-recognize-the-platform-master-requirement-for-workspace-previews.md)
+- [Review credential limits and reminders before changing validity](../decks/persona-features/1495-company-administrator-review-credential-limits-and-reminders-before-changing-validity.md)
+- [Find professional profiles and the link to assignments](../decks/persona-features/1496-company-administrator-find-professional-profiles-and-the-link-to-assignments.md)
+- [Open statutory sales evidence before selecting a checkout](../decks/persona-features/1497-company-administrator-open-statutory-sales-evidence-before-selecting-a-checkout.md)
+- [Find landing-page settings and read the domain scope](../decks/persona-features/1498-company-administrator-find-landing-page-settings-and-read-the-domain-scope.md)
+- [Find the read-only company oversight grant settings](../decks/persona-features/1499-company-administrator-find-the-read-only-company-oversight-grant-settings.md)
+
 ## 2. 6-Layer Policy Resolution Hierarchy
 
 When evaluating any operational or clinical rule (such as booking lead time, telehealth eligibility, or cancellation fee), MH-Clinic resolves settings from most general to most specific:

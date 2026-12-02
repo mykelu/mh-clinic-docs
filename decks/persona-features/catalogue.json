@@ -71456,6 +71456,454 @@
       "fields": [],
       "content_review_required": false,
       "entry_note": "You tried to sign an unsigned appointment certificate without an enrolled MFA factor."
+    },
+    {
+      "key": "company-administration-setup-navigation-1484",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin",
+      "feature": "Choose the next administration task",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Company setup",
+        "Find Common setup tasks",
+        "Identify the next screen"
+      ],
+      "steps": [
+        "Open Company setup with your Company administrator account.",
+        "Read the task cards and choose the one for your work.",
+        "For professional onboarding, find Onboard and activate a professional. Its links lead to profiles and credential validity."
+      ],
+      "result": "The onboarding task shows its next screens in Company setup.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1485",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/hubs/[hub]",
+      "feature": "Find organization and brand administration tools",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Organization & brands",
+        "Find Organization structure",
+        "Identify Landing pages and domains"
+      ],
+      "steps": [
+        "From Company setup, open the Organization & brands hub.",
+        "Use this link to locate companies, branches and parent organizations.",
+        "Use this link when the task concerns the public entrance or branch page."
+      ],
+      "result": "The two tools are listed separately in Organization & brands.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1486",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration",
+      "feature": "Find configuration settings and role permissions",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Configuration and permissions",
+        "Find the setting by subject",
+        "Review Role permissions"
+      ],
+      "steps": [
+        "Open the Configuration and permissions workspace.",
+        "For example, locate Consult reason catalog among the available configuration sections.",
+        "Find Role permissions to see which scope and role the workspace describes."
+      ],
+      "result": "The workspace shows configuration links and a separate Role permissions section.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1487",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/clinical-catalog",
+      "feature": "Open the Consult reason catalog and read its scope",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consult reason catalog",
+        "Read the scope of future changes",
+        "Return to configuration"
+      ],
+      "steps": [
+        "Select Consult reason catalog from Configuration and permissions.",
+        "The catalog determines which reasons clinicians can select on new notes. Retiring a reason keeps previous notes intact.",
+        "Use Back to configuration when you finish reviewing the catalog."
+      ],
+      "result": "The checked catalog explained how retiring a reason affects existing notes.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1488",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/professional-calendar-resources",
+      "feature": "Find the registered identity review for physical calendars",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Professional physical calendar",
+        "Read the identity review heading",
+        "Return to administration"
+      ],
+      "steps": [
+        "Open Professional physical calendar in administration.",
+        "Find Review exact registered identities before working with physical calendar assignments.",
+        "Use Administration to leave the identity review screen."
+      ],
+      "result": "The checked page offered the dedicated registered identity review.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1489",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/professional-schedules",
+      "feature": "Check Professional assignments when no eligible accounts appear",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Professional assignments",
+        "Read what assignments configure",
+        "Check the eligible account list"
+      ],
+      "steps": [
+        "Open Professional assignments from Company setup.",
+        "The page describes brand specializations, available locations, rates, shared weekly hours and time off.",
+        "The checked directory showed No eligible professional accounts. Check the professional’s approved profile and assignment setup before scheduling."
+      ],
+      "result": "The checked account reached Professional assignments and saw the empty eligible-account state.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1490",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/team-access",
+      "feature": "Review where coordinator brand access is configured",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Coordinator access",
+        "Locate Grant coordinator access",
+        "Check Coordinator brands"
+      ],
+      "steps": [
+        "Open Coordinator access with your Company administrator account.",
+        "Find Grant coordinator access in the company’s section.",
+        "Review the Coordinator brands choices before submitting any change."
+      ],
+      "result": "The checked page showed the brand scope for a new coordinator grant.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1491",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/staff-invitations",
+      "feature": "Find where to prepare a company-scoped staff invitation",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Invite a team member",
+        "Locate Prepare an invitation",
+        "Check Company-scoped intent"
+      ],
+      "steps": [
+        "Open Invite a team member under staff administration.",
+        "Find Prepare an invitation.",
+        "Review the company-scoped invitation settings before issuing any invitation."
+      ],
+      "result": "The checked page showed the company-scoped preparation form.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1492",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/organization-structure",
+      "feature": "Locate child branch setup in Organization structure",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Find Organization structure",
+        "Open Branches and parent organizations",
+        "Find Add a child branch"
+      ],
+      "steps": [
+        "From Organization & brands, locate Organization structure.",
+        "Check the Branches and parent organizations heading.",
+        "Locate Add a child branch in the intended company’s section before entering organizational details."
+      ],
+      "result": "The checked company displayed its child branch setup.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1493",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/training",
+      "feature": "Recognize when Sandbox training needs a separate installation",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start with your administration workspace",
+        "Check the Sandbox training page",
+        "Use the approved training entry"
+      ],
+      "steps": [
+        "Confirm you are using your Company administrator account.",
+        "In the checked Clinic installation, Sandbox training showed This page isn’t available.",
+        "Open the workspace’s approved Sandbox training link if it is provided. Ask your administrator for the training workspace when needed."
+      ],
+      "result": "The checked operational Clinic installation did not open the sandbox-only scenario setup page.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator in the regular Clinic installation."
+    },
+    {
+      "key": "company-administration-setup-navigation-1494",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/workspace-preview",
+      "feature": "Recognize the Platform Master requirement for workspace previews",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Start with your Company administrator account",
+        "Check the workspace previews result",
+        "Use the approved preview access"
+      ],
+      "steps": [
+        "Open Company setup with the assigned role.",
+        "The checked Company administrator saw This page isn’t available for Preview staff workspaces.",
+        "Arrange a preview through your Platform Master administrator if your task needs that workspace."
+      ],
+      "result": "The checked Company administrator could not open the Platform Master workspace preview.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1495",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/professional-credential-validity",
+      "feature": "Review credential limits and reminders before changing validity",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Credential validity and review",
+        "Read the validity and reminder rules",
+        "Check the available qualifications"
+      ],
+      "steps": [
+        "Open the credential validity workspace with your Company administrator account.",
+        "A review date is a reminder. A validity limit controls new appointments and signatures after expiry.",
+        "The checked company showed no existing qualifications and advised preparing and verifying the professional profile first."
+      ],
+      "result": "The workspace showed its validity rules and the checked empty qualification state.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1496",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/professionals",
+      "feature": "Find professional profiles and the link to assignments",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Professional profiles",
+        "Check the scope of the profile",
+        "Find the separate assignments screen"
+      ],
+      "steps": [
+        "Open Professional profiles from Company setup.",
+        "Professional access and verified types are configured here.",
+        "Locate Configure professional assignments and schedules for brand assignment and availability work."
+      ],
+      "result": "The checked profile workspace provides a separate route for schedule and assignments.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1497",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/configuration/statutory-sales",
+      "feature": "Open statutory sales evidence before selecting a checkout",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Statutory sales evidence",
+        "Read the settlement prerequisite",
+        "Check the billing prompt"
+      ],
+      "steps": [
+        "Open Statutory sales evidence in Configuration and permissions.",
+        "The page records an issued invoice against a settled statutory checkout.",
+        "The checked page asked to select a statutory-priced appointment in billing before continuing."
+      ],
+      "result": "The page showed the billing prerequisite. No statutory sale was recorded.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1498",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/landing-pages",
+      "feature": "Find landing-page settings and read the domain scope",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Landing pages and domains",
+        "Read what domain assignment controls",
+        "Confirm the workspace"
+      ],
+      "steps": [
+        "From Organization & brands, find Landing pages and domains.",
+        "Domain assignment controls the public entrance. Account access is managed separately.",
+        "Check the Landing pages and domains heading before reviewing settings."
+      ],
+      "result": "The checked landing-page workspace explains the effect of domain assignment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
+    },
+    {
+      "key": "company-administration-setup-navigation-1499",
+      "revised": "2 December 2026",
+      "persona": "company-administrator",
+      "persona_name": "Company administrator",
+      "manual": "manuals/11-configurations-and-reference.md",
+      "scope": "your assigned company and brand",
+      "application": "Clinic",
+      "route": "/admin/company-oversight",
+      "feature": "Find the read-only company oversight grant settings",
+      "area": "Administration and configuration",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Locate Company oversight access",
+        "Open Company oversight access",
+        "Find Grant company oversight access"
+      ],
+      "steps": [
+        "Find Company oversight access in the administrator navigation.",
+        "Check the Company oversight access heading. The page covers read-only cross-brand visibility for authorized company staff.",
+        "Review who should have access and which brands they should see before preparing a grant."
+      ],
+      "result": "The checked workspace offered the company oversight grant form. This walkthrough stopped at review.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "You are signed in as Company administrator for the workspace you manage."
     }
   ],
   "revised": "2 December 2026"

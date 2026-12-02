@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 406 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 389 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1501,6 +1501,26 @@
       "impact": "The in-context link leaves the professional away from the unsigned certificate without completing the required MFA enrollment. The nearby recovery action also differs by role.",
       "suggested_next_action": "Route eligible accounts to actual MFA enrollment or show the precise prerequisite and supported recovery route. Give the professional a clear way to return to the exact unsigned certificate.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-counselor-and-coach-appointment-certificate-paths"
+    },
+    {
+      "id": "F-151",
+      "category": "Sandbox training setup gives a generic unavailable message on the operational installation",
+      "status": "Verified installation boundary · Operations and Documentation",
+      "priority": "Low",
+      "observed": "The checked Company administrator could open Company setup. The operational installation’s Sandbox training page showed This page isn’t available. The setup page requires a sandbox installation.",
+      "impact": "Someone looking for the training setup may read the unavailable page as a missing Company administrator grant.",
+      "suggested_next_action": "Point Company administrators to the approved training installation in onboarding and use its separate entry link where configured.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access"
+    },
+    {
+      "id": "F-152",
+      "category": "Workspace previews require Platform Master access",
+      "status": "Verified role boundary · Platform Solutions and Documentation",
+      "priority": "Low",
+      "observed": "The checked Company administrator could open Company setup. Preview staff workspaces showed This page isn’t available. The preview is scoped to Platform Master access.",
+      "impact": "Company administrators who expect the preview can reach a generic unavailable page without finding who can provide the preview.",
+      "suggested_next_action": "Document the Platform Master requirement in the navigation and provide the approved route to request or arrange a preview.",
+      "evidence": "manuals/11-configurations-and-reference.md#checked-company-administrator-setup-and-access"
     }
   ]
 }
