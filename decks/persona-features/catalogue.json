@@ -210,6 +210,11 @@
       "Sponsor report viewer",
       "personas/66-sponsor-report-viewer.md",
       "the sponsor program and published periods granted to your account"
+    ],
+    "risk-coordinator": [
+      "Trained risk coordinator",
+      "personas/07-case-manager-and-safety-responder.md",
+      "the current brand and approved risk triage designation"
     ]
   },
   "decks": [
@@ -87478,6 +87483,538 @@
         "This page isn’t available",
         "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
         "Go to home page"
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1954",
+      "revised": "2 December 2026",
+      "persona": "neurologist",
+      "persona_name": "Neurologist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified specialty",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check revocation access for another reviewer’s released assessment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check the assigned assessment list",
+        "Ask the designated reviewer to check the release"
+      ],
+      "steps": [
+        "Use your verified professional account in the selected clinic brand.",
+        "The checked account displayed No assessment responses are waiting for your review.",
+        "Confirm which reviewer owns the assessment and the portability action. Use the approved Clinic handoff."
+      ],
+      "result": "The assigned psychologist released the synthetic assessment. The checked specialty account had no revocation action for that result, and the release remained active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked accounts had separate verified specialty access in the same brand. The psychologist was the assigned reviewer for this result.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "No assessment responses are waiting for your review.",
+        "No draft assessment versions need your review."
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1955",
+      "revised": "2 December 2026",
+      "persona": "dietitian",
+      "persona_name": "Registered nutritionist-dietitian",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned nutrition consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check revocation access for another reviewer’s released assessment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check the assigned assessment list",
+        "Ask the designated reviewer to check the release"
+      ],
+      "steps": [
+        "Use your verified professional account in the selected clinic brand.",
+        "The checked account displayed No assessment responses are waiting for your review.",
+        "Confirm which reviewer owns the assessment and the portability action. Use the approved Clinic handoff."
+      ],
+      "result": "The assigned psychologist released the synthetic assessment. The checked specialty account had no revocation action for that result, and the release remained active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked accounts had separate verified specialty access in the same brand. The psychologist was the assigned reviewer for this result.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "No assessment responses are waiting for your review.",
+        "No draft assessment versions need your review."
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1956",
+      "revised": "2 December 2026",
+      "persona": "acupuncturist",
+      "persona_name": "Medical acupuncturist",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned acupuncture consultation",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check revocation access for another reviewer’s released assessment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check the assigned assessment list",
+        "Ask the designated reviewer to check the release"
+      ],
+      "steps": [
+        "Use your verified professional account in the selected clinic brand.",
+        "The checked account displayed No assessment responses are waiting for your review.",
+        "Confirm which reviewer owns the assessment and the portability action. Use the approved Clinic handoff."
+      ],
+      "result": "The assigned psychologist released the synthetic assessment. The checked specialty account had no revocation action for that result, and the release remained active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked accounts had separate verified specialty access in the same brand. The psychologist was the assigned reviewer for this result.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "No assessment responses are waiting for your review.",
+        "No draft assessment versions need your review."
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1957",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check revocation access for another reviewer’s released assessment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check the assigned assessment list",
+        "Ask the designated reviewer to check the release"
+      ],
+      "steps": [
+        "Use your verified professional account in the selected clinic brand.",
+        "The checked account displayed No assessment responses are waiting for your review.",
+        "Confirm which reviewer owns the assessment and the portability action. Use the approved Clinic handoff."
+      ],
+      "result": "The assigned psychologist released the synthetic assessment. The checked specialty account had no revocation action for that result, and the release remained active.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked accounts had separate verified specialty access in the same brand. The psychologist was the assigned reviewer for this result.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "No assessment responses are waiting for your review.",
+        "No draft assessment versions need your review."
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1958",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/intake",
+      "feature": "Ask the clinic to record a child’s intake decline",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the child’s appointment intake link",
+        "Read the form-access message",
+        "Contact the clinic to record the decision"
+      ],
+      "steps": [
+        "Check that you are working with the clinic that reviewed your guardian case.",
+        "The checked page showed Form access could not be verified. Local responses were cleared.",
+        "Tell the clinic which appointment and form you are declining through its approved contact route. Ask staff to confirm what was recorded."
+      ],
+      "result": "The checked guardian could open the appointment intake heading but could not load the form or use Record decline. The QA check made no intake decision.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Clinic staff verified guardian authority and linked the assisted case to the child. The checked adult guardian account had no separate self-service link to the child’s appointment.",
+      "ui_labels": [
+        "Appointment intake",
+        "Form access could not be verified. Local responses were cleared. Sign in or refresh your care checklist before continuing.",
+        "Reload forms"
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1959",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/intake",
+      "feature": "Ask the clinic how to submit a child’s appointment intake",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the child’s appointment intake link",
+        "Read the form-access message",
+        "Use the clinic’s assisted intake route"
+      ],
+      "steps": [
+        "Check that you are working with the clinic that reviewed your guardian case.",
+        "The checked page showed Form access could not be verified. Local responses were cleared.",
+        "Ask the clinic how to provide the requested information for the verified child case. Wait for staff to confirm submission."
+      ],
+      "result": "The checked guardian had no Review and submit action. Reloading forms did not grant appointment access, and no intake was submitted.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Clinic staff verified guardian authority and linked the assisted case to the child. The checked adult guardian account had no separate self-service link to the child’s appointment.",
+      "ui_labels": [
+        "Appointment intake",
+        "Form access could not be verified. Local responses were cleared. Sign in or refresh your care checklist before continuing.",
+        "Reload forms"
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1960",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+      "feature": "Ask the clinic how to record a child’s appointment preparation",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the child’s appointment preparation link",
+        "Check the current self-service access",
+        "Confirm preparation with the clinic"
+      ],
+      "steps": [
+        "Use the link provided for the exact appointment by the reviewing clinic.",
+        "The checked link showed This page isn’t available, and the account still offered adults-only self-registration.",
+        "Ask the clinic how to provide the details for the child’s verified case and request confirmation when the details are recorded."
+      ],
+      "result": "The checked guardian account saw the unavailable page and no Save preparation action. The staff-verified guardian case remained linked to the child.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Clinic staff verified guardian authority and linked the assisted case to the child. The checked adult guardian account had no separate self-service link to the child’s appointment.",
+      "ui_labels": [
+        "This page isn’t available",
+        "I confirm that I am 18 years old or older. Online self-registration is for adults.",
+        "Authority review recorded"
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1961",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client-access/[brand]",
+      "feature": "Use the public service chooser before continuing with a guardian case",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the Clinic access page",
+        "Read Choose a service to continue",
+        "Confirm the child’s next step with the reviewing clinic"
+      ],
+      "steps": [
+        "Confirm you have the intended clinic’s public address.",
+        "Review the public service options shown by this clinic.",
+        "Use the clinic’s assisted route for identification and any access that requires staff verification."
+      ],
+      "result": "The public service chooser was visible, with no child record shown. Staff authority review and appointment access remained separate.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "Clinic staff verified guardian authority and linked the assisted case to the child. The checked adult guardian account had no separate self-service link to the child’s appointment.",
+      "ui_labels": [
+        "A secure place for your appointments.",
+        "Choose a service to continue",
+        "Authority review recorded"
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1962",
+      "revised": "2 December 2026",
+      "persona": "risk-coordinator",
+      "persona_name": "Trained risk coordinator",
+      "manual": "personas/07-case-manager-and-safety-responder.md",
+      "scope": "the current brand and approved risk triage designation",
+      "application": "Clinic",
+      "route": "/staff/risk-triage",
+      "feature": "Check the risk triage worklist within your active designation",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Risk contact and triage",
+        "Read the current designation scope",
+        "Check the worklist record count"
+      ],
+      "steps": [
+        "Sign in with the approved coordinator account and complete the required MFA.",
+        "Use the brand covered by the signed designation and read the available worklist.",
+        "If the page shows zero, confirm the designation scope with the reviewer before assuming what other teams can see."
+      ],
+      "result": "The verified coordinator saw no open alerts in the current designation and zero records after reload. The check created no alert.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "An authorized administrator recorded a signed designation for the brand-scoped coordinator. The coordinator used a verified MFA session.",
+      "ui_labels": [
+        "Risk contact and triage",
+        "No open alerts are available in your current designation scope.",
+        "0 worklist record(s)."
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1963",
+      "revised": "2 December 2026",
+      "persona": "lifestyle-medicine-physician",
+      "persona_name": "Lifestyle medicine physician",
+      "manual": "personas/06-specialty-clinicians-neuro-rnd-cma.md",
+      "scope": "your assigned consultation and verified medical capabilities",
+      "application": "Clinic",
+      "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+      "feature": "Check certificate link actions for an encounter without confirmed completion",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the assigned consultation in Consultations to attest",
+        "Read the encounter status",
+        "Review the approved certificate handoff"
+      ],
+      "steps": [
+        "Use the verified lifestyle medicine account for the selected Clinic brand.",
+        "The checked account saw that current encounter access could not be verified. No completion was recorded.",
+        "If notes or certificate actions are unavailable, ask the clinic to check encounter completion and certificate author access."
+      ],
+      "result": "In this checked case, general notes showed the unavailable page and the certificate workspace could not be opened. No permission request or verification link was issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked physician held only the verified lifestyle medicine specialty. The exact scheduled encounter had no served completion. A served-case certificate check remains separate.",
+      "ui_labels": [
+        "Consultations to attest",
+        "Current encounter access could not be verified. Sign in again or contact the clinic administrator.",
+        "This page isn’t available",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1964",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional-invite",
+      "feature": "Accept a professional invitation with the invited institutional account",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open Accept your professional invitation",
+        "Sign in with the invited account",
+        "Select Accept professional invitation"
+      ],
+      "steps": [
+        "Use the invitation from the reviewing clinic and keep its tab open while you sign in.",
+        "Use the verified account invited by the clinic. Complete the required MFA before accepting.",
+        "Check the activation notice, then open your authorized staff workspace."
+      ],
+      "result": "The verified invited account activated access for the pre-approved institutional brand. Counselor appeared as the planned type. Qualification, scheduling and signing requirements still apply.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked account used native password sign-in and MFA and had a linked provider fixture. Invitation email delivery and third-party sign-in remain unverified for this case.",
+      "ui_labels": [
+        "Accept your professional invitation",
+        "Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.",
+        "Accept professional invitation",
+        "Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place."
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1965",
+      "revised": "2 December 2026",
+      "persona": "helpline-responder",
+      "persona_name": "Helpline responder",
+      "manual": "personas/07-case-manager-and-safety-responder.md",
+      "scope": "the configured helpline workspace; availability must be confirmed first",
+      "application": "Clinic",
+      "route": "/staff/helpline-desk",
+      "feature": "Check who can open the crisis helpline responder desk",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Ask the company administrator to confirm the desk account",
+        "Open the staff desk link and read the result",
+        "Use the clinic’s confirmed responder handoff"
+      ],
+      "steps": [
+        "Check that the operational desk is approved and use the account identified by the clinic.",
+        "The checked brand coordinator and ordinary professional both saw an unavailable page.",
+        "Record the page result and contact the team that manages desk access. The verified administrator opened the desk and saw the Staff workspace return link."
+      ],
+      "result": "The verified administrator opened the desk. The checked coordinator and professional accounts could not. No helpline session was created during the review.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "This checked the desk entry under three exact staff scopes and made no change to responder availability.",
+      "ui_labels": [
+        "L1–L4 Crisis Helpline Responder Desk",
+        "This page isn’t available",
+        "Go to home page",
+        "← Staff workspace"
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1966",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/verify/document/[token]",
+      "feature": "Check an issued certificate link as its intended recipient",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the issued verification link from the clinic",
+        "Read the current issuance status",
+        "Ask the clinic to verify the contents of a copy"
+      ],
+      "steps": [
+        "Check the Certificate verification heading before reading the link result.",
+        "The checked valid link showed Valid issuance. Use the actual status shown when you open it.",
+        "The verification page confirms the recorded issuance. Contact the clinic for a question about the document itself."
+      ],
+      "result": "The issued link showed Valid issuance in a signed-out browser. The same public entry showed Verification permission was revoked after the client withdrew permission.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "A guardian may use an issued verification link as its intended recipient. This check used a signed-out browser and covered the issued link, separate from access to a child’s records.",
+      "ui_labels": [
+        "Certificate verification",
+        "Valid issuance",
+        "This page confirms the recorded issuance. Contact the clinic to verify the contents of a copy.",
+        "Verification permission was revoked."
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1967",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/assessments",
+      "feature": "Check the assigned reviewer for a released institutional assessment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Reviews and drafts",
+        "Check the assigned review list",
+        "Ask the designated reviewer to check the release"
+      ],
+      "steps": [
+        "Use your authorized institutional counselor account and the intended institution.",
+        "The checked account had no assessment responses waiting for review. The released case was owned by a separate reviewer.",
+        "Use the approved Clinic handoff and include the exact case through the permitted channel."
+      ],
+      "result": "The assigned institutional psychologist released the result. The separate counselor account had no revocation control. Reloading kept the confirmed release in place.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked institutional counselor held a verified brand grant. A separately authorized, assigned institutional psychologist owned the released result.",
+      "ui_labels": [
+        "Reviews and drafts",
+        "No assessment responses are waiting for your review.",
+        "No draft assessment versions need your review."
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1968",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check where to record concerns for an in-house appointment",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest for the appointment",
+        "Open IHC Today to locate the confirmed appointment",
+        "Use Open session notes for the clinical workflow"
+      ],
+      "steps": [
+        "Confirm the scheduled appointment belongs to the in-house no-charge program.",
+        "Use the institutional calendar to find the exact assigned visit.",
+        "If you expected a sponsored concern category, ask the clinic to confirm the program and authorized workflow before making a separate entry."
+      ],
+      "result": "The confirmed institutional visit had no Save concern category action. The checked counselor could reach the regular notes link for that appointment.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The counselor had the institutional assignment for a confirmed no-charge appointment. This QA check made no concern change.",
+      "ui_labels": [
+        "Consultations to attest",
+        "IHC Today",
+        "Open session notes"
+      ]
+    },
+    {
+      "key": "guardian-and-specialist-handoffs-visual-guide-1969",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/encounters",
+      "feature": "Check where to direct an institutional benefit decision",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Consultations to attest and confirm the program",
+        "Find the confirmed in-house visit in IHC Today",
+        "Send an actual sponsored benefit decision to the approved staff workflow"
+      ],
+      "steps": [
+        "Identify the exact visit and confirm whether it is in-house or covered by a sponsor.",
+        "The checked no-charge visit used the institutional calendar and notes route.",
+        "If a sponsor decision is needed, check the case with the clinic team that handles sponsored attendance and settlement."
+      ],
+      "result": "The checked in-house counselor had no Save benefit decision action. The confirmed no-charge appointment remained unchanged.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked appointment was an exact institutional no-charge case. The test did not create or settle a sponsored benefit.",
+      "ui_labels": [
+        "Consultations to attest",
+        "IHC Today",
+        "Open session notes"
       ]
     }
   ],

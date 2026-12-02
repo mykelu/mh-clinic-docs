@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 20 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 3 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2941,6 +2941,96 @@
       "impact": "A referring professional can send the author-only print link as a handoff while the intended clinician has no usable copy.",
       "suggested_next_action": "Label the author print route at the sharing decision and point recipients to the approved consented handoff.",
       "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-referral-packet-access"
+    },
+    {
+      "id": "F-295",
+      "category": "A released assessment remains under its designated reviewer",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The assigned psychologist released the assessment. Four separately verified, same-brand specialties each saw an empty review list and no revocation control for that result.",
+      "impact": "A clinician may assume that shared brand access includes managing the portability release for another reviewer’s assessment.",
+      "suggested_next_action": "Show the designated review handoff when an assessment needs a release change. Give staff a clear place to confirm who can act.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-assessment-and-certificate-access"
+    },
+    {
+      "id": "F-296",
+      "category": "A staff-reviewed guardian case and child appointment form access are separate",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "High",
+      "observed": "Staff verified guardian authority and linked the case to the child. The signed-in guardian still received a form-access message and could neither decline nor submit the child’s intake. Preparation showed the unavailable page. The public service chooser showed no child record.",
+      "impact": "A parent who receives an adult self-service link may repeatedly reload the page or use the public chooser while the clinic expects assisted intake.",
+      "suggested_next_action": "Use a clinic-assisted instruction and verified contact route in the guardian appointment handoff. Explain separately how staff records an intake decline, submission or preparation.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-guardian-appointment-and-verification-handoffs"
+    },
+    {
+      "id": "F-297",
+      "category": "Certificate link status answers whether issuance can be verified",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The signed-out recipient saw Valid issuance for the issued link and Verification permission was revoked after the client withdrew permission. The public page instructed the recipient to contact the clinic about the contents of a copy.",
+      "impact": "A guardian may mistake a working verification link for access to the child’s records or assume it confirms all the details of a separate copy.",
+      "suggested_next_action": "Keep the issuance-only explanation beside the status and distinguish it from the assisted guardian records workflow.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-guardian-appointment-and-verification-handoffs"
+    },
+    {
+      "id": "F-298",
+      "category": "A zero triage count reflects the current signed designation",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "High",
+      "observed": "The same-brand coordinator used native MFA and an approved designation. Their worklist showed zero records after reload without creating an alert.",
+      "impact": "A responder may interpret an empty result as a clinic-wide absence of alerts.",
+      "suggested_next_action": "Display the relevant scope and help the coordinator distinguish an empty designated worklist from a missing designation or a sign-in problem.",
+      "evidence": "personas/07-case-manager-and-safety-responder.md#checked-risk-triage-designation"
+    },
+    {
+      "id": "F-299",
+      "category": "Encounter access can stop the lifestyle medicine certificate flow before signing",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The exact scheduled encounter had no confirmed served completion. The checked lifestyle medicine physician saw an encounter-access message. General notes and certificate workspace access were unavailable.",
+      "impact": "A physician may go straight to the certificate path and be unable to tell whether the selected encounter is eligible, recorded as served, or within their access scope.",
+      "suggested_next_action": "Explain the encounter and author prerequisites in the certificate handoff and verify a separately eligible served-case workflow if Product expects this specialty to author links.",
+      "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-assessment-and-certificate-access"
+    },
+    {
+      "id": "F-300",
+      "category": "Institutional invitation acceptance starts brand access before clinical readiness",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked invited counselor completed native password sign-in and MFA and activated only the pre-approved institutional brand. The planned Counselor type remained distinct from qualification, scheduling and signing checks. External provider sign-in and email delivery were outside this evidence.",
+      "impact": "A user can see workspace activation and mistake it for completed clinical onboarding, or assume the invitation and sign-in email can be different.",
+      "suggested_next_action": "Keep the invited-account prompt and the remaining clinical readiness actions visible before and after acceptance. Verify the actual email and third-party sign-in routes separately when required.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-acceptance-and-clinical-handoffs"
+    },
+    {
+      "id": "F-301",
+      "category": "The checked crisis helpline desk opened under company administrator access",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "High",
+      "observed": "The verified company administrator opened the desk. The separately authenticated brand coordinator and ordinary professional each received the unavailable page. No helpline session was created.",
+      "impact": "A person called a responder may be assigned a general staff role and have no clear way to distinguish missing desk access from a bad link.",
+      "suggested_next_action": "Confirm the intended responder provision and pilot availability with the helpline owner. Give authorized users a role-specific return path that preserves the desk’s privacy.",
+      "evidence": "personas/07-case-manager-and-safety-responder.md#checked-helpline-desk-access"
+    },
+    {
+      "id": "F-302",
+      "category": "The institutional result remained under the designated psychologist after release",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "A designated psychologist released the synthetic result in the institution. The separate verified institutional counselor did not see that result or its revocation control after reload.",
+      "impact": "An institutional counselor who can review assigned results may not know who handles portability for a result owned by another reviewer.",
+      "suggested_next_action": "Clarify which assigned reviewer can change a release and show the counselor an approved handoff for mismatched assignments.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-acceptance-and-clinical-handoffs"
+    },
+    {
+      "id": "F-303",
+      "category": "The confirmed in-house visit uses a different workflow from sponsored attendance",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The verified institutional counselor had a confirmed no-charge appointment and could open session notes from IHC Today. The two sponsored concern and benefit actions were unavailable on the checked consultation view.",
+      "impact": "A counselor may look for sponsor fields on a no-charge institutional visit or assume that they adjudicate a sponsored benefit from the clinical workflow.",
+      "suggested_next_action": "Identify the appointment program near its action list. Explain when the assigned professional records a sponsored concern and which staff role owns a sponsored benefit decision.",
+      "evidence": "personas/05-counselor-and-ihc-specialist.md#checked-institutional-acceptance-and-clinical-handoffs"
     }
   ]
 }

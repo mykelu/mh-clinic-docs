@@ -44850,218 +44850,372 @@
     "exported": true
   },
   {
-    "plan_key": "f606a495b1aa3bbf7d07",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Record decline — Complete appointment intake",
-    "route": "/client/[brand]/appointments/[appointmentId]/intake",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "cbad82f0f08b48501c31",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Review and submit — Complete appointment intake",
-    "route": "/client/[brand]/appointments/[appointmentId]/intake",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "bfe56f1efddfd0e1da06",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Save preparation — Prepare for this appointment",
-    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "44504b463d14aa836bb9",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "access.chooseServiceTitle",
-    "route": "/client-access/[brand]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a48cc6f12069547c0ef8",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Confirm revocation — Reviews and drafts",
-    "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "1901d7c024580ae0d8e7",
-    "id": null,
+    "plan_key": "8efd79f298fea5084450",
+    "id": "MHD-DCK-1954",
     "persona": "neurologist",
     "persona_name": "Neurologist",
     "application": "Clinic",
     "area": "Professional and clinical work",
-    "feature": "Confirm revocation — Reviews and drafts",
+    "feature": "Check revocation access for another reviewer’s released assessment",
     "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1954-neurologist-check-revocation-access-for-another-reviewer-s-released-assessment.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
   },
   {
-    "plan_key": "87e05299e1ab4819c2b8",
-    "id": null,
+    "plan_key": "dae5c606e6020db9ae18",
+    "id": "MHD-DCK-1955",
     "persona": "dietitian",
     "persona_name": "Registered nutritionist-dietitian",
     "application": "Clinic",
     "area": "Professional and clinical work",
-    "feature": "Confirm revocation — Reviews and drafts",
+    "feature": "Check revocation access for another reviewer’s released assessment",
     "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1955-dietitian-check-revocation-access-for-another-reviewer-s-released-assessment.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
   },
   {
-    "plan_key": "066afb09d2f6fe8d4d18",
-    "id": null,
+    "plan_key": "51cc6df525327442edbc",
+    "id": "MHD-DCK-1956",
     "persona": "acupuncturist",
     "persona_name": "Medical acupuncturist",
     "application": "Clinic",
     "area": "Professional and clinical work",
-    "feature": "Confirm revocation — Reviews and drafts",
+    "feature": "Check revocation access for another reviewer’s released assessment",
     "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1956-acupuncturist-check-revocation-access-for-another-reviewer-s-released-assessment.md",
     "formats": [
       "md",
       "html",
       "pdf",
       "pptx"
     ],
-    "exported": false
+    "exported": true
+  },
+  {
+    "plan_key": "2aa6c4b6b4ccba09fd88",
+    "id": "MHD-DCK-1957",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check revocation access for another reviewer’s released assessment",
+    "route": "/professional/assessments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1957-lifestyle-medicine-physician-check-revocation-access-for-another-reviewer-s-released-assessm.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f1acccf320627feb8d34",
+    "id": "MHD-DCK-1958",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Ask the clinic to record a child’s intake decline",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1958-guardian-ask-the-clinic-to-record-a-child-s-intake-decline.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d7f870daa5f70906cff9",
+    "id": "MHD-DCK-1959",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Ask the clinic how to submit a child’s appointment intake",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1959-guardian-ask-the-clinic-how-to-submit-a-child-s-appointment-intake.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "3ee955c9ff24e1e19f28",
+    "id": "MHD-DCK-1960",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Ask the clinic how to record a child’s appointment preparation",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1960-guardian-ask-the-clinic-how-to-record-a-child-s-appointment-preparation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "feebac2fc183822f00dd",
+    "id": "MHD-DCK-1961",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Use the public service chooser before continuing with a guardian case",
+    "route": "/client-access/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1961-guardian-use-the-public-service-chooser-before-continuing-with-a-guardian-case.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fdc2b42587d3136f8573",
+    "id": "MHD-DCK-1962",
+    "persona": "risk-coordinator",
+    "persona_name": "Trained risk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Check the risk triage worklist within your active designation",
+    "route": "/staff/risk-triage",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1962-risk-coordinator-check-the-risk-triage-worklist-within-your-active-designation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "69715e80342c543fb3fa",
+    "id": "MHD-DCK-1963",
+    "persona": "lifestyle-medicine-physician",
+    "persona_name": "Lifestyle medicine physician",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check certificate link actions for an encounter without confirmed completion",
+    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1963-lifestyle-medicine-physician-check-certificate-link-actions-for-an-encounter-without-confirm.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c4f7a88a7efa16adb6ea",
+    "id": "MHD-DCK-1964",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Accept a professional invitation with the invited institutional account",
+    "route": "/professional-invite",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1964-ihc-professional-accept-a-professional-invitation-with-the-invited-institutional-account.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "53102f55e78d4e671283",
+    "id": "MHD-DCK-1965",
+    "persona": "helpline-responder",
+    "persona_name": "Helpline responder",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Check who can open the crisis helpline responder desk",
+    "route": "/staff/helpline-desk",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1965-helpline-responder-check-who-can-open-the-crisis-helpline-responder-desk.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "00e78766a56ee6ecaf00",
+    "id": "MHD-DCK-1966",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check an issued certificate link as its intended recipient",
+    "route": "/verify/document/[token]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1966-guardian-check-an-issued-certificate-link-as-its-intended-recipient.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "8f600a6493179366ad88",
+    "id": "MHD-DCK-1967",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check the assigned reviewer for a released institutional assessment",
+    "route": "/professional/assessments",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1967-ihc-professional-check-the-assigned-reviewer-for-a-released-institutional-assessment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "0a768cd964bbed7a0c65",
+    "id": "MHD-DCK-1968",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check where to record concerns for an in-house appointment",
+    "route": "/professional/encounters",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1968-ihc-professional-check-where-to-record-concerns-for-an-in-house-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "1be8edccea6341038dba",
+    "id": "MHD-DCK-1969",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check where to direct an institutional benefit decision",
+    "route": "/professional/encounters",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1969-ihc-professional-check-where-to-direct-an-institutional-benefit-decision.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
   },
   {
     "plan_key": "a558a5906b2431f067eb",
@@ -45129,241 +45283,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5ab093a07f457ae70f45",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save concern category — Consultations to attest",
-    "route": "/professional/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "a0122f7da1be34d79009",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Save benefit decision — Consultations to attest",
-    "route": "/professional/encounters",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "0cb2e9b79d71e47e059a",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Accept your professional invitation",
-    "route": "/professional-invite",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "c270956b3b828630d80b",
-    "id": null,
-    "persona": "helpline-responder",
-    "persona_name": "Helpline responder",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "L1–L4 Crisis Helpline Responder Desk",
-    "route": "/staff/helpline-desk",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b08042efda2bc86dc813",
-    "id": null,
-    "persona": "risk-coordinator",
-    "persona_name": "Risk response coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Risk contact and triage",
-    "route": "/staff/risk-triage",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "e5aac919a0d4281851b3",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Certificate verification",
-    "route": "/verify/document/[token]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ffea1a162db809d748a8",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Confirm revocation — Reviews and drafts",
-    "route": "/professional/assessments",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "af2e85b27c98755949e8",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and request permission — Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "5389988778fb3ba2e6fc",
-    "id": null,
-    "persona": "lifestyle-medicine-physician",
-    "persona_name": "Lifestyle medicine physician",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Sign and issue link — Certificate verification",
-    "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,

@@ -6,6 +6,13 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Guardian, institutional and specialty handoffs
+
+Wiki revision `0dcf6db56a67e827037784f153e8cb13e292752e`.
+
+- Added 16 checked guides for guardian appointment handoffs, institutional counselor workflows, assessment ownership, safety designations and public verification.
+- Coverage is 1,966 of 1,969 checked paths, with 3 pending. The findings register contains 303 entries.
+
 ## 2 December 2026: Staff booking, assessments and Accounting delivery
 
 Wiki revision `edde16a47130984dac3c57a27237a3be25acc0b1`.

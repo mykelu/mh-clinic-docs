@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,950 / 1,970 checked task paths (99.0%)**, 7,969 reviewed images and 20 pending Clinic candidates. Use the [1,950-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,966 / 1,969 checked task paths (99.8%)**, 8,018 reviewed images and 3 pending Clinic candidates. Use the [1,966-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -314,6 +314,15 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-292](#f-292) | HMO pricing visibility follows the current Accounting grant | Observed workflow · Verified in GCP QA | Low |
 | [F-293](#f-293) | Signing a prepaid fee retry queues it before any new delivery attempt | Observed workflow · Verified in GCP QA | Medium |
 | [F-294](#f-294) | Issued referral print access stayed with the author in the checked specialty handoffs | Observed workflow · Verified in GCP QA | Medium |
+| [F-295](#f-295) | A released assessment remains under its designated reviewer | Observed workflow · Verified in GCP QA | Medium |
+| [F-296](#f-296) | A staff-reviewed guardian case and child appointment form access are separate | Observed workflow · Verified in GCP QA | High |
+| [F-297](#f-297) | Certificate link status answers whether issuance can be verified | Observed workflow · Verified in GCP QA | Low |
+| [F-298](#f-298) | A zero triage count reflects the current signed designation | Observed workflow · Verified in GCP QA | High |
+| [F-299](#f-299) | Encounter access can stop the lifestyle medicine certificate flow before signing | Observed workflow · Verified in GCP QA | Medium |
+| [F-300](#f-300) | Institutional invitation acceptance starts brand access before clinical readiness | Observed workflow · Verified in GCP QA | Medium |
+| [F-301](#f-301) | The checked crisis helpline desk opened under company administrator access | Observed workflow · Verified in GCP QA | High |
+| [F-302](#f-302) | The institutional result remained under the designated psychologist after release | Observed workflow · Verified in GCP QA | Medium |
+| [F-303](#f-303) | The confirmed in-house visit uses a different workflow from sponsored attendance | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -537,7 +546,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 20 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 3 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3844,6 +3853,114 @@ Reader or process impact. A referring professional can send the author-only prin
 Suggested next action. Label the author print route at the sharing decision and point recipients to the approved consented handoff.
 
 [Reviewed screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-neurologist-neurologist-packet-guidance-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/staff-booking-and-delivery-workflows-lifestyle-medicine-physician-lifestyle-medicine-physician-packet-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-referral-packet-access).
+
+### F-295
+
+**A released assessment remains under its designated reviewer** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The assigned psychologist released the assessment. Four separately verified, same-brand specialties each saw an empty review list and no revocation control for that result.
+
+Reader or process impact. A clinician may assume that shared brand access includes managing the portability release for another reviewer’s assessment.
+
+Suggested next action. Show the designated review handoff when an assessment needs a release change. Give staff a clear place to confirm who can act.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-neurologist-neurologist-responses-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-drafts-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-assessment-and-certificate-access).
+
+### F-296
+
+**A staff-reviewed guardian case and child appointment form access are separate** · Observed workflow · Verified in GCP QA. Suggested priority High.
+
+Observed. Staff verified guardian authority and linked the case to the child. The signed-in guardian still received a form-access message and could neither decline nor submit the child’s intake. Preparation showed the unavailable page. The public service chooser showed no child record.
+
+Reader or process impact. A parent who receives an adult self-service link may repeatedly reload the page or use the public chooser while the clinic expects assisted intake.
+
+Suggested next action. Use a clinic-assisted instruction and verified contact route in the guardian appointment handoff. Explain separately how staff records an intake decline, submission or preparation.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-intake-status-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-preparation-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-guardian-appointment-and-verification-handoffs).
+
+### F-297
+
+**Certificate link status answers whether issuance can be verified** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The signed-out recipient saw Valid issuance for the issued link and Verification permission was revoked after the client withdrew permission. The public page instructed the recipient to contact the clinic about the contents of a copy.
+
+Reader or process impact. A guardian may mistake a working verification link for access to the child’s records or assume it confirms all the details of a separate copy.
+
+Suggested next action. Keep the issuance-only explanation beside the status and distinguish it from the assisted guardian records workflow.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-valid-issuance-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-revoked-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-guardian-appointment-and-verification-handoffs).
+
+### F-298
+
+**A zero triage count reflects the current signed designation** · Observed workflow · Verified in GCP QA. Suggested priority High.
+
+Observed. The same-brand coordinator used native MFA and an approved designation. Their worklist showed zero records after reload without creating an alert.
+
+Reader or process impact. A responder may interpret an empty result as a clinic-wide absence of alerts.
+
+Suggested next action. Display the relevant scope and help the coordinator distinguish an empty designated worklist from a missing designation or a sign-in problem.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-risk-coordinator-triage-empty-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-risk-coordinator-triage-zero-2026-12-02.png) · [Evidence](personas/07-case-manager-and-safety-responder.md#checked-risk-triage-designation).
+
+### F-299
+
+**Encounter access can stop the lifestyle medicine certificate flow before signing** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The exact scheduled encounter had no confirmed served completion. The checked lifestyle medicine physician saw an encounter-access message. General notes and certificate workspace access were unavailable.
+
+Reader or process impact. A physician may go straight to the certificate path and be unable to tell whether the selected encounter is eligible, recorded as served, or within their access scope.
+
+Suggested next action. Explain the encounter and author prerequisites in the certificate handoff and verify a separately eligible served-case workflow if Product expects this specialty to author links.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-encounter-unavailable-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-notes-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-assessment-and-certificate-access).
+
+### F-300
+
+**Institutional invitation acceptance starts brand access before clinical readiness** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked invited counselor completed native password sign-in and MFA and activated only the pre-approved institutional brand. The planned Counselor type remained distinct from qualification, scheduling and signing checks. External provider sign-in and email delivery were outside this evidence.
+
+Reader or process impact. A user can see workspace activation and mistake it for completed clinical onboarding, or assume the invitation and sign-in email can be different.
+
+Suggested next action. Keep the invited-account prompt and the remaining clinical readiness actions visible before and after acceptance. Verify the actual email and third-party sign-in routes separately when required.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-activated-message-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-planned-institutional-counselor-type-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-acceptance-and-clinical-handoffs).
+
+### F-301
+
+**The checked crisis helpline desk opened under company administrator access** · Observed workflow · Verified in GCP QA. Suggested priority High.
+
+Observed. The verified company administrator opened the desk. The separately authenticated brand coordinator and ordinary professional each received the unavailable page. No helpline session was created.
+
+Reader or process impact. A person called a responder may be assigned a general staff role and have no clear way to distinguish missing desk access from a bad link.
+
+Suggested next action. Confirm the intended responder provision and pilot availability with the helpline owner. Give authorized users a role-specific return path that preserves the desk’s privacy.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-coordinator-desk-unavailable-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-admin-desk-heading-2026-12-02.png) · [Evidence](personas/07-case-manager-and-safety-responder.md#checked-helpline-desk-access).
+
+### F-302
+
+**The institutional result remained under the designated psychologist after release** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. A designated psychologist released the synthetic result in the institution. The separate verified institutional counselor did not see that result or its revocation control after reload.
+
+Reader or process impact. An institutional counselor who can review assigned results may not know who handles portability for a result owned by another reviewer.
+
+Suggested next action. Clarify which assigned reviewer can change a release and show the counselor an approved handoff for mismatched assignments.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-counselor-entry-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-counselor-responses-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-acceptance-and-clinical-handoffs).
+
+### F-303
+
+**The confirmed in-house visit uses a different workflow from sponsored attendance** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The verified institutional counselor had a confirmed no-charge appointment and could open session notes from IHC Today. The two sponsored concern and benefit actions were unavailable on the checked consultation view.
+
+Reader or process impact. A counselor may look for sponsor fields on a no-charge institutional visit or assume that they adjudicate a sponsored benefit from the clinical workflow.
+
+Suggested next action. Identify the appointment program near its action list. Explain when the assigned professional records a sponsored concern and which staff role owns a sponsored benefit decision.
+
+[Reviewed screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-encounter-heading-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-open-session-notes-2026-12-02.png) · [Evidence](personas/05-counselor-and-ihc-specialist.md#checked-institutional-acceptance-and-clinical-handoffs).
 
 ## 4. Record findings during every remaining walkthrough
 

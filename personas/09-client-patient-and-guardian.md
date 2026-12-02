@@ -199,6 +199,16 @@ Open the linked adult portal after the professional confirms feedback and releas
 
 - Adult client · [Open a released psychological evaluation report](../decks/persona-features/1935-adult-client-open-a-released-psychological-evaluation-report.md)
 
+### Checked guardian appointment and verification handoffs
+
+For a guardian case, use the reviewing clinic’s assisted process when appointment forms remain unavailable. A separately issued verification link shows the current issuance status for its intended recipient.
+
+- Parent or guardian · [Ask the clinic to record a child’s intake decline](../decks/persona-features/1958-guardian-ask-the-clinic-to-record-a-child-s-intake-decline.md)
+- Parent or guardian · [Ask the clinic how to submit a child’s appointment intake](../decks/persona-features/1959-guardian-ask-the-clinic-how-to-submit-a-child-s-appointment-intake.md)
+- Parent or guardian · [Ask the clinic how to record a child’s appointment preparation](../decks/persona-features/1960-guardian-ask-the-clinic-how-to-record-a-child-s-appointment-preparation.md)
+- Parent or guardian · [Use the public service chooser before continuing with a guardian case](../decks/persona-features/1961-guardian-use-the-public-service-chooser-before-continuing-with-a-guardian-case.md)
+- Parent or guardian · [Check an issued certificate link as its intended recipient](../decks/persona-features/1966-guardian-check-an-issued-certificate-link-as-its-intended-recipient.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 09** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review portal and helpline details in [Manual 07: Helpline, Learning Hub & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md).

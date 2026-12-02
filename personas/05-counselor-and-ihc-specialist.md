@@ -165,6 +165,15 @@ Open the reviewed institution case under the assigned counselor. Check approval 
 - Institutional counselor · [Check whether an institutional draft is available for approval](../decks/persona-features/1946-ihc-professional-check-whether-an-institutional-draft-is-available-for-approval.md)
 - Institutional counselor · [Check revocation access for an institutional review](../decks/persona-features/1947-ihc-professional-check-revocation-access-for-an-institutional-review.md)
 
+### Checked institutional acceptance and clinical handoffs
+
+Use the exact invited account to activate the pre-approved brand. The separate clinical readiness steps and assignment-specific actions still apply.
+
+- Institutional counselor · [Accept a professional invitation with the invited institutional account](../decks/persona-features/1964-ihc-professional-accept-a-professional-invitation-with-the-invited-institutional-account.md)
+- Institutional counselor · [Check the assigned reviewer for a released institutional assessment](../decks/persona-features/1967-ihc-professional-check-the-assigned-reviewer-for-a-released-institutional-assessment.md)
+- Institutional counselor · [Check where to record concerns for an in-house appointment](../decks/persona-features/1968-ihc-professional-check-where-to-record-concerns-for-an-in-house-appointment.md)
+- Institutional counselor · [Check where to direct an institutional benefit decision](../decks/persona-features/1969-ihc-professional-check-where-to-direct-an-institutional-benefit-decision.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

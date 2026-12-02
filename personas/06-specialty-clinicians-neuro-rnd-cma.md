@@ -173,6 +173,16 @@ The author could open the consented issued packet. The separately checked specia
 - Medical acupuncturist · [Check access to a referral issued by another professional](../decks/persona-features/1952-acupuncturist-check-access-to-a-referral-issued-by-another-professional.md)
 - Lifestyle medicine physician · [Check access to a referral issued by another professional](../decks/persona-features/1953-lifestyle-medicine-physician-check-access-to-a-referral-issued-by-another-professional.md)
 
+### Checked assessment and certificate access
+
+Confirm who owns an assessment release before looking for a revocation action. Certificate actions also depend on the selected encounter and its verified author access.
+
+- Neurologist · [Check revocation access for another reviewer’s released assessment](../decks/persona-features/1954-neurologist-check-revocation-access-for-another-reviewer-s-released-assessment.md)
+- Registered nutritionist-dietitian · [Check revocation access for another reviewer’s released assessment](../decks/persona-features/1955-dietitian-check-revocation-access-for-another-reviewer-s-released-assessment.md)
+- Medical acupuncturist · [Check revocation access for another reviewer’s released assessment](../decks/persona-features/1956-acupuncturist-check-revocation-access-for-another-reviewer-s-released-assessment.md)
+- Lifestyle medicine physician · [Check revocation access for another reviewer’s released assessment](../decks/persona-features/1957-lifestyle-medicine-physician-check-revocation-access-for-another-reviewer-s-released-assessm.md)
+- Lifestyle medicine physician · [Check certificate link actions for an encounter without confirmed completion](../decks/persona-features/1963-lifestyle-medicine-physician-check-certificate-link-actions-for-an-encounter-without-confirm.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 06** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full specialty track workflows in [Manual 04: Assessments & Specialty Tracks](../manuals/04-assessments-and-specialty-tracks.md).

@@ -20422,6 +20422,316 @@
         "variant": "review"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "neurologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "1901d7c024580ae0d8e7",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check revocation access for another reviewer’s released assessment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "dietitian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "87e05299e1ab4819c2b8",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check revocation access for another reviewer’s released assessment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "acupuncturist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "066afb09d2f6fe8d4d18",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check revocation access for another reviewer’s released assessment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ffea1a162db809d748a8",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check revocation access for another reviewer’s released assessment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "f606a495b1aa3bbf7d07",
+          "route": "/client/[brand]/appointments/[appointmentId]/intake",
+          "feature": "Record decline — Complete appointment intake",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/intake",
+        "feature": "Ask the clinic to record a child’s intake decline",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cbad82f0f08b48501c31",
+          "route": "/client/[brand]/appointments/[appointmentId]/intake",
+          "feature": "Review and submit — Complete appointment intake",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/intake",
+        "feature": "Ask the clinic how to submit a child’s appointment intake",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "bfe56f1efddfd0e1da06",
+          "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+          "feature": "Save preparation — Prepare for this appointment",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+        "feature": "Ask the clinic how to record a child’s appointment preparation",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "44504b463d14aa836bb9",
+          "route": "/client-access/[brand]",
+          "feature": "access.chooseServiceTitle",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client-access/[brand]",
+        "feature": "Use the public service chooser before continuing with a guardian case",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "risk-coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b08042efda2bc86dc813",
+          "route": "/staff/risk-triage",
+          "feature": "Risk contact and triage",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/risk-triage",
+        "feature": "Check the risk triage worklist within your active designation",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "lifestyle-medicine-physician",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "af2e85b27c98755949e8",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and request permission — Certificate verification",
+          "variant": "action"
+        },
+        {
+          "plan_key": "5389988778fb3ba2e6fc",
+          "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+          "feature": "Sign and issue link — Certificate verification",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/clients/[clientId]/documents/[documentId]/verification",
+        "feature": "Check certificate link actions for an encounter without confirmed completion",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "0cb2e9b79d71e47e059a",
+          "route": "/professional-invite",
+          "feature": "Accept your professional invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional-invite",
+        "feature": "Accept a professional invitation with the invited institutional account",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "helpline-responder",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c270956b3b828630d80b",
+          "route": "/staff/helpline-desk",
+          "feature": "L1–L4 Crisis Helpline Responder Desk",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/helpline-desk",
+        "feature": "Check who can open the crisis helpline responder desk",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "e5aac919a0d4281851b3",
+          "route": "/verify/document/[token]",
+          "feature": "Certificate verification",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/verify/document/[token]",
+        "feature": "Check an issued certificate link as its intended recipient",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a48cc6f12069547c0ef8",
+          "route": "/professional/assessments",
+          "feature": "Confirm revocation — Reviews and drafts",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/assessments",
+        "feature": "Check the assigned reviewer for a released institutional assessment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "5ab093a07f457ae70f45",
+          "route": "/professional/encounters",
+          "feature": "Save concern category — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Check where to record concerns for an in-house appointment",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "a0122f7da1be34d79009",
+          "route": "/professional/encounters",
+          "feature": "Save benefit decision — Consultations to attest",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/professional/encounters",
+        "feature": "Check where to direct an institutional benefit decision",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

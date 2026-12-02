@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [ABC Bank IHC & Case Management](../manuals/05-ihc-and-case-management.md) · [Helpline & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-07` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-07` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -69,6 +69,18 @@ flowchart LR
 *Synthetic public-access training capture, November 2026. Unentitled visitors immediately receive Philippine National Crisis Hotline deflection numbers.*
 
 ---
+
+### Checked helpline desk access
+
+Confirm the approved operational desk and account with the company administrator before using its link. The checked general staff scopes had different results.
+
+- Helpline responder · [Check who can open the crisis helpline responder desk](../decks/persona-features/1965-helpline-responder-check-who-can-open-the-crisis-helpline-responder-desk.md)
+
+### Checked risk triage designation
+
+Use a verified MFA session and current signed designation. Read the worklist in that designation’s brand scope.
+
+- Trained risk coordinator · [Check the risk triage worklist within your active designation](../decks/persona-features/1962-risk-coordinator-check-the-risk-triage-worklist-within-your-active-designation.md)
 
 ## 4. Practice & Verification
 - Complete **Lab 07** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
