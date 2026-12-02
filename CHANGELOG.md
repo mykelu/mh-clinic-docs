@@ -6,6 +6,12 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Guardian, coordinator and invitation access
+
+- Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `96118511dbbcce65194645c1b021c56223e0caca`.
+- Added 7 checked guides for unlinked guardian appointment access and coordinator payment and care scope, plus clinic team invitation intent.
+- Coverage is 1,911 of 1,974 checked paths, with 63 pending. The findings register contains 273 entries.
+
 ## 2 December 2026: Admin brand publication and booking previews
 
 - Updated the [wiki short-deck library](https://github.com/mykelu/mh-clinic-docs/wiki/Short-Deck-Library) in commit `dcf696a7f65debf0b05ac55679461aa853a7acc5`.

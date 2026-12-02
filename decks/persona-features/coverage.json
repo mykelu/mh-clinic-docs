@@ -43792,6 +43792,167 @@
     "exported": true
   },
   {
+    "plan_key": "15bffef4d005d4a1f70b",
+    "id": "MHD-DCK-1908",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check direct appointment intake access in an unlinked guardian portal",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1908-guardian-check-direct-appointment-intake-access-in-an-unlinked-guardian-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "5b42dd3e8c2ed309ce4f",
+    "id": "MHD-DCK-1909",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check direct preparation access in an unlinked guardian portal",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1909-guardian-check-direct-preparation-access-in-an-unlinked-guardian-portal.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "add855486c61e8cb4acf",
+    "id": "MHD-DCK-1910",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Recognize the front desk access boundary for membership payments",
+    "route": "/staff/clients/[clientId]/memberships",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1910-coordinator-recognize-the-front-desk-access-boundary-for-membership-payments.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "11c6d504f5656b63f3f6",
+    "id": "MHD-DCK-1911",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Recognize the front desk access boundary for prepaid bundle beneficiaries",
+    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1911-coordinator-recognize-the-front-desk-access-boundary-for-prepaid-bundle-beneficiaries.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "d37e96a14264754daab3",
+    "id": "MHD-DCK-1912",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Recognize the front desk access boundary for a prepaid bundle refund",
+    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1912-coordinator-recognize-the-front-desk-access-boundary-for-a-prepaid-bundle-refund.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fe559d2f888c88d57954",
+    "id": "MHD-DCK-1913",
+    "persona": "coordinator",
+    "persona_name": "Front desk coordinator",
+    "application": "Clinic",
+    "area": "Clinic operations",
+    "feature": "Review current client care access for an assigned brand",
+    "route": "/staff/clients/[clientId]/care-access",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1913-coordinator-review-current-client-care-access-for-an-assigned-brand.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b3493a3c6be0402599cb",
+    "id": "MHD-DCK-1914",
+    "persona": "invited-staff",
+    "persona_name": "Invited staff member",
+    "application": "Clinic",
+    "area": "Sign-in and invitations",
+    "feature": "Review and accept clinic team invitation intent",
+    "route": "/team-invitation",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 6,
+    "file": "decks/persona-features/1914-invited-staff-review-and-accept-clinic-team-invitation-intent.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "745bcad596ba5fe4e34b",
     "id": null,
     "persona": "company-administrator",
@@ -44008,31 +44169,6 @@
     "exported": false
   },
   {
-    "plan_key": "6917f9f175271b0b8a50",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Complete appointment intake",
-    "route": "/client/[brand]/appointments/[appointmentId]/intake",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "f606a495b1aa3bbf7d07",
     "id": null,
     "persona": "guardian",
@@ -44075,31 +44211,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "3683c447b5a38bfb2fa4",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Prepare for this appointment",
-    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -45264,187 +45375,6 @@
     "exported": false
   },
   {
-    "plan_key": "18741d5d9de816f92624",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Client care access",
-    "route": "/staff/clients/[clientId]/care-access",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "2bf50567cdb182872fe6",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Review client memberships and prepaid care",
-    "route": "/staff/clients/[clientId]/memberships",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "7153ba5c6d40bda16d53",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Record payment — Review client memberships and prepaid care",
-    "route": "/staff/clients/[clientId]/memberships",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "14f6433e1099fc48705f",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Review prepaid beneficiaries",
-    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "004f5a379410daf4ccae",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Revoke bundle use — Review prepaid beneficiaries",
-    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "b22af2fbdfade1d5b760",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Review a prepaid refund",
-    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "aeeeec121c92f4308f36",
-    "id": null,
-    "persona": "coordinator",
-    "persona_name": "Front desk coordinator",
-    "application": "Clinic",
-    "area": "Clinic operations",
-    "feature": "Record refund — Review a prepaid refund",
-    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "c270956b3b828630d80b",
     "id": null,
     "persona": "helpline-responder",
@@ -45503,31 +45433,6 @@
     "area": "Clinic operations",
     "feature": "Risk contact and triage",
     "route": "/staff/risk-triage",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "03d21e15da9375629e42",
-    "id": null,
-    "persona": "invited-staff",
-    "persona_name": "Invited staff member",
-    "application": "Clinic",
-    "area": "Sign-in and invitations",
-    "feature": "Accept your clinic team invitation",
-    "route": "/team-invitation",
     "variant": "review",
     "content_review": "pending",
     "screenshot_status": "capture-pending",

@@ -156,6 +156,15 @@ Use the exact client record ID and the editor for your draft type. Reopen the sa
 - Front desk coordinator · [Save an unsigned prescription text draft for psychiatrist review](../decks/persona-features/1895-coordinator-save-an-unsigned-prescription-text-draft-for-psychiatrist-review.md)
 - Front desk coordinator · [Save a structured prescription draft for psychiatrist review](../decks/persona-features/1896-coordinator-save-a-structured-prescription-draft-for-psychiatrist-review.md)
 
+### Checked private payment and care workspace access
+
+The checked front desk role could review current care access. Membership payment, bundle beneficiary and refund actions required a separate administrative handoff.
+
+- Front desk coordinator · [Recognize the front desk access boundary for membership payments](../decks/persona-features/1910-coordinator-recognize-the-front-desk-access-boundary-for-membership-payments.md)
+- Front desk coordinator · [Recognize the front desk access boundary for prepaid bundle beneficiaries](../decks/persona-features/1911-coordinator-recognize-the-front-desk-access-boundary-for-prepaid-bundle-beneficiaries.md)
+- Front desk coordinator · [Recognize the front desk access boundary for a prepaid bundle refund](../decks/persona-features/1912-coordinator-recognize-the-front-desk-access-boundary-for-a-prepaid-bundle-refund.md)
+- Front desk coordinator · [Review current client care access for an assigned brand](../decks/persona-features/1913-coordinator-review-current-client-care-access-for-an-assigned-brand.md)
+
 ## 4. Do's and Don'ts at Reception
 
 | Do | Don't |

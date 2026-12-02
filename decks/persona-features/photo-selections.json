@@ -225851,5 +225851,711 @@
     "guide_steps": {},
     "guide_phases": {},
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-unlinked-appointment-intake-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "61b27a75e7e231b0121eaf656b57158e6043b212212ac4a25dfba22358e826c6",
+    "alt": "Appointment intake",
+    "guide_features": [
+      "Check direct appointment intake access in an unlinked guardian portal"
+    ],
+    "guide_steps": {
+      "Check direct appointment intake access in an unlinked guardian portal": 1
+    },
+    "guide_phases": {
+      "Check direct appointment intake access in an unlinked guardian portal": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-unlinked-appointment-intake-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f53c586d13afcfa9d7a20500697e50e3ecb81cd5d2eca791e72fdfb63de5249c",
+    "alt": "Form access could not be verified. Local responses were cleared. Sign in or refresh your care checklist before continuing.",
+    "guide_features": [
+      "Check direct appointment intake access in an unlinked guardian portal"
+    ],
+    "guide_steps": {
+      "Check direct appointment intake access in an unlinked guardian portal": 2
+    },
+    "guide_phases": {
+      "Check direct appointment intake access in an unlinked guardian portal": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-unlinked-appointment-intake-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/intake",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "69d56595089d1dc9d7c5517904ec60a946757130878e40f70a50434ad771b7e8",
+    "alt": "Reload forms",
+    "guide_features": [
+      "Check direct appointment intake access in an unlinked guardian portal"
+    ],
+    "guide_steps": {
+      "Check direct appointment intake access in an unlinked guardian portal": 3
+    },
+    "guide_phases": {
+      "Check direct appointment intake access in an unlinked guardian portal": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-unlinked-portal-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/intake"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad22e2f999a5691f4fd65aef1b66dc246b72a11dcd1ddc97755393abaf972505",
+    "alt": "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+    "guide_features": [
+      "Check direct appointment intake access in an unlinked guardian portal"
+    ],
+    "guide_steps": {
+      "Check direct appointment intake access in an unlinked guardian portal": 0
+    },
+    "guide_phases": {
+      "Check direct appointment intake access in an unlinked guardian portal": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-unlinked-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad22e2f999a5691f4fd65aef1b66dc246b72a11dcd1ddc97755393abaf972505",
+    "alt": "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+    "guide_features": [
+      "Check direct preparation access in an unlinked guardian portal"
+    ],
+    "guide_steps": {
+      "Check direct preparation access in an unlinked guardian portal": 1
+    },
+    "guide_phases": {
+      "Check direct preparation access in an unlinked guardian portal": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-unlinked-appointment-preparation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b0e1593b69d2fbe39ad9a66f24df59978cf54aeda25f3dd9bbe87dc95cdadf69",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check direct preparation access in an unlinked guardian portal"
+    ],
+    "guide_steps": {
+      "Check direct preparation access in an unlinked guardian portal": 2
+    },
+    "guide_phases": {
+      "Check direct preparation access in an unlinked guardian portal": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-adult-only-profile-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Parent or guardian, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fadaa304ea4f270b4abd6d4bbc6fffe17a97394ff720affa24cd5aeab1db7de3",
+    "alt": "I confirm that I am 18 years old or older. Online self-registration is for adults.",
+    "guide_features": [
+      "Check direct preparation access in an unlinked guardian portal"
+    ],
+    "guide_steps": {
+      "Check direct preparation access in an unlinked guardian portal": 3
+    },
+    "guide_phases": {
+      "Check direct preparation access in an unlinked guardian portal": [
+        "action"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-membership-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/memberships",
+    "guide_routes": [
+      "/staff/clients/[clientId]/memberships"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize the front desk access boundary for membership payments"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for membership payments": 1
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for membership payments": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-membership-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/memberships",
+    "guide_routes": [
+      "/staff/clients/[clientId]/memberships"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Recognize the front desk access boundary for membership payments"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for membership payments": 2
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for membership payments": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-membership-home-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/memberships",
+    "guide_routes": [
+      "/staff/clients/[clientId]/memberships"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize the front desk access boundary for membership payments"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for membership payments": 3
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for membership payments": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-beneficiaries-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
+    "guide_routes": [
+      "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries": 1
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-beneficiaries-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
+    "guide_routes": [
+      "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries": 2
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-beneficiaries-home-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
+    "guide_routes": [
+      "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries": 3
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for prepaid bundle beneficiaries": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-refund-unavailable-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
+    "guide_routes": [
+      "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Recognize the front desk access boundary for a prepaid bundle refund"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for a prepaid bundle refund": 1
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for a prepaid bundle refund": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-refund-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
+    "guide_routes": [
+      "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f48096cea0f6dd933ef034bb5143f2faf71fc1331447763058f5f2abf60a16fa",
+    "alt": "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+    "guide_features": [
+      "Recognize the front desk access boundary for a prepaid bundle refund"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for a prepaid bundle refund": 2
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for a prepaid bundle refund": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-refund-home-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
+    "guide_routes": [
+      "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1f2715cebb4bf49561866dfb067013ce1957ef8fd3f83763efc8306401383a9b",
+    "alt": "Go to home page",
+    "guide_features": [
+      "Recognize the front desk access boundary for a prepaid bundle refund"
+    ],
+    "guide_steps": {
+      "Recognize the front desk access boundary for a prepaid bundle refund": 3
+    },
+    "guide_phases": {
+      "Recognize the front desk access boundary for a prepaid bundle refund": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-care-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "e69627fe4f4608338a571d3966960e70d2d428041234044a24578b45828593a9",
+    "alt": "Client care access",
+    "guide_features": [
+      "Review current client care access for an assigned brand"
+    ],
+    "guide_steps": {
+      "Review current client care access for an assigned brand": 1
+    },
+    "guide_phases": {
+      "Review current client care access for an assigned brand": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-care-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ba8238a987449ee561a84005d192327abd36e1a5febd4a0117f5154e7e113bf9",
+    "alt": "Reload current care access",
+    "guide_features": [
+      "Review current client care access for an assigned brand"
+    ],
+    "guide_steps": {
+      "Review current client care access for an assigned brand": 2
+    },
+    "guide_phases": {
+      "Review current client care access for an assigned brand": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-care-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/clients/[clientId]/care-access",
+    "guide_routes": [
+      "/staff/clients/[clientId]/care-access"
+    ],
+    "persona": "coordinator",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Front desk coordinator, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "bd058d708b9d23c7e1a9aff62cbc813f3f004bfe3f87c85173a878de8ce742d2",
+    "alt": "Use an operational reason. Avoid clinical details, diagnoses or session-note content.",
+    "guide_features": [
+      "Review current client care access for an assigned brand"
+    ],
+    "guide_steps": {
+      "Review current client care access for an assigned brand": 3
+    },
+    "guide_phases": {
+      "Review current client care access for an assigned brand": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "guide_routes": [
+      "/team-invitation"
+    ],
+    "persona": "invited-staff",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Invited staff member, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "31bf818597fe15778ebad6bf88353c9128c2b5bf704a3beb031fa5e684a77478",
+    "alt": "Accept your clinic team invitation",
+    "guide_features": [
+      "Review and accept clinic team invitation intent"
+    ],
+    "guide_steps": {
+      "Review and accept clinic team invitation intent": 1
+    },
+    "guide_phases": {
+      "Review and accept clinic team invitation intent": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-review-scope-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "guide_routes": [
+      "/team-invitation"
+    ],
+    "persona": "invited-staff",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Invited staff member, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "b6b9ada740651d54e0a7ba1ed30dbca79c789fa9bf555d85b8f04d66ec7f2d45",
+    "alt": "Review invitation scope",
+    "guide_features": [
+      "Review and accept clinic team invitation intent"
+    ],
+    "guide_steps": {
+      "Review and accept clinic team invitation intent": 2
+    },
+    "guide_phases": {
+      "Review and accept clinic team invitation intent": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-accept-intent-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "guide_routes": [
+      "/team-invitation"
+    ],
+    "persona": "invited-staff",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Invited staff member, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1ad1eae1b765d9f73101faaf094f9e333e3c72b31301fd144c6efd73d41eab66",
+    "alt": "Accept invitation intent",
+    "guide_features": [
+      "Review and accept clinic team invitation intent"
+    ],
+    "guide_steps": {
+      "Review and accept clinic team invitation intent": 3
+    },
+    "guide_phases": {
+      "Review and accept clinic team invitation intent": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-acceptance-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "guide_routes": [
+      "/team-invitation"
+    ],
+    "persona": "invited-staff",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Invited staff member, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8da52ca9c34dff61734dca041c0177fe77acf408f6209f28c30354f5a72ae0a8",
+    "alt": "Coordinator invitation intent accepted. The administrator must separately review your access.",
+    "guide_features": [
+      "Review and accept clinic team invitation intent"
+    ],
+    "guide_steps": {
+      "Review and accept clinic team invitation intent": 0
+    },
+    "guide_phases": {
+      "Review and accept clinic team invitation intent": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-intended-role-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "guide_routes": [
+      "/team-invitation"
+    ],
+    "persona": "invited-staff",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Invited staff member, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "03e805eca3e896b657d5465edac96cd633969d48df273c98c8ad4e18f8f7c5b4",
+    "alt": "Intended role: Coordinator.",
+    "guide_features": [
+      "Review and accept clinic team invitation intent"
+    ],
+    "guide_steps": {
+      "Review and accept clinic team invitation intent": 0
+    },
+    "guide_phases": {
+      "Review and accept clinic team invitation intent": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-access-boundary-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/team-invitation",
+    "guide_routes": [
+      "/team-invitation"
+    ],
+    "persona": "invited-staff",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Invited staff member, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "766af31792cae8822a88983d3e955e95852d946ab8b0f883fb52fc0db3db6a03",
+    "alt": "Acceptance does not grant a staff role, verify professional qualifications or provide access to clients, sessions or clinical records.",
+    "guide_features": [
+      "Review and accept clinic team invitation intent"
+    ],
+    "guide_steps": {
+      "Review and accept clinic team invitation intent": 0
+    },
+    "guide_phases": {
+      "Review and accept clinic team invitation intent": [
+        "form"
+      ]
+    },
+    "layout": "wide"
   }
 ]

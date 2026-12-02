@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 73 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 63 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2701,6 +2701,36 @@
       "impact": "A designer may use the publisher’s list as proof that all readers can open the published content.",
       "suggested_next_action": "Keep the audience label in the publisher list and verify the matching reader experience during handoff.",
       "evidence": "personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews"
+    },
+    {
+      "id": "F-271",
+      "category": "Direct appointment links show different messages for the same unlinked guardian account",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked intake link displayed Appointment intake before the form access notice. The same child appointment’s preparation link displayed This page isn’t available. Neither showed the child record or its task controls.",
+      "impact": "A guardian may read the intake heading as permission to fill out the form or read the preparation result as a broken link.",
+      "suggested_next_action": "Show a consistent guardian handoff when the account is unlinked and distinguish the clinic’s staff-assisted path from a reload.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-direct-appointment-access-for-an-unlinked-guardian"
+    },
+    {
+      "id": "F-272",
+      "category": "Administrator-only payment workspaces look like broken links to the coordinator",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked coordinator saw This page isn’t available for membership payments, prepaid beneficiaries and prepaid refunds. The same checked client and purchase were available to the administrator.",
+      "impact": "A coordinator can retry a valid page address without knowing which internal handoff applies.",
+      "suggested_next_action": "Make the authorized cross-role handoff clear from the coordinator’s entry points while keeping private financial details scoped.",
+      "evidence": "personas/02-front-desk-coordinator.md#checked-private-payment-and-care-workspace-access"
+    },
+    {
+      "id": "F-273",
+      "category": "Team invitation acceptance leaves a separate access review and grant",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked recipient reviewed the intended role and accepted the team invitation. The signed-in account still had no staff workspace grant.",
+      "impact": "A recipient may read the acceptance as final workspace activation and retry the invitation when a role remains absent.",
+      "suggested_next_action": "Show the pending access review and the next organization contact after invitation intent is recorded.",
+      "evidence": "personas/63-invited-staff-password-entry.md#checked-clinic-team-invitation-intent"
     }
   ]
 }

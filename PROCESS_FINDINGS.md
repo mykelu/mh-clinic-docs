@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,904 / 1,977 checked task paths (96.3%)**, 7,811 reviewed images and 73 pending Clinic candidates. Use the [1,904-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,911 / 1,974 checked task paths (96.8%)**, 7,836 reviewed images and 63 pending Clinic candidates. Use the [1,911-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -290,6 +290,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-268](#f-268) | Completion correction authority is recorded separately from clinical reviewer designation | Observed workflow · Verified in GCP QA | Medium |
 | [F-269](#f-269) | Contract service mapping and volume draft previews have separate save actions | Observed workflow · Verified in GCP QA | Medium |
 | [F-270](#f-270) | Learning Hub publication and signed-out visibility are separate checks | Observed workflow · Verified in GCP QA | Medium |
+| [F-271](#f-271) | Direct appointment links show different messages for the same unlinked guardian account | Observed workflow · Verified in GCP QA | Medium |
+| [F-272](#f-272) | Administrator-only payment workspaces look like broken links to the coordinator | Observed workflow · Verified in GCP QA | Medium |
+| [F-273](#f-273) | Team invitation acceptance leaves a separate access review and grant | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -513,7 +516,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 73 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 63 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3532,6 +3535,42 @@ Reader or process impact. A designer may use the publisher’s list as proof tha
 Suggested next action. Keep the audience label in the publisher list and verify the matching reader experience during handoff.
 
 [Reviewed screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-learning-public-retained-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-learning-entitled-only-retained-2026-12-02.png) · [Signed-out reader screenshot](assets/screenshots/short-guides/administrator-publication-and-booking-previews-learning-public-visitor-2026-12-02.png) · [Evidence](personas/01-company-and-branch-administrator.md#checked-brand-publication-configuration-and-previews).
+
+### F-271
+
+**Direct appointment links show different messages for the same unlinked guardian account** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked intake link displayed Appointment intake before the form access notice. The same child appointment’s preparation link displayed This page isn’t available. Neither showed the child record or its task controls.
+
+Reader or process impact. A guardian may read the intake heading as permission to fill out the form or read the preparation result as a broken link.
+
+Suggested next action. Show a consistent guardian handoff when the account is unlinked and distinguish the clinic’s staff-assisted path from a reload.
+
+[Reviewed screenshot](assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-unlinked-appointment-intake-status-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-guardian-unlinked-appointment-preparation-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-direct-appointment-access-for-an-unlinked-guardian).
+
+### F-272
+
+**Administrator-only payment workspaces look like broken links to the coordinator** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked coordinator saw This page isn’t available for membership payments, prepaid beneficiaries and prepaid refunds. The same checked client and purchase were available to the administrator.
+
+Reader or process impact. A coordinator can retry a valid page address without knowing which internal handoff applies.
+
+Suggested next action. Make the authorized cross-role handoff clear from the coordinator’s entry points while keeping private financial details scoped.
+
+[Reviewed screenshot](assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-membership-unavailable-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-coordinator-refund-guidance-2026-12-02.png) · [Evidence](personas/02-front-desk-coordinator.md#checked-private-payment-and-care-workspace-access).
+
+### F-273
+
+**Team invitation acceptance leaves a separate access review and grant** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked recipient reviewed the intended role and accepted the team invitation. The signed-in account still had no staff workspace grant.
+
+Reader or process impact. A recipient may read the acceptance as final workspace activation and retry the invitation when a role remains absent.
+
+Suggested next action. Show the pending access review and the next organization contact after invitation intent is recorded.
+
+[Reviewed screenshot](assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-intended-role-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/recipient-and-coordinator-workspace-scope-invited-staff-acceptance-saved-2026-12-02.png) · [Evidence](personas/63-invited-staff-password-entry.md#checked-clinic-team-invitation-intent).
 
 ## 4. Record findings during every remaining walkthrough
 

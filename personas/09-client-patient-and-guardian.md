@@ -180,6 +180,13 @@ Use the exact linked clinic account for sponsor benefits and weekly check-ins. S
 - Prospective client or visitor · [Recover when a published clinic page is unavailable](../decks/persona-features/1886-visitor-recover-when-a-published-clinic-page-is-unavailable.md)
 - Prospective client or visitor · [Choose a brand from the published clinic directory](../decks/persona-features/1887-visitor-choose-a-brand-from-the-published-clinic-directory.md)
 
+### Checked direct appointment access for an unlinked guardian
+
+Use the exact clinic account and appointment link. The checked guardian was signed in but remained unlinked after staff review.
+
+- Parent or guardian · [Check direct appointment intake access in an unlinked guardian portal](../decks/persona-features/1908-guardian-check-direct-appointment-intake-access-in-an-unlinked-guardian-portal.md)
+- Parent or guardian · [Check direct preparation access in an unlinked guardian portal](../decks/persona-features/1909-guardian-check-direct-preparation-access-in-an-unlinked-guardian-portal.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 09** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review portal and helpline details in [Manual 07: Helpline, Learning Hub & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md).

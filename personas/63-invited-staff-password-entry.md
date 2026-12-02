@@ -28,6 +28,12 @@ Use the same invited email. This guide covers the password setup account before 
 
 The checked password-only account saw the unavailable result. The invitation intent did not get recorded and the account had no staff grant. [Short guide](../decks/persona-features/1020-invited-staff-check-an-unavailable-team-invitation-with-a-staff-password-account.md).
 
+### Checked clinic team invitation intent
+
+Use the original invitation with the exact verified account. Review and accept the invitation intent, then follow the clinic’s separate access review.
+
+- Invited staff member · [Review and accept clinic team invitation intent](../decks/persona-features/1914-invited-staff-review-and-accept-clinic-team-invitation-intent.md)
+
 ## 3. Scope of the evidence
 
 The setup option sent a separate link to the invited synthetic mailbox. Saving the password did not grant staff access. After sign-in and verification, **Review invitation scope** returned an unavailable state for this password-only account. The message refers to the exact invited Google account or a new invitation. The positive team invitation acceptance path still needs a separate verified Google account. A professional invitation has its own route.

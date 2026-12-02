@@ -85936,6 +85936,238 @@
         "Publish article",
         "Synthetic entitled guide"
       ]
+    },
+    {
+      "key": "recipient-and-coordinator-workspace-scope-visual-guide-1908",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/intake",
+      "feature": "Check direct appointment intake access in an unlinked guardian portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the exact appointment intake link",
+        "Read the form access notice",
+        "Check with the clinic before reloading"
+      ],
+      "steps": [
+        "Use the appointment link from the intended clinic and account. Look for Appointment intake.",
+        "The heading can appear while the clinic checks access. Wait for the form status.",
+        "Ask the clinic to confirm which account and access apply to the child’s appointment. Use Reload forms when the clinic confirms the link."
+      ],
+      "result": "The checked page showed Appointment intake and then reported that form access could not be verified. No child record, decline control or intake submission action appeared.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked staff case had verified guardian authority and a matching child appointment that awaited confirmation. The guardian’s signed-in portal account remained unlinked.",
+      "ui_labels": [
+        "Appointment intake",
+        "Form access could not be verified. Local responses were cleared. Sign in or refresh your care checklist before continuing.",
+        "Reload forms"
+      ]
+    },
+    {
+      "key": "recipient-and-coordinator-workspace-scope-visual-guide-1909",
+      "revised": "2 December 2026",
+      "persona": "guardian",
+      "persona_name": "Parent or guardian",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "the clinic’s verified guardian case and any separate access granted for the exact child record",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+      "feature": "Check direct preparation access in an unlinked guardian portal",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the intended clinic account",
+        "Read the preparation page message",
+        "Ask the clinic to confirm the handoff"
+      ],
+      "steps": [
+        "Confirm which account the clinic expects for the child’s appointment. The checked account was unlinked.",
+        "The checked appointment link displayed This page isn’t available.",
+        "Adult self-registration has a separate purpose. Contact the clinic through its staff-assisted guardian process to confirm the intended account."
+      ],
+      "result": "The checked preparation page was unavailable to the unlinked guardian account. The child’s record and Save preparation action were absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked staff case had verified guardian authority and a matching child appointment that awaited confirmation. The guardian’s signed-in portal account remained unlinked.",
+      "ui_labels": [
+        "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+        "This page isn’t available",
+        "I confirm that I am 18 years old or older. Online self-registration is for adults."
+      ]
+    },
+    {
+      "key": "recipient-and-coordinator-workspace-scope-visual-guide-1910",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/memberships",
+      "feature": "Recognize the front desk access boundary for membership payments",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the current client and workspace",
+        "Read the unavailable page",
+        "Return to the clinic home page"
+      ],
+      "steps": [
+        "Use the intended client record or prepaid purchase in the approved brand workflow.",
+        "The checked coordinator saw This page isn’t available. Check the page details before passing the task on.",
+        "Use the clinic’s approved administrative handoff for the intended task and record reference."
+      ],
+      "result": "The checked coordinator received the unavailable page for membership payments. The Record payment action was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked front desk coordinator held an active grant for the exact client’s brand. An administrator could open the same client or purchase in the checked workspace.",
+      "ui_labels": [
+        "This page isn’t available",
+        "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "recipient-and-coordinator-workspace-scope-visual-guide-1911",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
+      "feature": "Recognize the front desk access boundary for prepaid bundle beneficiaries",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the current client and workspace",
+        "Read the unavailable page",
+        "Return to the clinic home page"
+      ],
+      "steps": [
+        "Use the intended client record or prepaid purchase in the approved brand workflow.",
+        "The checked coordinator saw This page isn’t available. Check the page details before passing the task on.",
+        "Use the clinic’s approved administrative handoff for the intended task and record reference."
+      ],
+      "result": "The checked coordinator received the unavailable page for prepaid bundle beneficiaries. The Revoke bundle use action was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked front desk coordinator held an active grant for the exact client’s brand. An administrator could open the same client or purchase in the checked workspace.",
+      "ui_labels": [
+        "This page isn’t available",
+        "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "recipient-and-coordinator-workspace-scope-visual-guide-1912",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
+      "feature": "Recognize the front desk access boundary for a prepaid bundle refund",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Check the current client and workspace",
+        "Read the unavailable page",
+        "Return to the clinic home page"
+      ],
+      "steps": [
+        "Use the intended client record or prepaid purchase in the approved brand workflow.",
+        "The checked coordinator saw This page isn’t available. Check the page details before passing the task on.",
+        "Use the clinic’s approved administrative handoff for the intended task and record reference."
+      ],
+      "result": "The checked coordinator received the unavailable page for a prepaid bundle refund. The Record refund action was absent.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked front desk coordinator held an active grant for the exact client’s brand. An administrator could open the same client or purchase in the checked workspace.",
+      "ui_labels": [
+        "This page isn’t available",
+        "The link may be incorrect or the page may have moved. Check the address or return to the home page.",
+        "Go to home page"
+      ]
+    },
+    {
+      "key": "recipient-and-coordinator-workspace-scope-visual-guide-1913",
+      "revised": "2 December 2026",
+      "persona": "coordinator",
+      "persona_name": "Front desk coordinator",
+      "manual": "personas/02-front-desk-coordinator.md",
+      "scope": "your assigned brand and the selected client",
+      "application": "Clinic",
+      "route": "/staff/clients/[clientId]/care-access",
+      "feature": "Review current client care access for an assigned brand",
+      "area": "Clinic operations",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open Client care access",
+        "Reload current care access",
+        "Read the current scope and handoff guidance"
+      ],
+      "steps": [
+        "Confirm the client selected in the appointment or intake workflow.",
+        "Read current details for the intended client in your authorized brand.",
+        "Use the current professional and decision details for the intended client. Keep any follow-up reason operational."
+      ],
+      "result": "The checked coordinator opened the current care workspace for the exact client in the authorized brand.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked coordinator held one brand grant and opened the exact client care workspace.",
+      "ui_labels": [
+        "Client care access",
+        "Reload current care access",
+        "Use an operational reason. Avoid clinical details, diagnoses or session-note content."
+      ]
+    },
+    {
+      "key": "recipient-and-coordinator-workspace-scope-visual-guide-1914",
+      "revised": "2 December 2026",
+      "persona": "invited-staff",
+      "persona_name": "Invited staff member",
+      "manual": "personas/63-invited-staff-password-entry.md",
+      "scope": "the exact invited account and clinic team invitation",
+      "application": "Clinic",
+      "route": "/team-invitation",
+      "feature": "Review and accept clinic team invitation intent",
+      "area": "Sign-in and invitations",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Open the clinic’s original invitation",
+        "Select Review invitation scope",
+        "Select Accept invitation intent"
+      ],
+      "steps": [
+        "Use the exact verified invited Google account. Return to the original invitation tab after signing in.",
+        "Verify the intended organization and role. Confirm the invitation details before continuing.",
+        "Read the confirmation and check the clinic’s separate access-review handoff."
+      ],
+      "result": "The checked recipient recorded Coordinator invitation intent. The page displayed the separate administrative access-review requirement.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked recipient used a verified linked-provider fixture after separate sign-in. The clinic recorded intention before any workspace grant.",
+      "ui_labels": [
+        "Accept your clinic team invitation",
+        "Review invitation scope",
+        "Accept invitation intent",
+        "Coordinator invitation intent accepted. The administrator must separately review your access."
+      ]
     }
   ],
   "revised": "2 December 2026"

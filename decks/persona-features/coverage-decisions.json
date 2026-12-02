@@ -19545,6 +19545,157 @@
         "variant": "action"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "6917f9f175271b0b8a50",
+          "route": "/client/[brand]/appointments/[appointmentId]/intake",
+          "feature": "Complete appointment intake",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/intake",
+        "feature": "Check direct appointment intake access in an unlinked guardian portal",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "3683c447b5a38bfb2fa4",
+          "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+          "feature": "Prepare for this appointment",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+        "feature": "Check direct preparation access in an unlinked guardian portal",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2bf50567cdb182872fe6",
+          "route": "/staff/clients/[clientId]/memberships",
+          "feature": "Review client memberships and prepaid care",
+          "variant": "review"
+        },
+        {
+          "plan_key": "7153ba5c6d40bda16d53",
+          "route": "/staff/clients/[clientId]/memberships",
+          "feature": "Record payment — Review client memberships and prepaid care",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/clients/[clientId]/memberships",
+        "feature": "Recognize the front desk access boundary for membership payments",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "14f6433e1099fc48705f",
+          "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
+          "feature": "Review prepaid beneficiaries",
+          "variant": "review"
+        },
+        {
+          "plan_key": "004f5a379410daf4ccae",
+          "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
+          "feature": "Revoke bundle use — Review prepaid beneficiaries",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/beneficiaries",
+        "feature": "Recognize the front desk access boundary for prepaid bundle beneficiaries",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "b22af2fbdfade1d5b760",
+          "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
+          "feature": "Review a prepaid refund",
+          "variant": "review"
+        },
+        {
+          "plan_key": "aeeeec121c92f4308f36",
+          "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
+          "feature": "Record refund — Review a prepaid refund",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/staff/clients/[clientId]/prepaid-bundles/[purchaseId]/refund",
+        "feature": "Recognize the front desk access boundary for a prepaid bundle refund",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coordinator",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "18741d5d9de816f92624",
+          "route": "/staff/clients/[clientId]/care-access",
+          "feature": "Client care access",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/staff/clients/[clientId]/care-access",
+        "feature": "Review current client care access for an assigned brand",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "invited-staff",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "03d21e15da9375629e42",
+          "route": "/team-invitation",
+          "feature": "Accept your clinic team invitation",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/team-invitation",
+        "feature": "Review and accept clinic team invitation intent",
+        "variant": "action"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }
