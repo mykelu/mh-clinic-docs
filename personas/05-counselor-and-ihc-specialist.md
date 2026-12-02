@@ -95,6 +95,17 @@ Read back the signed observation or shared plan from the same appointment. Use o
 - Counselor · [Sign a GASS score from a released form that uses item 20](../decks/persona-features/1802-counselor-sign-a-gass-score-from-a-released-form-that-uses-item-20.md)
 - Coach · [Sign a GASS score from a released form that uses item 20](../decks/persona-features/1803-coach-sign-a-gass-score-from-a-released-form-that-uses-item-20.md)
 
+### Checked referral consent and print
+
+Open the issued copy from the selected appointment referral. Check the issue state and exact revision before using Print / Save as PDF.
+
+- Counselor · [Check referral print availability before the packet is issued](../decks/persona-features/1812-counselor-check-referral-print-availability-before-the-packet-is-issued.md)
+- Counselor · [Open the printable continuity of care referral after issuance](../decks/persona-features/1813-counselor-open-the-printable-continuity-of-care-referral-after-issuance.md)
+- Coach · [Check referral print availability before the packet is issued](../decks/persona-features/1814-coach-check-referral-print-availability-before-the-packet-is-issued.md)
+- Coach · [Open the printable continuity of care referral after issuance](../decks/persona-features/1815-coach-open-the-printable-continuity-of-care-referral-after-issuance.md)
+- Institutional counselor · [Check referral print availability before the packet is issued](../decks/persona-features/1816-ihc-professional-check-referral-print-availability-before-the-packet-is-issued.md)
+- Institutional counselor · [Open the printable continuity of care referral after issuance](../decks/persona-features/1817-ihc-professional-open-the-printable-continuity-of-care-referral-after-issuance.md)
+
 ## 4. Confidentiality & Sponsor Reporting Boundary
 - Corporate sponsors and HR receive **only** de-identified aggregate trend reports (`R14`–`R21`, `R23`) with **$k$-anonymity ($k \ge 5$)** enforced.
 - Counselors must **never** email raw session notes or individual attendance logs to HR unless a documented, client-signed `RA 10173` release or imminent life-safety duty-to-warn protocol applies.

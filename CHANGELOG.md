@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Referral consent and printable packet guides
+
+- Added 16 checked guides covering referral sharing decisions and exact issued print access.
+- Coverage is 1,818 of 1,966 checked paths, with 148 pending. The findings register contains 239 entries.
+
 ## 2 December 2026: Supervision, monitoring and lifestyle plan guides
 
 - Added 27 checked guides covering private supervision requests, attributed feedback, physical monitoring, lifestyle plans and role-specific access.

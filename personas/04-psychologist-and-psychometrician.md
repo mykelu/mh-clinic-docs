@@ -129,6 +129,14 @@ Use the saved note’s exact supervision request and current assignment. The not
 - Clinical supervisor · [Acknowledge and start review of an assigned supervision request](../decks/persona-features/1783-clinical-supervisor-acknowledge-and-start-review-of-an-assigned-supervision-request.md)
 - Clinical supervisor · [Issue attributed feedback on the exact supervision request](../decks/persona-features/1784-clinical-supervisor-issue-attributed-feedback-on-the-exact-supervision-request.md)
 
+### Checked referral consent and print
+
+Use the selected authored referral and check the client’s current decision before issue. A decline or withdrawal before issue makes the issue action unavailable.
+
+- Psychologist · [Check referral print availability before the packet is issued](../decks/persona-features/1808-psychologist-check-referral-print-availability-before-the-packet-is-issued.md)
+- Psychologist · [Open the printable continuity of care referral after issuance](../decks/persona-features/1809-psychologist-open-the-printable-continuity-of-care-referral-after-issuance.md)
+- Psychologist · [Check a declined or withdrawn referral sharing decision](../decks/persona-features/1821-psychologist-check-a-declined-or-withdrawn-referral-sharing-decision.md)
+
 ## 4. Compliance Guardrails (`RA 10029`)
 - An `RPm` account **cannot** unilaterally sign and release a final psychological diagnosis or evaluation report; the system enforces `RPsy` co-signature.
 - Test stimuli and raw item-level proprietary protocols are never exported in plain client summaries unless explicitly authorized.

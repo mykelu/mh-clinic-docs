@@ -82521,6 +82521,536 @@
         "Go to home page",
         "PAGE NOT FOUND"
       ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1806",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Check referral print availability before the packet is issued",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read This page isn’t available if the print link opened early",
+        "Find Open printable issued packet after the separate issue action",
+        "Check Continuity of care referral"
+      ],
+      "steps": [
+        "The checked saved draft could be reviewed in the appointment. It did not open a printable packet while the consented revision was unissued.",
+        "Return to the selected referral after the clinic issues the reviewed revision. Check the intended appointment and recipient.",
+        "The printable view opens only after the exact consented referral revision was issued."
+      ],
+      "result": "The exact draft was unavailable before issue. The same referral had an explicit print link after the consented revision was issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Open printable issued packet",
+        "Continuity of care referral"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1807",
+      "revised": "2 December 2026",
+      "persona": "psychiatrist",
+      "persona_name": "Psychiatrist",
+      "manual": "personas/03-psychiatrist-and-prescriber.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Open the printable continuity of care referral after issuance",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select Open printable issued packet",
+        "Check Continuity of care referral",
+        "Select Print / Save as PDF"
+      ],
+      "steps": [
+        "From the exact appointment and its issued referral, confirm the intended revision before opening a print copy.",
+        "Review the current issued revision and the intended receiving service.",
+        "Use your authorized print destination. The action is part of the on-screen view and the printed layout excludes the controls."
+      ],
+      "result": "The checked author opened the exact consented issued revision. The browser print layout excluded the on-screen controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "Open printable issued packet",
+        "Continuity of care referral",
+        "Print / Save as PDF"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1808",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Check referral print availability before the packet is issued",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read This page isn’t available if the print link opened early",
+        "Find Open printable issued packet after the separate issue action",
+        "Check Continuity of care referral"
+      ],
+      "steps": [
+        "The checked saved draft could be reviewed in the appointment. It did not open a printable packet while the consented revision was unissued.",
+        "Return to the selected referral after the clinic issues the reviewed revision. Check the intended appointment and recipient.",
+        "The printable view opens only after the exact consented referral revision was issued."
+      ],
+      "result": "The exact draft was unavailable before issue. The same referral had an explicit print link after the consented revision was issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Open printable issued packet",
+        "Continuity of care referral"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1809",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Open the printable continuity of care referral after issuance",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select Open printable issued packet",
+        "Check Continuity of care referral",
+        "Select Print / Save as PDF"
+      ],
+      "steps": [
+        "From the exact appointment and its issued referral, confirm the intended revision before opening a print copy.",
+        "Review the current issued revision and the intended receiving service.",
+        "Use your authorized print destination. The action is part of the on-screen view and the printed layout excludes the controls."
+      ],
+      "result": "The checked author opened the exact consented issued revision. The browser print layout excluded the on-screen controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "Open printable issued packet",
+        "Continuity of care referral",
+        "Print / Save as PDF"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1810",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Check referral print availability before the packet is issued",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read This page isn’t available if the print link opened early",
+        "Find Open printable issued packet after the separate issue action",
+        "Check Continuity of care referral"
+      ],
+      "steps": [
+        "The checked saved draft could be reviewed in the appointment. It did not open a printable packet while the consented revision was unissued.",
+        "Return to the selected referral after the clinic issues the reviewed revision. Check the intended appointment and recipient.",
+        "The printable view opens only after the exact consented referral revision was issued."
+      ],
+      "result": "The exact draft was unavailable before issue. The same referral had an explicit print link after the consented revision was issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Open printable issued packet",
+        "Continuity of care referral"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1811",
+      "revised": "2 December 2026",
+      "persona": "psychotherapist",
+      "persona_name": "Psychotherapist",
+      "manual": "manuals/03-clinical-workflows-and-prescribing.md",
+      "scope": "your assigned client and verified psychotherapy capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Open the printable continuity of care referral after issuance",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select Open printable issued packet",
+        "Check Continuity of care referral",
+        "Select Print / Save as PDF"
+      ],
+      "steps": [
+        "From the exact appointment and its issued referral, confirm the intended revision before opening a print copy.",
+        "Review the current issued revision and the intended receiving service.",
+        "Use your authorized print destination. The action is part of the on-screen view and the printed layout excludes the controls."
+      ],
+      "result": "The checked author opened the exact consented issued revision. The browser print layout excluded the on-screen controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "Open printable issued packet",
+        "Continuity of care referral",
+        "Print / Save as PDF"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1812",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Check referral print availability before the packet is issued",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read This page isn’t available if the print link opened early",
+        "Find Open printable issued packet after the separate issue action",
+        "Check Continuity of care referral"
+      ],
+      "steps": [
+        "The checked saved draft could be reviewed in the appointment. It did not open a printable packet while the consented revision was unissued.",
+        "Return to the selected referral after the clinic issues the reviewed revision. Check the intended appointment and recipient.",
+        "The printable view opens only after the exact consented referral revision was issued."
+      ],
+      "result": "The exact draft was unavailable before issue. The same referral had an explicit print link after the consented revision was issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Open printable issued packet",
+        "Continuity of care referral"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1813",
+      "revised": "2 December 2026",
+      "persona": "counselor",
+      "persona_name": "Counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned client and permitted care pathway",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Open the printable continuity of care referral after issuance",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select Open printable issued packet",
+        "Check Continuity of care referral",
+        "Select Print / Save as PDF"
+      ],
+      "steps": [
+        "From the exact appointment and its issued referral, confirm the intended revision before opening a print copy.",
+        "Review the current issued revision and the intended receiving service.",
+        "Use your authorized print destination. The action is part of the on-screen view and the printed layout excludes the controls."
+      ],
+      "result": "The checked author opened the exact consented issued revision. The browser print layout excluded the on-screen controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "Open printable issued packet",
+        "Continuity of care referral",
+        "Print / Save as PDF"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1814",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Check referral print availability before the packet is issued",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read This page isn’t available if the print link opened early",
+        "Find Open printable issued packet after the separate issue action",
+        "Check Continuity of care referral"
+      ],
+      "steps": [
+        "The checked saved draft could be reviewed in the appointment. It did not open a printable packet while the consented revision was unissued.",
+        "Return to the selected referral after the clinic issues the reviewed revision. Check the intended appointment and recipient.",
+        "The printable view opens only after the exact consented referral revision was issued."
+      ],
+      "result": "The exact draft was unavailable before issue. The same referral had an explicit print link after the consented revision was issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Open printable issued packet",
+        "Continuity of care referral"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1815",
+      "revised": "2 December 2026",
+      "persona": "coach",
+      "persona_name": "Coach",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned coaching client and explicitly permitted records",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Open the printable continuity of care referral after issuance",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select Open printable issued packet",
+        "Check Continuity of care referral",
+        "Select Print / Save as PDF"
+      ],
+      "steps": [
+        "From the exact appointment and its issued referral, confirm the intended revision before opening a print copy.",
+        "Review the current issued revision and the intended receiving service.",
+        "Use your authorized print destination. The action is part of the on-screen view and the printed layout excludes the controls."
+      ],
+      "result": "The checked author opened the exact consented issued revision. The browser print layout excluded the on-screen controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "Open printable issued packet",
+        "Continuity of care referral",
+        "Print / Save as PDF"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1816",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Check referral print availability before the packet is issued",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Read This page isn’t available if the print link opened early",
+        "Find Open printable issued packet after the separate issue action",
+        "Check Continuity of care referral"
+      ],
+      "steps": [
+        "The checked saved draft could be reviewed in the appointment. It did not open a printable packet while the consented revision was unissued.",
+        "Return to the selected referral after the clinic issues the reviewed revision. Check the intended appointment and recipient.",
+        "The printable view opens only after the exact consented referral revision was issued."
+      ],
+      "result": "The exact draft was unavailable before issue. The same referral had an explicit print link after the consented revision was issued.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "This page isn’t available",
+        "Open printable issued packet",
+        "Continuity of care referral"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1817",
+      "revised": "2 December 2026",
+      "persona": "ihc-professional",
+      "persona_name": "Institutional counselor",
+      "manual": "personas/05-counselor-and-ihc-specialist.md",
+      "scope": "your assigned institutional program and client",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+      "feature": "Open the printable continuity of care referral after issuance",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Select Open printable issued packet",
+        "Check Continuity of care referral",
+        "Select Print / Save as PDF"
+      ],
+      "steps": [
+        "From the exact appointment and its issued referral, confirm the intended revision before opening a print copy.",
+        "Review the current issued revision and the intended receiving service.",
+        "Use your authorized print destination. The action is part of the on-screen view and the printed layout excludes the controls."
+      ],
+      "result": "The checked author opened the exact consented issued revision. The browser print layout excluded the on-screen controls.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked professional authored the referral for the selected appointment.",
+      "ui_labels": [
+        "Open printable issued packet",
+        "Continuity of care referral",
+        "Print / Save as PDF"
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1818",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/referral-consents",
+      "feature": "Decline sharing of the exact referral packet",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Locate the intended referral under Referral sharing",
+        "Select Decline sharing",
+        "Select Confirm decision"
+      ],
+      "steps": [
+        "Open the packet for the selected recipient and review exactly what the Clinic is requesting.",
+        "Review the recorded choice for this packet. Complete the separate confirmation step.",
+        "Reopen the exact packet and check the message for the saved decision."
+      ],
+      "result": "The checked adult recorded a decline and the clinic saw that sharing was declined.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had linked portal access and reviewed the exact Clinic referral packet.",
+      "ui_labels": [
+        "Choose whether this exact packet may be shared.",
+        "Decline sharing",
+        "Confirm decision",
+        "You declined to share this packet."
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1819",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/referral-consents",
+      "feature": "Allow sharing of the reviewed referral packet",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Locate the intended referral under Referral sharing",
+        "Select Allow sharing",
+        "Select Confirm decision"
+      ],
+      "steps": [
+        "Open the packet for the selected recipient and review exactly what the Clinic is requesting.",
+        "Review the recorded choice for this packet. Complete the separate confirmation step.",
+        "Reopen the exact packet and check the message for the saved decision."
+      ],
+      "result": "The checked adult’s allowance persisted and the clinic saw consent for the exact packet.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had linked portal access and reviewed the exact Clinic referral packet.",
+      "ui_labels": [
+        "Choose whether this exact packet may be shared.",
+        "Allow sharing",
+        "Confirm decision",
+        "You allowed this packet to be shared."
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1820",
+      "revised": "2 December 2026",
+      "persona": "adult-client",
+      "persona_name": "Adult client",
+      "manual": "personas/09-client-patient-and-guardian.md",
+      "scope": "your own linked client record and chosen brand",
+      "application": "Clinic",
+      "route": "/client/[brand]/referral-consents",
+      "feature": "Withdraw referral sharing permission before issue",
+      "area": "Client and guardian access",
+      "availability": "illustrated",
+      "variant": "action",
+      "step_titles": [
+        "Locate the intended referral under Referral sharing",
+        "Select Withdraw permission before issue",
+        "Select Confirm decision"
+      ],
+      "steps": [
+        "Open the packet for the selected recipient and review exactly what the Clinic is requesting.",
+        "Review the recorded choice for this packet. Complete the separate confirmation step.",
+        "Reopen the exact packet and check the message for the saved decision."
+      ],
+      "result": "The checked adult withdrew permission before issue. The clinic could no longer issue from the consented action and the print page remained unavailable.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The checked adult had linked portal access and reviewed the exact Clinic referral packet.",
+      "ui_labels": [
+        "You allowed this packet to be shared.",
+        "Withdraw permission before issue",
+        "Confirm decision",
+        "You declined to share this packet."
+      ]
+    },
+    {
+      "key": "referral-consent-and-print-visual-guide-1821",
+      "revised": "2 December 2026",
+      "persona": "psychologist",
+      "persona_name": "Psychologist",
+      "manual": "personas/04-psychologist-and-psychometrician.md",
+      "scope": "your assigned client and verified professional capabilities",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/notes",
+      "feature": "Check a declined or withdrawn referral sharing decision",
+      "area": "Professional and clinical work",
+      "availability": "illustrated",
+      "variant": "review",
+      "step_titles": [
+        "Open the consent panel for the selected referral",
+        "Read The client declined sharing",
+        "Return to the referral consent handoff"
+      ],
+      "steps": [
+        "Select the exact authored draft and check the applicable client permission.",
+        "An initial decline and a withdrawal before issue both resulted in this message.",
+        "Check the selected packet and the client’s current decision before preparing any later issue."
+      ],
+      "result": "When the checked client declined or withdrew permission, the author had no Issue consented packet action and the print page was unavailable.",
+      "fields": [],
+      "content_review_required": false,
+      "entry_note": "The same checked client withdrew prior allowance before the Clinic issued the packet.",
+      "ui_labels": [
+        "The client declined sharing.",
+        "This page isn’t available"
+      ]
     }
   ],
   "revised": "2 December 2026"

@@ -41446,6 +41446,374 @@
     "exported": true
   },
   {
+    "plan_key": "09165de2225393067f6b",
+    "id": "MHD-DCK-1806",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check referral print availability before the packet is issued",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1806-psychiatrist-check-referral-print-availability-before-the-packet-is-issued.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "427ee6942233353c90c3",
+    "id": "MHD-DCK-1807",
+    "persona": "psychiatrist",
+    "persona_name": "Psychiatrist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the printable continuity of care referral after issuance",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1807-psychiatrist-open-the-printable-continuity-of-care-referral-after-issuance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "bc481bcee9b7c4078927",
+    "id": "MHD-DCK-1808",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check referral print availability before the packet is issued",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1808-psychologist-check-referral-print-availability-before-the-packet-is-issued.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "823cbdb9709487ddf78e",
+    "id": "MHD-DCK-1809",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the printable continuity of care referral after issuance",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1809-psychologist-open-the-printable-continuity-of-care-referral-after-issuance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f396a6f8a1a62e39bb15",
+    "id": "MHD-DCK-1810",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check referral print availability before the packet is issued",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1810-psychotherapist-check-referral-print-availability-before-the-packet-is-issued.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e46d92c2c46d5526e153",
+    "id": "MHD-DCK-1811",
+    "persona": "psychotherapist",
+    "persona_name": "Psychotherapist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the printable continuity of care referral after issuance",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1811-psychotherapist-open-the-printable-continuity-of-care-referral-after-issuance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "b9787b65a4fe1908b22f",
+    "id": "MHD-DCK-1812",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check referral print availability before the packet is issued",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1812-counselor-check-referral-print-availability-before-the-packet-is-issued.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e23be372bb9a3e4e57da",
+    "id": "MHD-DCK-1813",
+    "persona": "counselor",
+    "persona_name": "Counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the printable continuity of care referral after issuance",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1813-counselor-open-the-printable-continuity-of-care-referral-after-issuance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "dbbb9ce08f94864f3732",
+    "id": "MHD-DCK-1814",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check referral print availability before the packet is issued",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1814-coach-check-referral-print-availability-before-the-packet-is-issued.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c5c92398546842408d6b",
+    "id": "MHD-DCK-1815",
+    "persona": "coach",
+    "persona_name": "Coach",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the printable continuity of care referral after issuance",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1815-coach-open-the-printable-continuity-of-care-referral-after-issuance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "7a87338b4b7e59d3c676",
+    "id": "MHD-DCK-1816",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check referral print availability before the packet is issued",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1816-ihc-professional-check-referral-print-availability-before-the-packet-is-issued.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "fd3fcececcc4d912ff66",
+    "id": "MHD-DCK-1817",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Open the printable continuity of care referral after issuance",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1817-ihc-professional-open-the-printable-continuity-of-care-referral-after-issuance.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "160219de99bb580c9869",
+    "id": "MHD-DCK-1818",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Decline sharing of the exact referral packet",
+    "route": "/client/[brand]/referral-consents",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1818-adult-client-decline-sharing-of-the-exact-referral-packet.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "291b81eaeba090943c88",
+    "id": "MHD-DCK-1819",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Allow sharing of the reviewed referral packet",
+    "route": "/client/[brand]/referral-consents",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1819-adult-client-allow-sharing-of-the-reviewed-referral-packet.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "69604266db477df516a6",
+    "id": "MHD-DCK-1820",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Withdraw referral sharing permission before issue",
+    "route": "/client/[brand]/referral-consents",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1820-adult-client-withdraw-referral-sharing-permission-before-issue.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "144f29752be1431684d9",
+    "id": "MHD-DCK-1821",
+    "persona": "psychologist",
+    "persona_name": "Psychologist",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Check a declined or withdrawn referral sharing decision",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1821-psychologist-check-a-declined-or-withdrawn-referral-sharing-decision.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -43099,106 +43467,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "cb2bbcbc8463356e9292",
-    "id": null,
-    "persona": "psychiatrist",
-    "persona_name": "Psychiatrist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "46ea0e823f8777f342b6",
-    "id": null,
-    "persona": "psychologist",
-    "persona_name": "Psychologist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "98f994d24e5a23a073b2",
-    "id": null,
-    "persona": "counselor",
-    "persona_name": "Counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "d1dbe2a685d3e3ef02cb",
-    "id": null,
-    "persona": "ihc-professional",
-    "persona_name": "Institutional counselor",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,
@@ -45022,31 +45290,6 @@
     "exported": false
   },
   {
-    "plan_key": "2ef0cba675bc6ca01096",
-    "id": null,
-    "persona": "psychotherapist",
-    "persona_name": "Psychotherapist",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "3bc4e7aa199d89ed4b04",
     "id": null,
     "persona": "psychotherapist",
@@ -45116,31 +45359,6 @@
       "entry",
       "form",
       "result"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "ebcd9c4d312811f51ba9",
-    "id": null,
-    "persona": "coach",
-    "persona_name": "Coach",
-    "application": "Clinic",
-    "area": "Professional and clinical work",
-    "feature": "Continuity of care referral",
-    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
     ],
     "photo_count": 0,
     "file": null,

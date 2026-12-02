@@ -18149,6 +18149,120 @@
         "variant": "review"
       },
       "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychiatrist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "cb2bbcbc8463356e9292",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Open the printable continuity of care referral after issuance",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychologist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "46ea0e823f8777f342b6",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Open the printable continuity of care referral after issuance",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "psychotherapist",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "2ef0cba675bc6ca01096",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Open the printable continuity of care referral after issuance",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "counselor",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "98f994d24e5a23a073b2",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Open the printable continuity of care referral after issuance",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "coach",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "ebcd9c4d312811f51ba9",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Open the printable continuity of care referral after issuance",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
+    },
+    {
+      "application": "Clinic",
+      "persona": "ihc-professional",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "d1dbe2a685d3e3ef02cb",
+          "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+          "feature": "Continuity of care referral",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+        "feature": "Open the printable continuity of care referral after issuance",
+        "variant": "review"
+      },
+      "reason": "GCP QA verified the role, route and observed availability or result in the selected scope."
     }
   ]
 }

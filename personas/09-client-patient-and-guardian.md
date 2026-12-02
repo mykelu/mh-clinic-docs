@@ -147,6 +147,14 @@ In the linked clinic account, use **Request my records**. Check the exact clinic
 
 ---
 
+### Checked referral sharing decisions
+
+Review the intended packet in Referral sharing. Select the desired choice and then Confirm decision. If you have already allowed sharing and the packet is still unissued, the checked portal provides Withdraw permission before issue.
+
+- Adult client · [Decline sharing of the exact referral packet](../decks/persona-features/1818-adult-client-decline-sharing-of-the-exact-referral-packet.md)
+- Adult client · [Allow sharing of the reviewed referral packet](../decks/persona-features/1819-adult-client-allow-sharing-of-the-reviewed-referral-packet.md)
+- Adult client · [Withdraw referral sharing permission before issue](../decks/persona-features/1820-adult-client-withdraw-referral-sharing-permission-before-issue.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 09** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review portal and helpline details in [Manual 07: Helpline, Learning Hub & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md).

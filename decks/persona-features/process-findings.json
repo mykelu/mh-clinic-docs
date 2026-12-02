@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 154 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 148 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -2361,6 +2361,36 @@
       "impact": "A shared generic notes guide can send this clinician to a page that does not reveal which clinic workflow to use.",
       "suggested_next_action": "Confirm the intended next workflow for this scope and identify it from the confirmed appointment when appropriate.",
       "evidence": "personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-lifestyle-appointment-and-history-access"
+    },
+    {
+      "id": "F-237",
+      "category": "A referral print link opens only for the exact issued revision",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked authors could save and review their draft. A print request for the unissued referral showed the generic unavailable page. The same exact author could open the printable packet after the client allowed sharing and the clinic recorded issue.",
+      "impact": "An author who opens an early print link may interpret the result as a missing referral or appointment.",
+      "suggested_next_action": "Include the current issue status and the appointment-notes handoff near the referral print entry where the learner has scope for it.",
+      "evidence": "personas/03-psychiatrist-and-prescriber.md#checked-referral-consent-and-print"
+    },
+    {
+      "id": "F-238",
+      "category": "The adult portal confirms the decision separately from choosing it",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked linked adult selected Decline sharing, Allow sharing and later Withdraw permission before issue. Each choice opened a separate Confirm decision step and the saved text persisted after reopening.",
+      "impact": "A reader could expect the first click to update the clinic’s permission and leave the flow before confirming.",
+      "suggested_next_action": "Keep the exact packet, current decision and confirmation action together at each step.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-referral-sharing-decisions"
+    },
+    {
+      "id": "F-239",
+      "category": "The clinician sees the same declined status after withdrawal and initial decline",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "The checked clinician saw The client declined sharing after an initial decline and after withdrawal of earlier allowance. Both states made Issue consented packet unavailable. The unissued print page was still unavailable.",
+      "impact": "An authorized clinician coordinating the referral may be unsure whether the client never allowed the packet or changed an earlier decision.",
+      "suggested_next_action": "Review how the referral timeline can present the current permission and its ordering to the authorized clinician without increasing the scope of shared information.",
+      "evidence": "personas/04-psychologist-and-psychometrician.md#checked-referral-consent-and-print"
     }
   ]
 }

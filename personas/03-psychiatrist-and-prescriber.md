@@ -110,6 +110,13 @@ Work from the intended appointment. The measurement, the released score entry, a
 - Psychiatrist · [Sign a GASS score from a released form that uses item 21](../decks/persona-features/1788-psychiatrist-sign-a-gass-score-from-a-released-form-that-uses-item-21.md)
 - Psychiatrist · [Sign a GASS score from a released form that uses item 20](../decks/persona-features/1801-psychiatrist-sign-a-gass-score-from-a-released-form-that-uses-item-20.md)
 
+### Checked referral consent and print
+
+Review the intended referral and current consent. Open printable issued packet only after the Clinic records issue for the exact consented revision.
+
+- Psychiatrist · [Check referral print availability before the packet is issued](../decks/persona-features/1806-psychiatrist-check-referral-print-availability-before-the-packet-is-issued.md)
+- Psychiatrist · [Open the printable continuity of care referral after issuance](../decks/persona-features/1807-psychiatrist-open-the-printable-continuity-of-care-referral-after-issuance.md)
+
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.
 - **Controlled Substances:** S2 license number and validity date are checked at signing time for regulated medications.

@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,802 / 1,956 checked task paths (92.1%)**, 7,366 reviewed images and 154 pending Clinic candidates. Use the [1,802-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,818 / 1,966 checked task paths (92.5%)**, 7,410 reviewed images and 148 pending Clinic candidates. Use the [1,818-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -256,6 +256,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-234](#f-234) | A saved physical observation can coexist with unavailable brand scoring | Observed workflow · Verified in GCP QA | Medium |
 | [F-235](#f-235) | GASS selections depend on the item from the completed form | Observed workflow · Verified in GCP QA | Low |
 | [F-236](#f-236) | A confirmed lifestyle appointment leaves ordinary note and history routes unavailable | Observed workflow · Verified in GCP QA | Medium |
+| [F-237](#f-237) | A referral print link opens only for the exact issued revision | Observed workflow · Verified in GCP QA | Medium |
+| [F-238](#f-238) | The adult portal confirms the decision separately from choosing it | Observed workflow · Verified in GCP QA | Medium |
+| [F-239](#f-239) | The clinician sees the same declined status after withdrawal and initial decline | Observed workflow · Verified in GCP QA | Medium |
 
 ## 3. Findings and suggested follow-up
 
@@ -479,7 +482,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 154 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 148 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -3090,6 +3093,42 @@ Reader or process impact. A shared generic notes guide can send this clinician t
 Suggested next action. Confirm the intended next workflow for this scope and identify it from the confirmed appointment when appropriate.
 
 [Reviewed screenshot](assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-confirmed-schedule-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-appointment-unavailable-2026-12-02.png) · [Evidence](personas/06-specialty-clinicians-neuro-rnd-cma.md#checked-lifestyle-appointment-and-history-access).
+
+### F-237
+
+**A referral print link opens only for the exact issued revision** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked authors could save and review their draft. A print request for the unissued referral showed the generic unavailable page. The same exact author could open the printable packet after the client allowed sharing and the clinic recorded issue.
+
+Reader or process impact. An author who opens an early print link may interpret the result as a missing referral or appointment.
+
+Suggested next action. Include the current issue status and the appointment-notes handoff near the referral print entry where the learner has scope for it.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-before-issue-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-open-issued-packet-2026-12-02.png) · [Evidence](personas/03-psychiatrist-and-prescriber.md#checked-referral-consent-and-print).
+
+### F-238
+
+**The adult portal confirms the decision separately from choosing it** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked linked adult selected Decline sharing, Allow sharing and later Withdraw permission before issue. Each choice opened a separate Confirm decision step and the saved text persisted after reopening.
+
+Reader or process impact. A reader could expect the first click to update the clinic’s permission and leave the flow before confirming.
+
+Suggested next action. Keep the exact packet, current decision and confirmation action together at each step.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-consent-and-print-adult-withdraw-action-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-consent-and-print-adult-withdraw-confirm-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-referral-sharing-decisions).
+
+### F-239
+
+**The clinician sees the same declined status after withdrawal and initial decline** · Observed workflow · Verified in GCP QA. Suggested priority Medium.
+
+Observed. The checked clinician saw The client declined sharing after an initial decline and after withdrawal of earlier allowance. Both states made Issue consented packet unavailable. The unissued print page was still unavailable.
+
+Reader or process impact. An authorized clinician coordinating the referral may be unsure whether the client never allowed the packet or changed an earlier decision.
+
+Suggested next action. Review how the referral timeline can present the current permission and its ordering to the authorized clinician without increasing the scope of shared information.
+
+[Reviewed screenshot](assets/screenshots/short-guides/referral-consent-and-print-psychologist-decline-status-2026-12-02.png) · [Supporting screenshot](assets/screenshots/short-guides/referral-consent-and-print-psychologist-withdraw-status-2026-12-02.png) · [Evidence](personas/04-psychologist-and-psychometrician.md#checked-referral-consent-and-print).
 
 ## 4. Record findings during every remaining walkthrough
 

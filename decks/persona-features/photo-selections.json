@@ -213045,5 +213045,1320 @@
       ]
     },
     "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-before-issue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check referral print availability before the packet is issued"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-open-issued-packet-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d07168a268a2bf2f13e4aab8088e200874413414407f0dec029d187ce47535af",
+    "alt": "Open printable issued packet",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 2,
+      "Open the printable continuity of care referral after issuance": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "form"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-issued-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "55e6929dde4455f5e1a610d1d54c0d0a739311ce1f32297f07835243927da75b",
+    "alt": "Continuity of care referral",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 3,
+      "Open the printable continuity of care referral after issuance": 2
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "action"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41e75c88c862bca9f65591e664fb2ad2fe6bbc965ea6a15640b4f8b295f83e67",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 3
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-back-to-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychiatrist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychiatrist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7574ad413b24a70164389a9c3c1d2f890bad3dda03a3bcb942d9efdc641055e0",
+    "alt": "Back to appointment notes",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 0
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-before-issue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check referral print availability before the packet is issued"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-open-issued-packet-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d07168a268a2bf2f13e4aab8088e200874413414407f0dec029d187ce47535af",
+    "alt": "Open printable issued packet",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 2,
+      "Open the printable continuity of care referral after issuance": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "form"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-issued-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "55e6929dde4455f5e1a610d1d54c0d0a739311ce1f32297f07835243927da75b",
+    "alt": "Continuity of care referral",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 3,
+      "Open the printable continuity of care referral after issuance": 2
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "action"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41e75c88c862bca9f65591e664fb2ad2fe6bbc965ea6a15640b4f8b295f83e67",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 3
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-back-to-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7574ad413b24a70164389a9c3c1d2f890bad3dda03a3bcb942d9efdc641055e0",
+    "alt": "Back to appointment notes",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 0
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychotherapist-before-issue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check referral print availability before the packet is issued"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychotherapist-open-issued-packet-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d07168a268a2bf2f13e4aab8088e200874413414407f0dec029d187ce47535af",
+    "alt": "Open printable issued packet",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 2,
+      "Open the printable continuity of care referral after issuance": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "form"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychotherapist-issued-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "55e6929dde4455f5e1a610d1d54c0d0a739311ce1f32297f07835243927da75b",
+    "alt": "Continuity of care referral",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 3,
+      "Open the printable continuity of care referral after issuance": 2
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "action"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychotherapist-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41e75c88c862bca9f65591e664fb2ad2fe6bbc965ea6a15640b4f8b295f83e67",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 3
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychotherapist-back-to-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "psychotherapist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychotherapist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7574ad413b24a70164389a9c3c1d2f890bad3dda03a3bcb942d9efdc641055e0",
+    "alt": "Back to appointment notes",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 0
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-counselor-before-issue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check referral print availability before the packet is issued"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-counselor-open-issued-packet-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d07168a268a2bf2f13e4aab8088e200874413414407f0dec029d187ce47535af",
+    "alt": "Open printable issued packet",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 2,
+      "Open the printable continuity of care referral after issuance": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "form"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-counselor-issued-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "55e6929dde4455f5e1a610d1d54c0d0a739311ce1f32297f07835243927da75b",
+    "alt": "Continuity of care referral",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 3,
+      "Open the printable continuity of care referral after issuance": 2
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "action"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-counselor-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41e75c88c862bca9f65591e664fb2ad2fe6bbc965ea6a15640b4f8b295f83e67",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 3
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-counselor-back-to-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "counselor",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7574ad413b24a70164389a9c3c1d2f890bad3dda03a3bcb942d9efdc641055e0",
+    "alt": "Back to appointment notes",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 0
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-coach-before-issue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check referral print availability before the packet is issued"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-coach-open-issued-packet-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "d07168a268a2bf2f13e4aab8088e200874413414407f0dec029d187ce47535af",
+    "alt": "Open printable issued packet",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 2,
+      "Open the printable continuity of care referral after issuance": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "form"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-coach-issued-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "55e6929dde4455f5e1a610d1d54c0d0a739311ce1f32297f07835243927da75b",
+    "alt": "Continuity of care referral",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 3,
+      "Open the printable continuity of care referral after issuance": 2
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "action"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-coach-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41e75c88c862bca9f65591e664fb2ad2fe6bbc965ea6a15640b4f8b295f83e67",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 3
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-coach-back-to-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "coach",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Coach, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7574ad413b24a70164389a9c3c1d2f890bad3dda03a3bcb942d9efdc641055e0",
+    "alt": "Back to appointment notes",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 0
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-ihc-professional-before-issue-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check referral print availability before the packet is issued"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "entry",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-ihc-professional-open-issued-packet-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2330decd0edb0902c72b1797539b2d935712cc6293372fa4fd17d9e992fe0c6e",
+    "alt": "Open printable issued packet",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 2,
+      "Open the printable continuity of care referral after issuance": 1
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "form"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-ihc-professional-issued-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "55e6929dde4455f5e1a610d1d54c0d0a739311ce1f32297f07835243927da75b",
+    "alt": "Continuity of care referral",
+    "guide_features": [
+      "Check referral print availability before the packet is issued",
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Check referral print availability before the packet is issued": 3,
+      "Open the printable continuity of care referral after issuance": 2
+    },
+    "guide_phases": {
+      "Check referral print availability before the packet is issued": [
+        "action"
+      ],
+      "Open the printable continuity of care referral after issuance": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-ihc-professional-print-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "41e75c88c862bca9f65591e664fb2ad2fe6bbc965ea6a15640b4f8b295f83e67",
+    "alt": "Print / Save as PDF",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 3
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-ihc-professional-back-to-note-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/referrals/[referralId]/print"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "7574ad413b24a70164389a9c3c1d2f890bad3dda03a3bcb942d9efdc641055e0",
+    "alt": "Back to appointment notes",
+    "guide_features": [
+      "Open the printable continuity of care referral after issuance"
+    ],
+    "guide_steps": {
+      "Open the printable continuity of care referral after issuance": 0
+    },
+    "guide_phases": {
+      "Open the printable continuity of care referral after issuance": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-choice-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "814a326d4f55ddd71ef5e1063cff69d03043968d1e17ae7a812e0f5ebd803dc7",
+    "alt": "Choose whether this exact packet may be shared.",
+    "guide_features": [
+      "Decline sharing of the exact referral packet",
+      "Allow sharing of the reviewed referral packet"
+    ],
+    "guide_steps": {
+      "Decline sharing of the exact referral packet": 1,
+      "Allow sharing of the reviewed referral packet": 1
+    },
+    "guide_phases": {
+      "Decline sharing of the exact referral packet": [
+        "entry"
+      ],
+      "Allow sharing of the reviewed referral packet": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-decline-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "4850edbbac6a16581067b8d285281d2c734290a7605cd75093b129b7ea24d304",
+    "alt": "Decline sharing",
+    "guide_features": [
+      "Decline sharing of the exact referral packet"
+    ],
+    "guide_steps": {
+      "Decline sharing of the exact referral packet": 2
+    },
+    "guide_phases": {
+      "Decline sharing of the exact referral packet": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-decline-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2e84753c06a1a48635680857a7f5fb6e1ef4bb4e6ea725f1f06d6f6f1e1ffcb0",
+    "alt": "Confirm decision",
+    "guide_features": [
+      "Decline sharing of the exact referral packet"
+    ],
+    "guide_steps": {
+      "Decline sharing of the exact referral packet": 3
+    },
+    "guide_phases": {
+      "Decline sharing of the exact referral packet": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-decline-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "68fc68cabd6d8e7ab8b857c7b5b6f1bae4c46550565add0ab93cc7ed8a11f4c4",
+    "alt": "You declined to share this packet.",
+    "guide_features": [
+      "Decline sharing of the exact referral packet"
+    ],
+    "guide_steps": {
+      "Decline sharing of the exact referral packet": 0
+    },
+    "guide_phases": {
+      "Decline sharing of the exact referral packet": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-allow-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "0677d9ab8a35058406267a327eab396337788e7e1b0682062a6e384e784c5ea2",
+    "alt": "Allow sharing",
+    "guide_features": [
+      "Allow sharing of the reviewed referral packet"
+    ],
+    "guide_steps": {
+      "Allow sharing of the reviewed referral packet": 2
+    },
+    "guide_phases": {
+      "Allow sharing of the reviewed referral packet": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-allow-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2e84753c06a1a48635680857a7f5fb6e1ef4bb4e6ea725f1f06d6f6f1e1ffcb0",
+    "alt": "Confirm decision",
+    "guide_features": [
+      "Allow sharing of the reviewed referral packet"
+    ],
+    "guide_steps": {
+      "Allow sharing of the reviewed referral packet": 3
+    },
+    "guide_phases": {
+      "Allow sharing of the reviewed referral packet": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-allow-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "16d0e9d7f45852ab5dfe5eef8e3e34bf4e628a957b66f2dc09084a96fbda122c",
+    "alt": "You allowed this packet to be shared.",
+    "guide_features": [
+      "Allow sharing of the reviewed referral packet",
+      "Withdraw referral sharing permission before issue"
+    ],
+    "guide_steps": {
+      "Allow sharing of the reviewed referral packet": 0,
+      "Withdraw referral sharing permission before issue": 1
+    },
+    "guide_phases": {
+      "Allow sharing of the reviewed referral packet": [
+        "result"
+      ],
+      "Withdraw referral sharing permission before issue": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-withdraw-action-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8cb60fa3f756feb6f8eff038d71a2c20a5bebba18307c932cd6ac209190e9aa3",
+    "alt": "Withdraw permission before issue",
+    "guide_features": [
+      "Withdraw referral sharing permission before issue"
+    ],
+    "guide_steps": {
+      "Withdraw referral sharing permission before issue": 2
+    },
+    "guide_phases": {
+      "Withdraw referral sharing permission before issue": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-withdraw-confirm-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "2e84753c06a1a48635680857a7f5fb6e1ef4bb4e6ea725f1f06d6f6f1e1ffcb0",
+    "alt": "Confirm decision",
+    "guide_features": [
+      "Withdraw referral sharing permission before issue"
+    ],
+    "guide_steps": {
+      "Withdraw referral sharing permission before issue": 3
+    },
+    "guide_phases": {
+      "Withdraw referral sharing permission before issue": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-adult-withdraw-saved-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/referral-consents",
+    "guide_routes": [
+      "/client/[brand]/referral-consents"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Adult client, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "68fc68cabd6d8e7ab8b857c7b5b6f1bae4c46550565add0ab93cc7ed8a11f4c4",
+    "alt": "You declined to share this packet.",
+    "guide_features": [
+      "Withdraw referral sharing permission before issue"
+    ],
+    "guide_steps": {
+      "Withdraw referral sharing permission before issue": 0
+    },
+    "guide_phases": {
+      "Withdraw referral sharing permission before issue": [
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-decline-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f1adcf2089a8cb1bd89a06674c0d702e99719acab3831aa6950b5b5a1d1ccd31",
+    "alt": "The client declined sharing.",
+    "guide_features": [
+      "Check a declined or withdrawn referral sharing decision"
+    ],
+    "guide_steps": {
+      "Check a declined or withdrawn referral sharing decision": 1
+    },
+    "guide_phases": {
+      "Check a declined or withdrawn referral sharing decision": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-withdraw-status-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "f1adcf2089a8cb1bd89a06674c0d702e99719acab3831aa6950b5b5a1d1ccd31",
+    "alt": "The client declined sharing.",
+    "guide_features": [
+      "Check a declined or withdrawn referral sharing decision"
+    ],
+    "guide_steps": {
+      "Check a declined or withdrawn referral sharing decision": 2
+    },
+    "guide_phases": {
+      "Check a declined or withdrawn referral sharing decision": [
+        "form",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-withdraw-print-denied-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/referrals/[referralId]/print",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "288e11f4a0b1ddce822ce932a5aa9b66c6a24d5ba6fc2bc93136ff4e7f052361",
+    "alt": "This page isn’t available",
+    "guide_features": [
+      "Check a declined or withdrawn referral sharing decision"
+    ],
+    "guide_steps": {
+      "Check a declined or withdrawn referral sharing decision": 3
+    },
+    "guide_phases": {
+      "Check a declined or withdrawn referral sharing decision": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/referral-consent-and-print-psychologist-consent-received-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/notes",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/notes"
+    ],
+    "persona": "psychologist",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Psychologist, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "817ca8f9f16a9599ba2b26e1130d6a71f171d9318839bef8f038bbab3acd329f",
+    "alt": "Consent received.",
+    "guide_features": [
+      "Check a declined or withdrawn referral sharing decision"
+    ],
+    "guide_steps": {
+      "Check a declined or withdrawn referral sharing decision": 0
+    },
+    "guide_phases": {
+      "Check a declined or withdrawn referral sharing decision": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

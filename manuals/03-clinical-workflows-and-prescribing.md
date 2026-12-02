@@ -110,6 +110,13 @@ Open Shared care plans for the selected client. Check the coordination goal, the
 - Psychotherapist · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1759-psychotherapist-read-an-explicitly-shared-plan-and-your-coordination-task.md)
 - Psychotherapist · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1760-psychotherapist-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
 
+### Checked referral consent and print
+
+The author’s checked referral opened its printable view after the clinic issued the exact consented revision.
+
+- Psychotherapist · [Check referral print availability before the packet is issued](../decks/persona-features/1810-psychotherapist-check-referral-print-availability-before-the-packet-is-issued.md)
+- Psychotherapist · [Open the printable continuity of care referral after issuance](../decks/persona-features/1811-psychotherapist-open-the-printable-continuity-of-care-referral-after-issuance.md)
+
 ## 2. Rapid 14-Domain Chip-to-Prose MSE & Cognitive Screens (`WP-21`)
 - Apply **"Normal Baseline (WNL)"** in 1 click, then toggle domain-specific chips across all 14 MSE domains (`Appearance`, `Behavior`, `Engagement`, `Orientation`, `Speech`, `Reported Mood`, `Observed Affect`, `Thought Process`, `Thought Content`, `Perception`, `Attention & Cognition`, `Insight`, `Judgment`, `Context & Limitations`).
 - Scored cognitive screens (`MMSE` `/30`, `MoCA` `/30`, `Mini-Cog` `/5`) auto-calculate totals and plot longitudinal trends.
