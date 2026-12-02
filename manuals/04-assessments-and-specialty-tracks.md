@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Psychologist Guide](../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-MAN-04` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-04` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ## 1. APA `DSM-5-TR` Section III Standard Assessment Catalog (`/staff/assessments/dsm5tr`)
 MH-Clinic includes a structured **7-category, 68-measure catalog** aligned with APA `DSM-5-TR` Online Assessment Measures:
@@ -51,6 +51,28 @@ MH-Clinic includes a structured **7-category, 68-measure catalog** aligned with 
 ![Evaluation instrument approvals workspace showing governance notice that no brand has current approval authority for the synthetic account](../assets/screenshots/professional-evaluations-suite.png)
 
 *Synthetic clinician-training capture, November 2026. Approved edition, rights, and norm references must be recorded by an authorized reviewer before an instrument is used in a formal evaluation.*
+
+### Checked specialty assessment draft availability
+
+The checked Neurologist, Registered nutritionist-dietitian, Medical acupuncturist and Lifestyle medicine physician each had a verified specialty credential and a professional grant for the same brand. They opened Reviews and drafts. The draft approval controls were absent. An independently authored original draft existed in that brand. The pinned app requires an active same-brand professional grant and a verified psychiatrist, psychologist, psychotherapist or psychometrician qualification for independent template review. An additional eligible qualification can change this result. Submitted responses and comparable progress were also empty for the checked synthetic accounts.
+
+- [Read an empty assessment review workspace](../decks/persona-features/1515-neurologist-read-an-empty-assessment-review-workspace.md)
+- [Check when assessment draft approval controls are absent](../decks/persona-features/1516-neurologist-check-when-assessment-draft-approval-controls-are-absent.md)
+- [Read an empty assessment review workspace](../decks/persona-features/1517-dietitian-read-an-empty-assessment-review-workspace.md)
+- [Check when assessment draft approval controls are absent](../decks/persona-features/1518-dietitian-check-when-assessment-draft-approval-controls-are-absent.md)
+- [Read an empty assessment review workspace](../decks/persona-features/1519-acupuncturist-read-an-empty-assessment-review-workspace.md)
+- [Check when assessment draft approval controls are absent](../decks/persona-features/1520-acupuncturist-check-when-assessment-draft-approval-controls-are-absent.md)
+- [Read an empty assessment review workspace](../decks/persona-features/1521-lifestyle-medicine-physician-read-an-empty-assessment-review-workspace.md)
+- [Check when assessment draft approval controls are absent](../decks/persona-features/1522-lifestyle-medicine-physician-check-when-assessment-draft-approval-controls-are-absent.md)
+
+### Checked portability controls for reviewed assessments
+
+The checked Psychiatrist, Counselor, Coach and Psychotherapist each read their assigned fictional reviewed result and saw Open clinical history after reload. The release and revocation controls were absent. Clinic requires the current verified psychologist qualification, brand specialization and review ownership for eligible portability results. Revocation also requires an active release created by that same professional. The four walkthroughs made no changes to release records.
+
+- Psychiatrist · [Find clinical history when portability release controls are absent](../decks/persona-features/1558-psychiatrist-find-clinical-history-when-portability-release-controls-are-absent.md)
+- Counselor · [Find clinical history when portability release controls are absent](../decks/persona-features/1559-counselor-find-clinical-history-when-portability-release-controls-are-absent.md)
+- Coach · [Find clinical history when portability release controls are absent](../decks/persona-features/1560-coach-find-clinical-history-when-portability-release-controls-are-absent.md)
+- Psychotherapist · [Find clinical history when portability release controls are absent](../decks/persona-features/1561-psychotherapist-find-clinical-history-when-portability-release-controls-are-absent.md)
 
 ## 3. 6-Pillar `Lifestyle Rx` & Psychotropic Safety Monitoring (`WP-26`)
 - **6 Pillars (`Nutrition`, `Movement`, `Sleep`, `Stress`, `Connection`, `Substances`):** Clinicians publish SMART plans; clients log weekly check-ins (`/client/[brand]/lifestyle-rx`); tracked in `R10`.

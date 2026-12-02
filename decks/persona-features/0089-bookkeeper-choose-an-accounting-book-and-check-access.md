@@ -1,0 +1,79 @@
+# Choose an Accounting book and check access — Accounting bookkeeper
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
+>
+> **Doc ID:** `MHD-DCK-89` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 29 November 2026 · All examples use synthetic data.
+
+**Application:** Accounting · **Workspace:** `/` · **Path:** review
+
+[HTML presentation](formats/0089-bookkeeper-choose-an-accounting-book-and-check-access.html) · [PDF](formats/0089-bookkeeper-choose-an-accounting-book-and-check-access.pdf) · [PowerPoint](formats/0089-bookkeeper-choose-an-accounting-book-and-check-access.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Choose an Accounting book and check access
+
+Use this short guide as accounting bookkeeper.
+
+Work within the accounting book and permissions granted to you. The page and action must already be available to your account.
+
+![The fictional Accounting book card shows its organization and the work-area links available to Bookkeeper.](../../assets/screenshots/short-guides/accounting-guide-bookkeeper-book-card-2026-11-29.png)
+
+*Synthetic Accounting bookkeeper capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Choose the intended book card
+
+In **Your accounting books**, compare the book name and organization. The fictional example is Synthetic Persona Training Book in Synthetic Persona Training Organization. Choose **Open book** on the intended card.
+
+![The fictional Accounting book card shows its organization and the work-area links available to Bookkeeper.](../../assets/screenshots/short-guides/accounting-guide-bookkeeper-book-card-2026-11-29.png)
+
+*Synthetic Accounting bookkeeper capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Read the actual role label
+
+On **Book home**, check **Your access to this book**. The captured role label is Bookkeeper. If the role or book is wrong, ask your Accounting administrator before continuing.
+
+![Your access to this book shows Bookkeeper and a hidden Accounting member ID.](../../assets/screenshots/short-guides/accounting-guide-bookkeeper-access-2026-11-29.png)
+
+*Synthetic Accounting bookkeeper capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Use the work areas for your grants
+
+Bookkeeper provides ledger reading and journal drafting. It does not by itself provide independent journal approval, ledger export or payroll access. Follow the setup handoffs before preparing a journal.
+
+![Book work areas available to the captured Bookkeeper grants in the selected fictional book.](../../assets/screenshots/short-guides/accounting-guide-bookkeeper-navigation-2026-11-29.png)
+
+*Synthetic Accounting bookkeeper capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The selected book shows the intended role and its available work areas. This is a fresh training book with no completed financial transactions. An empty queue does not prove setup, review or posting is complete; book grants apply to this book only.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![Your access to this book shows Bookkeeper and a hidden Accounting member ID.](../../assets/screenshots/short-guides/accounting-guide-bookkeeper-access-2026-11-29.png)
+
+*Synthetic Accounting bookkeeper capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed choose an accounting book and check access in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![The fictional Accounting book card shows its organization and the work-area links available to Bookkeeper.](../../assets/screenshots/short-guides/accounting-guide-bookkeeper-book-card-2026-11-29.png)
+
+*Synthetic Accounting bookkeeper capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/08-accounting-invoicing-and-payouts.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md) →

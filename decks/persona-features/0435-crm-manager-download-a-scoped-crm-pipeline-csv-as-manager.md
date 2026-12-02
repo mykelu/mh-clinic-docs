@@ -1,0 +1,79 @@
+# Download a scoped CRM pipeline CSV as Manager — CRM manager
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
+>
+> **Doc ID:** `MHD-DCK-435` · **Type:** Explanation · **Audience:** CRM manager · **Revised:** 30 November 2026 · All examples use synthetic data.
+
+**Application:** CRM · **Workspace:** `/` · **Path:** review
+
+[HTML presentation](formats/0435-crm-manager-download-a-scoped-crm-pipeline-csv-as-manager.html) · [PDF](formats/0435-crm-manager-download-a-scoped-crm-pipeline-csv-as-manager.pdf) · [PowerPoint](formats/0435-crm-manager-download-a-scoped-crm-pipeline-csv-as-manager.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Download a scoped CRM pipeline CSV as Manager
+
+Use this short guide as crm manager.
+
+This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Report Training with exact Manager access. An Administrator sets up two stages and three fictional leads as prerequisites; a peer account is used successively as Manager, **Me**mber and Read-only. One lead belongs to the Administrator and two to the peer. The empty Closed stage has no leads or history. Report dates use Coordinated Universal Time ([UTC](../../GLOSSARY.md)); downloads use comma-separated values ([CSV](../../GLOSSARY.md)). Current totals and currently overdue counts are a present snapshot; the selected activity dates filter stage-entry and move history. These are different measures. The downloaded bytes were checked for both stage rows, scope, dates and workspace. The screenshots show the native control and current report, not a separate spreadsheet viewer.
+
+![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-manager-workspace-2026-11-30.png)
+
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Check the role and current report filters
+
+Check Your access · Manager in Synthetic [CRM](../../GLOSSARY.md) Report Training. This role reads team leads and offers **Report owner**. Run the current [UTC](../../GLOSSARY.md) dates with **All stages** and **All owners** before downloading.
+
+![The native current-role label precedes each report task.](../../assets/screenshots/short-guides/crm-report-manager-access-2026-11-30.png)
+
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Download the current pipeline CSV
+
+Select **Download pipeline [CSV](../../GLOSSARY.md)**. The native browser download saves crm-pipeline-report.csv for the report’s selected dates and filters.
+
+![The native pipeline CSV download link is used after checking the report filters.](../../assets/screenshots/short-guides/crm-report-manager-download-link-2026-11-30.png)
+
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Inspect the downloaded summary and scope
+
+Open the comma-separated values ([CSV](../../GLOSSARY.md)) file in your usual viewer. Check Synthetic [CRM](../../GLOSSARY.md) Report Training, the snapshot date, both activity dates and Workspace pipeline. In this checked file, Synthetic initial has 3 **Current leads**, one Currently overdue and 3 **Entered** in period; Synthetic empty closed is the second stage row with zero current leads.
+
+![The native current table distinguishes present totals, overdue counts, selected-period entries and moves.](../../assets/screenshots/short-guides/crm-report-manager-current-table-2026-11-30.png)
+
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The actual downloaded file has two stage-summary rows in the exact current role scope. It contains current totals and selected-period activity measures; it does not export the on-screen detailed activity list or establish external contact, clinical care or a historical snapshot.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![The native current table distinguishes present totals, overdue counts, selected-period entries and moves.](../../assets/screenshots/short-guides/crm-report-manager-current-table-2026-11-30.png)
+
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed download a scoped crm pipeline csv as manager in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-manager-workspace-2026-11-30.png)
+
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/09-crm-inquiries-and-outreach.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md) →

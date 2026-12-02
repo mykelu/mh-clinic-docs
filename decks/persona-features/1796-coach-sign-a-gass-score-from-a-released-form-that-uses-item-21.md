@@ -1,0 +1,79 @@
+# Sign a GASS score from a released form that uses item 21 — Coach
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
+>
+> **Doc ID:** `MHD-DCK-1796` · **Type:** Explanation · **Audience:** Coach · **Revised:** 2 December 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
+
+[HTML presentation](formats/1796-coach-sign-a-gass-score-from-a-released-form-that-uses-item-21.html) · [PDF](formats/1796-coach-sign-a-gass-score-from-a-released-form-that-uses-item-21.pdf) · [PowerPoint](formats/1796-coach-sign-a-gass-score-from-a-released-form-that-uses-item-21.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Sign a GASS score from a released form that uses item 21
+
+Use this short guide as coach.
+
+The checked professional had the assigned visit, applicable scope, and a verified session.
+
+![Applicable item on the completed form Choose the applicable item Form uses item 21](../../assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-release-2026-12-02.png)
+
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Open the score entry under the saved observation
+
+Open the GASS score section for the exact observation and approved form release.
+
+![Applicable item on the completed form Choose the applicable item Form uses item 21](../../assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-release-2026-12-02.png)
+
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Enter the recorded items from the completed form
+
+Select Form uses item 21 when it matches the completed form. Enter every applicable recorded award.
+
+![Applicable item on the completed form Choose the applicable item Form uses item 21](../../assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-choice-2026-12-02.png)
+
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Select Sign and record GASS score
+
+Confirm the exact entry and complete the displayed signature. Check the saved score and form revision shown by the app.
+
+![Sign and record GASS score](../../assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-sign-2026-12-02.png)
+
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The checked GASS score was recorded against the intended observation and form release. The saved subtotal or total and revision were visible.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![Saved total 25 / 63 · Form uses item 21 · score revision 1 · form revision 1](../../assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-retained-2026-12-02.png)
+
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed sign a gass score from a released form that uses item 21 in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Applicable item on the completed form Choose the applicable item Form uses item 21](../../assets/screenshots/short-guides/supervision-and-monitoring-coach-gass-release-2026-12-02.png)
+
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../personas/05-counselor-and-ihc-specialist.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../personas/05-counselor-and-ihc-specialist.md) →

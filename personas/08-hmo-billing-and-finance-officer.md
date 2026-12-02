@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Scheduling & HMO Operations](../manuals/02-scheduling-and-hmo-operations.md) · [Reporting & Analytics](../manuals/06-reporting-and-analytics-guide.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-08` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-08` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -26,7 +26,7 @@ The **HMO Billing & Finance Officer** (`BILLING` / `FINANCE`) manages point-of-s
 3. When a valid **Senior Citizen (`RA 9994`)** or **PWD (`RA 10754`)** ID is verified:
    - System automatically strips **12% VAT** (VAT-exempt) and applies the **20% statutory discount** on eligible services/medications.
    - Audit log records the ID reference and cashier approval.
-4. Accept payment (`CASH`, `CARD`, `GCASH/MAYA`, `BANK_TRANSFER`) and issue official receipt.
+4. After the external payment and receipt process, record the reviewed evidence for the selected appointment. The workspace reports that external settlement remains unverified.
 
 ### 2.2 Aventus HMO Claim Assembly & Submission (`WP-15`)
 1. Filter **`/admin/hmo-payer-review`** for encounters marked `SIGNED` by the clinician.
@@ -64,6 +64,22 @@ The **HMO Billing & Finance Officer** (`BILLING` / `FINANCE`) manages point-of-s
 *Synthetic operator-training capture, November 2026. Verify book, date range, and branch scope before exporting financial summaries.*
 
 ---
+
+### Checked appointment payment evidence and add-ons
+
+For the checked appointment, use the workspace to retain reviewed evidence of an external payment. **Append-only evidence history** links a correction to the original record. Client add-on services has separate save, print and void actions.
+
+- Clinic finance officer · [Review appointment billing and its separate payment evidence history](../decks/persona-features/1723-finance-officer-review-appointment-billing-and-its-separate-payment-evidence-history.md)
+- Clinic finance officer · [Record evidence of an external payment for the selected appointment](../decks/persona-features/1728-finance-officer-record-evidence-of-an-external-payment-for-the-selected-appointment.md)
+- Clinic finance officer · [Reverse an incorrect payment tracking entry](../decks/persona-features/1729-finance-officer-reverse-an-incorrect-payment-tracking-entry.md)
+- Clinic finance officer · [Save and check an additional service on an appointment](../decks/persona-features/1730-finance-officer-save-and-check-an-additional-service-on-an-appointment.md)
+- Clinic finance officer · [Void a previously saved additional service](../decks/persona-features/1731-finance-officer-void-a-previously-saved-additional-service.md)
+
+### Checked Accounting book scope for HMO pricing
+
+Use current Accounting book access for this brand. The checked authorization controlled whether the pricing draft appeared.
+
+- Clinic finance officer · [Preview HMO pricing with the approved Accounting book](../decks/persona-features/1948-finance-officer-preview-hmo-pricing-with-the-approved-accounting-book.md)
 
 ## 4. Practice & Verification
 - Complete **Lab 08** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).

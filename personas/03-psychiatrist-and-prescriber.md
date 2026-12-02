@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Clinical Workflows & Prescribing](../manuals/03-clinical-workflows-and-prescribing.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-03` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-03` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -77,6 +77,72 @@ MH-Clinic enforces the **Generics Act of 1988 (`RA 6675`)** on every prescriptio
 *Synthetic clinician-training capture, November 2026. Unsigned drafts are clearly marked `Draft` and are not valid issued certificates.*
 
 ---
+
+### Checked formulary review and publication
+
+Open **Formulary review** in the professional workspace. Check the exact prepared evidence for the intended brand. Use **Publish reviewed version** after the evidence review is complete.
+
+- Psychiatrist · [Review the exact prepared formulary entry](../decks/persona-features/1698-psychiatrist-review-the-exact-prepared-formulary-entry.md)
+- Psychiatrist · [Publish a reviewed formulary version for the selected brand](../decks/persona-features/1699-psychiatrist-publish-a-reviewed-formulary-version-for-the-selected-brand.md)
+
+### Checked professional schedule states
+
+Open My schedule to check assigned appointments. Use the separate assigned-client history link for earlier care. Check the exact visit before using its Session notes link.
+
+- Psychiatrist · [Check My schedule when no upcoming appointments are assigned](../decks/persona-features/1741-psychiatrist-check-my-schedule-when-no-upcoming-appointments-are-assigned.md)
+- Psychiatrist · [Review a confirmed teleconsult in My schedule](../decks/persona-features/1742-psychiatrist-review-a-confirmed-teleconsult-in-my-schedule.md)
+
+### Checked professional shared care plan access
+
+Open Shared care plans from the selected client’s Clinical history. The case manager controls sharing and plan updates. The treating role can review the current shared plan.
+
+- Psychiatrist · [Check Shared care plans when a plan has yet to be shared](../decks/persona-features/1755-psychiatrist-check-shared-care-plans-when-a-plan-has-yet-to-be-shared.md)
+- Psychiatrist · [Read an explicitly shared plan and your coordination task](../decks/persona-features/1756-psychiatrist-read-an-explicitly-shared-plan-and-your-coordination-task.md)
+- Psychiatrist · [Check the plan after the case manager removes your sharing access](../decks/persona-features/1757-psychiatrist-check-the-plan-after-the-case-manager-removes-your-sharing-access.md)
+
+### Checked appointment monitoring and lifestyle plans
+
+Work from the intended appointment. The measurement, the released score entry, and the shared lifestyle plan each have their own signing action and saved result.
+
+- Psychiatrist · [Sign an appointment monitoring observation and verify its readback](../decks/persona-features/1785-psychiatrist-sign-an-appointment-monitoring-observation-and-verify-its-readback.md)
+- Psychiatrist · [Sign and share a reviewed lifestyle plan from Session notes](../decks/persona-features/1786-psychiatrist-sign-and-share-a-reviewed-lifestyle-plan-from-session-notes.md)
+- Psychiatrist · [Sign an AIMS score from the released form](../decks/persona-features/1787-psychiatrist-sign-an-aims-score-from-the-released-form.md)
+- Psychiatrist · [Sign a GASS score from a released form that uses item 21](../decks/persona-features/1788-psychiatrist-sign-a-gass-score-from-a-released-form-that-uses-item-21.md)
+- Psychiatrist · [Sign a GASS score from a released form that uses item 20](../decks/persona-features/1801-psychiatrist-sign-a-gass-score-from-a-released-form-that-uses-item-20.md)
+
+### Checked referral consent and print
+
+Review the intended referral and current consent. Open printable issued packet only after the Clinic records issue for the exact consented revision.
+
+- Psychiatrist · [Check referral print availability before the packet is issued](../decks/persona-features/1806-psychiatrist-check-referral-print-availability-before-the-packet-is-issued.md)
+- Psychiatrist · [Open the printable continuity of care referral after issuance](../decks/persona-features/1807-psychiatrist-open-the-printable-continuity-of-care-referral-after-issuance.md)
+
+### Checked couples chart signature and addenda
+
+Check the intended couples roster and your care assignment for both participants. Attest the consultation served before signing with your verified session. Review individual addenda in their separate participant charts.
+
+- Psychiatrist · [Sign the couples group chart after the served attestation](../decks/persona-features/1824-psychiatrist-sign-the-couples-group-chart-after-the-served-attestation.md)
+- Psychiatrist · [Review the signed addendum in the selected participant’s chart](../decks/persona-features/1825-psychiatrist-review-the-signed-addendum-in-the-selected-participant-s-chart.md)
+
+### Checked controlled prescription authority and external records
+
+Check the exact brand and clinical scope before recording evidence from an already-issued external form. The authority revision controls new recording. Previously saved external evidence remains in history after the checked pause.
+
+- Psychiatrist · [Check whether you can record an external controlled prescription](../decks/persona-features/1850-psychiatrist-check-whether-you-can-record-an-external-controlled-prescription.md)
+- Psychiatrist · [Record evidence of an already-issued external controlled prescription](../decks/persona-features/1851-psychiatrist-record-evidence-of-an-already-issued-external-controlled-prescription.md)
+- Psychiatrist · [Check external form history after recording authority is paused](../decks/persona-features/1852-psychiatrist-check-external-form-history-after-recording-authority-is-paused.md)
+
+### Checked appointment safety tracking
+
+Open Safety follow-up for this client from the exact appointment. Verify the saved entry in the tracking history. Use your clinic’s separate communication procedure when required. The Clinical history guides also show which checked roles can locate the prescription requirement.
+
+- Psychiatrist · [Record a clinical tracking concern for the assigned appointment](../decks/persona-features/1857-psychiatrist-record-a-clinical-tracking-concern-for-the-assigned-appointment.md)
+
+### Checked nutrition rule retirement
+
+Use the authorized reviewer account and the exact published rule revision. Check the recorded result after signing the retirement.
+
+- Psychiatrist · [Sign retirement of a published nutrition medication rule](../decks/persona-features/1922-psychiatrist-sign-retirement-of-a-published-nutrition-medication-rule.md)
 
 ## 4. Guardrails & Compliance
 - **Unsigned Encounters:** Encounters remain in `DRAFT` until signed; unattested notes block final HMO claim submission.

@@ -1,12 +1,22 @@
 # MH-Clinic Visual Guide
 
-> **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Glossary](GLOSSARY.md)
+> **Navigation:** [Knowledge Base Home](README.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Master Index](INDEX.md)
 >
-> **Doc ID:** `MHD-HOW-01` · **Type:** How-to guide · **Revised:** 25 November 2026
+> **Doc ID:** `MHD-HOW-01` · **Type:** How-to guide · **Audience:** Everyone · **Revised:** 29 November 2026 · All examples use synthetic data.
 
 Use this guide to find a screenshot or architecture diagram at the point where you need to choose an action, explain a workflow, or confirm a result. Each link opens the illustrated step in its manual or persona guide, with a short explanation of what to look for. All screenshots come from synthetic training exercises and contain zero real patient PHI, live credentials, or private infrastructure secrets.
 
 ---
+
+
+Use [Process, Flow and Capture Findings](PROCESS_FINDINGS.md) for confusing flows, missing evidence, meaningful variations and suggested engineering/solutions follow-up.
+## Short visual decks by persona and task
+
+The [Short Deck Library](decks/04-persona-feature-library.md) groups new walkthroughs by persona, application and task. Each exported guide has Markdown, HTML, PDF and editable PowerPoint formats. The [coverage tracker](decks/persona-features/coverage.csv) records unfinished content and missing entry, form or result captures.
+
+The checked 29 November 2026 captures include closer staff sign-in, password and recovery views, the public helpline unavailable notice, and the AI coordinator pilot notice. See the [photo manifest](decks/persona-features/photo-selections.json) for dates and image integrity records. Captions distinguish shared interface examples from persona-specific captures.
+
+These new images use fictional training records. Contact details are anonymized and setup values are hidden. A preview or unavailable screen illustrates the current boundary; it is not evidence of a live session or completed clinical action.
 
 ## Architecture & Governance Visuals (`assets/visuals/`)
 
@@ -100,14 +110,15 @@ Practice these workflows in the [role-based labs](training/01-role-exercises-and
 
 | Property | Recorded value |
 | :--- | :--- |
-| **Capture date (PHT)** | 24 November 2026 (all 59 PNG screenshots in `assets/screenshots/`) |
+| **Capture date (PHT)** | 24 November 2026 (the original set of 59 PNG screenshots; newer short-deck captures have separate dates) |
 | **Source environment** | Isolated synthetic training tenant (`@example.test` accounts only; zero real PHI or live credentials) |
 | **Application baseline** | `mh-clinic` `main` baseline `cf52f970` (routes and features cross-checked against `fd45a889` on 25 November 2026) |
 | **Diagram assets** | 8 WCAG 2.2 AA-measured SVG diagrams in `assets/visuals/` (verified 25 November 2026 PHT; see [ACCESSIBILITY.md](ACCESSIBILITY.md)) |
-| **Pending re-captures** | Feature-off `/helpline` unavailable notice, interactive `/staff/helpline-desk` responder desk (PR #793), interactive `/staff/ai-coordinator` and `/telehealth/[appointmentId]` preview panels (PR #794), and `/professional/headache-diary-months` (PR #797) — to be re-captured from a synthetic training tenant on the next visual refresh cycle |
+| **Current refresh** | Checked short decks now illustrate all five original refresh topics: the public helpline unavailable notice, AI coordinator pilot notice, authorized responder closeouts, telehealth pilot limitation and scoped headache-diary report. The headache example is withheld for privacy; telehealth and AI examples demonstrate availability boundaries. Broader persona/task gaps remain in the library coverage tracker. |
 
 When a release changes a documented route or screen layout, re-capture affected screenshots from a synthetic training tenant only and update this provenance table in the same pull request (see [CONTRIBUTING.md](CONTRIBUTING.md#screenshots-and-diagrams)).
 
+
 ---
 
-← Previous: [Master Index](INDEX.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Accessibility](ACCESSIBILITY.md) →
+← Previous: [Master Index](INDEX.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Short Deck Library](decks/04-persona-feature-library.md) →

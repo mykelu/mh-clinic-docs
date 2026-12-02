@@ -1,0 +1,79 @@
+# Add a client report from intake follow-up to Subjective — Coach
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/56-coach-intake-followup.md)
+>
+> **Doc ID:** `MHD-DCK-968` · **Type:** Explanation · **Audience:** Coach · **Revised:** 1 December 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
+
+[HTML presentation](formats/0968-coach-add-a-client-report-from-intake-follow-up-to-subjective.html) · [PDF](formats/0968-coach-add-a-client-report-from-intake-follow-up-to-subjective.pdf) · [PowerPoint](formats/0968-coach-add-a-client-report-from-intake-follow-up-to-subjective.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Add a client report from intake follow-up to Subjective
+
+Use this short guide as coach.
+
+Sign in with a Coach account and use an assigned appointment. Selecting the question supplies a reference. Enter the follow-up wording yourself.
+
+![Destination hint identifies Subjective in the current appointment SOAP draft.](../../assets/screenshots/short-guides/coach-intake-followup-client-destination-2026-12-01.png)
+
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Choose the intake question
+
+Open the assigned appointment from **Schedule**. In **Session notes**, open **Client intake reference** and find Preferred language and select **Use this question for follow-up**.
+
+![Use this question for follow-up button in the appointment intake reference.](../../assets/screenshots/short-guides/coach-intake-followup-appointment-question-2026-12-01.png)
+
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Classify and enter the information
+
+Choose **Client reported during this session** under **Information source**. Check that the destination is **Subjective**. Enter what the client reported in this session.
+
+![Information source picker shows Client reported during this session.](../../assets/screenshots/short-guides/coach-intake-followup-client-source-2026-12-01.png)
+
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Add and review Subjective
+
+Select **Add follow-up to SOAP draft**. Select **Review subjective draft** to move to the updated section.
+
+![Add follow-up to SOAP draft is enabled for client reported during this session.](../../assets/screenshots/short-guides/coach-intake-followup-client-insert-2026-12-01.png)
+
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The draft gains a sourced entry in **Subjective** and keeps the earlier text. Use **Save current draft** when you are ready to store it.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![Review subjective draft appears after adding the follow-up to the local draft.](../../assets/screenshots/short-guides/coach-intake-followup-client-review-2026-12-01.png)
+
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed add a client report from intake follow-up to subjective in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Destination hint identifies Subjective in the current appointment SOAP draft.](../../assets/screenshots/short-guides/coach-intake-followup-client-destination-2026-12-01.png)
+
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../personas/56-coach-intake-followup.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../personas/56-coach-intake-followup.md) →

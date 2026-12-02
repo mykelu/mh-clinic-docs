@@ -1,0 +1,79 @@
+# Correct an unbalanced preview with isolated Bookkeeper access — Accounting bookkeeper
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
+>
+> **Doc ID:** `MHD-DCK-468` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 30 November 2026 · All examples use synthetic data.
+
+**Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
+
+[HTML presentation](formats/0468-bookkeeper-correct-an-unbalanced-preview-with-isolated-bookkeeper-access.html) · [PDF](formats/0468-bookkeeper-correct-an-unbalanced-preview-with-isolated-bookkeeper-access.pdf) · [PowerPoint](formats/0468-bookkeeper-correct-an-unbalanced-preview-with-isolated-bookkeeper-access.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Correct an unbalanced preview with isolated Bookkeeper access
+
+Use this short guide as accounting bookkeeper.
+
+This standalone **Account**ing example uses Synthetic Isolated Journal Training. **Bookkeeper**, **Finance approver** and **Auditor** are three separate actors with only their named book role and no organization ownership. Settings, PHP currency, 30 November 2026 book start, two fictional chart accounts, an open period and an independently published fictional posting policy are prerequisites. The fictional policy requires independent review for this PHP 100.00 opening journal; its threshold is not accounting-policy advice. Public member and policy IDs are hidden.
+
+![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png)
+
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Check the unequal fictional amounts
+
+The fictional opening lines debit cash by PHP 100.00 but credit opening equity by PHP 99.99. Check the intended account and side for both lines before changing the figures.
+
+![The native example credit is PHP 99.99 against the separate PHP 100.00 debit.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-unbalanced-credit-2026-11-30.png)
+
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Read the exact preview difference
+
+Select **Preview journal** and read Debits PHP 100.00 · Credits PHP 99.99 · Difference PHP 0.01. The difference describes this draft, not a suggested adjustment for another book.
+
+![The native preview reports a PHP 0.01 difference between the fictional debit and credit totals.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-unbalanced-feedback-2026-11-30.png)
+
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Correct the amount and obtain a new preview
+
+Change the reviewed opening-equity credit to 100.00 and select **Preview journal** again. Check both account lines and equal PHP 100.00 totals.
+
+![The native unsaved preview lists the exact two PHP 100.00 lines and equal balanced totals.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-balanced-preview-2026-11-30.png)
+
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The corrected preview is balanced. Neither the rejected unequal preview nor the successful new preview saves or posts a journal.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![The native unsaved preview lists the exact two PHP 100.00 lines and equal balanced totals.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-balanced-preview-2026-11-30.png)
+
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed correct an unbalanced preview with isolated bookkeeper access in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png)
+
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/08-accounting-invoicing-and-payouts.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md) →

@@ -1,0 +1,79 @@
+# Request an Accounting password reset link as book owner — Accounting book owner
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
+>
+> **Doc ID:** `MHD-DCK-584` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 30 November 2026 · All examples use synthetic data.
+
+**Application:** Accounting · **Workspace:** `/recover` · **Path:** action
+
+[HTML presentation](formats/0584-book-owner-request-an-accounting-password-reset-link-as-book-owner.html) · [PDF](formats/0584-book-owner-request-an-accounting-password-reset-link-as-book-owner.pdf) · [PowerPoint](formats/0584-book-owner-request-an-accounting-password-reset-link-as-book-owner.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Request an Accounting password reset link as book owner
+
+Use this short guide as accounting book owner.
+
+Use a verified fictional standalone Accounting account with Organization owner; no additional book role in Synthetic Recovery Training. Recovery must be available. These examples use a synthetic email relay; real inbox delivery is not established. The native responsive layout is illustrated. **Password** fields are concealed. No usable link, token or password is published. The conditional acknowledgement does not confirm account existence.
+
+![The native standalone sign-in offers Forgot your password? for book owner.](../../assets/screenshots/short-guides/accounting-recovery-owner-forgot-link-2026-11-30.png)
+
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Open standalone Accounting recovery
+
+At the separate **Sign in** to Accounting screen, select **Forgot your password?**. This recovery does not change a Clinic sign-in password.
+
+![The native standalone sign-in offers Forgot your password? for book owner.](../../assets/screenshots/short-guides/accounting-recovery-owner-forgot-link-2026-11-30.png)
+
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Enter the verified fictional Accounting address
+
+Enter **Accounting email** bootstrap@example.test. Use the address associated with this standalone Accounting account.
+
+![The native recovery form is prepared with the fictional verified address for book owner.](../../assets/screenshots/short-guides/accounting-recovery-owner-request-prepared-2026-11-30.png)
+
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Send the request and read its acknowledgement
+
+Select **Send reset link**. Read the conditional acknowledgement beginning If your verified account is eligible. In this exercise a synthetic relay receives the link; real inbox delivery is not demonstrated.
+
+![The native conditional acknowledgement does not confirm account existence or real inbox delivery.](../../assets/screenshots/short-guides/accounting-recovery-owner-request-acknowledged-2026-11-30.png)
+
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The request is acknowledged. It has not changed the password or the book grant, and the conditional acknowledgement does not confirm account existence. Completing a reset requires a fresh link and a separate explicit save.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![The native conditional acknowledgement does not confirm account existence or real inbox delivery.](../../assets/screenshots/short-guides/accounting-recovery-owner-request-acknowledged-2026-11-30.png)
+
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed request an accounting password reset link as book owner in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![The native standalone sign-in offers Forgot your password? for book owner.](../../assets/screenshots/short-guides/accounting-recovery-owner-forgot-link-2026-11-30.png)
+
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/08-accounting-invoicing-and-payouts.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md) →

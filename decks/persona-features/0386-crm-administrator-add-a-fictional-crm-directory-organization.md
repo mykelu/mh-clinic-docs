@@ -1,0 +1,79 @@
+# Add a fictional CRM directory organization — CRM administrator
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
+>
+> **Doc ID:** `MHD-DCK-386` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 30 November 2026 · All examples use synthetic data.
+
+**Application:** CRM · **Workspace:** `/` · **Path:** action
+
+[HTML presentation](formats/0386-crm-administrator-add-a-fictional-crm-directory-organization.html) · [PDF](formats/0386-crm-administrator-add-a-fictional-crm-directory-organization.pdf) · [PowerPoint](formats/0386-crm-administrator-add-a-fictional-crm-directory-organization.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Add a fictional CRM directory organization
+
+Use this short guide as crm administrator.
+
+This synthetic standalone workspace currently shows Administrator access and permits create records and assign directory ownership. The Administrator uses one account; Manager, Member and Read-only views are successive memberships of a second synthetic account in the same training workspace. Existing records and membership changes are prerequisites rather than new illustrated access changes. Public captures minimize identifiers: inspect the actual workspace and record IDs before copying or assigning them. A directory organization is a business record, separate from a CRM workspace or Clinic brand.
+
+![The native selected-workspace heading states this capture’s exact current CRM membership role.](../../assets/screenshots/short-guides/crm-directory-admin-access-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Review the organization name in the intended workspace
+
+Check the selected workspace and current role. Enter Synthetic admin directory organization in **Organization**. Preparing the field does not save a record.
+
+![The native organization form contains the reviewed fictional fields before the explicit add action.](../../assets/screenshots/short-guides/crm-directory-admin-organization-prepared-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Add the organization explicitly
+
+Select **Add organization** and read **Organization added.** The action adds a business directory record to this workspace.
+
+![The native explicit add action returns its saved organization receipt.](../../assets/screenshots/short-guides/crm-directory-admin-organization-receipt-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Reload and inspect its retained directory row
+
+Reload, reopen the same workspace and find the retained organization name under **Organization**s. Verify actual identifiers in your own workspace when selecting it elsewhere.
+
+![After reopening, the native organization row retains the fictional values and available linked context.](../../assets/screenshots/short-guides/crm-directory-admin-organization-retained-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The fictional organization remains in this workspace’s directory after reopening. This does not create a CRM workspace, Clinic brand or member account.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![After reopening, the native organization row retains the fictional values and available linked context.](../../assets/screenshots/short-guides/crm-directory-admin-organization-retained-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed add a fictional crm directory organization in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![The native selected-workspace heading states this capture’s exact current CRM membership role.](../../assets/screenshots/short-guides/crm-directory-admin-access-2026-11-30.png)
+
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/09-crm-inquiries-and-outreach.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md) →

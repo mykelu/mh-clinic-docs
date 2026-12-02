@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [English Guide (Persona 09)](09-client-patient-and-guardian.md) · [Pagsisimula (Taglish Draft)](../GETTING_STARTED_FIL.md) · [Manual 07: Helpline & Learning Hub](../manuals/07-helpline-learning-hub-and-ai-coordinator.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-11` · **Type:** How-to guide · **Audience:** Client, Patient & Authorized Guardian (Filipino / Taglish) · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-11` · **Type:** How-to guide · **Audience:** Client, Patient & Authorized Guardian (Filipino / Taglish) · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 > [!IMPORTANT]
 > **Draft translation — needs native-speaker review before publication.** Ang pahinang ito ay Taglish/Filipino draft ng [Persona Guide 09](09-client-patient-and-guardian.md). Ang mga legal at privacy notice tungkol sa `RA 10173` (Data Privacy Act of 2012) ay dapat kumpirmahin sa abogado o sa Data Protection Officer (`dpo@cml-intl.com`). Lahat ng halimbawa ay gumagamit ng **synthetic data lamang**.
@@ -38,8 +38,12 @@ Ang **Client, Pasyente, at Authorized Guardian** (`PATIENT` / `GUARDIAN`) ay gum
 - Sundan ang iyong **6-Pillar Lifestyle Rx** plan (tulog, nutrisyon, ehersisyo, mindfulness) sa `/client/[brand]/lifestyle-rx`.
 
 ### 2.4 Guardian o proxy access para sa menor de edad
-- Ang magulang o legal guardian na naka-link sa verified **Guardian Relationship** ay maaaring mag-manage ng schedule, consent, at pediatric forms ng menor de edad.
+- Vine-verify ng clinic ang awtoridad ng guardian at ipinapaliwanag ang proseso para sa schedule, consent, at assessment ng bata.
 - Nirerespeto ang mga patakaran sa adolescent confidentiality kung kinakailangan ng clinician at batas (confirm with a lawyer or the DPO).
+
+Sa sinuring halimbawa, na-review ng clinic ang awtoridad ng guardian at naiugnay ang case sa record ng bata. Hiwalay na hakbang ang pagbigay ng portal access. Para sa susunod na hakbang sa record ng bata, makipag-ugnayan sa clinic.
+
+Kung lumabas ang **This page isn’t available** sa portal, gamitin ang karaniwang contact channel ng clinic para itanong kung paano aasikasuhin ang kailangan ng bata. Para sa adults ang online self-registration.
 
 ### 2.5 Anonymous Helpline (`/helpline`) at Learning Hub (`/learn`)
 - **Kailangan mo ba ng agarang kausap sa oras ng krisis?**

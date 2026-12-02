@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Client Guide](../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-MAN-07` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-07` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ![WP-31 Zero-PII Anonymous Helpline and WP-32 AG-UI AI Coordinator Safety Guardrails](../assets/visuals/helpline-ai-guardrails.svg)
 
@@ -56,13 +56,13 @@ If `/helpline` displays an unavailable notice, public crisis-support information
 ## 3. Omnichannel `AG-UI` AI Virtual Care Coordinator (`/staff/ai-coordinator`)
 - **Autonomy Modes:** `off`, `copilot_draft_only` (default — human staff click *Approve*), `bounded_autonomous`, and `after_hours_and_short_handed_overflow`.
 - **Hard RLS Boundary:** The AI Coordinator is strictly blocked (`403`) from reading `session_notes`, `5Ps`, `eRx`, or `MedCert` bodies.
-- **Deterministic Crisis Hard-Stop:** `detectCrisisUtterance` checks every inbound message before LLM/workflow execution; any crisis utterance halts booking and emits an `AG-UI` `STATE_DELTA` transferring the session to `/staff/helpline-desk`.
+- The crisis hard-stop is designed to pause booking and signal a handoff to the helpline desk when available. Confirm that the desk is active, the responder is authorized, and the responder has received the handoff. Use the clinic’s established safety procedure if receipt remains unconfirmed.
 
 ### Human-in-the-loop `AG-UI` AI Coordinator workspace
 
-![Omnichannel AG-UI AI Virtual Care Coordinator workspace showing HITL co-pilot scope for Aventus/HMO intake, waitlist backfill, and deterministic crisis handoff across authorized brands](../assets/screenshots/staff-ai-coordinator.png)
+![Omnichannel AG-UI AI Virtual Care Coordinator workspace showing HITL co-pilot scope for Aventus/HMO intake, waitlist backfill, and the selected brand workspaces](../assets/screenshots/staff-ai-coordinator.png)
 
-*Synthetic operator-training capture, November 2026. The coordinator operates in draft-only HITL mode by default and hands off crisis utterances deterministically to `/staff/helpline-desk`.*
+*Synthetic operator-training capture, November 2026. The image shows the coordinator workspace and brand choices. Check the separate responder workflow for desk access and receipt.*
 
 ## 4. Native Telehealth Room & Ambient Clinical Scribe (`/telehealth/[appointmentId]`)
 - Logs participant join/leave timestamps for HMO/IHC duration audits.

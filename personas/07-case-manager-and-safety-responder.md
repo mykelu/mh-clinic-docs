@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [ABC Bank IHC & Case Management](../manuals/05-ihc-and-case-management.md) · [Helpline & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md) · [Role Exercises & Labs](../training/01-role-exercises-and-labs.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-07` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-07` · **Type:** How-to guide · **Audience:** The named role · **Revised:** 2 December 2026 · All examples use synthetic data.
 
 ---
 
@@ -70,9 +70,29 @@ flowchart LR
 
 ---
 
+### Checked helpline desk access
+
+Confirm the approved operational desk and account with the company administrator before using its link. The checked general staff scopes had different results.
+
+- Helpline responder · [Check who can open the crisis helpline responder desk](../decks/persona-features/1965-helpline-responder-check-who-can-open-the-crisis-helpline-responder-desk.md)
+
+### Checked risk triage designation
+
+Use a verified MFA session and current signed designation. Read the worklist in that designation’s brand scope.
+
+- Trained risk coordinator · [Check the risk triage worklist within your active designation](../decks/persona-features/1962-risk-coordinator-check-the-risk-triage-worklist-within-your-active-designation.md)
+
 ## 4. Practice & Verification
 - Complete **Lab 07** in [Role Exercises & Labs](../training/01-role-exercises-and-labs.md).
 - Review full helpline & safety details in [Manual 07: Helpline, Learning Hub & AI Coordinator](../manuals/07-helpline-learning-hub-and-ai-coordinator.md).
+
+## Operational readiness and explicitly assigned case episodes
+
+The [six case-coordination guides](../decks/04-persona-feature-library.md) separate coordinator readiness review from an explicitly assigned case-episode account. They illustrate fictional episode creation, retained tier/reason updates, empty-filter recovery, privacy-withheld care-gap review and the unavailable state after a separate assignment revocation. Use the clinic’s reviewed tier and follow-up process in real work; the examples do not teach clinical triage, confer clinical-note access or demonstrate shared care-plan and milestone actions.
+
+## Shared-plan editing and milestone corrections
+
+The [nine shared-plan guides](../decks/04-persona-feature-library.md) distinguish unsaved preparation, explicit save, retained data, recipient read-only access and membership withdrawal. Clearing a member also clears the dependent task assignee in the draft; save and reload establish the retained change. Separate milestone guides record a fictional dated completion and preserve its stage/date as **Voided** after confirmation. These examples do not teach clinical treatment or verify external support events.
 
 ---
 

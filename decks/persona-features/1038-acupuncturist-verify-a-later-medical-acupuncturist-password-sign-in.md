@@ -1,0 +1,79 @@
+# Verify a later Medical acupuncturist password sign-in — Medical acupuncturist
+
+> **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
+>
+> **Doc ID:** `MHD-DCK-1038` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 2 December 2026 · All examples use synthetic data.
+
+**Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
+
+[HTML presentation](formats/1038-acupuncturist-verify-a-later-medical-acupuncturist-password-sign-in.html) · [PDF](formats/1038-acupuncturist-verify-a-later-medical-acupuncturist-password-sign-in.pdf) · [PowerPoint](formats/1038-acupuncturist-verify-a-later-medical-acupuncturist-password-sign-in.pptx)
+
+## Agenda
+
+- Goal and required access.
+- Three steps for this task.
+- Expected result and next guide.
+
+## Slide 1: Verify a later Medical acupuncturist password sign-in
+
+Use this short guide as medical acupuncturist.
+
+This synthetic Medical acupuncturist had one verified specialty and one professional grant in the intended brand. The captures hide password and authentication values.
+
+![Inline Verify your sign-in prompt after password sign-in.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-heading-2026-12-02.png)
+
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 2: 1. Identify the sign-in challenge
+
+Sign in with your existing account from a fresh signed-out browser. Check for **Verify your sign-in** on the staff sign-in page.
+
+![Inline Verify your sign-in prompt after password sign-in.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-heading-2026-12-02.png)
+
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 3: 2. Choose the authenticator method
+
+Choose **Authenticator code** in **Verification method**. Use the current code from your enrolled authenticator.
+
+![Authenticator code selected as the verification method.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-method-2026-12-02.png)
+
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 4: 3. Verify the current code and open My schedule
+
+Select **Verify code**. Check that **My schedule** opens for the signed-in account.
+
+![Masked code input and Verify code control.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-code-form-2026-12-02.png)
+
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 5: Check the result
+
+The current code established a new verified session. **My schedule** remained available after reload.
+
+If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+
+![My schedule after the accepted code.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-workspace-2026-12-02.png)
+
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Slide 6: Continue from here
+
+You have followed verify a later medical acupuncturist password sign-in in the correct scope.
+
+Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+
+![Inline Verify your sign-in prompt after password sign-in.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-heading-2026-12-02.png)
+
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+
+## Summary & Next Steps
+
+- Confirm the selected scope and recorded outcome.
+- Use the [role guide](../../manuals/01-getting-started-and-mfa.md) for context.
+- Return to the [short deck library](../04-persona-feature-library.md) for another path.
+
+---
+
+← Previous: [Short Deck Library](../04-persona-feature-library.md) · [Knowledge Base Home](../../README.md) · [Getting Started](../../GETTING_STARTED.md) · [FAQ](../../FAQ.md) · Next: [Role Guide](../../manuals/01-getting-started-and-mfa.md) →
