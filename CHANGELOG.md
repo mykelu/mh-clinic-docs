@@ -6,6 +6,14 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026 — Printable deck cover repair
+
+Wiki revision `3084c496b2508c16a9d2cd100910cd0a13240acc`.
+
+- Corrected cover agenda clipping in 727 printable PDFs. Each replacement has six pages and all three agenda labels.
+- Compared the five walkthrough pages of every replacement with the prior file in GCP QA. Extracted text, rendered pixels at 72 dpi and public hyperlink targets matched for all 727.
+- Added a print geometry check to the PDF renderer and confirmed the normal renderer path for the CRM Read-only pipeline CSV guide. [Visual Guide Review](DECK_REVIEW.md#2-findings-and-actions)
+
 ## 2 December 2026 — Elephant-Goldfish guide review
 
 Wiki revision `2b691b9069972cf44dcae049ec693934cf485f46`.

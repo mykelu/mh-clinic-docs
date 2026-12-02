@@ -1,5 +1,34 @@
 const crypto=require('node:crypto');const fs=require('node:fs/promises');const path=require('node:path');const {chromium}=require('playwright');
-(async()=>{
+
+const compactCoverStyles=`
+@media print {
+ .compact-print-cover .copy > p {font-size:16px;line-height:1.25;margin:6px 0}
+ .compact-print-cover .scope {font-size:14px;line-height:1.3;margin:8px 0;padding:7px 10px}
+ .compact-print-cover .badge {font-size:13px;line-height:1.2;padding:3px 9px}
+ .compact-print-cover .copy > p.key {font-size:13px;line-height:1.25;padding:5px 7px}
+ .compact-print-cover .steps {gap:6px}
+ .compact-print-cover .step-chip {font-size:14px;line-height:1.25;gap:9px;padding:5px 9px;align-items:center}
+ .compact-print-cover .number {min-width:24px;min-height:24px}
+}
+`;
+
+async function fitPrintCover(page){
+ await page.emulateMedia({media:'print'});
+ await page.addStyleTag({content:compactCoverStyles});
+ return page.locator('.slide').first().evaluate(cover=>{
+  const chips=[...cover.querySelectorAll('.step-chip')];
+  const footer=cover.querySelector('.slide-footer');
+  if(chips.length!==3||!footer)throw new Error('Cover agenda or footer is missing');
+  const fits=()=>chips.at(-1).getBoundingClientRect().bottom<=footer.getBoundingClientRect().top;
+  if(fits())return false;
+  cover.classList.add('compact-print-cover');
+  if(!fits())throw new Error('Agenda still overlaps the print footer');
+  return true;
+ });
+}
+
+module.exports={fitPrintCover};
+if(require.main===module)(async()=>{
  const root=path.resolve(process.argv[2]);
  const selected=process.argv[3]?new Set(JSON.parse(await fs.readFile(process.argv[3],'utf8')).map(name=>name+'.html')):null;
  const files=(await fs.readdir(path.join(root,'decks/persona-features/formats'))).filter(n=>n.endsWith('.html')&&(!selected||selected.has(n)));
@@ -42,7 +71,13 @@ const crypto=require('node:crypto');const fs=require('node:fs/promises');const p
     if(target?.startsWith('https://github.com/mykelu/mh-clinic-docs/blob/'))e.href=target;
     else e.removeAttribute('href');
    }));
-   await page.pdf({path:full.replace(/\.html$/,'.pdf'),printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false});
+   let compactPrintCover;
+   try {
+    compactPrintCover=await fitPrintCover(page);
+    await page.pdf({path:full.replace(/\.html$/,'.pdf'),printBackground:true,preferCSSPageSize:true,displayHeaderFooter:false});
+   } finally {
+    await page.emulateMedia({media:'screen'});
+   }
    const fingerprint=await page.locator('meta[name="mh-deck-source"]').getAttribute('content').catch(()=>null);
    if(fingerprint){
     const stem=name.replace(/\.html$/,'');
@@ -51,7 +86,7 @@ const crypto=require('node:crypto');const fs=require('node:fs/promises');const p
     await fs.writeFile(statePath+'.tmp',JSON.stringify(state,null,2)+'\n');await fs.rename(statePath+'.tmp',statePath);
    }
    if(process.env.GUIDE_RENDER_SAMPLE==='true')await page.screenshot({path:full.replace(/\.html$/,'.preview.png'),fullPage:false});
-   console.log(JSON.stringify({file:name,slides:count,brokenScreenshots:broken,checks:report}));
+   console.log(JSON.stringify({file:name,slides:count,brokenScreenshots:broken,checks:report,compactPrintCover}));
   }
  }finally{await browser.close();}
 })().catch(e=>{console.error(e.message);process.exitCode=1});
