@@ -14866,6 +14866,63 @@
         "variant": "action"
       },
       "reason": "The exact linked adult client opened their own scheduled appointment and reached the illustrated intake workflow."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "c76e05ff00f13c1e31c3",
+          "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+          "feature": "Prepare for this appointment",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+        "feature": "Open preparation for a confirmed institutional appointment",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic account checked the illustrated client appointment preparation or verified guardian portal state."
+    },
+    {
+      "application": "Clinic",
+      "persona": "adult-client",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "312c2e1b096d8bc11577",
+          "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+          "feature": "Save preparation — Prepare for this appointment",
+          "variant": "action"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+        "feature": "Save and refresh a field office preparation choice",
+        "variant": "action"
+      },
+      "reason": "The exact synthetic account checked the illustrated client appointment preparation or verified guardian portal state."
+    },
+    {
+      "application": "Clinic",
+      "persona": "guardian",
+      "decision": "consolidated",
+      "source_paths": [
+        {
+          "plan_key": "04a3a088434533b454dd",
+          "route": "/client/[brand]",
+          "feature": "Open your linked client workspace",
+          "variant": "review"
+        }
+      ],
+      "target": {
+        "route": "/client/[brand]",
+        "feature": "Check portal access after guardian authority has been recorded",
+        "variant": "review"
+      },
+      "reason": "The exact synthetic account checked the illustrated client appointment preparation or verified guardian portal state."
     }
   ]
 }

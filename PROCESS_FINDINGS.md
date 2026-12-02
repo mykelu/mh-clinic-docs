@@ -8,7 +8,7 @@ This register brings together findings noticed while following processes, checki
 
 ## 1. Evidence and coverage
 
-The current update contains **1,563 / 1,911 checked task paths (81.8%)**, 6,554 reviewed images and 348 pending Clinic candidates. Use the [1,563-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
+The current update contains **1,569 / 1,914 checked task paths (82.0%)**, 6,571 reviewed images and 345 pending Clinic candidates. Use the [1,569-row process observation ledger (CSV)](decks/persona-features/process-observations.csv) or [structured ledger (JSON)](decks/persona-features/process-observations.json) to inspect every checked deck’s recorded context, limits, steps and expected result. These complete source-note extracts are broader than the triaged findings below; routine prerequisites are not automatically defects.
 
 The [coverage tracker](decks/persona-features/coverage.csv) retains pending candidates. Individual [persona guides](INDEX.md) describe additional variations, qualification boundaries, recovery paths and unverified outcomes. Zero raw Accounting/CRM candidates does not establish exhaustive combinations. The [image index](decks/persona-features/screenshots.md) provides originals, including supplementary captures that are not primary slide images.
 
@@ -182,6 +182,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-160](#f-160) | Reviewed assessment stays visible when its portability actions are unavailable | Observed workflow · Verified in GCP QA | Medium |
 | [F-161](#f-161) | The generic concern task is listed for specialty charts where it is unavailable | Observed workflow · Verified in GCP QA | Medium |
 | [F-162](#f-162) | The intake checklist, page heading and form title use different wording | Observed workflow · Verified in GCP QA | Low |
+| [F-163](#f-163) | Appointment preparation changes the fields based on the duty station choice | Observed workflow · Verified in GCP QA | Low |
+| [F-164](#f-164) | Guardian authority review and linking the case leave the portal access step open | Documentation gap · Verified in GCP QA | Medium |
+| [F-165](#f-165) | The first preparation entry screenshot omitted the visible link text | Capture gap · Corrected in GCP QA | Low |
 
 ## 3. Findings and suggested follow-up
 
@@ -405,7 +408,7 @@ Evidence: [recorded guide or source](personas/41-company-administrator-assessmen
 
 **Unverified variations and missing options** — Open verification backlog · Solutions/engineering. Suggested priority: High.
 
-Observed: The current coverage plan retains 348 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
+Observed: The current coverage plan retains 345 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.
 
 Reader or process impact: Unverified assumptions can become misleading documentation or accidental scope expansion.
 
@@ -2128,6 +2131,42 @@ Reader or process impact. A client searching for the inventory wording can miss 
 Suggested next action. Use the visible Open intake and Appointment intake labels in guidance. Clarify that the title below the page heading comes from the form assigned to the visit.
 
 [Checklist entry](assets/screenshots/short-guides/adult-booked-appointment-intake-open-intake-2026-12-02.png) · [Appointment intake heading](assets/screenshots/short-guides/adult-booked-appointment-intake-intake-heading-2026-12-02.png) · [Evidence](manuals/02-scheduling-and-hmo-operations.md#checked-appointment-intake-for-an-adult-client).
+
+### F-163
+
+**Appointment preparation changes the fields based on the duty station choice** · Observed workflow · Verified in GCP QA. Suggested priority Low.
+
+Observed. The checked adult client saw Do not share as the default. Headquarters hid the field office type. Field office exposed the additional choice, and Country office remained selected after Save preparation and refresh. The assigned counselor saw the client’s declaration in a read-only section.
+
+Reader or process impact. Readers can miss the conditional field or assume their preparation is included in the appointment intake. Counselors can expect controls the preparation section does not offer.
+
+Suggested next action. Show the default, both duty station choices, and the saved result in onboarding. Explain where the counselor can read the client’s choice.
+
+[First screenshot](assets/screenshots/short-guides/client-preparation-and-guardian-boundary-headquarters-choice-2026-12-02.png) · [Result screenshot](assets/screenshots/short-guides/client-preparation-and-guardian-boundary-retained-field-office-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment).
+
+### F-164
+
+**Guardian authority review and linking the case leave the portal access step open** · Documentation gap · Verified in GCP QA. Suggested priority Medium.
+
+Observed. Staff verified the fictional parent and linked the verified case to the child record. The signed-in parent still saw adult self-registration or an existing-client claim link, and no child record appeared. There was no active portal grant for the parent or child.
+
+Reader or process impact. A guardian can finish the staff review and still be unsure how to reach the child’s record. The general proxy guide previously implied that verification enabled the protected portal workflow.
+
+Suggested next action. Explain the staff-assisted access handoff after authority review. Name the next clinic contact or required access step without exposing a child record in the general portal.
+
+[First screenshot](assets/screenshots/short-guides/client-preparation-and-guardian-boundary-staff-authority-reviewed-2026-12-02.png) · [Result screenshot](assets/screenshots/short-guides/client-preparation-and-guardian-boundary-unlinked-portal-guidance-2026-12-02.png) · [Evidence](personas/09-client-patient-and-guardian.md#checked-guardian-enrollment-and-portal-access).
+
+### F-165
+
+**The first preparation entry screenshot omitted the visible link text** · Capture gap · Corrected in GCP QA. Suggested priority Low.
+
+Observed. The first capture from the exact appointment showed a blank strip where the Prepare for this appointment link should appear. A repeat capture verified the visible target and shows the full link label.
+
+Reader or process impact. A blank image leaves the reader without a visual cue for opening preparation.
+
+Suggested next action. In future captures, verify that the exact link is unobstructed and visually check the exported first step before publishing.
+
+[First screenshot](assets/screenshots/short-guides/client-preparation-and-guardian-boundary-prepare-link-2026-12-02.png) · [Result screenshot](assets/screenshots/short-guides/client-preparation-and-guardian-boundary-preparation-heading-2026-12-02.png) · [Evidence](manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment).
 
 ## 4. Record findings during every remaining walkthrough
 

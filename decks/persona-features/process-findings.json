@@ -187,7 +187,7 @@
       "category": "Unverified variations and missing options",
       "status": "Open verification backlog · Solutions/engineering",
       "priority": "High",
-      "observed": "The current coverage plan retains 348 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
+      "observed": "The current coverage plan retains 345 pending Clinic candidates; additional combinations and exceptional paths are named in individual guide notes. A pending candidate is not proof that a control should be available to the current role.",
       "impact": "Unverified assumptions can become misleading documentation or accidental scope expansion.",
       "suggested_next_action": "Review the coverage and observation ledgers, prioritize business-critical gaps, and verify exact role, prerequisites, state and outcome before calling a missing control a defect.",
       "evidence": "decks/persona-features/coverage.csv"
@@ -1621,6 +1621,36 @@
       "impact": "A client searching for the inventory wording can miss the actual link or wonder whether the returned form belongs to the selected appointment.",
       "suggested_next_action": "Use the visible Open intake and Appointment intake labels in guidance. Clarify that the title below the page heading comes from the form assigned to the visit.",
       "evidence": "manuals/02-scheduling-and-hmo-operations.md#checked-appointment-intake-for-an-adult-client"
+    },
+    {
+      "id": "F-163",
+      "category": "Appointment preparation changes the fields based on the duty station choice",
+      "status": "Observed workflow · Verified in GCP QA",
+      "priority": "Low",
+      "observed": "The checked adult client saw Do not share as the default. Headquarters hid the field office type. Field office exposed the additional choice, and Country office remained selected after Save preparation and refresh. The assigned counselor saw the client’s declaration in a read-only section.",
+      "impact": "Readers can miss the conditional field or assume their preparation is included in the appointment intake. Counselors can expect controls the preparation section does not offer.",
+      "suggested_next_action": "Show the default, both duty station choices, and the saved result in onboarding. Explain where the counselor can read the client’s choice.",
+      "evidence": "manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment"
+    },
+    {
+      "id": "F-164",
+      "category": "Guardian authority review and linking the case leave the portal access step open",
+      "status": "Documentation gap · Verified in GCP QA",
+      "priority": "Medium",
+      "observed": "Staff verified the fictional parent and linked the verified case to the child record. The signed-in parent still saw adult self-registration or an existing-client claim link, and no child record appeared. There was no active portal grant for the parent or child.",
+      "impact": "A guardian can finish the staff review and still be unsure how to reach the child’s record. The general proxy guide previously implied that verification enabled the protected portal workflow.",
+      "suggested_next_action": "Explain the staff-assisted access handoff after authority review. Name the next clinic contact or required access step without exposing a child record in the general portal.",
+      "evidence": "personas/09-client-patient-and-guardian.md#checked-guardian-enrollment-and-portal-access"
+    },
+    {
+      "id": "F-165",
+      "category": "The first preparation entry screenshot omitted the visible link text",
+      "status": "Capture gap · Corrected in GCP QA",
+      "priority": "Low",
+      "observed": "The first capture from the exact appointment showed a blank strip where the Prepare for this appointment link should appear. A repeat capture verified the visible target and shows the full link label.",
+      "impact": "A blank image leaves the reader without a visual cue for opening preparation.",
+      "suggested_next_action": "In future captures, verify that the exact link is unobstructed and visually check the exported first step before publishing.",
+      "evidence": "manuals/05-ihc-and-case-management.md#checked-preparation-for-an-institutional-appointment"
     }
   ]
 }

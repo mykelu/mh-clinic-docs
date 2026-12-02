@@ -1,6 +1,6 @@
 {
   "revised": "1 December 2026",
-  "scope": "All 1563 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
+  "scope": "All 1569 checked deck records. Notes are recorded caveats, not confirmed product defects. Unchecked candidates remain in coverage.csv. No exhaustive behavioral audit or official Elephant-Goldfish review is claimed.",
   "records": [
     {
       "key": "guide-0244",
@@ -21883,6 +21883,90 @@
       "walkthrough_steps": "Use the fields on the form linked to your appointment. The checked form included an optional name field. | Review the information before sending it to the clinic. | After reviewing the answers, use Submit intake and look for the saved response confirmation.",
       "persona_guide": "manuals/02-scheduling-and-hmo-operations.md",
       "deck": "decks/persona-features/1566-adult-client-review-and-submit-the-assigned-appointment-intake.md"
+    },
+    {
+      "key": "client-preparation-and-guardian-visual-guide-1567",
+      "persona": "Adult client",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+      "feature": "Open preparation for a confirmed institutional appointment",
+      "variant": "review",
+      "observation_type": "Verified client preparation or guardian portal availability",
+      "recorded_context_and_limits": "You are signed in to your linked adult client portal for an institutional appointment confirmed by the clinic.",
+      "checked_expected_result": "The exact visit opened its preparation page with the Duty station choice available.",
+      "walkthrough_steps": "On your linked portal checklist, select Prepare for this appointment on the exact confirmed institutional visit. | Check the preparation page before entering information. | The checked first visit displayed Do not share before the client chose an option.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1567-adult-client-open-preparation-for-a-confirmed-institutional-appointment.md"
+    },
+    {
+      "key": "client-preparation-and-guardian-visual-guide-1568",
+      "persona": "Adult client",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+      "feature": "Check the fields for Headquarters and Field office",
+      "variant": "review",
+      "observation_type": "Verified client preparation or guardian portal availability",
+      "recorded_context_and_limits": "You are signed in to your linked adult client portal for an institutional appointment confirmed by the clinic.",
+      "checked_expected_result": "The checked form showed the field office type only for the Field office selection.",
+      "walkthrough_steps": "Open Duty station. The checked starting choice was Do not share. | Selecting Headquarters leaves the field office type out of the form. | Selecting Field office adds Field office type. In the example, the client selected Country office.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1568-adult-client-check-the-fields-for-headquarters-and-field-office.md"
+    },
+    {
+      "key": "client-preparation-and-guardian-visual-guide-1569",
+      "persona": "Adult client",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+      "feature": "Save and refresh a field office preparation choice",
+      "variant": "action",
+      "observation_type": "Verified client preparation or guardian portal availability",
+      "recorded_context_and_limits": "You are signed in to your linked adult client portal for an institutional appointment confirmed by the clinic.",
+      "checked_expected_result": "Country office remained selected after the checked client refreshed the saved preparation.",
+      "walkthrough_steps": "If you chose Field office, check your selection under Field office type before saving. | Select Save preparation for the current visit. | Read Preparation saved. and reopen or refresh the page to check the retained choice.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1569-adult-client-save-and-refresh-a-field-office-preparation-choice.md"
+    },
+    {
+      "key": "client-preparation-and-guardian-visual-guide-1570",
+      "persona": "Adult client",
+      "application": "Clinic",
+      "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+      "feature": "Find the published support links on appointment preparation",
+      "variant": "review",
+      "observation_type": "Verified client preparation or guardian portal availability",
+      "recorded_context_and_limits": "You are signed in to your linked adult client portal for an institutional appointment confirmed by the clinic.",
+      "checked_expected_result": "Both support links were available on the checked preparation page.",
+      "walkthrough_steps": "Open preparation for the exact institutional appointment. | When the clinic publishes the resource, look for Employee Assistance Program on the preparation page. | The checked brand also had a Medical Center link on the same page.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1570-adult-client-find-the-published-support-links-on-appointment-preparation.md"
+    },
+    {
+      "key": "client-preparation-and-guardian-visual-guide-1571",
+      "persona": "Institutional counselor",
+      "application": "Clinic",
+      "route": "/professional/appointments/[appointmentId]/institutional-profile",
+      "feature": "Read the client’s appointment preparation in the institutional profile",
+      "variant": "review",
+      "observation_type": "Verified client preparation or guardian portal availability",
+      "recorded_context_and_limits": "You are the assigned Institutional counselor reviewing the client’s exact visit.",
+      "checked_expected_result": "The assigned counselor saw the same declaration the client saved. The preparation section was read-only.",
+      "walkthrough_steps": "Open the exact appointment’s institutional profile and locate Client-stated appointment preparation. | Check the client’s declared duty station. The fictional example shows Field office. | The sample declaration also shows Country office. This section is read-only for the assigned counselor.",
+      "persona_guide": "manuals/05-ihc-and-case-management.md",
+      "deck": "decks/persona-features/1571-ihc-professional-read-the-client-s-appointment-preparation-in-the-institutional-profile.md"
+    },
+    {
+      "key": "client-preparation-and-guardian-visual-guide-1572",
+      "persona": "Parent or guardian",
+      "application": "Clinic",
+      "route": "/client/[brand]",
+      "feature": "Check portal access after guardian authority has been recorded",
+      "variant": "review",
+      "observation_type": "Verified client preparation or guardian portal availability",
+      "recorded_context_and_limits": "The clinic recorded your guardian authority and linked the case to a child record. This example checks the portal before it has separate access for that child.",
+      "checked_expected_result": "The verified and linked guardian case remained recorded. The guardian’s portal stayed unlinked to the child.",
+      "walkthrough_steps": "The checked guardian signed in after the clinic recorded authority and linked the child case. The portal offered adult self-registration or a clinic-issued claim link for an existing record. | The form says Online self-registration is for adults. Ask the clinic how to continue with the child’s record. | The same guidance remained after reload in the checked account. The clinic’s authority review and the portal access step are separate.",
+      "persona_guide": "personas/09-client-patient-and-guardian.md",
+      "deck": "decks/persona-features/1572-guardian-check-portal-access-after-guardian-authority-has-been-recorded.md"
     }
   ]
 }

@@ -35949,6 +35949,144 @@
     "exported": true
   },
   {
+    "plan_key": "d9c6fa2369b8eeed4393",
+    "id": "MHD-DCK-1567",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Open preparation for a confirmed institutional appointment",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1567-adult-client-open-preparation-for-a-confirmed-institutional-appointment.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "f0b7ccb068a3b6520d82",
+    "id": "MHD-DCK-1568",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check the fields for Headquarters and Field office",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1568-adult-client-check-the-fields-for-headquarters-and-field-office.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "e8cad7f2cbbfe6b75f7e",
+    "id": "MHD-DCK-1569",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Save and refresh a field office preparation choice",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "variant": "action",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1569-adult-client-save-and-refresh-a-field-office-preparation-choice.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "14c32f19376e94581b68",
+    "id": "MHD-DCK-1570",
+    "persona": "adult-client",
+    "persona_name": "Adult client",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Find the published support links on appointment preparation",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1570-adult-client-find-the-published-support-links-on-appointment-preparation.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "c1f3ef96a0d6ba6ca5a0",
+    "id": "MHD-DCK-1571",
+    "persona": "ihc-professional",
+    "persona_name": "Institutional counselor",
+    "application": "Clinic",
+    "area": "Professional and clinical work",
+    "feature": "Read the client’s appointment preparation in the institutional profile",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 3,
+    "file": "decks/persona-features/1571-ihc-professional-read-the-client-s-appointment-preparation-in-the-institutional-profile.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
+    "plan_key": "39401b08a2e3bf8eaaa3",
+    "id": "MHD-DCK-1572",
+    "persona": "guardian",
+    "persona_name": "Parent or guardian",
+    "application": "Clinic",
+    "area": "Client and guardian access",
+    "feature": "Check portal access after guardian authority has been recorded",
+    "route": "/client/[brand]",
+    "variant": "review",
+    "content_review": "checked",
+    "screenshot_status": "screenshots-complete",
+    "missing_phases": [],
+    "photo_count": 4,
+    "file": "decks/persona-features/1572-guardian-check-portal-access-after-guardian-authority-has-been-recorded.md",
+    "formats": [
+      "md",
+      "html",
+      "pdf",
+      "pptx"
+    ],
+    "exported": true
+  },
+  {
     "plan_key": "4970190dc75a89c0846b",
     "id": null,
     "persona": "company-administrator",
@@ -37102,31 +37240,6 @@
     "exported": false
   },
   {
-    "plan_key": "c76e05ff00f13c1e31c3",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Prepare for this appointment",
-    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
     "plan_key": "3683c447b5a38bfb2fa4",
     "id": null,
     "persona": "guardian",
@@ -37140,33 +37253,6 @@
     "screenshot_status": "capture-pending",
     "missing_phases": [
       "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "312c2e1b096d8bc11577",
-    "id": null,
-    "persona": "adult-client",
-    "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Save preparation — Prepare for this appointment",
-    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
-    "variant": "action",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry",
-      "form",
-      "result"
     ],
     "photo_count": 0,
     "file": null,
@@ -37489,31 +37575,6 @@
     "id": null,
     "persona": "adult-client",
     "persona_name": "Adult client",
-    "application": "Clinic",
-    "area": "Client and guardian access",
-    "feature": "Open your linked client workspace",
-    "route": "/client/[brand]",
-    "variant": "review",
-    "content_review": "pending",
-    "screenshot_status": "capture-pending",
-    "missing_phases": [
-      "entry"
-    ],
-    "photo_count": 0,
-    "file": null,
-    "formats": [
-      "md",
-      "html",
-      "pdf",
-      "pptx"
-    ],
-    "exported": false
-  },
-  {
-    "plan_key": "04a3a088434533b454dd",
-    "id": null,
-    "persona": "guardian",
-    "persona_name": "Parent or guardian",
     "application": "Clinic",
     "area": "Client and guardian access",
     "feature": "Open your linked client workspace",

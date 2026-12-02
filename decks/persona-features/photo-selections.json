@@ -189426,5 +189426,501 @@
       ]
     },
     "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-prepare-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6233b6832223a214b54db503ad40b2bfdd310c5e634c7cfa5a1ee6d4473ddeda",
+    "alt": "Prepare for this appointment",
+    "guide_features": [
+      "Open preparation for a confirmed institutional appointment"
+    ],
+    "guide_steps": {
+      "Open preparation for a confirmed institutional appointment": 1
+    },
+    "guide_phases": {
+      "Open preparation for a confirmed institutional appointment": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-preparation-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "809fa90bfeb8a8a3ff38aac9dcb6ef7a1b56fbd32f1f17739d09a9ee2e8cd013",
+    "alt": "Prepare for this appointment",
+    "guide_features": [
+      "Open preparation for a confirmed institutional appointment",
+      "Find the published support links on appointment preparation"
+    ],
+    "guide_steps": {
+      "Open preparation for a confirmed institutional appointment": 2,
+      "Find the published support links on appointment preparation": 1
+    },
+    "guide_phases": {
+      "Open preparation for a confirmed institutional appointment": [
+        "form"
+      ],
+      "Find the published support links on appointment preparation": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-duty-station-default-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "3d7d6aff82161c8afd09555e7fa5c2a2b78966043a69107de873f9e7a004e3c5",
+    "alt": "Duty station Do not share Headquarters Field office Save preparation",
+    "guide_features": [
+      "Open preparation for a confirmed institutional appointment",
+      "Check the fields for Headquarters and Field office"
+    ],
+    "guide_steps": {
+      "Open preparation for a confirmed institutional appointment": 3,
+      "Check the fields for Headquarters and Field office": 1
+    },
+    "guide_phases": {
+      "Open preparation for a confirmed institutional appointment": [
+        "action",
+        "result"
+      ],
+      "Check the fields for Headquarters and Field office": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-headquarters-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "a7d18b394e5cfbc5ab56fe35bcb0ac0b97540b969ebb3e1101aff65c9bc0acf3",
+    "alt": "Duty station Do not share Headquarters Field office Save preparation",
+    "guide_features": [
+      "Check the fields for Headquarters and Field office"
+    ],
+    "guide_steps": {
+      "Check the fields for Headquarters and Field office": 2
+    },
+    "guide_phases": {
+      "Check the fields for Headquarters and Field office": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-field-office-choice-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1b2add75f86515903b9ff0f6cc393e7317ae1f384ed60dd3487fab38b44646e2",
+    "alt": "Duty station Do not share Headquarters Field office Field office type Not specified Resident mission Country office Representative office Save preparation",
+    "guide_features": [
+      "Check the fields for Headquarters and Field office",
+      "Save and refresh a field office preparation choice"
+    ],
+    "guide_steps": {
+      "Check the fields for Headquarters and Field office": 3,
+      "Save and refresh a field office preparation choice": 1
+    },
+    "guide_phases": {
+      "Check the fields for Headquarters and Field office": [
+        "action",
+        "result"
+      ],
+      "Save and refresh a field office preparation choice": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-save-preparation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "adb34f757e25762678108aa00654549ab969ebc5fc0278fc33c9ca3e9b09ba17",
+    "alt": "Save preparation",
+    "guide_features": [
+      "Save and refresh a field office preparation choice"
+    ],
+    "guide_steps": {
+      "Save and refresh a field office preparation choice": 2
+    },
+    "guide_phases": {
+      "Save and refresh a field office preparation choice": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-saved-preparation-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "389be26e6de952aec530aa4f07a11a30ce8c6f520782191f49481957c9824efa",
+    "alt": "Preparation saved.",
+    "guide_features": [
+      "Save and refresh a field office preparation choice"
+    ],
+    "guide_steps": {
+      "Save and refresh a field office preparation choice": 3
+    },
+    "guide_phases": {
+      "Save and refresh a field office preparation choice": [
+        "action"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-retained-field-office-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "result",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "1b2add75f86515903b9ff0f6cc393e7317ae1f384ed60dd3487fab38b44646e2",
+    "alt": "Duty station Do not share Headquarters Field office Field office type Not specified Resident mission Country office Representative office Save preparation",
+    "guide_features": [
+      "Save and refresh a field office preparation choice"
+    ],
+    "guide_steps": {
+      "Save and refresh a field office preparation choice": 0
+    },
+    "guide_phases": {
+      "Save and refresh a field office preparation choice": [
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-assistance-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "58b18171661172b4e0389bf2d08658cc1d84d52dc12281658356ba943b144a20",
+    "alt": "Employee Assistance Program",
+    "guide_features": [
+      "Find the published support links on appointment preparation"
+    ],
+    "guide_steps": {
+      "Find the published support links on appointment preparation": 2
+    },
+    "guide_phases": {
+      "Find the published support links on appointment preparation": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-medical-center-link-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]/appointments/[appointmentId]/prepare",
+    "guide_routes": [
+      "/client/[brand]/appointments/[appointmentId]/prepare"
+    ],
+    "persona": "adult-client",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6e808f3a25221b98ab64e787d9ab8eeecb6f801f5b0ca0958e84a8bf9a964dba",
+    "alt": "Medical Center",
+    "guide_features": [
+      "Find the published support links on appointment preparation"
+    ],
+    "guide_steps": {
+      "Find the published support links on appointment preparation": 3
+    },
+    "guide_phases": {
+      "Find the published support links on appointment preparation": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-readback-heading-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Assigned institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6d8df8edbdb5a7782df1519a804f19d35dd05e3b3d6721f29785c6c03c2c41b3",
+    "alt": "Client-stated appointment preparation",
+    "guide_features": [
+      "Read the client’s appointment preparation in the institutional profile"
+    ],
+    "guide_steps": {
+      "Read the client’s appointment preparation in the institutional profile": 1
+    },
+    "guide_phases": {
+      "Read the client’s appointment preparation in the institutional profile": [
+        "entry"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-field-office-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Assigned institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "6690ec50d74a1d97aeec58b2ddd629b6950bd33ed56e7d2f08c16a3cd388f13c",
+    "alt": "Field office",
+    "guide_features": [
+      "Read the client’s appointment preparation in the institutional profile"
+    ],
+    "guide_steps": {
+      "Read the client’s appointment preparation in the institutional profile": 2
+    },
+    "guide_phases": {
+      "Read the client’s appointment preparation in the institutional profile": [
+        "form"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-country-office-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/professional/appointments/[appointmentId]/institutional-profile",
+    "guide_routes": [
+      "/professional/appointments/[appointmentId]/institutional-profile"
+    ],
+    "persona": "ihc-professional",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Assigned institutional counselor, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8043a10e0fa5f5b6710cc12ebf24a1ff604f38c87fb0e4b2cd531802bde2b606",
+    "alt": "Country office",
+    "guide_features": [
+      "Read the client’s appointment preparation in the institutional profile"
+    ],
+    "guide_steps": {
+      "Read the client’s appointment preparation in the institutional profile": 3
+    },
+    "guide_phases": {
+      "Read the client’s appointment preparation in the institutional profile": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "compact"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-unlinked-portal-guidance-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "entry",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad22e2f999a5691f4fd65aef1b66dc246b72a11dcd1ddc97755393abaf972505",
+    "alt": "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+    "guide_features": [
+      "Check portal access after guardian authority has been recorded"
+    ],
+    "guide_steps": {
+      "Check portal access after guardian authority has been recorded": 1
+    },
+    "guide_phases": {
+      "Check portal access after guardian authority has been recorded": [
+        "entry"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-adult-only-profile-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "fadaa304ea4f270b4abd6d4bbc6fffe17a97394ff720affa24cd5aeab1db7de3",
+    "alt": "I confirm that I am 18 years old or older. Online self-registration is for adults.",
+    "guide_features": [
+      "Check portal access after guardian authority has been recorded"
+    ],
+    "guide_steps": {
+      "Check portal access after guardian authority has been recorded": 2
+    },
+    "guide_phases": {
+      "Check portal access after guardian authority has been recorded": [
+        "form"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-unlinked-after-reload-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/client/[brand]",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "action",
+    "capture_persona": "Client preparation or verified guardian portal, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "ad22e2f999a5691f4fd65aef1b66dc246b72a11dcd1ddc97755393abaf972505",
+    "alt": "Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.",
+    "guide_features": [
+      "Check portal access after guardian authority has been recorded"
+    ],
+    "guide_steps": {
+      "Check portal access after guardian authority has been recorded": 3
+    },
+    "guide_phases": {
+      "Check portal access after guardian authority has been recorded": [
+        "action",
+        "result"
+      ]
+    },
+    "layout": "wide"
+  },
+  {
+    "file": "assets/screenshots/short-guides/client-preparation-and-guardian-boundary-staff-authority-reviewed-2026-12-02.png",
+    "application": "Clinic",
+    "route": "/staff/guardian-enrollment",
+    "guide_routes": [
+      "/client/[brand]"
+    ],
+    "persona": "guardian",
+    "shared": false,
+    "phase": "form",
+    "capture_persona": "Clinic staff guardian authority review, Philippine Time",
+    "reviewed": true,
+    "captured": "2 December 2026",
+    "sha256": "8c114e26d30e64611e113ec1cfc469c2958802e3fe37e0a69b739416e154ce69",
+    "alt": "Authority review recorded",
+    "guide_features": [
+      "Check portal access after guardian authority has been recorded"
+    ],
+    "guide_steps": {
+      "Check portal access after guardian authority has been recorded": 0
+    },
+    "guide_phases": {
+      "Check portal access after guardian authority has been recorded": [
+        "form"
+      ]
+    },
+    "layout": "compact"
   }
 ]

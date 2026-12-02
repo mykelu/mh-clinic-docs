@@ -29,6 +29,16 @@ The checked Institutional counselor could use IHC Today and find the assigned vi
 - [Find an institutional client and open scoped appointments](../decks/persona-features/1508-coordinator-find-an-institutional-client-and-open-scoped-appointments.md)
 - [Check an empty result at IHC walk-in desk](../decks/persona-features/1509-coordinator-check-an-empty-result-at-ihc-walk-in-desk.md)
 
+### Checked preparation for an institutional appointment
+
+On a confirmed appointment, select Prepare for this appointment. Duty station starts at Do not share. Headquarters leaves out the field office field. Field office opens Field office type. A saved choice can be checked after refreshing. When the clinic has published them, the preparation page also shows Employee Assistance Program and Medical Center. The assigned counselor can read the client’s declaration in the appointment’s institutional profile.
+
+- Adult client · [Open preparation for a confirmed institutional appointment](../decks/persona-features/1567-adult-client-open-preparation-for-a-confirmed-institutional-appointment.md)
+- Adult client · [Check the fields for Headquarters and Field office](../decks/persona-features/1568-adult-client-check-the-fields-for-headquarters-and-field-office.md)
+- Adult client · [Save and refresh a field office preparation choice](../decks/persona-features/1569-adult-client-save-and-refresh-a-field-office-preparation-choice.md)
+- Adult client · [Find the published support links on appointment preparation](../decks/persona-features/1570-adult-client-find-the-published-support-links-on-appointment-preparation.md)
+- Institutional counselor · [Read the client’s appointment preparation in the institutional profile](../decks/persona-features/1571-ihc-professional-read-the-client-s-appointment-preparation-in-the-institutional-profile.md)
+
 ## 2. Institutional Client Codes & Demographics
 - **Client Code Format:** `MMDDYYYY+Initials+MMDDYYYY` (normalized Unicode initials, generated in `/professional/appointments/[appointmentId]/institutional-code`).
 - **6-Band Demographics (`/professional/appointments/[appointmentId]/institutional-profile`):** Records `genderIdentity`, `geographicOrigin`, `dutyStation` (`headquarters` vs. `field_office`), `tenure`, `staffCategory`, and `gradeBand` (`levels_1_to_6` vs. `levels_7_plus`), feeding `R16`.

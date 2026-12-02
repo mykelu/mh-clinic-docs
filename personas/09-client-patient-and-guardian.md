@@ -49,8 +49,14 @@ A linked adult client opened a verification link through the browser and saw the
 - [Check a certificate verification link shared with you](../decks/persona-features/1431-adult-client-check-a-certificate-verification-link-shared-with-you.md)
 
 ### 2.4 Guardian / Proxy Access Rules
-- Parents or legal guardians linked via verified **Guardian Relationship** can manage scheduling, consents, and pediatric/guardian assessments for minors.
+- The clinic verifies guardian authority and explains the supported scheduling, consent, and assessment process for the child.
 - Adolescent confidentiality rules allow age-appropriate privacy boundaries where clinically and legally required.
+
+#### Checked guardian enrollment and portal access
+
+The clinic verified authority and linked the guardian case to the child record in the checked example. The parent’s signed-in portal still showed adult self-registration and the clinic-issued claim link guidance. Contact the clinic for the next access step for the child.
+
+- Parent or guardian · [Check portal access after guardian authority has been recorded](../decks/persona-features/1572-guardian-check-portal-access-after-guardian-authority-has-been-recorded.md)
 
 ### 2.5 Anonymous Helpline & Learning Hub (`/helpline`, `/learn`)
 - **Check helpline availability at `/helpline`** (`WP-31`). If the page says the helpline is unavailable, it shows public crisis-support information and has no passcode form. Where anonymous sessions are enabled, an issued corporate passcode or blinded member token opens the entitlement flow.

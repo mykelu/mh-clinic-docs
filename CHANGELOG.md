@@ -6,6 +6,11 @@
 
 Dates are in Philippine Time (PHT).
 
+## 2 December 2026: Client preparation and guardian access
+
+- Added 6 guides for adult appointment preparation, counselor readback and staff-assisted guardian access.
+- Coverage is 1,569 of 1,914 checked paths, with 345 pending. The findings register contains 165 entries.
+
 ## 2 December 2026: Adult appointment intake
 
 - Added 2 guides for finding, reviewing and submitting an adult client appointment intake.
