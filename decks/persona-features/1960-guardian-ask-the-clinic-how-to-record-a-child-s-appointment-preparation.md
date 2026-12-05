@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1960` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1960` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/appointments/[appointmentId]/prepare` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed ask the clinic how to record a child’s appointment preparation in the correct scope.
+Summary — Ask the clinic how to record a child’s appointment preparation: confirm the displayed boundary or status above within the clinic’s verified guardian case and any separate access granted for the exact child record.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Authority review recorded](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-staff-authority-reviewed-2026-12-02.png)
 

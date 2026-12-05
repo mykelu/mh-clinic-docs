@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1740` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1740` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/evaluations/turnaround` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed recognize when evaluation turnaround is unavailable to an assigned tester in the correct scope.
+Summary — Recognize when evaluation turnaround is unavailable to an assigned tester: confirm the displayed boundary or status above within your assigned client, current psychometrician capability and explicitly permitted record-entry tasks.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assigned psychometrician](../../assets/screenshots/short-guides/governance-and-professional-schedules-tester-case-assignment-2026-12-02.png)
 

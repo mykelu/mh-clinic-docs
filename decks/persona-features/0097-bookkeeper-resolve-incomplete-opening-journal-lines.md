@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-97` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-97` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed resolve incomplete opening-journal lines in the correct scope.
+Summary — Resolve incomplete opening-journal lines: confirm the recorded outcome above before leaving the accounting book and permissions granted to you.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The first line highlights missing Account and Amount with the exact eligible-account and positive-amount feedback.](../../assets/screenshots/short-guides/accounting-guide-journal-missing-account-line-2026-11-29.png)
 

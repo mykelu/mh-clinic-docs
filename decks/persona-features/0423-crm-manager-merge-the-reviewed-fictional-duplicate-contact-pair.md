@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-423` · **Type:** Explanation · **Audience:** CRM manager · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-423` · **Type:** Explanation · **Audience:** CRM manager · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed merge the reviewed fictional duplicate contact pair in the correct scope.
+Summary — Merge the reviewed fictional duplicate contact pair: confirm the recorded outcome above before leaving the selected standalone synthetic [CRM](../../GLOSSARY.md) workspace at the illustrated exact membership.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native heading identifies the selected fictional contact-data training workspace.](../../assets/screenshots/short-guides/crm-contact-data-manager-workspace-2026-11-30.png)
 

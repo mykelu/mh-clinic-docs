@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1964` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1964` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional-invite` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed accept a professional invitation with the invited institutional account in the correct scope.
+Summary — Accept a professional invitation with the invited institutional account: confirm the recorded outcome above before leaving your assigned institutional program and client.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Accept your professional invitation](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-invitation-title-2026-12-02.png)
 

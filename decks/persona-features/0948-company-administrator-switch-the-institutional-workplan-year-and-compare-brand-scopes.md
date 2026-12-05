@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/52-company-administrator-institutional-workplan.md)
 >
-> **Doc ID:** `MHD-DCK-948` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-948` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed switch the institutional workplan year and compare brand scopes in the correct scope.
+Summary — Switch the institutional workplan year and compare brand scopes: confirm the recorded outcome above before leaving the selected fictional institutional brand and Manila year.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-targets-read-heading-2026-12-01.png)
 

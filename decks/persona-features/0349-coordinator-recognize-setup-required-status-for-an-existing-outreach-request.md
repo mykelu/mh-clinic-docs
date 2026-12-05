@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-349` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-349` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed recognize setup-required status for an existing outreach request in the correct scope.
+Summary — Recognize setup-required status for an existing outreach request: confirm the displayed boundary or status above within the selected fictional appointment, appointment brand and exact existing outreach request.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The setup-required example identifies the separately scoped appointment brand.](../../assets/screenshots/short-guides/clinic-outreach-status-setup-brand-2026-11-30.png)
 

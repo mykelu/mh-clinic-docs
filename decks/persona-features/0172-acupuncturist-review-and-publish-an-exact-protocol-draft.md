@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-172` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-172` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/acupuncture-protocols` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed review and publish an exact protocol draft in the correct scope.
+Summary — Review and publish an exact protocol draft: confirm the recorded outcome above before leaving your authorized brand and the currently available protocol workspace.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Review acupuncture protocols asks the clinician to review the source and intended use.](../../assets/screenshots/short-guides/acupuncture-protocol-review-context-2026-11-29.png)
 

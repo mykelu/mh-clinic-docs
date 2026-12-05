@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-282` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-282` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed submit a fictional referral and verify its retained requested state in the correct scope.
+Summary — Submit a fictional referral and verify its retained **Requested** state: confirm the recorded outcome above before leaving one explicitly assigned active synthetic [HMO](../../GLOSSARY.md) contract and a fictional request.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native program selector identifies the assigned fictional payer and branch before request preparation.](../../assets/screenshots/short-guides/clinic-hmo-request-program-context-2026-11-30.png)
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-284` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-284` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo/statements` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed return to requests when a statement review link is missing in the correct scope.
+Summary — Return to requests when a statement review link is missing: confirm the displayed boundary or status above within one explicitly assigned active synthetic [HMO](../../GLOSSARY.md) contract and a fictional request.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The statement page without a target instructs the user to open the clinic-provided statement link.](../../assets/screenshots/short-guides/clinic-hmo-request-missing-statement-link-2026-11-30.png)
 

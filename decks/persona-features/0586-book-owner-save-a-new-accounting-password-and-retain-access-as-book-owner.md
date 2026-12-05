@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-586` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-586` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/recover` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed save a new accounting password and retain access as book owner in the correct scope.
+Summary — Save a new Accounting password and retain access as book owner: confirm the recorded outcome above before leaving the standalone Accounting account and its existing fictional book access.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The separate native book owner account starts with Organization owner; no additional book role in Synthetic Recovery Training.](../../assets/screenshots/short-guides/accounting-recovery-owner-before-access-2026-11-30.png)
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-106` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-106` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed link an approved pay run to a matching posted journal in the correct scope.
+Summary — Link an approved pay run to a matching posted journal: confirm the recorded outcome above before leaving your assigned book with both payroll read and journal approval permissions; review another author’s draft.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Saved reviewer readback shows approved with gross 1250, deductions 100 and net 1150 in minor units.](../../assets/screenshots/short-guides/accounting-guide-payroll-approved-readback-2026-11-29.png)
 

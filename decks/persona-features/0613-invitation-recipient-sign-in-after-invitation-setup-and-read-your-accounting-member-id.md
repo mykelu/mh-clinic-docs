@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-613` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-613` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -26,7 +26,7 @@ These synthetic examples use a standalone invitation accepted by a synthetic ema
 
 ## Slide 2: 1. Prepare the separate standalone sign-in
 
-After the separate Account created instruction, select **Go to Accounting sign-in**. Enter synthetic-invitation-recipient@example.test and the password you just set in **Email address** and **Password**, then select **Sign in**. **Password**s remain concealed.
+After the separate Account created instruction, select **Go to Accounting sign-in**. Enter synthetic-invitation-recipient@example.test and the password you just set in **Email address** and **Password**, then select **Sign in**. Passwords remain concealed.
 
 ![The newly created fictional recipient prepares a separate standalone sign-in; the password is concealed.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-sign-in-prepared-2026-11-30.png)
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed sign in after invitation setup and read your accounting member id in the correct scope.
+Summary — **Sign in** after invitation setup and read your Accounting member ID: confirm the recorded outcome above before leaving your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After explicit native acceptance, Account created instructs the recipient to sign in and later share its Accounting member ID; the form is hidden.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-account-created-2026-11-30.png)
 

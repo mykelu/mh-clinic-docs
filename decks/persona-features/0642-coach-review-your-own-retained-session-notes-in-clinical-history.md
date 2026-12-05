@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-642` · **Type:** Explanation · **Audience:** Coach · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-642` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed review your own retained session notes in clinical history in the correct scope.
+Summary — Review your own retained session notes in **Clinical history**: confirm the displayed boundary or status above within your assigned fictional client, explicit active care access and your own previously saved basic note.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native Clinical history introduction identifies the fictional client and brand and explains the separate access needed for another professional’s note.](../../assets/screenshots/short-guides/clinical-history-own-notes-coach-client-context-2026-11-30.png)
 

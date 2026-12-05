@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/23-branch-professional-configuration.md)
 >
-> **Doc ID:** `MHD-DCK-725` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-725` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/professionals` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed add by-appointment online hours without reserving a booking in the correct scope.
+Summary — Add by-appointment online hours without reserving a booking: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![A Monday 14:00–15:00 online interval is entered under By-appointment hours.](../../assets/screenshots/short-guides/branch-professional-configuration-assisted-hours-2026-12-01.png)
 

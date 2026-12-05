@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/54-company-administrator-institutional-workplan-print.md)
 >
-> **Doc ID:** `MHD-DCK-960` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-960` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed print a future-year institutional workplan before it starts in the correct scope.
+Summary — Print a future-year institutional workplan before it starts: confirm the recorded outcome above before leaving the selected fictional institutional brand and Manila year.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Preview quantitative workplan button in the future-year workspace.](../../assets/screenshots/short-guides/company-workplan-print-future-preview-control-2026-12-01.png)
 

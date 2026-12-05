@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1533` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1533` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional-invite` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed accept a pre-approved professional invitation after mfa in the correct scope.
+Summary — Accept a pre-approved professional invitation after MFA: confirm the recorded outcome above before leaving your assigned client and permitted care pathway.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![A clinic invitation is ready. Accept it only with the verified email invited by your clinic.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-counselor-ready-instructions-2026-12-02.png)
 

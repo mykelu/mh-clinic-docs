@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/61-lifestyle-medicine-physician-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-1008` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1008` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/schedule` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check intake follow-up availability for a lifestyle medicine visit in the correct scope.
+Summary — Check intake follow-up availability for a Lifestyle medicine visit: confirm the displayed boundary or status above within the reviewed specialty and assigned appointment.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![My schedule heading for the synthetic Lifestyle medicine physician.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-schedule-heading-2026-12-02.png)
 

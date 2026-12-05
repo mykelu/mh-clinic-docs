@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-38` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-38` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/helpline-desk` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check an empty anonymous queue in the correct scope.
+Summary — Check an empty anonymous queue: confirm the displayed boundary or status above within a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Settled queue shows zero open anonymous sessions in the selected fictional training workspace.](../../assets/screenshots/short-guides/helpline-empty-queue-2026-11-29.png)
 

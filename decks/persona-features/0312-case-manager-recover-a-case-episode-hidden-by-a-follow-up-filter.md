@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-312` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-312` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** review
 
@@ -18,7 +18,7 @@
 
 Use this short guide as case manager.
 
-This example uses a professional staff account with an explicit case-management assignment for the selected brand. It has no clinical case-note access in the native check. **Client name**s, operational reasons and tier selections are fictional. Use the clinic’s reviewed tier and follow-up process for real work; these steps do not teach clinical triage, treatment or chart access. Shared care plans and milestones are separate workflows.
+This example uses a professional staff account with an explicit case-management assignment for the selected brand. It has no clinical case-note access in the native check. Client names, operational reasons and tier selections are fictional. Use the clinic’s reviewed tier and follow-up process for real work; these steps do not teach clinical triage, treatment or chart access. Shared care plans and milestones are separate workflows.
 
 ![The native follow-up selector is set to Overdue for an episode that is upcoming.](../../assets/screenshots/short-guides/clinic-case-episode-overdue-filter-2026-11-30.png)
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed recover a case episode hidden by a follow-up filter in the correct scope.
+Summary — Recover a case episode hidden by a follow-up filter: confirm the displayed boundary or status above within the exact authorized brand and fictional client or case episode.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native follow-up selector is set to Overdue for an episode that is upcoming.](../../assets/screenshots/short-guides/clinic-case-episode-overdue-filter-2026-11-30.png)
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/02-scheduling-and-hmo-operations.md)
 >
-> **Doc ID:** `MHD-DCK-1631` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1631` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/waitlist` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed record a 15-minute waitlist offer for a matching client in the correct scope.
+Summary — Record a 15-minute waitlist offer for a matching client: confirm the recorded outcome above before leaving your assigned brand and the selected client.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Record a 15-minute offer window so the client can request this time from Appointment offers in their clinic account.](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-offer-guidance-2026-12-02.png)
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-640` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-640` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/schedule` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open acupuncture chart from my schedule when generic session notes are unavailable in the correct scope.
+Summary — Open **Acupuncture chart** from **My schedule** when generic session notes are unavailable: confirm the displayed boundary or status above within your assigned confirmed specialty appointment with the Professional grant and matching current specialty review.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The confirmed fictional appointment row shows its client, service and Philippine Time, with Acupuncture chart offered and no Session notes link.](../../assets/screenshots/short-guides/specialist-note-access-acupuncturist-schedule-appointment-2026-11-30.png)
 

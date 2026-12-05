@@ -1,25 +1,25 @@
 {
-  "revised": "2 December 2026",
+  "revised": "5 December 2026",
   "priority_is_triage_suggestion": true,
   "findings": [
     {
       "id": "F-001",
       "category": "Export rendering",
-      "status": "Open · Engineering",
+      "status": "Partially resolved in LibreOffice generator; Open native PowerPoint check · Engineering",
       "priority": "High",
-      "observed": "Converted slide previews can omit persona labels, leading letters or words, and text at the left edge of images. The editable PowerPoint file and the text extracted from the converted PDF retain the content. Native Microsoft PowerPoint viewing remains unverified. In deck 926, the converted preview loses the leading R in Remove on slide 3 and the leading C in Continue on slide 6.",
+      "observed": "render-library.mjs now sets [2, 5, 2, 5] pt padding across PPTX text boxes and verified LibreOffice Impress exports on regenerated samples (0926, 0981, 1006, 1370, 1386) retain leading glyphs (R in Remove, C in Continue). Native Microsoft PowerPoint viewing remains unverified.",
       "impact": "Readers can lose instructions in a converted presentation.",
-      "suggested_next_action": "Reproduce with the linked decks, compare original images and text extraction, investigate the shared conversion/template path, and verify actual target viewers. Use browser HTML or printable PDF meanwhile.",
+      "suggested_next_action": "Verify native Microsoft PowerPoint rendering across representative decks while keeping HTML and printable PDF available.",
       "evidence": "personas/50-company-administrator-self-pay-plans.md#18-export-rendering-limitation"
     },
     {
       "id": "F-002",
       "category": "Repeated-image preview",
-      "status": "Open root cause · Engineering",
+      "status": "Resolved in renderer · Engineering",
       "priority": "High",
-      "observed": "Some earlier converted result slides omitted or reduced repeated consecutive illustrations. Individual decks use separately captured or explicitly labeled alternative illustrations; the shared root cause is not established. In Counselor deck 981, an initial converted raster omitted the Clinical history image on slide 2. The editable deck and both PDFs contain the image. A second raster renderer showed it.",
+      "observed": "Removed shared ppt/media deduplication and relationship rewriting from render-library.mjs so consecutive slides retain distinct media parts; verified Counsel deck 0981 renders all slides cleanly in LibreOffice Impress.",
       "impact": "A technically valid presentation relationship does not establish a visible result.",
-      "suggested_next_action": "Test repeated identical pixels as well as repeated paths, and verify all result slides after a shared fix. Preserve the difference between an illustration and actual after-state evidence.",
+      "suggested_next_action": "Keep distinct media parts per slide image and check representative repeated-image decks on future renderer edits.",
       "evidence": "CHANGELOG.md"
     },
     {
@@ -35,11 +35,11 @@
     {
       "id": "F-004",
       "category": "Enlarged controls",
-      "status": "Open · Design/documentation",
+      "status": "Resolved in renderer · Design/documentation",
       "priority": "Medium",
-      "observed": "Some enlarged native buttons and cropped controls appear soft. The Psychiatrist Clinical history guide, deck 1006, visibly softens the enlarged Session notes link on slide 4. The close-up Run report buttons in decks 1100, 1102, and 1104 also appear soft in presentation previews.",
+      "observed": "render-library.mjs now caps PowerPoint raster image scaling at 1/96 in/px (96 DPI), preventing small button and control crops (including Psychiatrist deck 1006 slide 4 Session notes and Psychologist deck 1386 slide 6 Record measurement) from upscaling soft.",
       "impact": "Enlargement can reduce visual clarity without adding context.",
-      "suggested_next_action": "Use size limits and pair a contextual view with a focused native detail; avoid treating a larger raster as higher resolution.",
+      "suggested_next_action": "Retain the 96 DPI upscale cap and use interactive HTML zoom or full-size source PNGs when inspecting small crops.",
       "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
     },
     {
@@ -55,21 +55,21 @@
     {
       "id": "F-006",
       "category": "Summary illustration meaning",
-      "status": "Open · Solutions/documentation",
+      "status": "Resolved in Slide 6 copy · Documentation",
       "priority": "Medium",
-      "observed": "Some summary slides reuse an entry heading or another explicitly labeled illustration rather than an after-state. The Coach and Psychiatrist reopen guides show the verified saved state on the result slide. Their summary slides repeat the earlier Saved. message or the Session notes heading.",
+      "observed": "Slide 6 (Continue from here) in render-library.mjs now explicitly labels the repeated opening image as scope context only and directs readers to Slide 5 for recorded results.",
       "impact": "Readers may mistake illustrative context for evidence of a completed action.",
-      "suggested_next_action": "Label illustrations consistently and use actual checked results when available. Do not infer a saved outcome from a reused entry image.",
+      "suggested_next_action": "Keep outcome verification on Slide 5 and retain the Slide 6 scope-context note when rebuilding the library.",
       "evidence": "CHANGELOG.md"
     },
     {
       "id": "F-007",
       "category": "Partial label formatting",
-      "status": "Open · Engineering/documentation",
+      "status": "Resolved · Engineering/documentation",
       "priority": "Low",
-      "observed": "Generated room-guide prose contains **Cancel**ling because the interface-label formatter matches part of a longer word. The persona manual correction does not establish a shared formatter fix.",
+      "observed": "Added word-boundary lookarounds to uiText in render-library.mjs and regenerated all 1,968 guides. Partial-word matches (previously bolding Cancel inside Cancelling in 0757, 0807, and 0901, plus 70 additional partial-word hits) are eliminated across the library.",
       "impact": "Formatting suggests a label where there is only ordinary prose.",
-      "suggested_next_action": "Use word boundaries centrally and inspect earlier generated prose before regenerating affected exports.",
+      "suggested_next_action": "Preserve boundary guards in render-library.mjs on future label additions.",
       "evidence": "decks/persona-features/0757-company-administrator-cancel-an-unsent-room-draft-and-reopen-a-blank-editor.md"
     },
     {
@@ -195,11 +195,11 @@
     {
       "id": "F-020",
       "category": "Accessibility and translation coverage",
-      "status": "Open verification limitation · Design/documentation",
+      "status": "Partially resolved (library counts refreshed; human reviews open) · Design/documentation",
       "priority": "Medium",
-      "observed": "The older accessibility statement records dated checks, raster-image limitations and translations awaiting native-speaker review. It is not an accessibility certification for the expanded library.",
+      "observed": "ACCESSIBILITY.md has been refreshed with full 5 December 2026 measurements covering all 1,968 decks (HTML keyboard/zoom/mobile checks and Markdown headings), 8,024 reviewed screenshots, and 8 WCAG AA SVGs. Pixel-level raster contrast and Filipino/Taglish native-speaker reviews remain open.",
       "impact": "Historic counts or translation status can be mistaken for a current whole-library audit.",
-      "suggested_next_action": "Refresh accessibility checks for the completed library and retain human translation review as a distinct task.",
+      "suggested_next_action": "Complete native-speaker Filipino/Taglish reviews and keep accessibility disclosures aligned on future library updates.",
       "evidence": "ACCESSIBILITY.md"
     },
     {
@@ -655,11 +655,11 @@
     {
       "id": "F-066",
       "category": "Generated summary can read awkwardly for action titles",
-      "status": "Observed · Engineering and documentation",
+      "status": "Resolved · Engineering/documentation",
       "priority": "Low",
-      "observed": "The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence. The Company administrator’s care pathway submission guide repeats the pattern with You have followed submit a validated care pathway for independent review. Deck 1386 repeats the pattern in You have followed check the mfa requirement and lowercases MFA in the generated sentence.",
+      "observed": "Replaced \"You have followed <lowercased feature> in the correct scope.\" on Slide 6 with an acronym-preserving summary (\"Summary — <Feature>: confirm ...\") across all 1,968 decks, preserving MFA, HMO, ADB, IHC, CRM, SOAP, MSE, and all upper-case identifiers.",
       "impact": "The summary is harder to read even when the task instructions are clear.",
-      "suggested_next_action": "During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.",
+      "suggested_next_action": "Retain the structured summary template on Slide 6 across future catalog updates.",
       "evidence": "decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here"
     },
     {
@@ -1335,11 +1335,11 @@
     {
       "id": "F-134",
       "category": "Some capture captions repeat the word Synthetic",
-      "status": "Observed · Documentation and Engineering",
+      "status": "Resolved · Documentation/engineering",
       "priority": "Low",
-      "observed": "The captions in deck 1370 read Synthetic synthetic professional workspace. The template adds Synthetic before a caption description that already starts with the same word.",
+      "observed": "Deduplicated leading \"Synthetic \" in caption formatters inside render-library.mjs and render-screenshot-index.mjs and regenerated all 1,968 decks, screenshots.md, and screenshots.html; zero \"Synthetic synthetic\" captions remain.",
       "impact": "The repeated label distracts from the capture context and makes some captions harder to scan.",
-      "suggested_next_action": "Keep the synthetic label once in the shared caption template and check existing exported captions during the library review.",
+      "suggested_next_action": "Retain the shared caption normalization when importing new capture metadata.",
       "evidence": "decks/persona-features/1370-psychologist-start-a-new-session-note-draft-from-the-appointment.md#slide-1-start-a-new-session-note-draft-from-the-appointment"
     },
     {

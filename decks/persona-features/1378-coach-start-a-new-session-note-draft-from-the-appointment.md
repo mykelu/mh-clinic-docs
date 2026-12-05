@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1378` · **Type:** Explanation · **Audience:** Coach · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1378` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an assigned client with a scheduled visit. In the checked empty **Clinical h
 
 ![No session notes are recorded for Synthetic clinical session client 8600ce08.](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-empty-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 2: 1. Check Session notes in Clinical history
 
@@ -30,7 +30,7 @@ Open the assigned client’s **Clinical history** and select **Session notes**. 
 
 ![No session notes are recorded for Synthetic clinical session client 8600ce08.](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-empty-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 3: 2. Open the appointment’s Session notes
 
@@ -38,7 +38,7 @@ Return to **My schedule** and select **Session notes** for the assigned visit.
 
 ![Session notes](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-schedule-note-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 4: 3. Save current draft
 
@@ -46,7 +46,7 @@ Enter the session note in the appointment workspace, then select **Save current 
 
 ![Appointment save status with the Save current draft button](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-create-draft-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Version 1: Draft](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-first-draft-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 6: Continue from here
 
-You have followed start a new session note draft from the appointment in the correct scope.
+Summary — Start a new session note draft from the appointment: confirm the recorded outcome above before leaving your assigned coaching client and explicitly permitted records.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![No session notes are recorded for Synthetic clinical session client 8600ce08.](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-coach-empty-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Summary & Next Steps
 

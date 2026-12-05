@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1782` · **Type:** Explanation · **Audience:** Clinical supervisor · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1782` · **Type:** Explanation · **Audience:** Clinical supervisor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/supervision` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open an assigned request when the source note is private in the correct scope.
+Summary — Open an assigned request when the source note is private: confirm the displayed boundary or status above within your current reviewed supervision assignment.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Clinical supervision](../../assets/screenshots/short-guides/supervision-and-monitoring-supervisor-heading-2026-12-02.png)
 

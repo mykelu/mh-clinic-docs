@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-293` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-293` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo/statements` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed confirm the reviewed statement and verify its retained status in the correct scope.
+Summary — Confirm the reviewed statement and verify its retained status: confirm the recorded outcome above before leaving the exact fictional payer contract, selected service period and statement revision.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The submitted statement groups two fictional consultations and the PHP 2,500.70 total.](../../assets/screenshots/short-guides/clinic-hmo-statement-payer-charges-2026-11-30.png)
 
