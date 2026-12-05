@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-169` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-169` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/acupuncture-chart` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed inspect count and screening stops before chart signing in the correct scope.
+Summary — Inspect count and screening stops before chart signing: confirm the displayed boundary or status above within your current reviewed specialty capability and your assigned confirmed visit.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The chart explicitly says the needle counts differ and must be reconciled before signing.](../../assets/screenshots/short-guides/acupuncture-draft-count-mismatch-2026-11-29.png)
 

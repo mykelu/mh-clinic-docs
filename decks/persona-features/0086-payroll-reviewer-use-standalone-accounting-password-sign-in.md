@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-86` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-86` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed use standalone accounting password sign-in in the correct scope.
+Summary — Use standalone Accounting password sign-in: confirm the displayed boundary or status above within your assigned book with both payroll read and journal approval permissions; review another author’s draft.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Finance approver · Payroll operator.](../../assets/screenshots/short-guides/accounting-guide-payroll-reviewer-book-card-2026-11-29.png)
 

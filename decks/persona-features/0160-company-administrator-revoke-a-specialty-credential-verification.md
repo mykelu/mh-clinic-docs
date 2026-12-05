@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-160` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-160` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/professionals/[profileId]/specialty-credentials` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed revoke a specialty credential verification in the correct scope.
+Summary — Revoke a specialty credential verification: confirm the recorded outcome above before leaving your assigned company and brand, an authorized professional profile and a current administrator session.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Neurologist review is removed from the onboarding plan and includes the fictional withdrawal reason and Revoke verification.](../../assets/screenshots/short-guides/specialty-prerequisite-revoke-credential-form-2026-11-29.png)
 

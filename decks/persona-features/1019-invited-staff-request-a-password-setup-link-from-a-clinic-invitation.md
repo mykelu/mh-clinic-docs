@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/63-invited-staff-password-entry.md)
 >
-> **Doc ID:** `MHD-DCK-1019` · **Type:** Explanation · **Audience:** Invited staff member · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1019` · **Type:** Explanation · **Audience:** Invited staff member · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/team-invitation` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed request a password setup link from a clinic invitation in the correct scope.
+Summary — Request a password setup link from a clinic invitation: confirm the recorded outcome above before leaving the exact invited synthetic account and staff invitation.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Accept your clinic team invitation heading.](../../assets/screenshots/short-guides/clinic-staff-entry-invitation-heading-2026-12-02.png)
 

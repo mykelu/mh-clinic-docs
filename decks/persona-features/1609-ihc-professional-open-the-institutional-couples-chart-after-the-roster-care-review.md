@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1609` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1609` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open the institutional couples chart after the roster care review in the correct scope.
+Summary — Open the institutional couples chart after the roster care review: confirm the displayed boundary or status above within your assigned institutional program and client.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Session notes](../../assets/screenshots/short-guides/institutional-couples-chart-exact-institutional-notes-link-2026-12-02.png)
 

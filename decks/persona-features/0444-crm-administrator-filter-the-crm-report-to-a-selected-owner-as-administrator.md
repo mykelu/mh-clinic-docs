@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-444` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-444` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -18,7 +18,7 @@
 
 Use this short guide as crm administrator.
 
-This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Report Training with exact Administrator access. An Administrator sets up two stages and three fictional leads as prerequisites; a peer account is used successively as Manager, **Me**mber and Read-only. One lead belongs to the Administrator and two to the peer. The empty Closed stage has no leads or history. Report dates use Coordinated Universal Time ([UTC](../../GLOSSARY.md)); downloads use comma-separated values ([CSV](../../GLOSSARY.md)). Current totals and currently overdue counts are a present snapshot; the selected activity dates filter stage-entry and move history. These are different measures. The same actual peer owns leads created in earlier Manager and **Me**mber states. Current record ownership, rather than the role at creation, defines this filter.
+This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Report Training with exact Administrator access. An Administrator sets up two stages and three fictional leads as prerequisites; a peer account is used successively as Manager, Member and Read-only. One lead belongs to the Administrator and two to the peer. The empty Closed stage has no leads or history. Report dates use Coordinated Universal Time ([UTC](../../GLOSSARY.md)); downloads use comma-separated values ([CSV](../../GLOSSARY.md)). Current totals and currently overdue counts are a present snapshot; the selected activity dates filter stage-entry and move history. These are different measures. The same actual peer owns leads created in earlier Manager and Member states. Current record ownership, rather than the role at creation, defines this filter.
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-admin-workspace-2026-11-30.png)
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed filter the crm report to a selected owner as administrator in the correct scope.
+Summary — Filter the [CRM](../../GLOSSARY.md) report to a selected owner as Administrator: confirm the displayed boundary or status above within the exact selected standalone synthetic [CRM](../../GLOSSARY.md) workspace and current Administrator membership.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-admin-workspace-2026-11-30.png)
 

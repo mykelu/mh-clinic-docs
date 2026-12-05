@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1686` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1686` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/neuro-diagnostics` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed find neurological diagnostic orders and check order-set availability in the correct scope.
+Summary — Find neurological diagnostic orders and check order-set availability: confirm the displayed boundary or status above within your assigned consultation and verified specialty.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Neurological diagnostic orders](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-heading-2026-12-02.png)
 

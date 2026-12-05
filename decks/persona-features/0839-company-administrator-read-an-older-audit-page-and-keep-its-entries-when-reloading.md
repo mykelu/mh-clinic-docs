@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/39-company-administrator-read-audit.md)
 >
-> **Doc ID:** `MHD-DCK-839` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-839` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/audit` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed read an older audit page and keep its entries when reloading in the correct scope.
+Summary — Read an older audit page and keep its entries when reloading: confirm the displayed boundary or status above within your existing verified **Company** administrator authority for the selected company and its covered synthetic read metadata.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Staff read-access audit is the Company administrator viewer for covered read metadata.](../../assets/screenshots/short-guides/company-read-audit-read-heading-2026-12-01.png)
 

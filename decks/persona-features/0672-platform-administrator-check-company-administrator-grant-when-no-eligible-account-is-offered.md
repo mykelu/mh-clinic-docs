@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/14-platform-company-administrator-access.md)
 >
-> **Doc ID:** `MHD-DCK-672` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-672` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-admins` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check company administrator grant when no eligible account is offered in the correct scope.
+Summary — Check company administrator grant when no eligible account is offered: confirm the displayed boundary or status above within your existing Platform administrator account and the explicitly selected company; a known fictional company administrator grant is prepared before capture.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Company administrator access identifies the captured Platform administrator workspace.](../../assets/screenshots/short-guides/platform-company-access-blocked-heading-2026-12-01.png)
 

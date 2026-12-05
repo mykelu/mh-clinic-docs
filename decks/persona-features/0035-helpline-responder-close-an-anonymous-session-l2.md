@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-35` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-35` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/helpline-desk` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed close an anonymous session — l2 in the correct scope.
+Summary — Close an anonymous session — L2: confirm the recorded outcome above before leaving a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Fictional alias ANON-DEMO02, L2 badge and Open triage & closeout control.](../../assets/screenshots/short-guides/helpline-l2-queue-card-2026-11-29.png)
 

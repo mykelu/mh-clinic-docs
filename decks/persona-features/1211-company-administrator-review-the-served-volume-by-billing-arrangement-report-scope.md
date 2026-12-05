@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/06-reporting-and-analytics-guide.md)
 >
-> **Doc ID:** `MHD-DCK-1211` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1211` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/reports/operating-mode-mix` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed review the served volume by billing arrangement report scope in the correct scope.
+Summary — Review the served volume by billing arrangement report scope: confirm the displayed boundary or status above within your assigned company and brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![R02 operating mode mix](../../assets/screenshots/short-guides/company-admin-report-workflows-retake-r02-menu-2026-12-02.png)
 

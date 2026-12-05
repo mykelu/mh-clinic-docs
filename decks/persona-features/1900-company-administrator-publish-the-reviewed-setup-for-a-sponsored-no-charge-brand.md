@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1900` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1900` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brands/new-wizard` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed publish the reviewed setup for a sponsored no-charge brand in the correct scope.
+Summary — Publish the reviewed setup for a sponsored no-charge brand: confirm the recorded outcome above before leaving your assigned company and brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Sponsored EAP no-charge](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-sponsor-no-charge-selected-template-2026-12-02.png)
 

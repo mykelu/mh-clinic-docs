@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/28-company-locations.md)
 >
-> **Doc ID:** `MHD-DCK-752` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-752` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/locations` · **Path:** action
 
@@ -18,7 +18,7 @@
 
 Use this short guide as company administrator.
 
-Use an existing Company administrator account with verified multi-factor authentication ([MFA](../../GLOSSARY.md)) for the intended company. Select the intended brand explicitly; your administrator grant remains company-wide. These examples configure location definitions, not appointments or physical rooms. **Cancel** is checked before submission. **Cancel**lation during an active save, retained uncertain outcomes, rejected drafts, revision conflicts and original-command retry are separate workflows.
+Use an existing Company administrator account with verified multi-factor authentication ([MFA](../../GLOSSARY.md)) for the intended company. Select the intended brand explicitly; your administrator grant remains company-wide. These examples configure location definitions, not appointments or physical rooms. **Cancel** is checked before submission. Cancellation during an active save, retained uncertain outcomes, rejected drafts, revision conflicts and original-command retry are separate workflows.
 
 ![Locations is the company administrator’s location-configuration entry point.](../../assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png)
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed cancel an unsent company location draft and reopen a blank editor in the correct scope.
+Summary — **Cancel** an unsent company location draft and reopen a blank editor: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Locations is the company administrator’s location-configuration entry point.](../../assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png)
 

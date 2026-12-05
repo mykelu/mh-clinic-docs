@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-73` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-73` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed preview a crm contact import in the correct scope.
+Summary — Preview a CRM contact import: confirm the recorded outcome above before leaving your selected CRM workspace.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Fictional CSV selected with Full name and Email column mappings; Organization ID column is unselected.](../../assets/screenshots/short-guides/crm-guide-import-mapping-form-2026-11-29.png)
 

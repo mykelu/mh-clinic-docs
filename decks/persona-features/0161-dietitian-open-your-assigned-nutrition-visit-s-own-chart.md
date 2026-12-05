@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-161` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-161` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/nutrition-chart` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open your assigned nutrition visit’s own chart in the correct scope.
+Summary — Open your assigned nutrition visit’s own chart: confirm the displayed boundary or status above within your current reviewed dietitian capability and your assigned confirmed nutrition visit.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The assigned nutrition appointment offers its dedicated Nutrition chart link.](../../assets/screenshots/short-guides/nutrition-draft-schedule-entry-2026-11-29.png)
 

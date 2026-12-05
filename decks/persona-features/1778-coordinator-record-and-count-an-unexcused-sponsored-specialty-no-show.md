@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1778` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1778` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/encounters` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed record and count an unexcused sponsored specialty no-show in the correct scope.
+Summary — Record and count an unexcused sponsored specialty no-show: confirm the recorded outcome above before leaving your assigned brand and the selected client.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Record no-show](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-staff-no-show-action-2026-12-02.png)
 

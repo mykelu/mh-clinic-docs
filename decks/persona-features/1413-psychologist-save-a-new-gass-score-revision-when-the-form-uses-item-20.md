@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1413` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1413` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed save a new gass score revision when the form uses item 20 in the correct scope.
+Summary — Save a new GASS score revision when the form uses item 20: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Applicable item on the completed form Choose the applicable item Form uses item 20 Form uses item 21](../../assets/screenshots/short-guides/professional-appointment-monitoring-verified-mfa-shared-gass-item20-choice-2026-12-02.png)
 

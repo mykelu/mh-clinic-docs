@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-1965` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1965` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/helpline-desk` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check who can open the crisis helpline responder desk in the correct scope.
+Summary — Check who can open the crisis helpline responder desk: confirm the displayed boundary or status above within the configured helpline workspace; availability must be confirmed first.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![L1–L4 Crisis Helpline Responder Desk](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-admin-desk-heading-2026-12-02.png)
 

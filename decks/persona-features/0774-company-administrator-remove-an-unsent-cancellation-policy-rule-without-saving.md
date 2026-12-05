@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/32-company-cancellation-policies.md)
 >
-> **Doc ID:** `MHD-DCK-774` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-774` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/cancellation-refunds` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed remove an unsent cancellation-policy rule without saving in the correct scope.
+Summary — Remove an unsent cancellation-policy rule without saving: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting cancellation recommendation policies at one fictional brand and its preconfigured service.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Cancellation refund policies is the Company administrator configuration entry point.](../../assets/screenshots/short-guides/company-cancellation-policy-read-heading-2026-12-01.png)
 

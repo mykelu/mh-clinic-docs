@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-58` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-58` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/appointments` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed confirm the reviewed replacement appointment in the correct scope.
+Summary — **Confirm** the reviewed replacement appointment: confirm the recorded outcome above before leaving your assigned brand and the selected client.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Refreshed replacement appointment at 10 AM remains pending confirmation with the current Confirm control.](../../assets/screenshots/short-guides/journey-staff-reviewed-replacement-card-2026-11-29.png)
 

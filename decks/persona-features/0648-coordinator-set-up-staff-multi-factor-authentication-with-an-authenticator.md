@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-648` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-648` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/setup` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed set up staff multi-factor authentication with an authenticator in the correct scope.
+Summary — Set up staff multi-factor authentication with an authenticator: confirm the recorded outcome above before leaving your existing Coordinator account for its assigned brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Set up staff MFA identifies the intended fictional account; the displayed email is anonymized.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-coordinator-setup-heading-2026-11-30.png)
 

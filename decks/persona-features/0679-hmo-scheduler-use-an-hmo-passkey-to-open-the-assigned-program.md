@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-679` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-679` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed use an hmo passkey to open the assigned program in the correct scope.
+Summary — Use an [HMO](../../GLOSSARY.md) passkey to open the assigned program: confirm the recorded outcome above before leaving your own existing [HMO](../../GLOSSARY.md) scheduler identity, its one assigned contract and its saved training passkey where stated.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Sign in with a passkey is the native action; the virtual device prompt is not pictured.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-signin-button-2026-12-01.png)
 

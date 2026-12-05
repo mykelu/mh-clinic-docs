@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/13-platform-administrator-clinical-review.md)
 >
-> **Doc ID:** `MHD-DCK-669` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-669` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/platform/clients/[clientId]/notes` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed read a saved plain session-note history with platform access in the correct scope.
+Summary — Read a saved plain session-note history with platform access: confirm the displayed boundary or status above within your existing Platform administrator account; no additional clinical role or qualification is included in this example.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Session-note history identifies the known-client reader; this capture starts at its address.](../../assets/screenshots/short-guides/platform-note-history-history-heading-2026-11-30.png)
 

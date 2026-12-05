@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/46-counselor-coach-assessment-workspaces.md)
 >
-> **Doc ID:** `MHD-DCK-894` · **Type:** Explanation · **Audience:** Coach · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-894` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check an empty assessment review workspace in the correct scope.
+Summary — Check an empty assessment review workspace: confirm the displayed boundary or status above within your checked same-brand professional account with only its verified Coach qualification and no assigned assessment responses.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Reviews and drafts identifies the native assessment workspace for the separately checked account.](../../assets/screenshots/short-guides/assessment-empty-workspaces-coach-entry-2026-12-01.png)
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1882` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1882` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open the clinic access screen from the signed-out home page in the correct scope.
+Summary — Open the clinic access screen from the signed-out home page: confirm the displayed boundary or status above within the public brand page you selected.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![A secure place for your appointments.](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-client-access-heading-2026-12-02.png)
 

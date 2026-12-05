@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/02-scheduling-and-hmo-operations.md)
 >
-> **Doc ID:** `MHD-DCK-1565` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1565` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/appointments/[appointmentId]/intake` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open the intake assigned to an appointment in the correct scope.
+Summary — Open the intake assigned to an appointment: confirm the displayed boundary or status above within your own linked client record and chosen brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Open intake](../../assets/screenshots/short-guides/adult-booked-appointment-intake-open-intake-2026-12-02.png)
 

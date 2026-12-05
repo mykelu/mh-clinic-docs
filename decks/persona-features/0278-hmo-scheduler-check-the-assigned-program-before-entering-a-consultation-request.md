@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-278` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-278` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check the assigned program before entering a consultation request in the correct scope.
+Summary — Check the assigned program before entering a consultation request: confirm the displayed boundary or status above within fictional public branch information or an account with an assigned synthetic [HMO](../../GLOSSARY.md) contract.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native request-header close-up shows the exact assigned payer and branch before data entry.](../../assets/screenshots/short-guides/clinic-hmo-entry-authorized-program-close-2026-11-30.png)
 

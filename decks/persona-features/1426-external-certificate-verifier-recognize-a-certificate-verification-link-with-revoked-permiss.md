@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1426` · **Type:** Explanation · **Audience:** External certificate verifier · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1426` · **Type:** Explanation · **Audience:** External certificate verifier · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/verify/document/[token]` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed recognize a certificate verification link with revoked permission in the correct scope.
+Summary — Recognize a certificate verification link with revoked permission: confirm the displayed boundary or status above within the verification status link the certificate issuer shared with you.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Certificate verification](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-public-revoked-heading-2026-12-02.png)
 

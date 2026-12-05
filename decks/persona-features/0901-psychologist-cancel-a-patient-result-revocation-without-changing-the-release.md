@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/47-psychologist-patient-result-release.md)
 >
-> **Doc ID:** `MHD-DCK-901` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-901` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** action
 
@@ -50,7 +50,7 @@ Select **Cancel**. The released state remains and **Revoke [GAD-7](../../GLOSSAR
 
 ## Slide 5: Check the result
 
-**Cancel**ling adds no revocation event. The exact original release remains current and its internal eligible-result projection is unchanged.
+Cancelling adds no revocation event. The exact original release remains current and its internal eligible-result projection is unchanged.
 
 If the intended result is not shown, read the message and keep the current record until the outcome is clear.
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed cancel a patient-result revocation without changing the release in the correct scope.
+Summary — **Cancel** a patient-result revocation without changing the release: confirm the recorded outcome above before leaving your assigned reviewed synthetic result with current Psychologist care, qualification and brand specialization, plus separate served feedback.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![GAD-7 result for patient portability identifies the result-release panel, separate from original draft review.](../../assets/screenshots/short-guides/psychologist-result-release-read-heading-2026-12-01.png)
 

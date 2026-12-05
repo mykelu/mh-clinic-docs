@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-644` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-644` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open nutrition chart when clinical history is unavailable in the correct scope.
+Summary — Open **Nutrition chart** when **Clinical history** is unavailable: confirm the displayed boundary or status above within your known assigned specialty appointment with Professional access and the matching reviewed specialty.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.](../../assets/screenshots/short-guides/specialist-history-access-dietitian-history-unavailable-2026-11-30.png)
 

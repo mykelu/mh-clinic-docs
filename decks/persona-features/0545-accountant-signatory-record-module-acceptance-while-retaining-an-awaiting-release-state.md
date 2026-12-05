@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-545` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-545` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed record module acceptance while retaining an awaiting-release state in the correct scope.
+Summary — **Record module acceptance** while retaining an awaiting-release state: confirm the recorded outcome above before leaving the selected fictional accounting book with only the Finance approver book grant and a current owner-recorded synthetic statutory reviewer designation, without ownership.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native SSS module row still states No active edition after current signoff; preview eligibility is a separate condition.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-no-active-edition-2026-11-30.png)
 

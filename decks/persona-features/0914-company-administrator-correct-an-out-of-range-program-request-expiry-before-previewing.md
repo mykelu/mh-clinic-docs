@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/49-company-administrator-brand-programs.md)
 >
-> **Doc ID:** `MHD-DCK-914` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-914` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-programs` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed correct an out-of-range program request expiry before previewing in the correct scope.
+Summary — Correct an out-of-range program request expiry before previewing: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand program.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 

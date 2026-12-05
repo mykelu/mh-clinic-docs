@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-275` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-275` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/aventus` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed read the corporate-care information and choose the appropriate entrance in the correct scope.
+Summary — Read the corporate-care information and choose the appropriate entrance: confirm the displayed boundary or status above within fictional public branch information or an account with an assigned synthetic [HMO](../../GLOSSARY.md) contract.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The fallback corporate-care page separates coordinator and client entrances and states that it does not reserve an appointment.](../../assets/screenshots/short-guides/clinic-hmo-entry-fallback-2026-11-30.png)
 

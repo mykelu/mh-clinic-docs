@@ -2,15 +2,15 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Contributing](CONTRIBUTING.md)
 >
-> **Doc ID:** `MHD-REF-04` · **Type:** Reference · **Audience:** Readers and contributors · **Revised:** 25 November 2026
+> **Doc ID:** `MHD-REF-04` · **Type:** Reference · **Audience:** Readers and contributors · **Revised:** 5 December 2026
 
 We aim for this knowledge base to be usable with screen readers, keyboard navigation and zoom. The aim is aligned with WCAG 2.2 AA. It has not been independently audited.
 
-## What is in place (checked 25 November 2026)
+## What is in place (checked 5 December 2026)
 
-- All 129 Markdown image references have descriptive alt text (an automated check found none empty or shorter than 8 characters).
-- All 8 SVG diagrams (`assets/visuals/*.svg`, 399 text elements) declare `role="img"` and include `<title>` and `<desc>` elements.
-- **Measured SVG colour contrast (25 November 2026 PHT):** Automated WCAG 2.2 AA contrast measurement across all 8 SVGs confirmed **0 failures** after darkening all muted `#64748B` cells in `role-rbac-isolation-matrix.svg` to `#475569` (`4.26:1` → `6.78:1` on `#EEF2FF`, `4.55:1`–`4.76:1` → `7.25:1`–`7.58:1` on `#FAFAF8`/`#FFFFFF`). Measured minimum text contrast across every diagram is `>= 4.64:1` (normal text threshold `4.5:1`, large text `3.0:1`):
+- All `129` core Markdown image references have descriptive alt text (`0` empty or shorter than `8` characters). Across the `8,024` reviewed deck screenshots in [`photo-selections.json`](decks/persona-features/photo-selections.json), `8,006` have `>= 8`-character alt descriptions and `18` compact button/badge crops carry concise `1–7`-character alt labels matching the visible control text (`MMSE`, `Table`, `DEC`, `JUN`, `5Ps`, `SOAP`, `Saved.`, `On hold`, `Clients`, `pending`, `Save`, `Fix now`, `2026-11`, `served`), each paired with slide prose and step instructions.
+- All `8` SVG diagrams (`assets/visuals/*.svg`, `399` text elements) declare `role="img"` and include `<title>` and `<desc>` elements.
+- **Measured SVG colour contrast (25 November 2026 PHT):** Automated WCAG 2.2 AA contrast measurement across all `8` SVGs confirmed **0 failures** after darkening all muted `#64748B` cells in `role-rbac-isolation-matrix.svg` to `#475569` (`4.26:1` → `6.78:1` on `#EEF2FF`, `4.55:1`–`4.76:1` → `7.25:1`–`7.58:1` on `#FAFAF8`/`#FFFFFF`). Measured minimum text contrast across every diagram is `>= 4.64:1` (normal text threshold `4.5:1`, large text `3.0:1`):
   - `bi-30-reports-map.svg` (49 text elements): minimum `4.76:1`
   - `clinical-safety-and-coding.svg` (48 text elements): minimum `4.86:1`
   - `eight-gate-booking-flow.svg` (57 text elements, incl. `#FFFFFF` on `#1F5C48` badges at `7.83:1`): minimum `4.64:1`
@@ -19,15 +19,15 @@ We aim for this knowledge base to be usable with screen readers, keyboard naviga
   - `role-rbac-isolation-matrix.svg` (51 text elements): minimum `5.24:1` (after fix)
   - `six-layer-policy-hierarchy.svg` (56 text elements): minimum `4.76:1`
   - `three-operating-modes.svg` (41 text elements): minimum `5.02:1`
-- **Screenshot zoom & resolution check (59 PNGs, 25 November 2026 PHT):** 51 full-page and panel captures are `886px`–`1920px` wide (readable at 200% zoom). 8 compact UI-element crops are narrower than `800px` (`accounting-review-journal-approval.png`, `appointment-details-panel.png`, `assessment-client-submitted.png`, `assessment-client-task.png`, `assessment-coordinator-assigned.png`, `client-unpublished-hours.png`, `soap-draft-conflict.png`, `soap-first-draft-version.png`); each is paired with descriptive alt text, a caption, and surrounding step prose repeating every label and action.
-- Every page has a single H1, and a scan found no skipped heading levels.
-- Every page has navigation links at the top and bottom, so readers don't need to scroll back.
-- Tables use header rows, and link text names its destination.
+- **Screenshot dimensions & slide controls (`8,024` reviewed PNGs, `1,968` HTML decks, 5 December 2026 PHT):** Capture widths span `78px`–`11,184px` (`2,925` compact element/strip crops `< 800px` wide alongside full-panel captures); [`render-library.mjs`](decks/build/render-library.mjs) caps PowerPoint raster scaling at `1/96` in/px (`96 DPI`) so compact crops do not upscale soft (`F-004`). [`render-pdf.cjs`](decks/build/render-pdf.cjs) verifies keyboard navigation (`ArrowRight`, `ArrowLeft`, `Home`, `End`, `Enter`/`Space` full-size modal zoom, `Escape`), `360px` mobile non-overflow, and printable 6-page layout across all `1,968` HTML decks; CSS preserves `:focus-visible` outlines (`#a75716`) and `prefers-reduced-motion: reduce`.
+- All `102` core knowledge-base Markdown pages and all `1,968` generated deck Markdown pages have a single `#` H1 and `0` skipped heading levels.
+- Every knowledge-base page and deck has navigation links at the top and bottom, tables use header rows, and link text names its destination.
 - Draft Filipino/Taglish editions of [Getting Started (`GETTING_STARTED_FIL.md`)](GETTING_STARTED_FIL.md) and [Client, Patient & Guardian Guide (`personas/09-client-patient-and-guardian-fil.md`)](personas/09-client-patient-and-guardian-fil.md) are available (marked **needs native-speaker review**).
 
 ## Known limitations
 
-- Screenshots contain text as raster images; pixel-level contrast inside third-party browser captures has not been separately audited, and small UI labels in compact crops rely on the accompanying captions and step prose.
+- Screenshots contain text as raster images; pixel-level contrast inside third-party browser captures has not been separately audited, and small UI labels in compact crops rely on the accompanying captions, slide prose, and interactive full-size zoom modal.
+- Native Microsoft PowerPoint visual rendering (`F-001`) has not yet been verified independently of LibreOffice Impress and PDF/HTML exports.
 - Mermaid diagrams depend on GitHub's renderer. The surrounding text describes the flow.
 - Filipino/Taglish translations are currently drafts awaiting native-speaker review before publication.
 

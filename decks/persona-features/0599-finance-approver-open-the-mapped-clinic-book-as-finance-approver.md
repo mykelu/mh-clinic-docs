@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-599` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-599` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/clinic-entry` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open the mapped clinic book as finance approver in the correct scope.
+Summary — Open the mapped Clinic book as finance approver: confirm the displayed boundary or status above within the fictional Synthetic Clinic Entry Training book with Finance approver only, without ownership.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The original standalone account has Finance approver only, without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-standalone-access-2026-11-30.png)
 

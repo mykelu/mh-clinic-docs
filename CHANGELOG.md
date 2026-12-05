@@ -2,9 +2,17 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Document Register](DOCUMENT_REGISTER.md)
 >
-> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT).
+
+## 5 December 2026 — Wave E renderer, formatting, accessibility & canonical link sync (`PF-23`, `EGM-08`/`EGM-10`/`EGM-11`, `F-020`)
+
+Wiki revision `a75a07f95cbb2e09fb4582a3c76bcd7cd9b8fa79`.
+
+- Switched all `803` exported `glossary_url` references in [`catalogue.json`](decks/persona-features/catalogue.json) and `6` wiki pages to canonical `main` URLs (`EGM-11`).
+- Fixed shared formatting and PowerPoint generation in [`render-library.mjs`](decks/build/render-library.mjs) and [`render-screenshot-index.mjs`](decks/build/render-screenshot-index.mjs): word-boundary `uiText` label matching (`F-007` / `EGM-10`), deduplicated `Synthetic` capture captions (`F-134`), acronym-preserving Slide 6 summaries (`F-066` / `EGM-08`) with explicit scope-context labels (`F-006`), `[2, 5, 2, 5]` pt PPTX text padding verified via LibreOffice Impress (`F-001`), `96 DPI` crop upscale ceiling (`F-004`), and distinct per-slide `ppt/media/` parts (`F-002`).
+- Rebuilt all `1,968` guides (`Markdown`, `HTML`, six-page `PDF`, editable `PowerPoint`), refreshed library indexes, and updated [`ACCESSIBILITY.md`](ACCESSIBILITY.md) (`F-020`), [`PROCESS_FINDINGS.md`](PROCESS_FINDINGS.md), [`DECK_REVIEW.md`](DECK_REVIEW.md), and [`DOCUMENT_REGISTER.md`](DOCUMENT_REGISTER.md). Native Microsoft PowerPoint viewing (`F-001`), Filipino/Taglish native-speaker reviews (`F-020`), and post-`Gate 35` UI recaptures (`PF-24` / Issue `#17`) remain tracked separately.
 
 ## 2 December 2026 — Printable deck cover repair
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/12-company-oversight-viewer.md)
 >
-> **Doc ID:** `MHD-DCK-667` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-667` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/oversight/clients/[clientId]` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed read exact stored client-history evidence in the correct scope.
+Summary — Read exact stored client-history evidence: confirm the displayed boundary or status above within your existing company-wide Company oversight viewer grant; this example reads one fictional client in one assigned brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native Exact stored evidence (JSON) disclosure is initially collapsed.](../../assets/screenshots/short-guides/oversight-records-json-toggle-closed-2026-11-30.png)
 

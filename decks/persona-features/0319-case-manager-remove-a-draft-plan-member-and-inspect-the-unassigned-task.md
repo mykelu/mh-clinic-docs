@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-319` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-319` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes/shared-care-plan` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed remove a draft plan member and inspect the unassigned task in the correct scope.
+Summary — Remove a draft plan member and inspect the unassigned task: confirm the recorded outcome above before leaving the exact fictional client, selected case episode and current shared plan.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After reload, the manager’s task retains its title, status, assignee and fictional due date.](../../assets/screenshots/short-guides/clinic-case-plan-retained-task-2026-11-30.png)
 

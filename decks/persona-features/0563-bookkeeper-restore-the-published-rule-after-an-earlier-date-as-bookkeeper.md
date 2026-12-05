@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-563` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-563` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed restore the published rule after an earlier date as bookkeeper in the correct scope.
+Summary — Restore the published rule after an earlier date as Bookkeeper: confirm the recorded outcome above before leaving the selected fictional accounting book with Bookkeeper only; no ownership.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native Bookkeeper prepares 1 January 2001, before the fictional rule’s effective date.](../../assets/screenshots/short-guides/accounting-root-readers-bookkeeper-earlier-date-2026-11-30.png)
 

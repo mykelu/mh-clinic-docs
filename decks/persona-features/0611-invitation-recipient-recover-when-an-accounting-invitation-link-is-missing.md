@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-611` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-611` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/accept-invitation` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed recover when an accounting invitation link is missing in the correct scope.
+Summary — Recover when an Accounting invitation link is missing: confirm the recorded outcome above before leaving your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native standalone invitation destination is open without a link; no recipient is authenticated.](../../assets/screenshots/short-guides/accounting-invitation-recipient-missing-entry-2026-11-30.png)
 

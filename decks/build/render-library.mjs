@@ -27,7 +27,7 @@ function uiText(d,value,html=false){
  const defaults=d.route==='/sign-in'?['Staff sign-in','Continue with Google','Sign in with a passkey','Forgot your staff password?']:[];
  const labels=[...new Set([...(d.ui_labels||[]),...defaults])].sort((a,b)=>b.length-a.length);
  const input=html?esc(value):String(value);if(!labels.length)return input;
- const rx=new RegExp(labels.map(v=>(html?esc(v):v).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');
+ const rx=new RegExp(labels.map(v=>{const raw=html?esc(v):v;const escRx=raw.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');return (/^[A-Za-z0-9]/.test(v)?'(?<![A-Za-z0-9])':'')+escRx+(/[A-Za-z0-9]$/.test(v)?'(?![A-Za-z0-9])':'');}).join('|'),'g');
  let formatted=input.replace(rx,v=>html?'<strong>'+v+'</strong>':'**'+v+'**');
  for(const term of d.glossary_terms||[]){
   const label=html?esc(term):term;
@@ -37,14 +37,14 @@ function uiText(d,value,html=false){
  return formatted;
 }
 function hasPhase(p,name,d){const phases=d&&p.guide_phases?.[d.feature];return phases?phases.includes(name):p.phase===name||(Array.isArray(p.phases)&&p.phases.includes(name));}
-function caption(p){return `Synthetic ${p.capture_persona||'training workspace'} capture, ${p.captured||date}. Contact details anonymized; setup values hidden. ${p.shared?'Shared interface example; role-specific access still applies.':''}`;}
+function caption(p){const actor=(p.capture_persona||'training workspace').replace(/^synthetic\s+/i,'');return `Synthetic ${actor} capture, ${p.captured||date}. Contact details anonymized; setup values hidden. ${p.shared?'Shared interface example; role-specific access still applies.':''}`;}
 function figure(p){if(!p)return '<div class="pending"><strong>Screenshot capture pending</strong><span>This view is not yet illustrated with a checked capture.</span></div>';const href=path.posix.relative('decks/persona-features/formats',p.file);return `<figure class="capture"><img src="${esc(href)}" alt="${esc(p.alt||'Synthetic workspace showing the selected task and available controls')}" data-zoom role="button" tabindex="0" aria-label="Open full-size screenshot"><figcaption>${esc(caption(p))}</figcaption></figure>`;}
 function selectPhotos(d){return photos.filter(p=>p.reviewed&&p.application===d.application&&(p.route===d.route||p.guide_routes?.includes(d.route))&&(p.persona===d.persona||p.shared)&&(!p.guide_features||p.guide_features.includes(d.feature))).sort((a,b)=>(a.persona===d.persona?-1:1)-(b.persona===d.persona?-1:1));}
 function slides(d,ps){return [
  {title:d.feature,tag:'Your goal',body:`Use this short guide as ${d.persona_name.toLowerCase()}.`,extra:d.entry_note||`Work within ${d.scope}. The page and action must already be available to your account.`,photo:ps[0]},
  ...d.steps.map((s,i)=>({title:(i+1)+'. '+(d.step_titles?.[i]||['Open the right workspace','Review the required details',d.variant==='action'?'Take the permitted action':'Choose the supported next step'][i]),tag:d.variant==='action'?'Action walkthrough':'Workspace walkthrough',body:s,photo:ps.find(p=>p.guide_steps?.[d.feature]===i+1)||ps.find(p=>p.slide_step===i+1)||ps.find(p=>hasPhase(p,['entry','form','action'][i],d))||ps[Math.min(i,ps.length-1)]})),
  {title:'Check the result',tag:'Expected check',body:d.result,extra:'If the intended result is not shown, read the message and keep the current record until the outcome is clear.',photo:ps.find(p=>hasPhase(p,'result',d))||ps.at(-1)},
- {title:'Continue from here',tag:'Summary & next steps',body:`You have followed ${d.feature.toLowerCase()} in the correct scope.`,extra:'Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.',photo:ps[0]}
+ {title:'Continue from here',tag:'Summary & next steps',body:`Summary — ${d.feature}: confirm ${d.variant==='action'?'the recorded outcome above before leaving':'the displayed boundary or status above within'} ${d.scope}.`,extra:'Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.',photo:ps[0]}
  ];}
 function markdown(d,id,name,ss){
  const date=d.revised||'29 November 2026';
@@ -67,30 +67,16 @@ async function powerPoint(d,id,file,ss){
  const pptx=new pptxCtor();pptx.layout='LAYOUT_WIDE';pptx.author='MH-Clinic Documentation';pptx.subject='Synthetic persona and feature walkthrough';pptx.title=d.feature+' — '+d.persona_name;pptx.company='MH-Clinic';pptx.lang='en-PH';pptx.theme={headFontFace:'Arial',bodyFontFace:'Arial',lang:'en-PH'};
  for(let i=0;i<ss.length;i++){
   const s=ss[i],wide=i>0&&i<5&&s.photo?.layout==='wide',slide=pptx.addSlide();slide.background={color:'F6F8FA'};
-  slide.addText(d.persona_name.toUpperCase()+' · '+s.tag.toUpperCase(),{x:.6,y:.38,w:12,h:.3,fontSize:12,bold:true,color:'12685F',margin:0});
-  slide.addText(s.title,{x:.6,y:.85,w:12,h:1.05,fontSize:s.title.length>70?25:30,bold:true,color:'132B3B',margin:0,breakLine:false,fit:'shrink'});
-  slide.addText(s.body,{x:.6,y:2.1,w:wide?12.1:5.45,h:wide?1.1:1.9,fontSize:20,color:'132B3B',margin:0,breakLine:false,fit:'shrink',valign:'top'});
-  if(s.extra){slide.addShape(pptx.ShapeType.rect,{x:.6,y:wide?6.42:4.15,w:wide?12.1:5.45,h:wide?0.48:1.5,fill:{color:'E6F2EF'},line:{color:'D5DFE6'}});slide.addText(s.extra,{x:.77,y:wide?6.46:4.28,w:wide?11.75:5.1,h:wide?0.38:1.2,fontSize:wide?11:15,color:'132B3B',margin:0,fit:'shrink',valign:'top'});}
-  if(s.photo){const img=path.join(root,s.photo.file);const png=await fs.readFile(img);const iw=png.readUInt32BE(16),ih=png.readUInt32BE(20),box={x:wide?0.6:6.5,y:wide?3.25:2,w:wide?12.1:6.2,h:wide?2.55:3.9},scale=Math.min(box.w/iw,box.h/ih);slide.addImage({path:img,x:box.x+(box.w-iw*scale)/2,y:box.y+(box.h-ih*scale)/2,w:iw*scale,h:ih*scale,altText:s.photo.alt||'Synthetic task workspace'});slide.addText(caption(s.photo),{x:wide?0.6:6.5,y:wide?5.95:6.05,w:wide?12.1:6.2,h:wide?0.4:0.55,fontSize:10,color:'43596B',margin:0,fit:'shrink'});}
-  else{slide.addShape(pptx.ShapeType.rect,{x:6.5,y:2.1,w:6.2,h:3.8,fill:{color:'FFF8EB'},line:{color:'8A683D',dash:'dash'}});slide.addText('Screenshot capture pending\nThis view still needs a checked synthetic capture.',{x:6.9,y:3.2,w:5.4,h:1.1,fontSize:20,color:'6E4D24',align:'center',margin:0});}
-  slide.addText(id+' · '+date+' · Fictional training example',{x:.6,y:7.08,w:11,h:.2,fontSize:9,color:'43596B',margin:0});slide.addText((i+1)+' / '+ss.length,{x:12,y:7.08,w:.7,h:.2,fontSize:9,color:'43596B',align:'right',margin:0});
+  slide.addText(d.persona_name.toUpperCase()+' · '+s.tag.toUpperCase(),{x:.6,y:.38,w:12,h:.3,fontSize:12,bold:true,color:'12685F',margin:[2,5,2,5]});
+  slide.addText(s.title,{x:.6,y:.85,w:12,h:1.05,fontSize:s.title.length>70?25:30,bold:true,color:'132B3B',margin:[2,5,2,5],breakLine:false,fit:'shrink'});
+  slide.addText(s.body,{x:.6,y:2.1,w:wide?12.1:5.45,h:wide?1.1:1.9,fontSize:20,color:'132B3B',margin:[2,5,2,5],breakLine:false,fit:'shrink',valign:'top'});
+  if(s.extra){slide.addShape(pptx.ShapeType.rect,{x:.6,y:wide?6.42:4.15,w:wide?12.1:5.45,h:wide?0.48:1.5,fill:{color:'E6F2EF'},line:{color:'D5DFE6'}});slide.addText(s.extra,{x:.77,y:wide?6.46:4.28,w:wide?11.75:5.1,h:wide?0.38:1.2,fontSize:wide?11:15,color:'132B3B',margin:[2,5,2,5],fit:'shrink',valign:'top'});}
+  if(s.photo){const img=path.join(root,s.photo.file);const png=await fs.readFile(img);const iw=png.readUInt32BE(16),ih=png.readUInt32BE(20),box={x:wide?0.6:6.5,y:wide?3.25:2,w:wide?12.1:6.2,h:wide?2.55:3.9},scale=Math.min(1/96,box.w/iw,box.h/ih);slide.addImage({path:img,x:box.x+(box.w-iw*scale)/2,y:box.y+(box.h-ih*scale)/2,w:iw*scale,h:ih*scale,altText:s.photo.alt||'Synthetic task workspace'});slide.addText(caption(s.photo),{x:wide?0.6:6.5,y:wide?5.95:6.05,w:wide?12.1:6.2,h:wide?0.4:0.55,fontSize:10,color:'43596B',margin:[2,5,2,5],fit:'shrink'});}
+  else{slide.addShape(pptx.ShapeType.rect,{x:6.5,y:2.1,w:6.2,h:3.8,fill:{color:'FFF8EB'},line:{color:'8A683D',dash:'dash'}});slide.addText('Screenshot capture pending\nThis view still needs a checked synthetic capture.',{x:6.9,y:3.2,w:5.4,h:1.1,fontSize:20,color:'6E4D24',align:'center',margin:[2,5,2,5]});}
+  slide.addText(id+' · '+date+' · Fictional training example',{x:.6,y:7.08,w:11,h:.2,fontSize:9,color:'43596B',margin:[2,5,2,5]});slide.addText((i+1)+' / '+ss.length,{x:12,y:7.08,w:.7,h:.2,fontSize:9,color:'43596B',align:'right',margin:[2,5,2,5]});
   slide.addNotes([d.feature,s.body,s.extra||'',`Required scope: ${d.scope}.`, 'All examples are fictional. Setup values are hidden in screenshots.']);
  }
  await pptx.writeFile({fileName:file,compression:true});
- // Repeated screenshots share one media part while native slide text remains editable.
- const JSZip=require(createRequire(require.resolve(pptxModule)).resolve('jszip'));
- const zip=await JSZip.loadAsync(await fs.readFile(file));const unique=new Map(),aliases=new Map();
- for(const [name,part] of Object.entries(zip.files)){
-  if(part.dir||!name.startsWith('ppt/media/'))continue;
-  const bytes=await part.async('nodebuffer'),hash=crypto.createHash('sha256').update(bytes).digest('hex');
-  if(unique.has(hash)){aliases.set(name,unique.get(hash));zip.remove(name);}else unique.set(hash,name);
- }
- for(const [name,part] of Object.entries(zip.files)){
-  if(!name.endsWith('.rels'))continue;let xml=await part.async('string');
-  for(const [old,target] of aliases)xml=xml.split('../media/'+path.posix.basename(old)).join('../media/'+path.posix.basename(target));
-  zip.file(name,xml);
- }
- await fs.writeFile(file,await zip.generateAsync({type:'nodebuffer',compression:'DEFLATE'}));
 }
 let count=0;
 for(const d of catalog.decks){

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-276` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-276` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/aventus` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open coordinator sign-in from a published fictional branch page in the correct scope.
+Summary — Open coordinator sign-in from a published fictional branch page: confirm the displayed boundary or status above within fictional public branch information or an account with an assigned synthetic [HMO](../../GLOSSARY.md) contract.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The published fictional branch page has distinct coordinator sign-in and client login entrances.](../../assets/screenshots/short-guides/clinic-hmo-entry-published-branch-2026-11-30.png)
 
