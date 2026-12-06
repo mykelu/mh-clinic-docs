@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1880` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1880` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/lifestyle-rx` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed save a weekly check-in for your shared lifestyle plan in the correct scope.
+Summary — Save a weekly check-in for your shared lifestyle plan: confirm the recorded outcome above before leaving your own linked client record and chosen brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Week 1 of 2](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-current-week-2026-12-02.png)
 

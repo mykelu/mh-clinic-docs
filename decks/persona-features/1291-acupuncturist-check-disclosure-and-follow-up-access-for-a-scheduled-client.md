@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1291` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1291` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/follow-up` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check disclosure and follow-up access for a scheduled client in the correct scope.
+Summary — Check disclosure and follow-up access for a scheduled client: confirm the displayed boundary or status above within your assigned acupuncture consultation.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assigned clients](../../assets/screenshots/short-guides/professional-client-follow-up-specialties-assigned-acupuncturist-assigned-2026-12-02.png)
 

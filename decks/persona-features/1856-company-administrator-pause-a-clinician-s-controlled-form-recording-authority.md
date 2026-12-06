@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1856` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1856` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/prescription-authority` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed pause a clinician’s controlled-form recording authority in the correct scope.
+Summary — Pause a clinician’s controlled-form recording authority: confirm the recorded outcome above before leaving your assigned company and brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![S2 authorization](../../assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-authorization-2026-12-02.png)
 

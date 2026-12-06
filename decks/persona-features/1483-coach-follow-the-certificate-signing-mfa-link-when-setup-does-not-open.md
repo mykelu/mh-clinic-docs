@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1483` · **Type:** Explanation · **Audience:** Coach · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1483` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed follow the certificate signing mfa link when setup does not open in the correct scope.
+Summary — Follow the certificate signing MFA link when setup does not open: confirm the displayed boundary or status above within your assigned coaching client and explicitly permitted records.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Complete MFA enrollment before signing.](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-coach-signing-refused-2026-12-02.png)
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1642` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1642` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/portability` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed find the request form for a copy of your records in the correct scope.
+Summary — Find the request form for a copy of your records: confirm the displayed boundary or status above within your own linked client record and chosen brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Request a copy of my records](../../assets/screenshots/short-guides/adult-portal-and-booking-portability-portal-link-2026-12-02.png)
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-111` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-111` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/controls` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed reopen a reconciled bank statement for correction in the correct scope.
+Summary — Reopen a reconciled bank statement for correction: confirm the recorded outcome above before leaving the book and review work assigned to you; authorship and review remain separate.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Saved statement reads Reconciled with the independent review reason, PHP 25.00 closing and journal line evidence.](../../assets/screenshots/short-guides/accounting-guide-bank-reconciled-readback-2026-11-29.png)
 

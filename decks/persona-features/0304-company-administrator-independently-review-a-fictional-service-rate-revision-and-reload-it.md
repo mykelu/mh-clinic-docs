@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-304` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-304` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed independently review a fictional service-rate revision and reload it in the correct scope.
+Summary — Independently review a fictional service-rate revision and reload it: confirm the recorded outcome above before leaving the selected fictional payer contract and exact proposed terms revision.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The separate administrator can inspect the exact other person’s rate draft and independent-review control.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-reviewer-draft-2026-11-30.png)
 

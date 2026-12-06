@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1033` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1033` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed verify a later case manager password sign-in in the correct scope.
+Summary — Verify a later Case manager password sign-in: confirm the recorded outcome above before leaving your existing staff account and active Case manager assignment for the intended brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Inline Verify your sign-in prompt after password sign-in.](../../assets/screenshots/short-guides/staff-identity-case-manager-verify-heading-2026-12-02.png)
 

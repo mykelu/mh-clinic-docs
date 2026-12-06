@@ -35,7 +35,7 @@ if(require.main===module)(async()=>{
  if(selected&&files.length!==selected.size)throw new Error('A selected presentation is missing');
  const statePath=path.join(root,'decks/build/.pdf-state.json');
  const state=await fs.readFile(statePath,'utf8').then(JSON.parse).catch(()=>({}));
- const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+ const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH}:{}),args:['--no-sandbox']});
  try{
   const page=await browser.newPage({viewport:{width:1440,height:1000}});
   for(const name of files){
@@ -83,7 +83,8 @@ if(require.main===module)(async()=>{
     const stem=name.replace(/\.html$/,'');
     const [pdf,pptx]=await Promise.all(['.pdf','.pptx'].map(ext=>fs.readFile(full.replace(/\.html$/,ext))));
     state[stem]={fingerprint,pdfSha:crypto.createHash('sha256').update(pdf).digest('hex'),pptxSha:crypto.createHash('sha256').update(pptx).digest('hex')};
-    await fs.writeFile(statePath+'.tmp',JSON.stringify(state,null,2)+'\n');await fs.rename(statePath+'.tmp',statePath);
+    const tmpPath=statePath+'.'+process.pid+'.tmp';
+    await fs.writeFile(tmpPath,JSON.stringify(state,null,2)+'\n');await fs.rename(tmpPath,statePath);
    }
    if(process.env.GUIDE_RENDER_SAMPLE==='true')await page.screenshot({path:full.replace(/\.html$/,'.preview.png'),fullPage:false});
    console.log(JSON.stringify({file:name,slides:count,brokenScreenshots:broken,checks:report,compactPrintCover}));

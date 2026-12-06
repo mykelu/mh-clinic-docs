@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1377` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1377` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Open an assigned client’s **Clinical history** with an existing draft that you
 
 ![Version 1: Draft](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-first-draft-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 2: 1. Find your existing draft
 
@@ -30,7 +30,7 @@ Open **Session notes** and find **Version 1: Draft** for the intended visit.
 
 ![Version 1: Draft](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-first-draft-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 3: 2. Edit the draft in Clinical history
 
@@ -38,7 +38,7 @@ In **Continue draft**, update the appropriate field. The synthetic example edits
 
 ![Plan field containing a fictional draft revision](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-edit-plan-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 4: 3. Save changes
 
@@ -46,7 +46,7 @@ Select **Save changes** in **Continue draft**, then reload **Clinical history** 
 
 ![Save changes](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-save-history-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Version 2: Revised draft](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-retained-edit-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Slide 6: Continue from here
 
-You have followed save changes to an existing draft in clinical history in the correct scope.
+Summary — **Save changes** to an existing draft in **Clinical history**: confirm the recorded outcome above before leaving your assigned client and permitted care pathway.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Version 1: Draft](../../assets/screenshots/short-guides/professional-history-session-note-drafts-visible-counselor-first-draft-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
 
 ## Summary & Next Steps
 

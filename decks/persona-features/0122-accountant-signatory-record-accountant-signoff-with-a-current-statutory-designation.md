@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-122` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-122` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed record accountant signoff with a current statutory designation in the correct scope.
+Summary — **Record accountant signoff** with a current statutory designation: confirm the recorded outcome above before leaving your selected book, Finance approver grant and current owner-recorded statutory reviewer designation.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Currently designated reviewer selects the intended draft and enters fictional accountant signoff evidence before recording.](../../assets/screenshots/short-guides/accounting-guide-statutory-signoff-form-2026-11-29.png)
 

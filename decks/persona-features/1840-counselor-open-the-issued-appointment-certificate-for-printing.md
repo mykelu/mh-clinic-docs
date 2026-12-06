@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1840` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1840` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/print` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open the issued appointment certificate for printing in the correct scope.
+Summary — Open the issued appointment certificate for printing: confirm the recorded outcome above before leaving your assigned client and permitted care pathway.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/counselor-coach-certificate-outcomes-counselor-print-action-2026-12-02.png)
 

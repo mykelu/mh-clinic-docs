@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1599` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1599` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check signing availability for the assigned couples chart in the correct scope.
+Summary — Check signing availability for the assigned couples chart: confirm the displayed boundary or status above within your assigned acupuncture consultation.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/group-chart-care-and-signing-medical-acupuncturist-no-secondary-care-2026-12-02.png)
 

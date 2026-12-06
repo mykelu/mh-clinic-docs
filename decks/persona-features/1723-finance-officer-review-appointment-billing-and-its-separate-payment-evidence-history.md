@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-1723` · **Type:** Explanation · **Audience:** Clinic finance officer · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1723` · **Type:** Explanation · **Audience:** Clinic finance officer · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/payments` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed review appointment billing and its separate payment evidence history in the correct scope.
+Summary — Review appointment billing and its separate payment evidence history: confirm the displayed boundary or status above within the selected Clinic appointment and your assigned finance responsibilities.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Appointment billing and payment evidence](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-payment-heading-2026-12-02.png)
 

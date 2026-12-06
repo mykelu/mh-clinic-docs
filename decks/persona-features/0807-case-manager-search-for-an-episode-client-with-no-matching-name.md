@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/36-case-manager-operational-episodes.md)
 >
-> **Doc ID:** `MHD-DCK-807` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-807` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** review
 
@@ -50,7 +50,7 @@ Select **Cancel**. The original empty queue remains and no case episode or episo
 
 ## Slide 5: Check the result
 
-The fictional unmatched query returns no clients. **Cancel**ling leaves the episode queue empty; it does not delete preconfigured clients.
+The fictional unmatched query returns no clients. Cancelling leaves the episode queue empty; it does not delete preconfigured clients.
 
 If the intended result is not shown, read the message and keep the current record until the outcome is clear.
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed search for an episode client with no matching name in the correct scope.
+Summary — Search for an episode client with no matching name: confirm the displayed boundary or status above within your existing active verified brand Coordinator staff grant and separate case-management assignment in one preconfigured fictional brand.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 

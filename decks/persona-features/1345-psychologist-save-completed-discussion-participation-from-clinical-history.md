@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1345` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1345` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Open **Clinical history** for an assigned client after a designated reviewer has
 
 ![Safety planning discussion](../../assets/screenshots/short-guides/professional-history-follow-up-participation-shared-discussion-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
 ## Slide 2: 1. Open Safety planning discussion
 
@@ -30,7 +30,7 @@ In the disclosure section, expand **Safety planning discussion** for the accepte
 
 ![Safety planning discussion](../../assets/screenshots/short-guides/professional-history-follow-up-participation-shared-discussion-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
 ## Slide 3: 2. Record the discussion time and outcome
 
@@ -38,7 +38,7 @@ Enter the discussion time in Manila time and choose **Participated in the discus
 
 ![Participated in the discussion](../../assets/screenshots/short-guides/professional-history-follow-up-participation-shared-participated-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
 ## Slide 4: 3. Save participation record
 
@@ -46,7 +46,7 @@ Select **Save participation record**, then reopen the discussion to verify the s
 
 ![Save participation record](../../assets/screenshots/short-guides/professional-history-follow-up-participation-shared-save-participation-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Participated in the discussion](../../assets/screenshots/short-guides/professional-history-follow-up-participation-shared-reloaded-discussion-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
 ## Slide 6: Continue from here
 
-You have followed save completed discussion participation from clinical history in the correct scope.
+Summary — Save completed discussion participation from **Clinical history**: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Safety planning discussion](../../assets/screenshots/short-guides/professional-history-follow-up-participation-shared-discussion-2026-12-02.png)
 
-*Synthetic synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. Shared interface example; role-specific access still applies.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-64` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-64` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed use standalone crm sign-in in the correct scope.
+Summary — Use standalone CRM sign-in: confirm the displayed boundary or status above within your selected CRM workspace.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Harbor Consulting shows Your access and the current Administrator team roster and access form.](../../assets/screenshots/short-guides/crm-admin-role-grant-2026-11-29.png)
 

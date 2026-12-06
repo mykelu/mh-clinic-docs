@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Visual Guide](../VISUAL_GUIDE.md) · [Document Register](../DOCUMENT_REGISTER.md)
 >
-> **Doc ID:** `MHD-REF-08` · **Type:** Reference · **Audience:** All platform personas and documentation reviewers · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-08` · **Type:** Reference · **Audience:** All platform personas and documentation reviewers · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 Choose a short guide for one persona, task and outcome. Each exported guide has Markdown, a browser presentation, a printable PDF and an editable PowerPoint file.
 

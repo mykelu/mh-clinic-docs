@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/27-company-document-headers.md)
 >
-> **Doc ID:** `MHD-DCK-746` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-746` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed save private company issuer defaults in the correct scope.
+Summary — Save private company issuer defaults: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting private company defaults and one fictional brand override.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Brand portal profiles contains separate company and brand private document-header editors.](../../assets/screenshots/short-guides/company-document-header-read-heading-2026-12-01.png)
 

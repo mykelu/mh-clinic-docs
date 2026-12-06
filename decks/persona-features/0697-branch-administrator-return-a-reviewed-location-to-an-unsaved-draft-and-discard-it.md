@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/18-branch-locations.md)
 >
-> **Doc ID:** `MHD-DCK-697` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-697` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/locations` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed return a reviewed location to an unsaved draft and discard it in the correct scope.
+Summary — Return a reviewed location to an unsaved draft and discard it: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![A fictional non-online location name/code, Asia/Manila time zone, active status and reason are entered as an unsent draft.](../../assets/screenshots/short-guides/branch-locations-core-draft-filled-form-2026-12-01.png)
 

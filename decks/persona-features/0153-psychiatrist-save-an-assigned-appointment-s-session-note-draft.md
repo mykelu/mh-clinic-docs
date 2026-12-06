@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/03-psychiatrist-and-prescriber.md)
 >
-> **Doc ID:** `MHD-DCK-153` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-153` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed save an assigned appointment’s session note draft in the correct scope.
+Summary — Save an assigned appointment’s session note draft: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities, your assigned appointment and your own authored note.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.](../../assets/screenshots/short-guides/clinical-note-psychiatrist-context-2026-11-29.png)
 

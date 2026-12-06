@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/62-ihc-professional-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-1018` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1018` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/ihc` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed check why session notes are unavailable for a pending ihc visit in the correct scope.
+Summary — Check why session notes are unavailable for a pending IHC visit: confirm the displayed boundary or status above within the assigned institutional client and appointment.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Scheduled synthetic visit shows Awaiting confirmation.](../../assets/screenshots/short-guides/ihc-professional-intake-followup-ihc-awaiting-confirmation-2026-12-02.png)
 

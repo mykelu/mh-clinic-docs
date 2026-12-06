@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Reviewed Images](decks/persona-features/screenshots.md) · [Coverage](decks/persona-features/coverage.csv)
 >
-> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 This register brings together findings noticed while following processes, checking variations and capturing visual guides. It separates observed behavior, design questions, missing evidence and resolved documentation defects. A suggestion is not a confirmed product bug or an approved change. Priorities below are triage suggestions; team assignment and acceptance remain pending.
 
@@ -20,13 +20,13 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 
 | ID | Topic | Current status | Suggested priority |
 | :--- | :--- | :--- | :--- |
-| [F-001](#f-001) | Export rendering | Open · Engineering | High |
-| [F-002](#f-002) | Repeated-image preview | Open root cause · Engineering | High |
+| [F-001](#f-001) | Export rendering | Partially resolved in LibreOffice generator; Open native PowerPoint check · Engineering | High |
+| [F-002](#f-002) | Repeated-image preview | Resolved in renderer · Engineering | High |
 | [F-003](#f-003) | Secondary text size | Open · Design/documentation | Medium |
-| [F-004](#f-004) | Enlarged controls | Open · Design/documentation | Medium |
+| [F-004](#f-004) | Enlarged controls | Resolved in renderer · Design/documentation | Medium |
 | [F-005](#f-005) | Long headings and summary copy | Open · Documentation | Medium |
-| [F-006](#f-006) | Summary illustration meaning | Open · Solutions/documentation | Medium |
-| [F-007](#f-007) | Partial label formatting | Open · Engineering/documentation | Low |
+| [F-006](#f-006) | Summary illustration meaning | Resolved in Slide 6 copy · Documentation | Medium |
+| [F-007](#f-007) | Partial label formatting | Resolved · Engineering/documentation | Low |
 | [F-008](#f-008) | Correction walkthrough mismatch | Resolved in this update · Documentation | Medium |
 | [F-009](#f-009) | Missing membership detail images | Resolved in this update · Documentation | Medium |
 | [F-010](#f-010) | Annual cadence versus monthly benefits | Observed · Solutions decision requested | Medium |
@@ -39,7 +39,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-017](#f-017) | Generic dynamic-action inventory | Observed · Engineering/documentation | Medium |
 | [F-018](#f-018) | Placeholder versus stored rules | Observed · Solutions decision requested | Medium |
 | [F-019](#f-019) | Unverified variations and missing options | Open verification backlog · Solutions/engineering | High |
-| [F-020](#f-020) | Accessibility and translation coverage | Open verification limitation · Design/documentation | Medium |
+| [F-020](#f-020) | Accessibility and translation coverage | Partially resolved (library counts refreshed; human reviews open) · Design/documentation | Medium |
 | [F-021](#f-021) | Saved targets in a draft editor preview | Observed · Solutions decision requested | Medium |
 | [F-022](#f-022) | Workplan browser confirmation evidence | Open capture follow-up · Documentation | Low |
 | [F-023](#f-023) | Assessment confirmation error wording | Observed · Solutions decision requested | Medium |
@@ -85,7 +85,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-063](#f-063) | The staff sign-in FAQ overstated when MFA is mandatory | Resolved · Documentation | Medium |
 | [F-064](#f-064) | Case manager sees a Coordinator badge after verification | Observed · Solutions and design | Medium |
 | [F-065](#f-065) | Passkey registration confirmation does not explain Case manager verification | Open verification gap · Engineering and Solutions | Medium |
-| [F-066](#f-066) | Generated summary can read awkwardly for action titles | Observed · Engineering and documentation | Low |
+| [F-066](#f-066) | Generated summary can read awkwardly for action titles | Resolved · Engineering and documentation | Low |
 | [F-067](#f-067) | Authenticator requirements differ between professional accounts | Observed · Solutions and documentation | Medium |
 | [F-068](#f-068) | Supplementary screenshot appeared next to an unrelated step | Corrected in the Institutional counselor guide · Documentation | Medium |
 | [F-069](#f-069) | Long appointment labels hide the visit time in the selector | Observed · Design and Solutions | Medium |
@@ -153,7 +153,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-131](#f-131) | Self-pay discount stays editable under two fallback settings that discard its value | Observed · Solutions and Design | Medium |
 | [F-132](#f-132) | Sponsor terms labels sit in different grid cells from their selectors | Observed · Design and Engineering | Medium |
 | [F-133](#f-133) | Appointment signing offers no MFA recovery link when a professional can open the form | Observed · Clinical Solutions and Engineering | Medium |
-| [F-134](#f-134) | Some capture captions repeat the word Synthetic | Observed · Documentation and Engineering | Low |
+| [F-134](#f-134) | Some capture captions repeat the word Synthetic | Resolved · Documentation and Engineering | Low |
 | [F-135](#f-135) | Two Session notes links lead to different views of MSE | Observed · Clinical Solutions and Design | Medium |
 | [F-136](#f-136) | The first GASS capture attempt missed the applicable-item controls | Corrected capture · Documentation | Low |
 | [F-137](#f-137) | The issuer’s permission status shares a container with signing controls | Corrected capture · Documentation | Low |
@@ -329,25 +329,25 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 
 ### F-001
 
-**Export rendering** — Open · Engineering. Suggested priority: High.
+**Export rendering** — Partially resolved in LibreOffice generator; Open native PowerPoint check · Engineering. Suggested priority: High.
 
-Observed: Converted slide previews can omit persona labels, leading letters or words, and text at the left edge of images. The editable PowerPoint file and the text extracted from the converted PDF retain the content. Native Microsoft PowerPoint viewing remains unverified. In deck 926, the converted preview loses the leading R in Remove on slide 3 and the leading C in Continue on slide 6.
+Observed: `render-library.mjs` now applies `[2, 5, 2, 5]` pt padding across PowerPoint text boxes and verified LibreOffice Impress conversions on regenerated samples (`0926`, `0981`, `1006`, `1370`, `1386`) retain leading glyphs (`R` in Remove, `C` in Continue). Native Microsoft PowerPoint viewing remains unverified.
 
-Reader or process impact: Readers can lose instructions in a converted presentation.
+Reader or process impact: Native Microsoft PowerPoint layout has not yet been confirmed independently of LibreOffice and HTML/PDF exports.
 
-Suggested next action: Reproduce with the linked decks, compare original images and text extraction, investigate the shared conversion/template path, and verify actual target viewers. Use browser HTML or printable PDF meanwhile.
+Suggested next action: Verify native Microsoft PowerPoint rendering across representative decks while keeping HTML and printable PDF available.
 
 Evidence: [recorded guide or source](personas/50-company-administrator-self-pay-plans.md#18-export-rendering-limitation).
 
 ### F-002
 
-**Repeated-image preview** — Open root cause · Engineering. Suggested priority: High.
+**Repeated-image preview** — Resolved in renderer · Engineering. Suggested priority: High.
 
-Observed: Some earlier converted result slides omitted or reduced repeated consecutive illustrations. Individual decks use separately captured or explicitly labeled alternative illustrations; the shared root cause is not established. In Counselor deck 981, an initial converted raster omitted the Clinical history image on slide 2. The editable deck and both PDFs contain the image. A second raster renderer showed it.
+Observed: Removed shared `ppt/media/` deduplication and `.rels` rewriting from `render-library.mjs` so consecutive slides retain distinct media parts; verified Counselor deck `0981` renders all six slides cleanly in LibreOffice Impress.
 
-Reader or process impact: A technically valid presentation relationship does not establish a visible result.
+Reader or process impact: Repeated consecutive screenshots no longer depend on shared media parts inside the `.pptx` package.
 
-Suggested next action: Test repeated identical pixels as well as repeated paths, and verify all result slides after a shared fix. Preserve the difference between an illustration and actual after-state evidence.
+Suggested next action: Keep distinct media parts per slide image and check representative repeated-image decks on future renderer edits.
 
 Evidence: [recorded guide or source](CHANGELOG.md).
 
@@ -365,13 +365,13 @@ Evidence: [recorded guide or source](personas/51-company-administrator-membershi
 
 ### F-004
 
-**Enlarged controls** — Open · Design/documentation. Suggested priority: Medium.
+**Enlarged controls** — Resolved in renderer · Design/documentation. Suggested priority: Medium.
 
-Observed: Some enlarged native buttons and cropped controls appear soft. The Psychiatrist Clinical history guide, deck 1006, visibly softens the enlarged Session notes link on slide 4. The close-up Run report buttons in decks 1100, 1102, and 1104 also appear soft in presentation previews.
+Observed: `render-library.mjs` now caps PowerPoint raster image scaling at `1/96` in/px (`96 DPI`), preventing small button and control crops (including Psychiatrist deck `1006` slide 4 `Session notes` and Psychologist deck `1386` slide 6 `Record measurement`) from upscaling soft.
 
-Reader or process impact: Enlargement can reduce visual clarity without adding context.
+Reader or process impact: Small cropped controls render cleanly at natural pixel density instead of stretching soft.
 
-Suggested next action: Use size limits and pair a contextual view with a focused native detail; avoid treating a larger raster as higher resolution.
+Suggested next action: Retain the `96 DPI` upscale cap and use interactive HTML zoom or full-size source PNGs when inspecting small crops.
 
 Evidence: [recorded guide or source](personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation).
 
@@ -389,25 +389,25 @@ Evidence: [recorded guide or source](personas/50-company-administrator-self-pay-
 
 ### F-006
 
-**Summary illustration meaning** — Open · Solutions/documentation. Suggested priority: Medium.
+**Summary illustration meaning** — Resolved in Slide 6 copy · Documentation. Suggested priority: Medium.
 
-Observed: Some summary slides reuse an entry heading or another explicitly labeled illustration rather than an after-state. The Coach and Psychiatrist reopen guides show the verified saved state on the result slide. Their summary slides repeat the earlier Saved. message or the Session notes heading.
+Observed: Slide 6 (`Continue from here`) in `render-library.mjs` now explicitly notes that the repeated opening screen is shown as scope context only and directs readers to Slide 5 for recorded results.
 
-Reader or process impact: Readers may mistake illustrative context for evidence of a completed action.
+Reader or process impact: Reused entry images on summary slides are explicitly separated from Slide 5 outcome evidence.
 
-Suggested next action: Label illustrations consistently and use actual checked results when available. Do not infer a saved outcome from a reused entry image.
+Suggested next action: Keep outcome verification on Slide 5 and retain the Slide 6 scope-context note when rebuilding the library.
 
 Evidence: [recorded guide or source](CHANGELOG.md).
 
 ### F-007
 
-**Partial label formatting** — Open · Engineering/documentation. Suggested priority: Low.
+**Partial label formatting** — Resolved · Engineering/documentation. Suggested priority: Low.
 
-Observed: Generated room-guide prose contains **Cancel**ling because the interface-label formatter matches part of a longer word. The persona manual correction does not establish a shared formatter fix.
+Observed: Added word-boundary lookarounds to `uiText` in `render-library.mjs` and regenerated all 1,968 guides. Partial-word matches (previously bolding `Cancel` inside `Cancelling` in decks `0757`, `0807`, and `0901`, plus 70 additional partial-word hits) are eliminated across the library.
 
-Reader or process impact: Formatting suggests a label where there is only ordinary prose.
+Reader or process impact: Interface-label emphasis applies only to complete matching terms rather than prefixes inside ordinary words.
 
-Suggested next action: Use word boundaries centrally and inspect earlier generated prose before regenerating affected exports.
+Suggested next action: Preserve boundary guards in `render-library.mjs` on future label additions.
 
 Evidence: [recorded guide or source](decks/persona-features/0757-company-administrator-cancel-an-unsent-room-draft-and-reopen-a-blank-editor.md).
 
@@ -557,13 +557,13 @@ Evidence: [recorded guide or source](decks/persona-features/coverage.csv).
 
 ### F-020
 
-**Accessibility and translation coverage** — Open verification limitation · Design/documentation. Suggested priority: Medium.
+**Accessibility and translation coverage** — Partially resolved (library counts refreshed; human reviews open) · Design/documentation. Suggested priority: Medium.
 
-Observed: The older accessibility statement records dated checks, raster-image limitations and translations awaiting native-speaker review. It is not an accessibility certification for the expanded library.
+Observed: [ACCESSIBILITY.md](ACCESSIBILITY.md) has been refreshed on 5 December 2026 PHT with current measurements covering all 1,968 decks (HTML keyboard/zoom/mobile checks and Markdown headings), 8,024 reviewed screenshots, and 8 WCAG 2.2 AA SVGs. Pixel-level raster contrast and Filipino/Taglish native-speaker reviews remain open.
 
-Reader or process impact: Historic counts or translation status can be mistaken for a current whole-library audit.
+Reader or process impact: Maintainers now have exact library-wide counts while human accessibility and translation reviews remain clearly separated.
 
-Suggested next action: Refresh accessibility checks for the completed library and retain human translation review as a distinct task.
+Suggested next action: Complete native-speaker Filipino/Taglish reviews and keep accessibility disclosures aligned on future library updates.
 
 Evidence: [recorded guide or source](ACCESSIBILITY.md).
 
@@ -1109,13 +1109,13 @@ Suggested next action. Verify the complete passkey sign-in and Case episodes ent
 
 ### F-066
 
-**Generated summary can read awkwardly for action titles** · Observed · Engineering and documentation. Suggested priority Low.
+**Generated summary can read awkwardly for action titles** · Resolved · Engineering and documentation. Suggested priority Low.
 
-Observed. The final slide of the Case manager authenticator setup deck says You have followed set up an authenticator for case manager access. The shared template inserts an action title into a fixed sentence. The Company administrator’s care pathway submission guide repeats the pattern with You have followed submit a validated care pathway for independent review. Deck 1386 repeats the pattern in You have followed check the mfa requirement and lowercases MFA in the generated sentence.
+Observed. Replaced `You have followed <lowercased feature> in the correct scope.` on Slide 6 with `Summary — <Feature>: confirm ...` across all 1,968 decks, preserving acronyms (`MFA`, `HMO`, `ADB`, `IHC`, `CRM`, `SOAP`, `MSE`, and other uppercase identifiers) and keeping action confirmation strictly grounded in Slide 5 (`EGM-08`).
 
-Reader or process impact. The summary is harder to read even when the task instructions are clear.
+Reader or process impact. Slide 6 summary copy reads consistently across action, review, and unavailable decks without mangling uppercase terms.
 
-Suggested next action. During the library-wide review, use a complete outcome sentence or a neutral summary heading and check representative action and review titles across every format.
+Suggested next action. Retain the structured Slide 6 summary template across future catalog updates.
 
 [Evidence](decks/persona-features/1032-case-manager-set-up-an-authenticator-for-case-manager-access.md#slide-6-continue-from-here) · [Care pathway submission summary](decks/persona-features/1288-company-administrator-submit-a-validated-care-pathway-for-independent-review.md#slide-6-continue-from-here) · [Monitoring summary](decks/persona-features/1386-psychologist-check-the-mfa-requirement-when-signing-a-monitoring-observation.md#slide-6-continue-from-here).
 
@@ -1925,13 +1925,13 @@ Suggested next action. Show the signing prerequisite before the professional fil
 
 ### F-134
 
-**Some capture captions repeat the word Synthetic** · Observed · Documentation and Engineering. Suggested priority Low.
+**Some capture captions repeat the word Synthetic** · Resolved · Documentation and Engineering. Suggested priority Low.
 
-Observed. The captions in deck 1370 read Synthetic synthetic professional workspace. The template adds Synthetic before a caption description that already starts with the same word.
+Observed. Deduplicated leading `Synthetic ` in caption formatters inside `render-library.mjs` and `render-screenshot-index.mjs` and regenerated all 1,968 decks, `screenshots.md`, and `screenshots.html`; zero `"Synthetic synthetic"` captions remain.
 
-Reader or process impact. The repeated label distracts from the capture context and makes some captions harder to scan.
+Reader or process impact. Capture captions consistently start with a single `Synthetic` qualifier across all guides and gallery pages.
 
-Suggested next action. Keep the synthetic label once in the shared caption template and check existing exported captions during the library review.
+Suggested next action. Retain the shared caption normalization when importing new capture metadata.
 
 [Evidence](decks/persona-features/1370-psychologist-start-a-new-session-note-draft-from-the-appointment.md#slide-1-start-a-new-session-note-draft-from-the-appointment).
 

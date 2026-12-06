@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-130` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-130` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed handle an unavailable statutory workspace with payroll-only access in the correct scope.
+Summary — Handle an unavailable statutory workspace with payroll-only access: confirm the displayed boundary or status above within your assigned payroll book and period.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Your access to this book displays Payroll operator; the synthetic accounting member reference is hidden.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-payroll-operator-role-2026-11-29.png)
 

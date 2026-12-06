@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-476` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-476` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** review
 
@@ -18,7 +18,7 @@
 
 Use this short guide as accounting bookkeeper.
 
-This standalone **Account**ing example uses Synthetic Isolated Journal Training. **Bookkeeper**, **Finance approver** and **Auditor** are three separate actors with only their named book role and no organization ownership. Settings, PHP currency, 30 November 2026 book start, two fictional chart accounts, an open period and an independently published fictional posting policy are prerequisites. The fictional policy requires independent review for this PHP 100.00 opening journal; its threshold is not accounting-policy advice. Public member and policy IDs are hidden. Register row and empty-message close-ups use a separate exact-role fictional replay with the same training dates, memo, amounts and query scope; the original full-context captures remain available.
+This standalone Accounting example uses Synthetic Isolated Journal Training. **Bookkeeper**, **Finance approver** and **Auditor** are three separate actors with only their named book role and no organization ownership. Settings, PHP currency, 30 November 2026 book start, two fictional chart accounts, an open period and an independently published fictional posting policy are prerequisites. The fictional policy requires independent review for this PHP 100.00 opening journal; its threshold is not accounting-policy advice. Public member and policy IDs are hidden. Register row and empty-message close-ups use a separate exact-role fictional replay with the same training dates, memo, amounts and query scope; the original full-context captures remain available.
 
 ![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png)
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed recover an empty posted-register date range as isolated bookkeeper in the correct scope.
+Summary — Recover an empty posted-register date range as isolated **Bookkeeper**: confirm the displayed boundary or status above within the selected fictional accounting book and isolated named role.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png)
 

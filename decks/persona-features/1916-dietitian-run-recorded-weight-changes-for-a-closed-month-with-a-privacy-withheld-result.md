@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1916` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1916` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/nutrition-weight-changes` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed run recorded weight changes for a closed month with a privacy-withheld result in the correct scope.
+Summary — Run recorded weight changes for a closed month with a privacy-withheld result: confirm the displayed boundary or status above within your assigned nutrition consultation.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Recorded weight changes](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-dietitian-nutrition-report-heading-2026-12-02.png)
 

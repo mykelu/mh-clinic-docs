@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/48-company-administrator-assessment-publication.md)
 >
-> **Doc ID:** `MHD-DCK-907` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-907` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed publish the first reviewed original practice assessment version in the correct scope.
+Summary — Publish the first reviewed original practice assessment version: confirm the recorded outcome above before leaving your company-wide administrator workspace and the exact prepared original practice assessment versions.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assessment versions identifies the native Company administrator workspace for the fictional publication exercise.](../../assets/screenshots/short-guides/company-assessment-publication-read-heading-2026-12-01.png)
 

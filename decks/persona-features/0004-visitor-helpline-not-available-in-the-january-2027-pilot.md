@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-04` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 29 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-04` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/helpline` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed helpline not available in the january 2027 pilot in the correct scope.
+Summary — Helpline not available in the January 2027 pilot: confirm the displayed boundary or status above within the public brand page you selected.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Notice stating that the anonymous clinic helpline is unavailable in the January 2027 pilot; the separate hotline panel is excluded.](../../assets/screenshots/short-guides/helpline-unavailable-notice-2026-11-29.png)
 

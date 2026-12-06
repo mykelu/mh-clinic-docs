@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/66-sponsor-report-viewer.md)
 >
-> **Doc ID:** `MHD-DCK-1936` · **Type:** Explanation · **Audience:** Sponsor report viewer · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1936` · **Type:** Explanation · **Audience:** Sponsor report viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sponsor-access/[company]/[brand]` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed open the sponsor report for a published month in the correct scope.
+Summary — Open the sponsor report for a published month: confirm the displayed boundary or status above within the sponsor program and published periods granted to your account.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Sponsor reports](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-directory-heading-2026-12-02.png)
 

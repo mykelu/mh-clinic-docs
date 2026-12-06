@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/14-platform-company-administrator-access.md)
 >
-> **Doc ID:** `MHD-DCK-673` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-673` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-admins` · **Path:** action
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed revoke a known company administrator grant with a reason in the correct scope.
+Summary — Revoke a known company administrator grant with a reason: confirm the recorded outcome above before leaving your existing Platform administrator account and the explicitly selected company; a known fictional company administrator grant is prepared before capture.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The exact known fictional account is checked in the selected company’s active administrator list before revocation; this starting grant was prepared before capture.](../../assets/screenshots/short-guides/platform-company-access-revoke-before-account-2026-12-01.png)
 

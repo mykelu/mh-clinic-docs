@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1546` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1546` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional-invite` · **Path:** review
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed review the planned professional type and the staff workspace link in the correct scope.
+Summary — Review the planned professional type and the staff workspace link: confirm the displayed boundary or status above within your assigned acupuncture consultation.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-acupuncturist-activated-message-2026-12-02.png)
 

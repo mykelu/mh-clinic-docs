@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-499` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 30 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-499` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/reports` · **Path:** action
 
@@ -18,7 +18,7 @@
 
 Use this short guide as accounting bookkeeper.
 
-This example uses Synthetic Financial **Report**s Training with only Bookkeeper access and no ownership. PHP settings, two chart accounts, an open period and an independently published fictional posting policy are prerequisites. One existing opening journal records fictional cash debit and opening-equity credit of PHP 100.00 each; no income or expense journals exist. The cash account already has the CASH semantic alias. Dates refer to 30 November 2026.
+This example uses Synthetic Financial Reports Training with only Bookkeeper access and no ownership. PHP settings, two chart accounts, an open period and an independently published fictional posting policy are prerequisites. One existing opening journal records fictional cash debit and opening-equity credit of PHP 100.00 each; no income or expense journals exist. The cash account already has the CASH semantic alias. Dates refer to 30 November 2026.
 
 ![The native selected-book access card identifies the single named role; the synthetic member ID is hidden.](../../assets/screenshots/short-guides/accounting-financial-reports-bookkeeper-access-2026-11-30.png)
 
@@ -60,9 +60,9 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-You have followed preview a fictional capital contribution as isolated bookkeeper in the correct scope.
+Summary — Preview a fictional capital contribution as isolated Bookkeeper: confirm the recorded outcome above before leaving the selected fictional accounting book and isolated named role.
 
-Return to the library for a different persona, action or outcome. Practise only with fictional data in the environment your organization has authorized.
+Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access card identifies the single named role; the synthetic member ID is hidden.](../../assets/screenshots/short-guides/accounting-financial-reports-bookkeeper-access-2026-11-30.png)
 
