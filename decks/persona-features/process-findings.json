@@ -195,11 +195,11 @@
     {
       "id": "F-020",
       "category": "Accessibility and translation coverage",
-      "status": "Partially resolved (library counts refreshed; human reviews open) · Design/documentation",
+      "status": "Partially resolved (Taglish guides reviewed; raster pixel contrast audit open) · Design/documentation",
       "priority": "Medium",
-      "observed": "ACCESSIBILITY.md has been refreshed with full 5 December 2026 measurements covering all 1,968 decks (HTML keyboard/zoom/mobile checks and Markdown headings), 8,024 reviewed screenshots, and 8 WCAG AA SVGs. Pixel-level raster contrast and Filipino/Taglish native-speaker reviews remain open.",
+      "observed": "ACCESSIBILITY.md has been refreshed with full measurements covering all 1,968 decks (HTML keyboard/zoom/mobile checks and Markdown headings), 8,024 reviewed screenshots, and 8 WCAG AA SVGs; Product Owner reviewed GETTING_STARTED_FIL.md and personas/09-client-patient-and-guardian-fil.md on 7 December 2026 PHT. Pixel-level raster contrast audit remains open.",
       "impact": "Historic counts or translation status can be mistaken for a current whole-library audit.",
-      "suggested_next_action": "Complete native-speaker Filipino/Taglish reviews and keep accessibility disclosures aligned on future library updates.",
+      "suggested_next_action": "Keep accessibility disclosures aligned on future library updates and audit raster pixel contrast where needed.",
       "evidence": "ACCESSIBILITY.md"
     },
     {

@@ -2,9 +2,15 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Document Register](DOCUMENT_REGISTER.md)
 >
-> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 6 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 7 December 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT).
+
+## 7 December 2026 — Philippine crisis hotline clinical confirmation (#6) & Filipino/Taglish guide review (#10)
+
+- **Crisis hotline clinical confirmation (#6):** Recorded Product Owner / Clinical Reviewer confirmation (7 December 2026 PHT; editable as official numbers change) for the 25 November 2026 PHT source-verified Philippine National Crisis Hotlines directory across [Manual 07](manuals/07-helpline-learning-hub-and-ai-coordinator.md), the [Executive Deck](decks/01-executive-introduction-deck.md), and [Persona Guide 09 (Filipino / Taglish)](personas/09-client-patient-and-guardian-fil.md).
+- **Filipino / Taglish edition review (#10, `F-020`):** Updated [Pagsisimula (`GETTING_STARTED_FIL.md`)](GETTING_STARTED_FIL.md) (`MHD-HOW-04`) and [Gabay ng Persona 09 (`personas/09-client-patient-and-guardian-fil.md`)](personas/09-client-patient-and-guardian-fil.md) (`MHD-PER-11`) plus [README.md](README.md), [FAQ.md](FAQ.md), [ACCESSIBILITY.md](ACCESSIBILITY.md), [PROCESS_FINDINGS.md](PROCESS_FINDINGS.md), and [DOCUMENT_REGISTER.md](DOCUMENT_REGISTER.md) after Product Owner review on 7 December 2026 PHT (legal/privacy notes on `RA 10173` remain marked for lawyer/DPO confirmation).
+- Post-Wave A–D UI screenshot recaptures (`PF-24` / Issue `#17`) and native Microsoft PowerPoint visual viewing (`F-001`) remain open following merged `mh-clinic` `PR #858` (`579640d`).
 
 ## 6 December 2026 — Wave E Part 2 renderer layout, cross-role links, evidence notes & FAQ hierarchy (`F-003`/`F-005`/`F-112`, `F-017`/`F-046`/`F-072`, `EGM-05`/`EGM-09`/`EGM-12`)
 

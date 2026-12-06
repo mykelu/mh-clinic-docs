@@ -2,7 +2,7 @@
 
 > **Navigation:** [Short Deck Library](decks/04-persona-feature-library.md) · [Master Index](INDEX.md) · [Getting Started](GETTING_STARTED.md)
 >
-> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-HOM-01` · **Type:** Reference · **Audience:** Everyone · **Revised:** 7 December 2026 · All examples use synthetic data.
 
 Welcome to the official public documentation, knowledge base, role-based training manuals, and presentation decks for **MH-Clinic** — an enterprise mental health, integrative medicine, and institutional counseling (`IHC`) scheduling, clinical documentation, billing, and BI platform.
 
@@ -12,7 +12,7 @@ Welcome to the official public documentation, knowledge base, role-based trainin
 Staff standard operating procedures live in the internal operator documentation.
 
 > [!TIP]
-> **New here?** Start with [**Getting Started**](GETTING_STARTED.md) ([Filipino / Taglish draft — needs native-speaker review](GETTING_STARTED_FIL.md)) to find your path by role, or read the [**FAQ**](FAQ.md).
+> **New here?** Start with [**Getting Started**](GETTING_STARTED.md) ([Filipino / Taglish](GETTING_STARTED_FIL.md)) to find your path by role, or read the [**FAQ**](FAQ.md).
 
 ---
 
@@ -33,8 +33,8 @@ The library has checked **1,968 / 1,968** paths in the current plan for Clinic, 
 
 ## Contents
 
-- [Getting Started](GETTING_STARTED.md) · [Pagsisimula (Filipino / Taglish draft)](GETTING_STARTED_FIL.md)
-- [Client, Patient & Guardian Guide (Filipino / Taglish draft)](personas/09-client-patient-and-guardian-fil.md)
+- [Getting Started](GETTING_STARTED.md) · [Pagsisimula (Filipino / Taglish)](GETTING_STARTED_FIL.md)
+- [Client, Patient & Guardian Guide (Filipino / Taglish)](personas/09-client-patient-and-guardian-fil.md)
 - [FAQ](FAQ.md)
 - [Quick Navigation](#quick-navigation)
   - [Presentation Decks](#1-presentation-decks-decks)

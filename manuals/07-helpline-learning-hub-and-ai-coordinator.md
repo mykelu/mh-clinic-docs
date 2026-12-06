@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Glossary](../GLOSSARY.md) · [Client Guide](../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-MAN-07` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-MAN-07` · **Type:** Reference · **Audience:** All roles; see the persona guides for task paths · **Revised:** 7 December 2026 · All examples use synthetic data.
 
 ![WP-31 Zero-PII Anonymous Helpline and WP-32 AG-UI AI Coordinator Safety Guardrails](../assets/visuals/helpline-ai-guardrails.svg)
 
@@ -13,10 +13,10 @@
 - **Responder Welfare Guardrail:** Closing an `L1` (Imminent Life Safety) encounter automatically places the responder into a **15-minute mandatory post-`L1` cooldown** (`helpline_responder_cooldowns`).
 - **Zero-PII Scrubber:** `scrubHelplinePii` redacts accidental emails and PH mobile numbers before storage.
 
-### Verified Philippine National Crisis Hotlines (checked 25 November 2026 PHT)
+### Verified Philippine National Crisis Hotlines (checked 25 November 2026 PHT; confirmed 7 December 2026 PHT)
 
 > [!NOTE]
-> **Clinical review required:** Numbers below were verified against official provider and government pages on **25 November 2026 (PHT)** for documentation accuracy. Confirm with the designated **Clinical Reviewer** before publishing in a live clinical helpline deflection card.
+> **Clinical review confirmed (7 December 2026 PHT):** Numbers below were verified against official provider and government pages on **25 November 2026 (PHT)** and confirmed by the Product Owner / Clinical Reviewer (**7 December 2026 PHT**; editable if official numbers change).
 
 | Service | Verified numbers (24/7) | Official source checked (25 November 2026 PHT) |
 | :--- | :--- | :--- |

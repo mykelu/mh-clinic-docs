@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Contributing](CONTRIBUTING.md)
 >
-> **Doc ID:** `MHD-REF-04` · **Type:** Reference · **Audience:** Readers and contributors · **Revised:** 6 December 2026
+> **Doc ID:** `MHD-REF-04` · **Type:** Reference · **Audience:** Readers and contributors · **Revised:** 7 December 2026
 
 We aim for this knowledge base to be usable with screen readers, keyboard navigation and zoom. The aim is aligned with WCAG 2.2 AA. It has not been independently audited.
 
@@ -22,14 +22,14 @@ We aim for this knowledge base to be usable with screen readers, keyboard naviga
 - **Screenshot dimensions & slide controls (`8,024` reviewed PNGs, `1,968` HTML decks, 6 December 2026 PHT):** Capture widths span `78px`–`11,184px` (`2,925` compact element/strip crops `< 800px` wide alongside full-panel captures); [`render-library.mjs`](decks/build/render-library.mjs) caps PowerPoint raster scaling at `1/96` in/px (`96 DPI`) so compact crops do not upscale soft (`F-004`), gives wide banners (`w >= 900`, `800` strips reclassified in [`photo-selections.json`](decks/persona-features/photo-selections.json)) full-width `12.1in` / `290px` framing (`F-003`/`F-112`), and renders keyboard-accessible full-size zoom controls alongside `:focus-visible` outlines (`#a75716`) and `prefers-reduced-motion: reduce`. [`render-pdf.cjs`](decks/build/render-pdf.cjs) verifies keyboard navigation (`ArrowRight`, `ArrowLeft`, `Home`, `End`, `Enter`/`Space` full-size modal zoom, `Escape`), `360px` mobile non-overflow, and printable 6-page layout across all `1,968` HTML decks.
 - All `102` core knowledge-base Markdown pages and all `1,968` generated deck Markdown pages have a single `#` H1 and `0` skipped heading levels.
 - Every knowledge-base page and deck has navigation links at the top and bottom, tables use header rows, and link text names its destination.
-- Draft Filipino/Taglish editions of [Getting Started (`GETTING_STARTED_FIL.md`)](GETTING_STARTED_FIL.md) and [Client, Patient & Guardian Guide (`personas/09-client-patient-and-guardian-fil.md`)](personas/09-client-patient-and-guardian-fil.md) are available (marked **needs native-speaker review**).
+- Filipino / Taglish editions of [Getting Started (`GETTING_STARTED_FIL.md`)](GETTING_STARTED_FIL.md) and [Client, Patient & Guardian Guide (`personas/09-client-patient-and-guardian-fil.md`)](personas/09-client-patient-and-guardian-fil.md) were reviewed on 7 December 2026 PHT (legal/privacy notes on `RA 10173` remain marked for confirmation with a lawyer or the DPO).
 
 ## Known limitations
 
 - Screenshots contain text as raster images; pixel-level contrast inside third-party browser captures has not been separately audited, and small UI labels in compact crops rely on the accompanying captions, slide prose, and interactive full-size zoom modal.
 - Native Microsoft PowerPoint visual rendering (`F-001`) has not yet been verified independently of LibreOffice Impress and PDF/HTML exports.
 - Mermaid diagrams depend on GitHub's renderer. The surrounding text describes the flow.
-- Filipino/Taglish translations are currently drafts awaiting native-speaker review before publication.
+- Additional Filipino/Taglish translations beyond [Getting Started (`GETTING_STARTED_FIL.md`)](GETTING_STARTED_FIL.md) and [Persona Guide 09](personas/09-client-patient-and-guardian-fil.md) have not yet been authored.
 
 ## Contributor checklist
 

@@ -1,11 +1,11 @@
-# Gabay ng Persona 09: Client, Pasyente at Guardian (Filipino / Taglish Draft)
+# Gabay ng Persona 09: Client, Pasyente at Guardian (Filipino / Taglish)
 
-> **Navigation:** [Knowledge Base Home](../README.md) · [English Guide (Persona 09)](09-client-patient-and-guardian.md) · [Pagsisimula (Taglish Draft)](../GETTING_STARTED_FIL.md) · [Manual 07: Helpline & Learning Hub](../manuals/07-helpline-learning-hub-and-ai-coordinator.md) · [Glossary](../GLOSSARY.md)
+> **Navigation:** [Knowledge Base Home](../README.md) · [English Guide (Persona 09)](09-client-patient-and-guardian.md) · [Pagsisimula (Filipino / Taglish)](../GETTING_STARTED_FIL.md) · [Manual 07: Helpline & Learning Hub](../manuals/07-helpline-learning-hub-and-ai-coordinator.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-11` · **Type:** How-to guide · **Audience:** Client, Patient & Authorized Guardian (Filipino / Taglish) · **Revised:** 2 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-11` · **Type:** How-to guide · **Audience:** Client, Patient & Authorized Guardian (Filipino / Taglish) · **Revised:** 7 December 2026 · All examples use synthetic data.
 
 > [!IMPORTANT]
-> **Draft translation — needs native-speaker review before publication.** Ang pahinang ito ay Taglish/Filipino draft ng [Persona Guide 09](09-client-patient-and-guardian.md). Ang mga legal at privacy notice tungkol sa `RA 10173` (Data Privacy Act of 2012) ay dapat kumpirmahin sa abogado o sa Data Protection Officer (`dpo@cml-intl.com`). Lahat ng halimbawa ay gumagamit ng **synthetic data lamang**.
+> **Filipino / Taglish edition (reviewed 7 December 2026 PHT).** Ang pahinang ito ay ang Filipino/Taglish edition ng [Persona Guide 09](09-client-patient-and-guardian.md). Ang mga legal at privacy notice tungkol sa `RA 10173` (Data Privacy Act of 2012) ay dapat kumpirmahin sa abogado o sa Data Protection Officer (`dpo@cml-intl.com`). Lahat ng halimbawa ay gumagamit ng **synthetic data lamang**.
 
 ---
 
@@ -47,7 +47,7 @@ Kung lumabas ang **This page isn’t available** sa portal, gamitin ang karaniwa
 
 ### 2.5 Anonymous Helpline (`/helpline`) at Learning Hub (`/learn`)
 - **Kailangan mo ba ng agarang kausap sa oras ng krisis?**
-  - Kung nasa agarang panganib, tumawag agad sa **911** o sa mga verified Philippine National Crisis Hotlines sa [Manual 07](../manuals/07-helpline-learning-hub-and-ai-coordinator.md#verified-philippine-national-crisis-hotlines-checked-25-november-2026-pht) (**NCMH 1553**, **In Touch**, **Hopeline PH** — verified 25 November 2026 PHT; pending clinical reviewer confirmation).
+  - Kung nasa agarang panganib, tumawag agad sa **911** o sa mga verified Philippine National Crisis Hotlines sa [Manual 07](../manuals/07-helpline-learning-hub-and-ai-coordinator.md#verified-philippine-national-crisis-hotlines-checked-25-november-2026-pht-confirmed-7-december-2026-pht) (**NCMH 1553**, **In Touch**, **Hopeline PH** — verified 25 November 2026 PHT and confirmed by Clinical Reviewer / Product Owner 7 December 2026 PHT).
   - Kung may corporate passcode o blinded member token ang iyong organisasyon at naka-enable ang `/helpline`, maaari kang pumasok nang anonymous (`ANON-xxxx`) nang hindi nagbibigay ng legal name, email, o mobile number.
 - **Gusto mo bang magbasa ng self-guided mental health guides?**
   - Buksan ang **`/learn`** kahit walang login para sa mga gabay tulad ng CBT thought records, sleep reset, at 5-4-3-2-1 grounding exercises.
@@ -61,4 +61,4 @@ Kung lumabas ang **This page isn’t available** sa portal, gamitin ang karaniwa
 
 ---
 
-← Previous: [Persona Guide 09: Client, Patient & Guardian (English)](09-client-patient-and-guardian.md) · [Knowledge Base Home](../README.md) · [Pagsisimula (Taglish Draft)](../GETTING_STARTED_FIL.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 10: Corporate Sponsor & HR Viewer](10-sponsor-and-hr-viewer.md) →
+← Previous: [Persona Guide 09: Client, Patient & Guardian (English)](09-client-patient-and-guardian.md) · [Knowledge Base Home](../README.md) · [Pagsisimula (Filipino / Taglish)](../GETTING_STARTED_FIL.md) · [FAQ](../FAQ.md) · Next: [Persona Guide 10: Corporate Sponsor & HR Viewer](10-sponsor-and-hr-viewer.md) →

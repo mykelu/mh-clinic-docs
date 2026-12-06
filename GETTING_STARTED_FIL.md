@@ -1,11 +1,11 @@
-# Pagsisimula sa MH-Clinic Knowledge Base (Filipino / Taglish Draft)
+# Pagsisimula sa MH-Clinic Knowledge Base (Filipino / Taglish)
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Getting Started (English)](GETTING_STARTED.md) · [FAQ](FAQ.md) · [Master Index](INDEX.md) · [Glossary](GLOSSARY.md)
 >
-> **Doc ID:** `MHD-HOW-04` · **Type:** How-to guide · **Audience:** Everyone new to MH-Clinic (Filipino / Taglish) · **Revised:** 25 November 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-HOW-04` · **Type:** How-to guide · **Audience:** Everyone new to MH-Clinic (Filipino / Taglish) · **Revised:** 7 December 2026 · All examples use synthetic data.
 
 > [!IMPORTANT]
-> **Draft translation — needs native-speaker review before publication.** Ang pahinang ito ay Taglish/Filipino draft ng [Getting Started](GETTING_STARTED.md). Lahat ng screenshot at halimbawa dito ay gumagamit ng **synthetic data lamang** at walang totoong impormasyon ng pasyente.
+> **Filipino / Taglish edition (reviewed 7 December 2026 PHT).** Ang pahinang ito ay ang Filipino/Taglish edition ng [Getting Started](GETTING_STARTED.md). Lahat ng screenshot at halimbawa dito ay gumagamit ng **synthetic data lamang** at walang totoong impormasyon ng pasyente.
 
 Tinutulungan ka ng gabay na ito na mahanap agad ang tamang babasahin base sa iyong tungkulin at oras.
 
@@ -22,7 +22,7 @@ Tinutulungan ka ng gabay na ito na mahanap agad ang tamang babasahin base sa iyo
 | **Specialty clinician (`MD`/`RND`/`CMA`)** | [Persona 06](personas/06-specialty-clinicians-neuro-rnd-cma.md) | [Manual 04: Specialty Tracks](manuals/04-assessments-and-specialty-tracks.md) | [Lab 06](training/01-role-exercises-and-labs.md) |
 | **Case manager / safety responder** | [Persona 07](personas/07-case-manager-and-safety-responder.md) | [Manual 07: Helpline & AI Coordinator](manuals/07-helpline-learning-hub-and-ai-coordinator.md) | [Lab 07](training/01-role-exercises-and-labs.md) |
 | **HMO billing / finance** | [Persona 08](personas/08-hmo-billing-and-finance-officer.md) | [Manual 08: Accounting](manuals/08-accounting-invoicing-and-payouts.md) | [Lab 08](training/01-role-exercises-and-labs.md) |
-| **Client, patient, o guardian** | [Gabay ng Client/Pasyente (Taglish draft)](personas/09-client-patient-and-guardian-fil.md) · [Persona 09 (EN)](personas/09-client-patient-and-guardian.md) | [Manual 01: Sign-in & MFA](manuals/01-getting-started-and-mfa.md) | [Lab 09](training/01-role-exercises-and-labs.md) |
+| **Client, patient, o guardian** | [Gabay ng Client/Pasyente (Filipino / Taglish)](personas/09-client-patient-and-guardian-fil.md) · [Persona 09 (EN)](personas/09-client-patient-and-guardian.md) | [Manual 01: Sign-in & MFA](manuals/01-getting-started-and-mfa.md) | [Lab 09](training/01-role-exercises-and-labs.md) |
 | **Engineer** | [Engineering Deck](decks/02-engineering-and-developer-deck.md) | [Manual 11: Technical Reference](manuals/11-configurations-and-reference.md) | [Security Policy](SECURITY.md) |
 
 ## 2. Mga pangunahing kailangan ng lahat
@@ -49,4 +49,4 @@ Tinutulungan ka ng gabay na ito na mahanap agad ang tamang babasahin base sa iyo
 
 ---
 
-← Previous: [Getting Started (English)](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Client, Patient & Guardian Guide (Taglish Draft)](personas/09-client-patient-and-guardian-fil.md) →
+← Previous: [Getting Started (English)](GETTING_STARTED.md) · [Knowledge Base Home](README.md) · [Getting Started](GETTING_STARTED.md) · [FAQ](FAQ.md) · Next: [Client, Patient & Guardian Guide (Filipino / Taglish)](personas/09-client-patient-and-guardian-fil.md) →
