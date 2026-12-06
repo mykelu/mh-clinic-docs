@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1184` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1184` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/safety-followup-reviewers` · **Path:** review
 
@@ -22,7 +22,7 @@ Use company administrator access. Designations require trained professionals wit
 
 ![Clinical follow-up reviewers](../../assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Clinical follow-up reviewers
 
@@ -30,7 +30,7 @@ In Workforce & readiness, choose **Clinical follow-up reviewers**.
 
 ![Clinical follow-up reviewers](../../assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the reviewer requirements
 
@@ -38,7 +38,7 @@ Read the guidance about verified brand professionals, qualification and training
 
 ![No reviewer is designated automatically. Qualification and training references should be short internal review references, without license numbers or credential documents.](../../assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-control-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check who is available for designation
 
@@ -46,7 +46,7 @@ Read the state for the selected brand. The tested workspace directed the adminis
 
 ![No verified brand professionals are available. Assign and verify a professional before designating a reviewer.](../../assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-result-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No verified brand professionals are available. Assign and verify a professional before designating a reviewer.](../../assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-reloaded-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical follow-up reviewers](../../assets/screenshots/short-guides/company-admin-operational-review-followup-reviewers-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

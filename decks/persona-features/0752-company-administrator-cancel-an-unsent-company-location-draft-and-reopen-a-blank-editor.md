@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/28-company-locations.md)
 >
-> **Doc ID:** `MHD-DCK-752` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-752` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/locations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Locations is the company administrator’s location-configuration entry point.](../../assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start a location draft for the intended brand
 
@@ -30,7 +30,7 @@ Select **+ Add location** for the intended company, then explicitly select the i
 
 ![A fictional unsent location name has not been saved.](../../assets/screenshots/short-guides/company-locations-draft-name-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Cancel before saving the location
 
@@ -38,7 +38,7 @@ Select **Cancel** before **Save location**. The dialog closes and no location co
 
 ![Cancel closes the location editor before submission.](../../assets/screenshots/short-guides/company-locations-draft-cancel-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen and inspect a fresh draft
 
@@ -46,7 +46,7 @@ Select **+ Add location** again and select the intended **Brand**. **Location na
 
 ![A reopened new editor has an empty location-name field.](../../assets/screenshots/short-guides/company-locations-draft-restored-name-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![A fresh draft restores the default Asia/Manila timezone.](../../assets/screenshots/short-guides/company-locations-draft-restored-timezone-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Cancel** an unsent company location draft and reopen a blank editor: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions.
+Summary — **Cancel** an unsent company location draft and reopen a blank editor: confirm the recorded outcome above within your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Locations is the company administrator’s location-configuration entry point.](../../assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

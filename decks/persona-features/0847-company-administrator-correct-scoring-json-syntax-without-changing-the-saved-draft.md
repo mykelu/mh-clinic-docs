@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/40-company-administrator-assessment-drafts.md)
 >
-> **Doc ID:** `MHD-DCK-847` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-847` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Assessment versions identifies the Company administrator setup page.](../../assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the exact draft’s scoring editor
 
@@ -30,7 +30,7 @@ Find the intended revised **Draft** under **Configured versions**. Use its **Sco
 
 ![The exact revised draft’s scoring editor contains deliberately incomplete JSON.](../../assets/screenshots/short-guides/company-assessment-drafts-scoring-invalid-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Try saving incomplete JSON
 
@@ -38,7 +38,7 @@ Enter the deliberately incomplete value [ and select **Save scoring definition**
 
 ![Save scoring definition triggers native syntax validation for the incomplete text.](../../assets/screenshots/short-guides/company-assessment-drafts-scoring-invalid-save-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the error and replace the text
 
@@ -46,7 +46,7 @@ Read **Scoring definition must be valid [JSON](../../GLOSSARY.md).** Replace it 
 
 ![Scoring definition must be valid JSON. appears before an assessment submission and leaves stored scoring absent.](../../assets/screenshots/short-guides/company-assessment-drafts-scoring-error-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The beginning of the corrected original scoring JSON replaces the incomplete value; editing alone does not save it.](../../assets/screenshots/short-guides/company-assessment-drafts-scoring-corrected-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct scoring [JSON](../../GLOSSARY.md) syntax without changing the saved draft: confirm the recorded outcome above before leaving your existing verified Company administrator authority for the selected brand and its original fictional inactive assessment draft.
+Summary — Correct scoring [JSON](../../GLOSSARY.md) syntax without changing the saved draft: confirm the recorded outcome above within your existing verified Company administrator authority for the selected brand and its original fictional inactive assessment draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assessment versions identifies the Company administrator setup page.](../../assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

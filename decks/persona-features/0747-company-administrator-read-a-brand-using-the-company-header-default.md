@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/27-company-document-headers.md)
 >
-> **Doc ID:** `MHD-DCK-747` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-747` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Brand portal profiles contains separate company and brand private document-header editors.](../../assets/screenshots/short-guides/company-document-header-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended brand document-header editor
 
@@ -30,7 +30,7 @@ On the intended fictional brand card, select **Edit brand document header**. The
 
 ![Edit brand document header opens the fictional brand’s private-defaults editor.](../../assets/screenshots/short-guides/company-document-header-inherit-open-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the company-default notice
 
@@ -38,7 +38,7 @@ Read **Using the company header by default**. The issuer fields display the comp
 
 ![The native notice states that the brand is using the company header by default.](../../assets/screenshots/short-guides/company-document-header-inherit-notice-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and inspect the inherited issuer fields
 
@@ -46,7 +46,7 @@ Reload and reopen **Edit brand document header**. Check that the same company-de
 
 ![The brand with no local override displays the company’s fictional issuer address.](../../assets/screenshots/short-guides/company-document-header-inherit-address-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The brand with no local override displays the company’s fictional issuer name.](../../assets/screenshots/short-guides/company-document-header-inherit-name-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Brand portal profiles contains separate company and brand private document-header editors.](../../assets/screenshots/short-guides/company-document-header-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

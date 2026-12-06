@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-313` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-313` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes/care-gap` · **Path:** review
 
@@ -22,7 +22,7 @@ This example uses a professional staff account with an explicit case-management 
 
 ![The assigned episode page links to the brand-scoped care-gap summary.](../../assets/screenshots/short-guides/clinic-case-episode-summary-entry-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the summary from the assigned episode queue
 
@@ -30,7 +30,7 @@ Select **Care-gap summary** from the assigned brand’s Case episodes page. The 
 
 ![The assigned episode page links to the brand-scoped care-gap summary.](../../assets/screenshots/short-guides/clinic-case-episode-summary-entry-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the observation time and withheld matrix
 
@@ -38,7 +38,7 @@ Read the As of observation time in Manila time and the tier-by-follow-up matrix.
 
 ![The native tier and follow-up matrix withholds every small-cohort count for privacy.](../../assets/screenshots/short-guides/clinic-case-episode-summary-matrix-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Refresh and keep the selected brand context
 
@@ -46,7 +46,7 @@ Select **Refresh summary** to obtain a current observation, then use Case episod
 
 ![The native Refresh summary control requests a current observation without changing episodes.](../../assets/screenshots/short-guides/clinic-case-episode-summary-refresh-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native tier and follow-up matrix withholds every small-cohort count for privacy.](../../assets/screenshots/short-guides/clinic-case-episode-summary-matrix-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The assigned episode page links to the brand-scoped care-gap summary.](../../assets/screenshots/short-guides/clinic-case-episode-summary-entry-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

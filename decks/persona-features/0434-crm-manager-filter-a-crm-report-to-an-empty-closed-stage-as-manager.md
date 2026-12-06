@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-434` · **Type:** Explanation · **Audience:** CRM manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-434` · **Type:** Explanation · **Audience:** CRM manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Filter a CRM report to an empty Closed stage as Manager
 
-Use this short guide as crm manager.
+Use this short guide as [CRM](../../GLOSSARY.md) manager.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Report Training with exact Manager access. An Administrator sets up two stages and three fictional leads as prerequisites; a peer account is used successively as Manager, Member and Read-only. One lead belongs to the Administrator and two to the peer. The empty Closed stage has no leads or history. Report dates use Coordinated Universal Time ([UTC](../../GLOSSARY.md)); downloads use comma-separated values ([CSV](../../GLOSSARY.md)). Current totals and currently overdue counts are a present snapshot; the selected activity dates filter stage-entry and move history. These are different measures.
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-manager-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact role and existing empty stage
 
@@ -30,7 +30,7 @@ Check Your access · Manager in Synthetic [CRM](../../GLOSSARY.md) Report Traini
 
 ![The native current-role label precedes each report task.](../../assets/screenshots/short-guides/crm-report-manager-access-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the exact stage and run the report
 
@@ -38,7 +38,7 @@ Use the illustrated current [UTC](../../GLOSSARY.md) dates. Select Synthetic emp
 
 ![The native filter selects only the preconfigured fictional empty Closed stage.](../../assets/screenshots/short-guides/crm-report-manager-stage-prepared-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the selected stage’s empty result
 
@@ -46,7 +46,7 @@ The table contains only Synthetic empty closed, with zero **Current leads**, **O
 
 ![The native selected-stage report has one empty Closed-stage row and zero counts.](../../assets/screenshots/short-guides/crm-report-manager-stage-table-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native selected-stage report has one empty Closed-stage row and zero counts.](../../assets/screenshots/short-guides/crm-report-manager-stage-table-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-manager-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

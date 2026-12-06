@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/48-company-administrator-assessment-publication.md)
 >
-> **Doc ID:** `MHD-DCK-910` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-910` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Assessment versions identifies the native Company administrator workspace for the fictional publication exercise.](../../assets/screenshots/short-guides/company-assessment-publication-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Distinguish current Active v1 from prepared Draft v2
 
@@ -30,7 +30,7 @@ Check Demo publication v1 is **Active** and Demo publication v2 is **Draft** und
 
 ![The separately prepared v2 is Draft before its own checked publication.](../../assets/screenshots/short-guides/company-assessment-publication-replace-new-draft-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm publication on the newer card
 
@@ -38,7 +38,7 @@ On Demo publication v2 enter **ACTIVATE** and identify its **Publish and activat
 
 ![ACTIVATE is entered on the newer v2 card, separate from the earlier Active v1.](../../assets/screenshots/short-guides/company-assessment-publication-replace-confirmation-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Publish v2 and check the replacement
 
@@ -46,7 +46,7 @@ Select **Publish and activate**. After **Saved.**, reload and check v2 **Active*
 
 ![Publish and activate on v2 publishes that exact version and automatically retires the prior active same-code version.](../../assets/screenshots/short-guides/company-assessment-publication-replace-control-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After publishing v2 and reloading the newer same-code version is Active; v1 is retained retired and excluded from the workspace.](../../assets/screenshots/short-guides/company-assessment-publication-replace-retained-active-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Publish a newer reviewed assessment version and retire the prior active version: confirm the recorded outcome above before leaving your company-wide administrator workspace and the exact prepared original practice assessment versions.
+Summary — Publish a newer reviewed assessment version and retire the prior active version: confirm the recorded outcome above within your company-wide administrator workspace and the exact prepared original practice assessment versions.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assessment versions identifies the native Company administrator workspace for the fictional publication exercise.](../../assets/screenshots/short-guides/company-assessment-publication-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

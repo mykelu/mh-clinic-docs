@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1445` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1445` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/print` · **Path:** review
 
@@ -22,7 +22,7 @@ You have care access to a client whose issued prescription is in Clinical histor
 
 ![Clinical history](../../assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-clinical-history-2026-12-02.png)
 
-*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Clinical history
 
@@ -30,7 +30,7 @@ Open the assigned client’s Clinical history and find the issued document.
 
 ![Clinical history](../../assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-clinical-history-2026-12-02.png)
 
-*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Print / Save as PDF
 
@@ -38,7 +38,7 @@ Use Print / Save as PDF for the issued prescription.
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-print-link-2026-12-02.png)
 
-*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the Prescription heading
 
@@ -46,7 +46,7 @@ The issued prescription opens in the print view.
 
 ![Prescription](../../assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-print-result-2026-12-02.png)
 
-*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Prescription](../../assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-print-result-2026-12-02.png)
 
-*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical history](../../assets/screenshots/short-guides/professional-prescription-reconciliation-role-boundaries-psychotherapist-clinical-history-2026-12-02.png)
 
-*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned prescription access walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

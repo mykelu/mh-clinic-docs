@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-170` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-170` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/acupuncture-protocols` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the authorized brand and the workspace available to your account. All protoc
 
 ![Prepare acupuncture protocols explains that a versioned draft is prepared for clinical review.](../../assets/screenshots/short-guides/acupuncture-protocol-admin-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the preparation brand
 
@@ -30,7 +30,7 @@ Open **Prepare acupuncture protocols** and select the intended **Brand**. This e
 
 ![Prepare acupuncture protocols explains that a versioned draft is prepared for clinical review.](../../assets/screenshots/short-guides/acupuncture-protocol-admin-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter fictional evidence and reference points
 
@@ -38,7 +38,7 @@ Enter **Protocol key**, **Protocol name**, **Source reference**, **Source versio
 
 ![Protocol key contains the fictional protocol evidence before draft saving.](../../assets/screenshots/short-guides/acupuncture-protocol-admin-protocol-key-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the retained draft
 
@@ -46,7 +46,7 @@ Select **Save protocol draft** and read **Protocol draft saved for clinical revi
 
 ![The native receipt confirms Protocol draft saved for clinical review.](../../assets/screenshots/short-guides/acupuncture-protocol-draft-receipt-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native receipt confirms Protocol draft saved for clinical review.](../../assets/screenshots/short-guides/acupuncture-protocol-draft-receipt-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare and save an acupuncture protocol draft: confirm the recorded outcome above before leaving your authorized brand and the currently available protocol workspace.
+Summary — Prepare and save an acupuncture protocol draft: confirm the recorded outcome above within your authorized brand and the currently available protocol workspace.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Prepare acupuncture protocols explains that a versioned draft is prepared for clinical review.](../../assets/screenshots/short-guides/acupuncture-protocol-admin-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

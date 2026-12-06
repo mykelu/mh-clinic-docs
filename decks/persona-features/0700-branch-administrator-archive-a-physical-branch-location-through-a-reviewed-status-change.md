@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/18-branch-locations.md)
 >
-> **Doc ID:** `MHD-DCK-700` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-700` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/locations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![The physical location starts with Active for future selection selected.](../../assets/screenshots/short-guides/branch-locations-core-archive-before-active-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Clear Active for future selection
 
@@ -30,7 +30,7 @@ Open Edit for the intended physical location. Clear **Active for future selectio
 
 ![Active for future selection is cleared in the unsaved physical-location draft.](../../assets/screenshots/short-guides/branch-locations-core-archive-draft-inactive-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the status change and confirm
 
@@ -38,7 +38,7 @@ Select **Review location change**. Check the branch, location name, In clinic co
 
 ![Confirm reviewed location change submits the reviewed inactive status.](../../assets/screenshots/short-guides/branch-locations-core-archive-confirm-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check archived status after reload
 
@@ -46,7 +46,7 @@ Check the native verified receipt notice and the location heading marked (archiv
 
 ![The same fictional physical location is listed with its archived heading after confirmation.](../../assets/screenshots/short-guides/branch-locations-core-archive-result-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The archived physical-location heading remains after page reload.](../../assets/screenshots/short-guides/branch-locations-core-archive-retained-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Archive a physical branch location through a reviewed status change: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — Archive a physical branch location through a reviewed status change: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The physical location starts with Active for future selection selected.](../../assets/screenshots/short-guides/branch-locations-core-archive-before-active-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

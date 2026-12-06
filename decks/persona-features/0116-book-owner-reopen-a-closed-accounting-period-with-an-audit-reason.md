@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-116` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-116` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/controls` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your selected organization and accounting book. The page and action 
 
 ![After reloading the selected period, its saved state reads Closed posting is locked.](../../assets/screenshots/short-guides/accounting-guide-period-closed-readback-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the exact closed period and access
 
@@ -30,7 +30,7 @@ Open the intended book and **Accounting period** in **Reconciliation and close**
 
 ![After reloading the selected period, its saved state reads Closed posting is locked.](../../assets/screenshots/short-guides/accounting-guide-period-closed-readback-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Explain why the period needs reopening
 
@@ -38,7 +38,7 @@ In **Audit reason**, describe why this exact period needs reopening. Check that 
 
 ![Audit reason contains Synthetic reopen and the exact available action is Reopen period.](../../assets/screenshots/short-guides/accounting-guide-period-reopen-form-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen and verify retained history
 
@@ -46,7 +46,7 @@ Select **Reopen period** and wait for **Period reopened.** Read the current open
 
 ![Saved history retains both Reopened Synthetic reopen and the earlier Closed Synthetic month end with saved-close-check access.](../../assets/screenshots/short-guides/accounting-guide-period-reopened-history-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved history retains both Reopened Synthetic reopen and the earlier Closed Synthetic month end with saved-close-check access.](../../assets/screenshots/short-guides/accounting-guide-period-reopened-history-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Reopen a closed accounting period with an audit reason: confirm the recorded outcome above before leaving your selected organization and accounting book.
+Summary — Reopen a closed accounting period with an audit reason: confirm the recorded outcome above within your selected organization and accounting book.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After reloading the selected period, its saved state reads Closed posting is locked.](../../assets/screenshots/short-guides/accounting-guide-period-closed-readback-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

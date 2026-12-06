@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/57-counselor-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-975` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-975` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Counselor account and use an assigned appointment. Selecting the 
 
 ![Destination hint identifies Subjective in the current appointment SOAP draft.](../../assets/screenshots/short-guides/counselor-intake-followup-client-destination-2026-12-01.png)
 
-*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intake question
 
@@ -30,7 +30,7 @@ Open the assigned appointment from **Schedule**. In **Session notes**, open **Cl
 
 ![Use this question for follow-up button in the appointment intake reference.](../../assets/screenshots/short-guides/counselor-intake-followup-appointment-question-2026-12-01.png)
 
-*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Classify and enter the information
 
@@ -38,7 +38,7 @@ Choose **Client reported during this session** under **Information source**. Che
 
 ![Information source picker shows Client reported during this session.](../../assets/screenshots/short-guides/counselor-intake-followup-client-source-2026-12-01.png)
 
-*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Add and review Subjective
 
@@ -46,7 +46,7 @@ Select **Add follow-up to SOAP draft**. Select **Review subjective draft** to mo
 
 ![Add follow-up to SOAP draft is ready after a source and follow-up wording are entered.](../../assets/screenshots/short-guides/counselor-intake-followup-insert-action-2026-12-01.png)
 
-*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review subjective draft appears after adding the follow-up to the local draft.](../../assets/screenshots/short-guides/counselor-intake-followup-client-review-2026-12-01.png)
 
-*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add a client report from intake follow-up to **Subjective**: confirm the recorded outcome above before leaving the assigned fictional client and appointment.
+Summary — Add a client report from intake follow-up to **Subjective**: confirm the recorded outcome above within the assigned fictional client and appointment.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Destination hint identifies Subjective in the current appointment SOAP draft.](../../assets/screenshots/short-guides/counselor-intake-followup-client-destination-2026-12-01.png)
 
-*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

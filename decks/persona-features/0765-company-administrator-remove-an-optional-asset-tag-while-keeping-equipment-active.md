@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/30-company-equipment.md)
 >
-> **Doc ID:** `MHD-DCK-765` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-765` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/equipment` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Equipment is the Company administrator equipment-configuration entry point.](../../assets/screenshots/short-guides/company-equipment-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the saved tagged equipment item
 
@@ -30,7 +30,7 @@ Find Demo revised device at the intended physical site and select **Edit**. Conf
 
 ![The existing optional asset tag is DEMO-001 before removal.](../../assets/screenshots/short-guides/company-equipment-tag-clear-before-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Clear the optional tag and save directly
 
@@ -38,7 +38,7 @@ Clear **Asset tag (optional)**, leaving **Equipment name** and **Active for book
 
 ![The cleared optional tag is an unsaved local change.](../../assets/screenshots/short-guides/company-equipment-tag-clear-empty-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the removed current tag
 
@@ -46,7 +46,7 @@ Reload the page. The item remains active and its current **Asset tag** label is 
 
 ![Equipment updated follows native receipt matching for tag removal.](../../assets/screenshots/short-guides/company-equipment-tag-clear-notice-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The saved summary retains the name and Active state without an optional tag.](../../assets/screenshots/short-guides/company-equipment-tag-clear-saved-summary-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Remove an optional asset tag while keeping equipment active: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location.
+Summary — Remove an optional asset tag while keeping equipment active: confirm the recorded outcome above within your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Equipment is the Company administrator equipment-configuration entry point.](../../assets/screenshots/short-guides/company-equipment-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

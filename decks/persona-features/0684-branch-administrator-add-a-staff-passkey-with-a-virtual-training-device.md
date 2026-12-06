@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/15-branch-administrator-authentication.md)
 >
-> **Doc ID:** `MHD-DCK-684` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-684` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/passkeys` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Branch administrator has one explicit branch grant and no clinica
 
 ![Staff passkeys identifies the native registration page for the branch administrator account.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the intended staff passkey page
 
@@ -30,7 +30,7 @@ Open **Staff passkeys** for your already signed-in, authenticator-enrolled staff
 
 ![Staff passkeys identifies the native registration page for the branch administrator account.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Name and add your training passkey
 
@@ -38,7 +38,7 @@ Enter a recognizable name in **Passkey label** and select **Add a passkey**. Fol
 
 ![Passkey label and Add a passkey are the native registration controls; the pictured label field is empty.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the saved passkey after reload
 
@@ -46,7 +46,7 @@ Check **Passkey added. You can use it on the staff sign-in page.** Check **Synth
 
 ![Passkey added. You can use it on the staff sign-in page. confirms native training registration.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-status-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Passkey added. You can use it on the staff sign-in page. confirms native training registration.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-status-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add a staff passkey with a virtual training device: confirm the recorded outcome above before leaving your existing branch_administrator grant for one explicit branch; no company-wide administrator or clinical role.
+Summary — Add a staff passkey with a virtual training device: confirm the recorded outcome above within your existing branch_administrator grant for one explicit branch; no company-wide administrator or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Staff passkeys identifies the native registration page for the branch administrator account.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-register-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

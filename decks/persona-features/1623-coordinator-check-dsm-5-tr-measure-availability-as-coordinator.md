@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1623` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1623` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/assessments/dsm5tr` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Front desk coordinator for the selected clinic brand.
 
 ![Assessment library](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-assessments-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the assessment catalog
 
@@ -30,7 +30,7 @@ Open Assessment library for the staff catalog reference.
 
 ![Assessment library](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-assessments-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Recognize the measure page result
 
@@ -38,7 +38,7 @@ The separate DSM-5-TR measures page showed **This page isn’t available** for t
 
 ![This page isn’t available](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-dsm-measures-unavailable-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the approved staff reference
 
@@ -46,7 +46,7 @@ Return to the staff catalog or ask the appropriate clinician where to find the m
 
 ![Go to home page](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-dsm-measures-home-link-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The link may be incorrect or the page may have moved. Check the address or return to the home page.](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-dsm-measures-generic-guidance-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Assessment library](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-assessments-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-370` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-370` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ The synthetic account has organization ownership with no additional book-role gr
 
 ![The native selected-book access panel identifies this captured author’s exact grant scope.](../../assets/screenshots/short-guides/accounting-rule-owner-access-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter the sample for the selected Draft version
 
@@ -30,7 +30,7 @@ Inspect the intended Draft version with threshold 5000 PHP minor units. Enter 50
 
 ![The native sample comparison form contains the fictional at-threshold minor-unit amount.](../../assets/screenshots/short-guides/accounting-rule-owner-at-form-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Compare the sample explicitly
 
@@ -38,7 +38,7 @@ Select **Compare sample** and read the result for the entered amount. The native
 
 ![The native at-threshold comparison distinguishes the draft approval result from the missing published rule.](../../assets/screenshots/short-guides/accounting-rule-owner-at-result-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the draft result and published-rule boundary
 
@@ -46,7 +46,7 @@ Read Published: No published rule on the proposed date separately. The sample do
 
 ![The native at-threshold comparison distinguishes the draft approval result from the missing published rule.](../../assets/screenshots/short-guides/accounting-rule-owner-at-result-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native at-threshold comparison distinguishes the draft approval result from the missing published rule.](../../assets/screenshots/short-guides/accounting-rule-owner-at-result-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Compare a fictional sample at the draft approval threshold: confirm the recorded outcome above before leaving the selected fictional Accounting book and illustrated current rule version.
+Summary — Compare a fictional sample at the draft approval threshold: confirm the recorded outcome above within the selected fictional Accounting book and illustrated current rule version.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access panel identifies this captured author’s exact grant scope.](../../assets/screenshots/short-guides/accounting-rule-owner-access-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

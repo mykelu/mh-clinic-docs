@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1648` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1648` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/clinical-catalog` · **Path:** action
 
@@ -22,7 +22,7 @@ You are a Company administrator with access to the selected clinic catalog or br
 
 ![Catalog scope](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-scope-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select Company defaults
 
@@ -30,7 +30,7 @@ In Consult reason catalog, set **Catalog scope** to Company defaults for the int
 
 ![Catalog scope](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-scope-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Add the consult reason
 
@@ -38,7 +38,7 @@ Select **Add reason**. Fill Reason label, Category and Display order. Keep Avail
 
 ![Add reason](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-add-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Save reason
 
@@ -46,7 +46,7 @@ Check the details and select **Save reason**. Reopen the same scope after the re
 
 ![Save reason](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-save-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reason saved.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-saved-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a consult reason to Company defaults: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Save a consult reason to Company defaults: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Catalog scope](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-reason-scope-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

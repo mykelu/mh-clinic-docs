@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1866` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1866` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked professional had current client care. The office had prepared a sepa
 
 ![Clinical history](../../assets/screenshots/short-guides/appointment-safety-tracking-coach-clinical-history-heading-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Clinical history for the client assigned to you
 
@@ -30,7 +30,7 @@ Check that you are working in the intended assigned client record.
 
 ![Clinical history](../../assets/screenshots/short-guides/appointment-safety-tracking-coach-clinical-history-heading-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the Document signatures and issuance section
 
@@ -38,7 +38,7 @@ Check the available actions for the intended record.
 
 ![Document signatures and issuance](../../assets/screenshots/short-guides/appointment-safety-tracking-coach-document-signatures-heading-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the prescription requirement
 
@@ -46,7 +46,7 @@ If the prescription review is required, route the prepared draft using your clin
 
 ![Prescriptions require a psychiatrist.](../../assets/screenshots/short-guides/appointment-safety-tracking-coach-psychiatrist-requirement-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Prescriptions require a psychiatrist.](../../assets/screenshots/short-guides/appointment-safety-tracking-coach-psychiatrist-requirement-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical history](../../assets/screenshots/short-guides/appointment-safety-tracking-coach-clinical-history-heading-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

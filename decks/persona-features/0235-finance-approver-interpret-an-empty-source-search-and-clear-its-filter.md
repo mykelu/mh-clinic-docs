@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-235` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-235` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** review
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. A **Finance intake** receipt is a st
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Keep the existing exact-source query
 
@@ -30,7 +30,7 @@ Start with the exact SYNTHETIC-BRANCH-RECEIPT query for the accepted example. It
 
 ![The selected accepted source is returned by the exact-identifier query in the chosen receipt scope.](../../assets/screenshots/short-guides/accounting-finance-intake-source-search-found-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the same source in the pending-review view
 
@@ -38,7 +38,7 @@ Change **Receipt view** to **Receipts awaiting my review**. Read **No receipt ma
 
 ![The native message says no receipt matched that source ID in the current view.](../../assets/screenshots/short-guides/accounting-finance-intake-source-search-empty-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Clear the source query without changing records
 
@@ -46,7 +46,7 @@ Select **Clear receipt search**. The source field clears while the current recei
 
 ![After clearing the search, the Exact Crew source ID field is empty.](../../assets/screenshots/short-guides/accounting-finance-intake-source-search-cleared-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After clearing the search, the Exact Crew source ID field is empty.](../../assets/screenshots/short-guides/accounting-finance-intake-source-search-cleared-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

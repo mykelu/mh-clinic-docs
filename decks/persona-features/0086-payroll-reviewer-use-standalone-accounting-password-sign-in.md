@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-86` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-86` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your assigned book with both payroll read and journal approval permi
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Finance approver · Payroll operator.](../../assets/screenshots/short-guides/accounting-guide-payroll-reviewer-book-card-2026-11-29.png)
 
-*Synthetic Payroll reviewer capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the Accounting sign-in form
 
@@ -46,7 +46,7 @@ From **Your accounting books**, open the intended assigned book. Check its organ
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Finance approver · Payroll operator.](../../assets/screenshots/short-guides/accounting-guide-payroll-reviewer-book-card-2026-11-29.png)
 
-*Synthetic Payroll reviewer capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Finance approver · Payroll operator.](../../assets/screenshots/short-guides/accounting-guide-payroll-reviewer-book-card-2026-11-29.png)
 
-*Synthetic Payroll reviewer capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Finance approver · Payroll operator.](../../assets/screenshots/short-guides/accounting-guide-payroll-reviewer-book-card-2026-11-29.png)
 
-*Synthetic Payroll reviewer capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

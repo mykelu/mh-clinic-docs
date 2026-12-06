@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-73` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-73` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Preview a CRM contact import
 
-Use this short guide as crm administrator.
+Use this short guide as CRM administrator.
 
 Work within your selected CRM workspace. The page and action must already be available to your account.
 
 ![Fictional CSV selected with Full name and Email column mappings; Organization ID column is unselected.](../../assets/screenshots/short-guides/crm-guide-import-mapping-form-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the example file
 
@@ -30,7 +30,7 @@ Open **Import contacts** in the intended Administrator workspace. Choose the fic
 
 ![Fictional CSV selected with Full name and Email column mappings; Organization ID column is unselected.](../../assets/screenshots/short-guides/crm-guide-import-mapping-form-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review column mapping
 
@@ -38,7 +38,7 @@ Map **Name column** to Full name and **Email column** to **Email**. Leave **Orga
 
 ![Fictional CSV selected with Full name and Email column mappings; Organization ID column is unselected.](../../assets/screenshots/short-guides/crm-guide-import-mapping-form-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the preview and skips
 
@@ -46,7 +46,7 @@ Select **Preview import**. Read each row’s status and the ready/skipped totals
 
 ![Current import preview shows one ready fictional contact, one existing email skipped and Import ready rows.](../../assets/screenshots/short-guides/crm-guide-import-preview-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current import preview shows one ready fictional contact, one existing email skipped and Import ready rows.](../../assets/screenshots/short-guides/crm-guide-import-preview-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Preview a CRM contact import: confirm the recorded outcome above before leaving your selected CRM workspace.
+Summary — Preview a CRM contact import: confirm the recorded outcome above within your selected CRM workspace.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Fictional CSV selected with Full name and Email column mappings; Organization ID column is unselected.](../../assets/screenshots/short-guides/crm-guide-import-mapping-form-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-94` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-94` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your selected organization and accounting book. The page and action 
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Organization owner.](../../assets/screenshots/short-guides/accounting-guide-owner-book-card-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the intended organization
 
@@ -30,7 +30,7 @@ Work within your selected organization and accounting book. The page and action 
 
 ![New organization form contains the two fictional names and Create organization and book.](../../assets/screenshots/short-guides/accounting-guide-owner-create-form-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review both example names
 
@@ -38,7 +38,7 @@ Enter **Organization name** and **Legal entity name**. In this fictional exercis
 
 ![New organization form contains the two fictional names and Create organization and book.](../../assets/screenshots/short-guides/accounting-guide-owner-create-form-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Create and verify the new book
 
@@ -46,7 +46,7 @@ Select **Create organization and book** once. Check the resulting book card, the
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Organization owner.](../../assets/screenshots/short-guides/accounting-guide-owner-book-card-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Organization owner.](../../assets/screenshots/short-guides/accounting-guide-owner-book-card-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Create an organization and its first Accounting book: confirm the recorded outcome above before leaving your selected organization and accounting book.
+Summary — Create an organization and its first Accounting book: confirm the recorded outcome above within your selected organization and accounting book.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Organization owner.](../../assets/screenshots/short-guides/accounting-guide-owner-book-card-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

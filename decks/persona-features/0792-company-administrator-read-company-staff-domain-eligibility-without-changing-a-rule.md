@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/34-company-staff-domain-eligibility.md)
 >
-> **Doc ID:** `MHD-DCK-792` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-792` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-staff-domains` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing **Company** administrator account with verified multi-factor aut
 
 ![Company staff domains is the entry point for company-wide staff eligibility rules.](../../assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the intended company
 
@@ -30,7 +30,7 @@ Open **Company staff domains** with your verified **Company** administrator acco
 
 ![The Company selector identifies the one company in the fictional administrator’s grant.](../../assets/screenshots/short-guides/company-staff-domains-read-company-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the blank rule editor and selected role
 
@@ -38,7 +38,7 @@ Read **Exact email domain**, **Eligible role** and **Allow this domain for the s
 
 ![The initial unsaved editor selects Coordinator.](../../assets/screenshots/short-guides/company-staff-domains-read-role-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload the current policy without submitting
 
@@ -46,7 +46,7 @@ With no unsent fields, select **Reload policy**. The current policy reloads and 
 
 ![Reload policy reads the current company rules without a save when no unsent fields exist.](../../assets/screenshots/short-guides/company-staff-domains-read-reload-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The editor remains New rule · version 0 after the read-only policy reload.](../../assets/screenshots/short-guides/company-staff-domains-read-retained-new-rule-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Company staff domains is the entry point for company-wide staff eligibility rules.](../../assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

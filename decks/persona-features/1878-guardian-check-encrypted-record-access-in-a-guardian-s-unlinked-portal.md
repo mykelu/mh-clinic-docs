@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1878` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1878` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/portability` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked guardian’s staff case had verified authority and a child record re
 
 ![Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.](../../assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-portal-guidance-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check whether the guardian portal is linked
 
@@ -30,7 +30,7 @@ Confirm the clinic and review the current guidance in the portal.
 
 ![Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.](../../assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-portal-guidance-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the unavailable message
 
@@ -38,7 +38,7 @@ The checked encrypted download page displayed **This page isn’t available** wh
 
 ![This page isn’t available](../../assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-portable-records-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the supported guardian access process
 
@@ -46,17 +46,17 @@ Use the clinic’s staff-assisted process for this exact case and requested acce
 
 ![I confirm that I am 18 years old or older. Online self-registration is for adults.](../../assets/screenshots/short-guides/client-portal-benefit-access-guardian-adult-only-profile-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
 The encrypted download action was absent in the checked unlinked portal.
 
-If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+If the intended result is not shown, read the message and keep the current record until the outcome is clear. Unlinked guardian portal boundary pictured; clinic-side verified case record and staff workflow were confirmed separately under authorized Clinic staff access.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-portable-records-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Your verified Google email is ready. Create a new adult profile for this brand, or use a one-time clinic claim link if you have visited before. Matching email or phone details never link an existing record automatically.](../../assets/screenshots/short-guides/client-portal-benefit-access-guardian-unlinked-portal-guidance-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

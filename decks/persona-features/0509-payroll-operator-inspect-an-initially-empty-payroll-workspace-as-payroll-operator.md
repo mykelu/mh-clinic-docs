@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-509` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-509` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** review
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access and no ownership. Use the intend
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact book grants
 
@@ -30,7 +30,7 @@ Check only **Payroll** operator access in **Your access to this book** for the i
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the explicit current cutoff
 
@@ -38,7 +38,7 @@ Check **Payroll as of** 30 November 2026. The new fictional book has no employee
 
 ![The native Payroll as of field selects 30 November 2026 in the initial empty workspace.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-empty-cutoff-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the scoped initial pay-run list
 
@@ -46,7 +46,7 @@ Read **No pay runs recorded.** No employees recorded also appears.
 
 ![The native initial pay-run list says No pay runs recorded for the selected book and cutoff.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-empty-runs-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native initial pay-run list says No pay runs recorded for the selected book and cutoff.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-empty-runs-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

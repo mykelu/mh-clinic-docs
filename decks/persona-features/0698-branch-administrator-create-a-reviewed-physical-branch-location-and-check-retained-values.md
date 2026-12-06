@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/18-branch-locations.md)
 >
-> **Doc ID:** `MHD-DCK-698` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-698` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/locations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![Add location opens the native new-location form before the fictional definition is entered.](../../assets/screenshots/short-guides/branch-locations-core-create-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter the intended physical-location definition
 
@@ -30,7 +30,7 @@ Select **Add location** for the intended branch. This example enters Synthetic t
 
 ![The fictional physical location has a non-online code, Asia/Manila time zone, active status and entered reason.](../../assets/screenshots/short-guides/branch-locations-core-create-filled-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the exact branch and confirm
 
@@ -38,7 +38,7 @@ Select **Review location change**. Check the branch, name, code/use, time zone, 
 
 ![Confirm reviewed location change submits the reviewed physical-location definition.](../../assets/screenshots/short-guides/branch-locations-core-create-confirm-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and reopen the saved location
 
@@ -46,7 +46,7 @@ Check Save receipt verified; the current catalog revision matches and the new lo
 
 ![After page reload, the created location retains In clinic use, its non-online code and Asia/Manila time zone.](../../assets/screenshots/short-guides/branch-locations-core-create-retained-summary-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The new fictional physical location is listed after the confirmed save.](../../assets/screenshots/short-guides/branch-locations-core-create-result-name-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Create a reviewed physical branch location and check retained values: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — Create a reviewed physical branch location and check retained values: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Add location opens the native new-location form before the fictional definition is entered.](../../assets/screenshots/short-guides/branch-locations-core-create-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

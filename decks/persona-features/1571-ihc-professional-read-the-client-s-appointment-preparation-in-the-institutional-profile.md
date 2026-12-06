@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1571` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1571` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/institutional-profile` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the assigned Institutional counselor reviewing the client’s exact visi
 
 ![Client-stated appointment preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-readback-heading-2026-12-02.png)
 
-*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find Client-stated appointment preparation
 
@@ -30,7 +30,7 @@ Open the exact appointment’s institutional profile and locate Client-stated ap
 
 ![Client-stated appointment preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-readback-heading-2026-12-02.png)
 
-*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the duty station
 
@@ -38,7 +38,7 @@ Check the client’s declared duty station. The fictional example shows Field of
 
 ![Field office](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-field-office-2026-12-02.png)
 
-*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the field office type
 
@@ -46,7 +46,7 @@ The sample declaration also shows Country office. This section is read-only for 
 
 ![Country office](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-country-office-2026-12-02.png)
 
-*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Country office](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-country-office-2026-12-02.png)
 
-*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Client-stated appointment preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-clinician-readback-heading-2026-12-02.png)
 
-*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Assigned institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

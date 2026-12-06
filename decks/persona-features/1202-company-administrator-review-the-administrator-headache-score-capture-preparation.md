@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1202` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1202` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/headache-instruments` · **Path:** review
 
@@ -22,7 +22,7 @@ Use company administrator authority for an authorized brand. A credentialed neur
 
 ![Headache score capture](../../assets/screenshots/short-guides/company-admin-configuration-review-retake-headache-instruments-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Headache score capture
 
@@ -30,7 +30,7 @@ In Configuration and permissions, choose **Headache score capture**. The destina
 
 ![Headache score capture](../../assets/screenshots/short-guides/company-admin-configuration-review-retake-headache-instruments-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the brand
 
@@ -38,7 +38,7 @@ Choose the intended Brand and wait for the scoped workspace to load.
 
 ![CML Psychological and Well-being Services · MindWell.PH](../../assets/screenshots/short-guides/company-admin-configuration-review-retake-headache-instruments-selected-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the Instrument selector
 
@@ -46,7 +46,7 @@ Find Instrument and its initial choice. Reload and select the same brand again.
 
 ![Choose an instrument](../../assets/screenshots/short-guides/company-admin-configuration-review-retake-headache-instruments-result-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Choose an instrument](../../assets/screenshots/short-guides/company-admin-configuration-review-retake-headache-instruments-reloaded-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Headache score capture](../../assets/screenshots/short-guides/company-admin-configuration-review-retake-headache-instruments-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

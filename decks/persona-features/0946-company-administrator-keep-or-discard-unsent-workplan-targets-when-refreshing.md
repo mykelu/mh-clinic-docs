@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/52-company-administrator-institutional-workplan.md)
 >
-> **Doc ID:** `MHD-DCK-946` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-946` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your Company administrator account and complete the required sign-in checks.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-targets-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Refresh workplan with an unsent edit
 
@@ -30,7 +30,7 @@ Start with saved D1 at 37 and an unsent edit of 41. Select **Refresh workplan**.
 
 ![Workplan heading for the selected training brand and current year.](../../assets/screenshots/short-guides/company-workplan-targets-read-scope-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Dismiss the discard confirmation to keep the draft
 
@@ -38,7 +38,7 @@ When the browser asks Discard your unsaved annual targets?, dismiss the confirma
 
 ![D1 target 41 retained after dismissing the discard prompt.](../../assets/screenshots/short-guides/company-workplan-targets-refresh-keep-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Accept the discard confirmation to reload the saved value
 
@@ -46,7 +46,7 @@ Select **Refresh workplan** again and accept the confirmation. Check the **Annua
 
 ![Refresh workplan button that initiates the unsent-target discard confirmation.](../../assets/screenshots/short-guides/company-workplan-targets-refresh-button-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![D1 target 37 restored after accepting the discard prompt.](../../assets/screenshots/short-guides/company-workplan-targets-refresh-discard-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Keep or discard unsent workplan targets when refreshing: confirm the recorded outcome above before leaving the selected fictional institutional brand and Manila year.
+Summary — Keep or discard unsent workplan targets when refreshing: confirm the recorded outcome above within the selected fictional institutional brand and Manila year.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-targets-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

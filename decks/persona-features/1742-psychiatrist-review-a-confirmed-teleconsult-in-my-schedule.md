@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/03-psychiatrist-and-prescriber.md)
 >
-> **Doc ID:** `MHD-DCK-1742` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1742` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/schedule` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked psychiatrist had one active professional assignment in the selected 
 
 ![My schedule](../../assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-schedule-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open My schedule
 
@@ -30,7 +30,7 @@ Open Appointments and locate the intended confirmed visit.
 
 ![My schedule](../../assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-schedule-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm the brand, location and mode
 
@@ -38,7 +38,7 @@ Review the listed brand and location for that row, and verify the visit mode.
 
 ![MindWell.PH Online](../../assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-visit-brand-location-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the status on the same row
 
@@ -46,7 +46,7 @@ Check **Confirmed** for the selected visit. Use the row dates and the appropriat
 
 ![Confirmed](../../assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-visit-status-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Confirmed](../../assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-visit-status-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule](../../assets/screenshots/short-guides/governance-and-professional-schedules-psychiatrist-schedule-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

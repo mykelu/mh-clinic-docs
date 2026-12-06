@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-527` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-527` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only Finance approver access and no ownership. Use the intended f
 
 ![The native access card identifies only Finance approver with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the single Finance approver grant
 
@@ -30,7 +30,7 @@ Check only Finance approver in **Your access to this book**, with no **Payroll**
 
 ![The native access card identifies only Finance approver with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the unavailable Payroll outcome
 
@@ -38,7 +38,7 @@ Open **Payroll** for that same book. Read Accounting record not found or unavail
 
 ![The isolated Finance approver sees Accounting record not found or unavailable for this action.](../../assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-unavailable-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the supported ledger entrance
 
@@ -46,7 +46,7 @@ Open Chart and journals for the same book and check its native heading. This led
 
 ![The isolated Finance approver retains a supported Chart and journals entrance without Payroll access.](../../assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-ledger-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The isolated Finance approver retains a supported Chart and journals entrance without Payroll access.](../../assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-ledger-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recognize unavailable payroll reconciliation with only Finance approver access: confirm the recorded outcome above before leaving the selected fictional accounting book with only Finance approver access and no ownership.
+Summary — Recognize unavailable payroll reconciliation with only Finance approver access: confirm the recorded outcome above within the selected fictional accounting book with only Finance approver access and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies only Finance approver with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

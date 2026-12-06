@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1189` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1189` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brands/new-wizard` · **Path:** review
 
@@ -22,7 +22,7 @@ Use a company administrator role. The demonstrated scope starts at Template befo
 
 ![Brand launch wizard](../../assets/screenshots/short-guides/company-admin-configuration-review-brand-wizard-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Brand launch wizard
 
@@ -30,7 +30,7 @@ In Organization & brands, choose **Brand launch wizard**.
 
 ![Brand launch wizard](../../assets/screenshots/short-guides/company-admin-configuration-review-brand-wizard-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the company scope
 
@@ -38,7 +38,7 @@ Read the Company selector before inspecting launch configuration.
 
 ![CML Psychological and Well-being Services](../../assets/screenshots/short-guides/company-admin-configuration-review-brand-wizard-control-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Locate the template controls
 
@@ -46,7 +46,7 @@ Read Template and find Brand archetype. Reload the page to confirm the same star
 
 ![Brand archetype](../../assets/screenshots/short-guides/company-admin-configuration-review-brand-wizard-scope-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Template](../../assets/screenshots/short-guides/company-admin-configuration-review-brand-wizard-reloaded-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Brand launch wizard](../../assets/screenshots/short-guides/company-admin-configuration-review-brand-wizard-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/06-reporting-and-analytics-guide.md)
 >
-> **Doc ID:** `MHD-DCK-1237` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1237` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/reports/waitlist` · **Path:** review
 
@@ -22,7 +22,7 @@ Use Company administrator access for an authorized brand. Pick one or two closed
 
 ![Waitlist backfill report](../../assets/screenshots/short-guides/company-admin-operations-and-studio-waitlist-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Waitlist backfill report
 
@@ -30,7 +30,7 @@ Choose Waitlist backfill report from Clinic operations.
 
 ![Waitlist backfill report](../../assets/screenshots/short-guides/company-admin-operations-and-studio-waitlist-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the report brand
 
@@ -38,7 +38,7 @@ Use the **Brand** selector for the intended scope.
 
 ![MindWell.PH](../../assets/screenshots/short-guides/company-admin-operations-and-studio-waitlist-brand-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the month controls
 
@@ -46,7 +46,7 @@ Set **Start month** and **End month** to the closed period you intend to review.
 
 ![Start month](../../assets/screenshots/short-guides/company-admin-operations-and-studio-waitlist-start-month-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Offered slots and confirmed replacements](../../assets/screenshots/short-guides/company-admin-operations-and-studio-waitlist-reloaded-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Waitlist backfill report](../../assets/screenshots/short-guides/company-admin-operations-and-studio-waitlist-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

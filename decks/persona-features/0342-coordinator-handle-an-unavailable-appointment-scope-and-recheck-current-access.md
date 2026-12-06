@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-342` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-342` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic account has coordinator and professional staff grants; it is not 
 
 ![Before the separate scope access change, the native workspace displays that appointment’s brand.](../../assets/screenshots/short-guides/clinic-outreach-request-sibling-brand-before-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the appointment scope before access changes
 
@@ -30,7 +30,7 @@ This fictional sequence first displays a separately scoped appointment’s **App
 
 ![Before the separate scope access change, the native workspace displays that appointment’s brand.](../../assets/screenshots/short-guides/clinic-outreach-request-sibling-brand-before-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the unavailable-access message
 
@@ -38,7 +38,7 @@ Reload and read Outreach is unavailable for this appointment or your current acc
 
 ![After the scope access change and reload, the native workspace reports outreach is unavailable.](../../assets/screenshots/short-guides/clinic-outreach-request-unavailable-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use Check current access without assuming access is restored
 
@@ -46,7 +46,7 @@ Select **Check current access**. The native read remains denied and the unavaila
 
 ![The unavailable native view provides a separate Check current access action.](../../assets/screenshots/short-guides/clinic-outreach-request-check-access-button-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the native recheck remains denied, the general unavailable-access message returns.](../../assets/screenshots/short-guides/clinic-outreach-request-unavailable-after-check-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Before the separate scope access change, the native workspace displays that appointment’s brand.](../../assets/screenshots/short-guides/clinic-outreach-request-sibling-brand-before-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

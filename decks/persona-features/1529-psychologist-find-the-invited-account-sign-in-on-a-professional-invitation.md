@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1529` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1529` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional-invite` · **Path:** review
 
@@ -22,7 +22,7 @@ Your clinic sent a professional access invitation for your intended brand. This 
 
 ![Accept your professional invitation](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-invitation-title-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open your professional invitation
 
@@ -30,7 +30,7 @@ Open the professional invitation sent by your clinic. Check the Accept your prof
 
 ![Accept your professional invitation](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-invitation-title-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the invited-account instructions
 
@@ -38,7 +38,7 @@ Use the email address the clinic invited. For a new password account, first comp
 
 ![Next step: sign in with the invited account. Your professional invitation is retained in this tab. New password users first complete the separate staff account invitation.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-invited-account-instructions-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find the email and password entry
 
@@ -46,7 +46,7 @@ If your clinic assigned password sign-in, find Sign in with email and password. 
 
 ![Sign in with email and password](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-password-sign-in-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Sign in with email and password](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-password-sign-in-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Accept your professional invitation](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-psychologist-invitation-title-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

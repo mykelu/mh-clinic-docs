@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/23-branch-professional-configuration.md)
 >
-> **Doc ID:** `MHD-DCK-725` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-725` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/professionals` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![A Monday 14:00–15:00 online interval is entered under By-appointment hours.](../../assets/screenshots/short-guides/branch-professional-configuration-assisted-hours-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Add a separate by-appointment interval
 
@@ -30,7 +30,7 @@ Open the current brand/professional configuration. Select **Add by-appointment h
 
 ![A Monday 14:00–15:00 online interval is entered under By-appointment hours.](../../assets/screenshots/short-guides/branch-professional-configuration-assisted-hours-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review both schedule kinds together
 
@@ -38,7 +38,7 @@ Read that professional confirmation is required before reserving requested times
 
 ![The review displays regular and by-appointment hours together before the save.](../../assets/screenshots/short-guides/branch-professional-configuration-assisted-review-content-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm and check the retained hours
 
@@ -46,7 +46,7 @@ Select **Confirm reviewed professional change**. Check the verified-save notice,
 
 ![The native notice verifies the saved by-appointment configuration.](../../assets/screenshots/short-guides/branch-professional-configuration-assisted-notice-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload the Monday by-appointment interval remains without creating an appointment.](../../assets/screenshots/short-guides/branch-professional-configuration-assisted-retained-hours-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add by-appointment online hours without reserving a booking: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — Add by-appointment online hours without reserving a booking: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![A Monday 14:00–15:00 online interval is entered under By-appointment hours.](../../assets/screenshots/short-guides/branch-professional-configuration-assisted-hours-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

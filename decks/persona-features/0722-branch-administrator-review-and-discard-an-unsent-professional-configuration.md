@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/23-branch-professional-configuration.md)
 >
-> **Doc ID:** `MHD-DCK-722` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-722` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/professionals` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![The unsent draft contains a fictional client-rate reference; it is not a saved rate.](../../assets/screenshots/short-guides/branch-professional-configuration-draft-rate-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter fictional amounts, selections and one interval
 
@@ -30,7 +30,7 @@ Select **Edit brand configuration**. Enter a fictional client-rate reference of 
 
 ![The unsent draft contains a fictional client-rate reference; it is not a saved rate.](../../assets/screenshots/short-guides/branch-professional-configuration-draft-rate-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the draft, then return to it
 
@@ -38,7 +38,7 @@ Select **Review professional change**. Read the proposed amounts, selections and
 
 ![The local review lists both fictional rates, selected counselor and location, hours and reason before a save.](../../assets/screenshots/short-guides/branch-professional-configuration-draft-review-content-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Discard and check that no configuration was saved
 
@@ -46,7 +46,7 @@ Select **Discard draft** and accept the discard prompt for this unsent example. 
 
 ![Discard draft is selected for the unsent example; its native confirmation dialog is not pictured.](../../assets/screenshots/short-guides/branch-professional-configuration-draft-discard-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After discard and reload, the professional still has no local configuration.](../../assets/screenshots/short-guides/branch-professional-configuration-draft-cleared-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review and discard an unsent professional configuration: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — Review and discard an unsent professional configuration: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The unsent draft contains a fictional client-rate reference; it is not a saved rate.](../../assets/screenshots/short-guides/branch-professional-configuration-draft-rate-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

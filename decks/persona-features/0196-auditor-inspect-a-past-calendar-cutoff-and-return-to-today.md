@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-196` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-196` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/obligations` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the selected accounting book and the permissions granted for it. Dates, sour
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-auditor-role-2026-11-29.png)
 
-*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the selected book and current view
 
@@ -30,7 +30,7 @@ Open **Obligations calendar** for the intended book and keep the current filter 
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-auditor-role-2026-11-29.png)
 
-*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Apply the fictional earlier cutoff
 
@@ -38,7 +38,7 @@ Choose the earlier example date in **Calendar as of** and select **Apply calenda
 
 ![Calendar as of displays the earlier selected date and offers Return to today.](../../assets/screenshots/short-guides/accounting-obligation-auditor-past-cutoff-2026-11-29.png)
 
-*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the current calendar
 
@@ -46,7 +46,7 @@ Select **Return to today**. The current calendar returns with the same book perm
 
 ![Returning to today restores the current calendar view under the same book grants.](../../assets/screenshots/short-guides/accounting-obligation-auditor-returned-cutoff-2026-11-29.png)
 
-*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Returning to today restores the current calendar view under the same book grants.](../../assets/screenshots/short-guides/accounting-obligation-auditor-returned-cutoff-2026-11-29.png)
 
-*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-auditor-role-2026-11-29.png)
 
-*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

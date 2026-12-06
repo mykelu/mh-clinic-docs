@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-558` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-558` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has Finance approver with a current owner-recorded synthetic statutor
 
 ![The native older-certificate lookup uses exact fictional payer SYN-PAYER-MISSING.](../../assets/screenshots/short-guides/accounting-tax-review-older-payer-2026-11-30.png)
 
-*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the independent usage lookup
 
@@ -30,7 +30,7 @@ Expand Link posted withholding credit usage, then **Find an older certificate**.
 
 ![The native older-certificate lookup uses exact fictional payer SYN-PAYER-MISSING.](../../assets/screenshots/short-guides/accounting-tax-review-older-payer-2026-11-30.png)
 
-*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter exact fictional references
 
@@ -38,7 +38,7 @@ Enter **Payer reference for lookup** SYN-PAYER-MISSING and **Certificate referen
 
 ![The native older-certificate lookup uses exact fictional certificate SYN-CERT-MISSING.](../../assets/screenshots/short-guides/accounting-tax-review-older-certificate-2026-11-30.png)
 
-*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the missing-certificate result
 
@@ -46,7 +46,7 @@ Select **Find an older certificate** and read No eligible certificate matched th
 
 ![The native older-certificate lookup returns no eligible match and records no credit usage.](../../assets/screenshots/short-guides/accounting-tax-review-older-missing-2026-11-30.png)
 
-*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native older-certificate lookup returns no eligible match and records no credit usage.](../../assets/screenshots/short-guides/accounting-tax-review-older-missing-2026-11-30.png)
 
-*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Look up an older certificate with no eligible match: confirm the recorded outcome above before leaving the selected fictional accounting book with Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership.
+Summary — Look up an older certificate with no eligible match: confirm the recorded outcome above within the selected fictional accounting book with Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native older-certificate lookup uses exact fictional payer SYN-PAYER-MISSING.](../../assets/screenshots/short-guides/accounting-tax-review-older-payer-2026-11-30.png)
 
-*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with a current owner-recorded synthetic statutory reviewer designation; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

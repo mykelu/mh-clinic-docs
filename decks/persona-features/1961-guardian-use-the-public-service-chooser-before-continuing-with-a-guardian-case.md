@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1961` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1961` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client-access/[brand]` · **Path:** review
 
@@ -22,7 +22,7 @@ Clinic staff verified guardian authority and linked the assisted case to the chi
 
 ![Authority review recorded](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-staff-authority-reviewed-2026-12-02.png)
 
-*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the Clinic access page
 
@@ -30,7 +30,7 @@ Confirm you have the intended clinic’s public address.
 
 ![A secure place for your appointments.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-access-heading-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read Choose a service to continue
 
@@ -38,7 +38,7 @@ Review the public service options shown by this clinic.
 
 ![Choose a service to continue](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-service-chooser-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the child’s next step with the reviewing clinic
 
@@ -46,7 +46,7 @@ Use the clinic’s assisted route for identification and any access that require
 
 ![Authority review recorded](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-staff-authority-reviewed-2026-12-02.png)
 
-*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Choose a service to continue](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-service-chooser-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Authority review recorded](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-staff-authority-reviewed-2026-12-02.png)
 
-*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

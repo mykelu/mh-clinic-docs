@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1481` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1481` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ You have an unsigned appointment certificate draft. The synthetic account used f
 
 ![Review certificate issuance](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-separate-issue-control-2026-12-02.png)
 
-*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the exact saved revision
 
@@ -30,7 +30,7 @@ Open the saved certificate and select Review certificate issuance.
 
 ![Review certificate issuance](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-separate-issue-control-2026-12-02.png)
 
-*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check what happens when you sign
 
@@ -38,7 +38,7 @@ The checked account tried to sign without MFA enrolled and saw Complete MFA enro
 
 ![Complete MFA enrollment before signing.](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-signing-refused-2026-12-02.png)
 
-*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Locate Complete signing MFA
 
@@ -46,7 +46,7 @@ Clinic offers Complete signing MFA. See the separate MFA link guide for the chec
 
 ![Complete signing MFA](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-complete-signing-mfa-2026-12-02.png)
 
-*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Complete MFA enrollment before signing.](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-signing-refused-2026-12-02.png)
 
-*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Review certificate issuance](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-availability-coach-separate-issue-control-2026-12-02.png)
 
-*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic appointment certificate drafting and signing access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

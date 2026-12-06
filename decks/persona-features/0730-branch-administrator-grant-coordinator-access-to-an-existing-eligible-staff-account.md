@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/24-branch-coordinator-access.md)
 >
-> **Doc ID:** `MHD-DCK-730` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-730` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/team-access` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![The existing eligible staff account’s intended brand is selected for a coordinator grant.](../../assets/screenshots/short-guides/branch-team-access-grant-brands-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the eligible account and the intended branch
 
@@ -30,7 +30,7 @@ Choose **Grant coordinator access**, the existing fictional Synthetic coordinato
 
 ![The existing eligible staff account’s intended brand is selected for a coordinator grant.](../../assets/screenshots/short-guides/branch-team-access-grant-brands-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the exact coordinator grant
 
@@ -38,7 +38,7 @@ Select **Review coordinator change**. Check the account, company, Coordinator ro
 
 ![The reviewed coordinator grant shows its exact account, company, role, action and brand.](../../assets/screenshots/short-guides/branch-team-access-grant-review-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm, reload and inspect the retained assignment
 
@@ -46,7 +46,7 @@ Check The verified receipt matches current coordinator access. Reload and inspec
 
 ![The native client verifies the command receipt against current coordinator access.](../../assets/screenshots/short-guides/branch-team-access-grant-notice-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload the fictional account is a current coordinator for this brand, with MFA not enrolled.](../../assets/screenshots/short-guides/branch-team-access-grant-retained-card-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Grant coordinator access** to an existing eligible staff account: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — **Grant coordinator access** to an existing eligible staff account: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The existing eligible staff account’s intended brand is selected for a coordinator grant.](../../assets/screenshots/short-guides/branch-team-access-grant-brands-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

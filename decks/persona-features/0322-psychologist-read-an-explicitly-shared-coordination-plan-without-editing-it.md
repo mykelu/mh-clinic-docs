@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-322` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-322` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/shared-care-plan` · **Path:** review
 
@@ -22,7 +22,7 @@ This example uses a different professional staff account with a fictional verifi
 
 ![The selected recipient’s native shared section shows the fictional coordination goal, stages and task without editing controls.](../../assets/screenshots/short-guides/clinic-case-plan-professional-shared-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Reload after the case manager’s separate plan save
 
@@ -30,7 +30,7 @@ Open **Shared care plans** for the intended client after the case manager has sa
 
 ![The selected recipient’s native shared section shows the fictional coordination goal, stages and task without editing controls.](../../assets/screenshots/short-guides/clinic-case-plan-professional-shared-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the coordination stages and assigned task
 
@@ -38,7 +38,7 @@ Read the fictional hardship stage, return-to-work status and task marked Assigne
 
 ![The recipient’s task is marked Assigned to you with its retained status and fictional due date.](../../assets/screenshots/short-guides/clinic-case-plan-professional-task-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Recognize the read-only scope of this view
 
@@ -46,7 +46,7 @@ Review the shared section without a **Save care plan** control. The native accou
 
 ![The recipient’s task is marked Assigned to you with its retained status and fictional due date.](../../assets/screenshots/short-guides/clinic-case-plan-professional-task-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The recipient’s task is marked Assigned to you with its retained status and fictional due date.](../../assets/screenshots/short-guides/clinic-case-plan-professional-task-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The selected recipient’s native shared section shows the fictional coordination goal, stages and task without editing controls.](../../assets/screenshots/short-guides/clinic-case-plan-professional-shared-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

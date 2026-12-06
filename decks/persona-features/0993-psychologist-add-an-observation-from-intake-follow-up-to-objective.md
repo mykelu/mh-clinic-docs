@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/59-psychologist-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-993` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-993` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Psychologist account and use an assigned appointment. Selecting t
 
 ![Destination hint identifies Objective in the current appointment SOAP draft.](../../assets/screenshots/short-guides/psychologist-intake-followup-observe-destination-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intake question
 
@@ -30,7 +30,7 @@ Open the assigned appointment from **Schedule**. In **Session notes**, open **Cl
 
 ![Use this question for follow-up button in the appointment intake reference.](../../assets/screenshots/short-guides/psychologist-intake-followup-appointment-question-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Classify and enter the information
 
@@ -38,7 +38,7 @@ Choose **Professional observation** under **Information source**. Check that the
 
 ![Information source picker shows Professional observation.](../../assets/screenshots/short-guides/psychologist-intake-followup-observe-source-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Add and review Objective
 
@@ -46,7 +46,7 @@ Select **Add follow-up to SOAP draft**. Select **Review objective draft** to mov
 
 ![Add follow-up to SOAP draft is ready after a source and follow-up wording are entered.](../../assets/screenshots/short-guides/psychologist-intake-followup-insert-action-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review objective draft appears after adding the follow-up to the local draft.](../../assets/screenshots/short-guides/psychologist-intake-followup-observe-review-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add an observation from intake follow-up to **Objective**: confirm the recorded outcome above before leaving the assigned fictional client and appointment.
+Summary — Add an observation from intake follow-up to **Objective**: confirm the recorded outcome above within the assigned fictional client and appointment.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Destination hint identifies Objective in the current appointment SOAP draft.](../../assets/screenshots/short-guides/psychologist-intake-followup-observe-destination-2026-12-01.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

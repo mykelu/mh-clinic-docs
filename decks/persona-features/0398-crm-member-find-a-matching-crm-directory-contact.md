@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-398` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-398` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Find a matching CRM directory contact
 
-Use this short guide as crm member.
+Use this short guide as CRM member.
 
 This synthetic standalone workspace currently shows Member access and permits create records without the directory ownership-assignment capability. The Administrator uses one account; Manager, Member and Read-only views are successive memberships of a second synthetic account in the same training workspace. Existing records and membership changes are prerequisites rather than new illustrated access changes. Public captures minimize identifiers: inspect the actual workspace and record IDs before copying or assigning them. A directory organization is a business record, separate from a CRM workspace or Clinic brand.
 
 ![The native selected-workspace heading states this capture’s exact current CRM membership role.](../../assets/screenshots/short-guides/crm-directory-member-access-2026-11-30.png)
 
-*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter the intended contact name in Find records
 
@@ -30,7 +30,7 @@ Open Contacts and organizations in the intended workspace. Enter Synthetic membe
 
 ![The native Find records form contains the intended fictional contact name before Search.](../../assets/screenshots/short-guides/crm-directory-member-match-form-2026-11-30.png)
 
-*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Search the selected workspace
 
@@ -38,7 +38,7 @@ Select **Search**. Review the contact results for the entered query in the selec
 
 ![The native filtered Contacts results contain the intended fictional contact and available organization label.](../../assets/screenshots/short-guides/crm-directory-member-match-result-2026-11-30.png)
 
-*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the matching directory row
 
@@ -46,7 +46,7 @@ Read the matching name, fictional email and organization label when offered. Thi
 
 ![The native filtered Contacts results contain the intended fictional contact and available organization label.](../../assets/screenshots/short-guides/crm-directory-member-match-result-2026-11-30.png)
 
-*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native filtered Contacts results contain the intended fictional contact and available organization label.](../../assets/screenshots/short-guides/crm-directory-member-match-result-2026-11-30.png)
 
-*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Find a matching CRM directory contact: confirm the recorded outcome above before leaving the selected fictional standalone CRM workspace at the illustrated membership state.
+Summary — Find a matching CRM directory contact: confirm the recorded outcome above within the selected fictional standalone CRM workspace at the illustrated membership state.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-workspace heading states this capture’s exact current CRM membership role.](../../assets/screenshots/short-guides/crm-directory-member-access-2026-11-30.png)
 
-*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member after a sequential membership change capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

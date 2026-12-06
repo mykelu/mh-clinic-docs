@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/40-company-administrator-assessment-drafts.md)
 >
-> **Doc ID:** `MHD-DCK-844` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-844` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Assessment versions identifies the Company administrator setup page.](../../assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review an incomplete question-item value
 
@@ -30,7 +30,7 @@ Complete the other required original practice fields, then enter the incomplete 
 
 ![The incomplete value [ is deliberately invalid Question items JSON.](../../assets/screenshots/short-guides/company-assessment-drafts-items-invalid-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Try Save draft
 
@@ -38,7 +38,7 @@ Select **Save draft**. The form checks [JSON](../../GLOSSARY.md) syntax before s
 
 ![Save draft triggers the native JSON syntax check before an assessment submission.](../../assets/screenshots/short-guides/company-assessment-drafts-items-save-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the error and correct the JSON
 
@@ -46,7 +46,7 @@ Read **Items must be valid [JSON](../../GLOSSARY.md).** Replace the incomplete v
 
 ![Items must be valid JSON. appears without a submission or new draft.](../../assets/screenshots/short-guides/company-assessment-drafts-items-error-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The beginning of the corrected original item JSON replaces the incomplete value; editing alone does not save it.](../../assets/screenshots/short-guides/company-assessment-drafts-items-corrected-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct question-item [JSON](../../GLOSSARY.md) syntax before saving a draft: confirm the recorded outcome above before leaving your existing verified Company administrator authority for the selected brand and its original fictional inactive assessment draft.
+Summary — Correct question-item [JSON](../../GLOSSARY.md) syntax before saving a draft: confirm the recorded outcome above within your existing verified Company administrator authority for the selected brand and its original fictional inactive assessment draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assessment versions identifies the Company administrator setup page.](../../assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

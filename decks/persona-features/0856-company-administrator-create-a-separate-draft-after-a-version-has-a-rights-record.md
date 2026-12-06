@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/41-company-administrator-assessment-rights.md)
 >
-> **Doc ID:** `MHD-DCK-856` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-856` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Assessment versions identifies the administrator page for the original fictional rights-record example.](../../assets/screenshots/short-guides/company-assessment-rights-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the reviewed original version
 
@@ -30,7 +30,7 @@ Find the original v1 **Draft** with its retained rights record. Its content and 
 
 ![The original definition is v1 Draft before re-entering the same-brand, same-code definition.](../../assets/screenshots/short-guides/company-assessment-rights-clone-before-version-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Re-enter the same brand and code with revised text
 
@@ -38,7 +38,7 @@ In **Create a draft version** select the same **Brand** and **Assessment code**.
 
 ![The create form reuses demo-rights as the same assessment code for a separate post-review version.](../../assets/screenshots/short-guides/company-assessment-rights-clone-code-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and compare the new and original versions
 
@@ -46,7 +46,7 @@ Select **Save draft**. Reload and find the revised v2 **Draft** with all four re
 
 ![Save draft directly submits the re-entered same-brand, same-code definition after the original rights record.](../../assets/screenshots/short-guides/company-assessment-rights-clone-save-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The revised definition reads v2 Draft while retaining the same code, language and source-edition label; these are distinct version fields.](../../assets/screenshots/short-guides/company-assessment-rights-clone-new-version-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Create a separate draft after a version has a rights record: confirm the recorded outcome above before leaving your existing verified Company administrator authority for the selected brand and exact original fictional assessment version.
+Summary — Create a separate draft after a version has a rights record: confirm the recorded outcome above within your existing verified Company administrator authority for the selected brand and exact original fictional assessment version.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assessment versions identifies the administrator page for the original fictional rights-record example.](../../assets/screenshots/short-guides/company-assessment-rights-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

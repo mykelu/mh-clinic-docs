@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-471` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-471` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -22,7 +22,7 @@ This standalone Accounting example uses Synthetic Isolated Journal Training. **B
 
 ![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the exact journal in your approval queue
 
@@ -30,7 +30,7 @@ Check **Finance approver** access for the intended book and select **Needs my ap
 
 ![The isolated Finance approver’s current queue expands both fictional journal lines before approval.](../../assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-queue-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the reason for this journal
 
@@ -38,7 +38,7 @@ Select **Approve journal** for the intended journal. Check its book, date, memo,
 
 ![The native approval panel identifies the intended journal and prepared independent reason before saving.](../../assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-prepared-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Approve explicitly and reopen the recorded review
 
@@ -46,7 +46,7 @@ Select **Approve journal** in the review panel and read **Journal approved.** Re
 
 ![After reopening, the expanded journal retains its separate approval history and reason while remaining draft.](../../assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,22 +56,25 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening, the expanded journal retains its separate approval history and reason while remaining draft.](../../assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Approve an opening journal with isolated **Finance approver** access: confirm the recorded outcome above before leaving the selected fictional accounting book and isolated named role.
+Summary — Approve an opening journal with isolated **Finance approver** access: confirm the recorded outcome above within the selected fictional accounting book and isolated named role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
+- **Next (Accounting bookkeeper):** [Post an approved opening journal with isolated Bookkeeper access](0472-bookkeeper-post-an-approved-opening-journal-with-isolated-bookkeeper-access.md) (isolated Bookkeeper grant)
+
 ![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 
 - Confirm the selected scope and recorded outcome.
 - Use the [role guide](../../manuals/08-accounting-invoicing-and-payouts.md) for context.
+- **Next (Accounting bookkeeper):** [Post an approved opening journal with isolated Bookkeeper access](0472-bookkeeper-post-an-approved-opening-journal-with-isolated-bookkeeper-access.md) (isolated Bookkeeper grant).
 - Return to the [short deck library](../04-persona-feature-library.md) for another path.
 
 ---

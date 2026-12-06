@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-166` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-166` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/neurology-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your own assigned confirmed visit and current reviewed specialty capability.
 
 ![Neurological exam names the fictional client and neurology service.](../../assets/screenshots/short-guides/neurology-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize the partial saved draft
 
@@ -30,7 +30,7 @@ Open the shown partial neurological draft for your assigned visit. The retained 
 
 ![Neurological exam names the fictional client and neurology service.](../../assets/screenshots/short-guides/neurology-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the disabled-signing guidance
 
@@ -38,7 +38,7 @@ Inspect the disabled **Review and sign** control. The page asks you to document 
 
 ![Review and sign is disabled and the page identifies missing findings, impression, plan or dates.](../../assets/screenshots/short-guides/neurology-draft-incomplete-actions-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep draft persistence separate from signing
 
@@ -46,7 +46,7 @@ After reload, check the same unavailable signing control in this partial example
 
 ![After reload, the partial neurological chart still has Review and sign disabled.](../../assets/screenshots/short-guides/neurology-draft-actions-readback-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the partial neurological chart still has Review and sign disabled.](../../assets/screenshots/short-guides/neurology-draft-actions-readback-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Neurological exam names the fictional client and neurology service.](../../assets/screenshots/short-guides/neurology-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

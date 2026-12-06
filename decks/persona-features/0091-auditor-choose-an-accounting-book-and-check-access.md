@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-91` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-91` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within the read/export permissions granted for your book. The page and acti
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Auditor.](../../assets/screenshots/short-guides/accounting-guide-auditor-book-card-2026-11-29.png)
 
-*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended book card
 
@@ -30,7 +30,7 @@ In **Your accounting books**, compare the book name and organization. The fictio
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Auditor.](../../assets/screenshots/short-guides/accounting-guide-auditor-book-card-2026-11-29.png)
 
-*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the actual role label
 
@@ -38,7 +38,7 @@ On **Book home**, check **Your access to this book**. The captured role label is
 
 ![Your access to this book shows Auditor and a hidden Accounting member ID.](../../assets/screenshots/short-guides/accounting-guide-auditor-access-2026-11-29.png)
 
-*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the work areas for your grants
 
@@ -46,7 +46,7 @@ Auditor provides ledger reading and export access. It does not provide journal d
 
 ![Book work areas available to the captured Auditor grants in the selected fictional book.](../../assets/screenshots/short-guides/accounting-guide-auditor-navigation-2026-11-29.png)
 
-*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Your access to this book shows Auditor and a hidden Accounting member ID.](../../assets/screenshots/short-guides/accounting-guide-auditor-access-2026-11-29.png)
 
-*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Auditor.](../../assets/screenshots/short-guides/accounting-guide-auditor-book-card-2026-11-29.png)
 
-*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting auditor capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-338` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-338` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** action
 
@@ -22,7 +22,7 @@ This synthetic account has coordinator and professional staff grants; it is not 
 
 ![The native outreach workspace displays its intended appointment’s brand.](../../assets/screenshots/short-guides/clinic-outreach-request-appointment-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from the intended appointment’s outreach workspace
 
@@ -30,7 +30,7 @@ Confirm the intended appointment and its **Appointment brand**. The example star
 
 ![The native outreach workspace displays its intended appointment’s brand.](../../assets/screenshots/short-guides/clinic-outreach-request-appointment-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the follow-up type and an operational reason
 
@@ -38,7 +38,7 @@ Choose **Follow-up session** in **Request type** and enter the short fictional *
 
 ![The native Follow-up session draft contains a fictional operational reason and a separate record action.](../../assets/screenshots/short-guides/clinic-outreach-request-follow-up-prepared-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review the draft before the separate record action
 
@@ -46,7 +46,7 @@ Review the selected type, reason and separate **Record outreach request** action
 
 ![The native Follow-up session draft contains a fictional operational reason and a separate record action.](../../assets/screenshots/short-guides/clinic-outreach-request-follow-up-prepared-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native Follow-up session draft contains a fictional operational reason and a separate record action.](../../assets/screenshots/short-guides/clinic-outreach-request-follow-up-prepared-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare a fictional follow-up outreach request without recording it: confirm the recorded outcome above before leaving the intended fictional appointment and its appointment brand.
+Summary — Prepare a fictional follow-up outreach request without recording it: confirm the recorded outcome above within the intended fictional appointment and its appointment brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native outreach workspace displays its intended appointment’s brand.](../../assets/screenshots/short-guides/clinic-outreach-request-appointment-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

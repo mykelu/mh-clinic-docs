@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-282` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-282` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Submit a fictional referral and verify its retained Requested state
 
-Use this short guide as hmo scheduler.
+Use this short guide as [HMO](../../GLOSSARY.md) scheduler.
 
 This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses one assigned synthetic contract and request-guide@example.test. Pasting or applying fields does not submit a request. **Requested** is distinct from **Confirmed**; scheduling preferences do not reserve a time. The separate missing-link example does not open or confirm a statement.
 
 ![The native program selector identifies the assigned fictional payer and branch before request preparation.](../../assets/screenshots/short-guides/clinic-hmo-request-program-context-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the assigned program and completed fictional fields
 
@@ -30,7 +30,7 @@ Check the intended assigned **[HMO](../../GLOSSARY.md) program**, fictional pati
 
 ![The assigned fictional request fields and complete requested date and time are ready for a separate submit action.](../../assets/screenshots/short-guides/clinic-hmo-request-ready-fields-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Submit once and read the recorded-request receipt
 
@@ -38,7 +38,7 @@ Select **Submit consultation request** once. Read the native recorded-request re
 
 ![The native receipt records the fictional request and states that this action does not send invitations.](../../assets/screenshots/short-guides/clinic-hmo-request-submit-receipt-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload the board and distinguish Requested from Confirmed
 
@@ -46,7 +46,7 @@ Reload the workspace and find Synthetic Request Guide on the board. Its retained
 
 ![After reload, the same fictional request remains Requested with no scheduled appointment.](../../assets/screenshots/short-guides/clinic-hmo-request-reload-row-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the same fictional request remains Requested with no scheduled appointment.](../../assets/screenshots/short-guides/clinic-hmo-request-reload-row-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Submit a fictional referral and verify its retained **Requested** state: confirm the recorded outcome above before leaving one explicitly assigned active synthetic [HMO](../../GLOSSARY.md) contract and a fictional request.
+Summary — Submit a fictional referral and verify its retained **Requested** state: confirm the recorded outcome above within one explicitly assigned active synthetic [HMO](../../GLOSSARY.md) contract and a fictional request.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native program selector identifies the assigned fictional payer and branch before request preparation.](../../assets/screenshots/short-guides/clinic-hmo-request-program-context-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/25-company-brand-profiles.md)
 >
-> **Doc ID:** `MHD-DCK-735` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-735` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Edit profile opens the intended fictional branch public identity.](../../assets/screenshots/short-guides/company-brand-profiles-save-name-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended branch profile editor
 
@@ -30,7 +30,7 @@ Find the intended fictional branch under **Brand portal profiles** and select **
 
 ![Edit profile opens the intended fictional branch public identity.](../../assets/screenshots/short-guides/company-brand-profiles-save-name-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Fill the public identity and required change reason
 
@@ -38,7 +38,7 @@ Enter a fictional **Public name**, optional Public address, Contact phone and Pu
 
 ![The public name and optional contact fields contain fictional training values.](../../assets/screenshots/short-guides/company-brand-profiles-save-fields-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save directly and check retained identity and history
 
@@ -46,7 +46,7 @@ Select **Save profile**. This form submits directly, without a separate confirma
 
 ![The native client shows Brand portal profile saved after verifying the save receipt.](../../assets/screenshots/short-guides/company-brand-profiles-save-notice-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload the card retains the fictional name, address, training contact and example.test email.](../../assets/screenshots/short-guides/company-brand-profiles-save-retained-card-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a brand public name and fictional contact fields: confirm the recorded outcome above before leaving your existing company-wide administrator grant; this example edits only the intended fictional brand without reducing the grant.
+Summary — Save a brand public name and fictional contact fields: confirm the recorded outcome above within your existing company-wide administrator grant; this example edits only the intended fictional brand without reducing the grant.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Edit profile opens the intended fictional branch public identity.](../../assets/screenshots/short-guides/company-brand-profiles-save-name-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

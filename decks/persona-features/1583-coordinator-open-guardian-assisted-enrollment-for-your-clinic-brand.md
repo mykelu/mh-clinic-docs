@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1583` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1583` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/guardian-enrollment` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as the Front desk coordinator for the selected clinic brand.
 
 ![Guardian-assisted enrollment](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-portal-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the enrollment workspace
 
@@ -30,7 +30,7 @@ In Clients, choose **Guardian-assisted enrollment**.
 
 ![Guardian-assisted enrollment](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-portal-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the selected brand
 
@@ -38,7 +38,7 @@ On **Guardian-assisted enrollment**, confirm the clinic brand before opening a c
 
 ![Guardian-assisted enrollment](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-enrollment-title-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Enrollment cases
 
@@ -46,7 +46,7 @@ Use Enrollment cases to review the current queue for the selected brand.
 
 ![Enrollment cases](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-case-queue-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Enrollment cases](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-case-queue-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Guardian-assisted enrollment](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-portal-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1501` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1501` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-calendar-import` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as Company administrator and have selected the institutional b
 
 ![Review a calendar file](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-review-file-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the calendar file
 
@@ -30,7 +30,7 @@ Under Review a calendar file, add your .ics file and review its appointment refe
 
 ![Review a calendar file](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-review-file-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the validation message
 
@@ -38,7 +38,7 @@ After Preview calendar, the checked example said Enter a valid Clinic appointmen
 
 ![Enter a valid Clinic appointment reference for event 1.](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-invalid-reference-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Correct the reference and preview again
 
@@ -46,7 +46,7 @@ Use the correct Clinic appointment reference for the indicated event, then selec
 
 ![Preview calendar](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-action-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Calendar preview](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-heading-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Review a calendar file](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-review-file-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

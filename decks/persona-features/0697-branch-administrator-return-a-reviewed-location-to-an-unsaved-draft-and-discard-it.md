@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/18-branch-locations.md)
 >
-> **Doc ID:** `MHD-DCK-697` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-697` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/locations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![A fictional non-online location name/code, Asia/Manila time zone, active status and reason are entered as an unsent draft.](../../assets/screenshots/short-guides/branch-locations-core-draft-filled-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter a fictional physical-location draft
 
@@ -30,7 +30,7 @@ Select **Add location** on the intended branch. Enter a fictional **Location nam
 
 ![A fictional non-online location name/code, Asia/Manila time zone, active status and reason are entered as an unsent draft.](../../assets/screenshots/short-guides/branch-locations-core-draft-filled-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review and choose Back to draft
 
@@ -38,7 +38,7 @@ Select **Review location change** and check the target branch, code/use, time zo
 
 ![Back to draft is the offered native action for returning to the editor without saving.](../../assets/screenshots/short-guides/branch-locations-core-draft-back-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check retained fields and discard if intended
 
@@ -46,7 +46,7 @@ Check that the entered name, code, time zone and reason remain. If you intend to
 
 ![The entered location name, code, time zone and reason remain after Back to draft.](../../assets/screenshots/short-guides/branch-locations-core-draft-returned-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the observed confirmed discard/reload, the original default Online definition remains.](../../assets/screenshots/short-guides/branch-locations-core-draft-discard-retained-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Return a reviewed location to an unsaved draft and discard it: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — Return a reviewed location to an unsaved draft and discard it: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![A fictional non-online location name/code, Asia/Manila time zone, active status and reason are entered as an unsent draft.](../../assets/screenshots/short-guides/branch-locations-core-draft-filled-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

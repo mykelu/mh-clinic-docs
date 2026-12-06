@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-424` · **Type:** Explanation · **Audience:** CRM manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-424` · **Type:** Explanation · **Audience:** CRM manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Recognize unavailable retention recording as a CRM Manager
 
-Use this short guide as crm manager.
+Use this short guide as [CRM](../../GLOSSARY.md) manager.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) workspace shows Manager access in Synthetic [CRM](../../GLOSSARY.md) Contact Data Training. One Administrator sets up the workspace and access; the same peer account is used successively as Manager, Member and Read-only. Those workspace and membership actions are prerequisites. All names, email addresses and comma-separated values ([CSV](../../GLOSSARY.md)) rows are fictional. Public identifiers are minimized: check the actual workspace and records rather than copying a hidden placeholder. These examples do not carry out retention disposition or send external messages.
 
 ![The native heading identifies the selected fictional contact-data training workspace.](../../assets/screenshots/short-guides/crm-contact-data-manager-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the current Manager workspace role
 
@@ -30,7 +30,7 @@ Open the intended workspace and check Your access · Manager. The fictional cont
 
 ![The native workspace access label states the exact current CRM membership before checking its controls.](../../assets/screenshots/short-guides/crm-contact-data-manager-access-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the absent retention controls
 
@@ -38,7 +38,7 @@ Inspect **Contact data controls**. This view has no **Retention requests**, **Re
 
 ![The native Manager contact-data panel retains import and CSV-download controls without retention recording.](../../assets/screenshots/short-guides/crm-contact-data-manager-boundary-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep the retained contact and access request separate
 
@@ -46,7 +46,7 @@ The existing Synthetic imported contact remains active with its recorded email a
 
 ![After reopening, the native exact retained contact remains active with its recorded email and minimized owner.](../../assets/screenshots/short-guides/crm-contact-data-manager-merge-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening, the native exact retained contact remains active with its recorded email and minimized owner.](../../assets/screenshots/short-guides/crm-contact-data-manager-merge-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native heading identifies the selected fictional contact-data training workspace.](../../assets/screenshots/short-guides/crm-contact-data-manager-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Manager state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

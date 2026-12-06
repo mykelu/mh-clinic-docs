@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/39-company-administrator-read-audit.md)
 >
-> **Doc ID:** `MHD-DCK-839` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-839` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/audit` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing **Company** administrator account with verified multi-factor a
 
 ![Staff read-access audit is the Company administrator viewer for covered read metadata.](../../assets/screenshots/short-guides/company-read-audit-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the native older-page link
 
@@ -30,7 +30,7 @@ From the prepared 50-entry page select **Older entries →**. This keeps the sel
 
 ![The native Older entries link opens the earlier page for the same company.](../../assets/screenshots/short-guides/company-read-audit-older-link-2026-12-01.png)
 
-*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the older covered metadata
 
@@ -38,7 +38,7 @@ Read the older **admin staff access** example. The actor and scope still belong 
 
 ![The covered directory read is labeled admin staff access in the native Read type column.](../../assets/screenshots/short-guides/company-read-audit-older-source-kind-2026-12-01.png)
 
-*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the same company and reload the bounded page
 
@@ -46,7 +46,7 @@ Check the company **Scope**, then use your browser’s Reload on the current old
 
 ![The covered directory read’s Scope names the same selected company.](../../assets/screenshots/short-guides/company-read-audit-older-source-scope-2026-12-01.png)
 
-*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reloading the same older page retains 15 shown and exactly the same earlier record identities and visible values.](../../assets/screenshots/short-guides/company-read-audit-older-refresh-count-2026-12-01.png)
 
-*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Staff read-access audit is the Company administrator viewer for covered read metadata.](../../assets/screenshots/short-guides/company-read-audit-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing covered synthetic read metadata and audit pagination, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/51-company-administrator-membership-draft-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-942` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-942` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/self-pay-plans` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Return to editing closes the annual review without selecting Confirm save.](../../assets/screenshots/short-guides/company-membership-details-return-control-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select Return to editing
 
@@ -30,7 +30,7 @@ On the unsent annual membership review select **Return to editing** instead of *
 
 ![Return to editing closes the annual review without selecting Confirm save.](../../assets/screenshots/short-guides/company-membership-details-return-control-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the retained cadence and discount
 
@@ -38,7 +38,7 @@ Check **Billing cadence** remains **Annual** and **Discount percentage** remains
 
 ![Annual remains selected after returning from the native unsent review.](../../assets/screenshots/short-guides/company-membership-details-return-cadence-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the retained access choices
 
@@ -46,7 +46,7 @@ Check **No helpline access** and the unchecked **Include learning hub access** c
 
 ![The learning checkbox remains unchecked after returning from the annual review.](../../assets/screenshots/short-guides/company-membership-details-return-learning-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review plan is available again for the retained unsent annual draft; no plan was saved.](../../assets/screenshots/short-guides/company-membership-details-return-review-required-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Return from an annual membership review to the retained unsent draft: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand’s unsent membership draft.
+Summary — Return from an annual membership review to the retained unsent draft: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand’s unsent membership draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Return to editing closes the annual review without selecting Confirm save.](../../assets/screenshots/short-guides/company-membership-details-return-control-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

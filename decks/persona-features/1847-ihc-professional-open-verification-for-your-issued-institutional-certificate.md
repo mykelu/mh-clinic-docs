@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1847` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1847` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/verification` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked institutional counselor issued this exact institutional certificate 
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-print-action-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the exact issued institutional certificate
 
@@ -30,7 +30,7 @@ From Clinical history, open the issued print view for the intended record.
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-print-action-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Certificate verification
 
@@ -38,7 +38,7 @@ Use the verification link for the exact certificate that you issued.
 
 ![Certificate verification](../../assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verification-entry-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the request workspace
 
@@ -46,7 +46,7 @@ Confirm that **Certificate verification** is open for the intended record before
 
 ![Certificate verification](../../assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verification-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Request client permission](../../assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-verification-request-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/counselor-coach-certificate-outcomes-ihc-professional-print-action-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

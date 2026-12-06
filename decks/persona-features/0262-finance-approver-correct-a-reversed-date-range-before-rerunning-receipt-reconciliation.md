@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-262` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-262` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. This example manually stages five ev
 
 ![The access card identifies the actual preparation, review or combined review/export grants used for this case.](../../assets/screenshots/short-guides/accounting-receipt-period-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter an end date earlier than the start date
 
@@ -30,7 +30,7 @@ In **Reconcile Crew receipts by period**, set **Receipt period from** to the fic
 
 ![The intentionally reversed range has its end date before its start date.](../../assets/screenshots/short-guides/accounting-receipt-period-invalid-form-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the broad native validation message
 
@@ -38,7 +38,7 @@ Run the comparison. Read Check the submitted fields, current status, and review 
 
 ![The rejected reversed range produces the broad native submitted-fields, status and review-requirements message.](../../assets/screenshots/short-guides/accounting-receipt-period-invalid-message-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Correct the range and rerun the comparison
 
@@ -46,7 +46,7 @@ Set both fields to the intended fictional event date and run the comparison agai
 
 ![After correcting the dates and rerunning, the report returns the intended current-state groups.](../../assets/screenshots/short-guides/accounting-receipt-period-recovered-report-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After correcting the dates and rerunning, the report returns the intended current-state groups.](../../assets/screenshots/short-guides/accounting-receipt-period-recovered-report-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct a reversed date range before rerunning receipt reconciliation: confirm the recorded outcome above before leaving the selected fictional book, event-date range and captured grants.
+Summary — Correct a reversed date range before rerunning receipt reconciliation: confirm the recorded outcome above within the selected fictional book, event-date range and captured grants.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The access card identifies the actual preparation, review or combined review/export grants used for this case.](../../assets/screenshots/short-guides/accounting-receipt-period-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

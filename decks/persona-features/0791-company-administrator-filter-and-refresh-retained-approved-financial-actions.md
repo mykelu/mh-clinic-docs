@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/33-company-cancellation-cases.md)
 >
-> **Doc ID:** `MHD-DCK-791` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-791` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/cancellation-refunds` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read All approved actions
 
@@ -30,7 +30,7 @@ In **Approved actions and manual execution tracking**, choose **All approved act
 
 ![All approved actions shows both retained approved cases in this fixture.](../../assets/screenshots/short-guides/company-cancellation-cases-filters-all-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Filter the retained reconciliation state
 
@@ -38,7 +38,7 @@ Choose **Manually reconciled** to show the single reconciled case. **Awaiting re
 
 ![Manually reconciled filters the visible list to the single reconciled case.](../../assets/screenshots/short-guides/company-cancellation-cases-filters-reconciled-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Refresh tracking and check the counts
 
@@ -46,7 +46,7 @@ Select **Refresh tracking**, then return to **All approved actions**. Both retai
 
 ![Refresh tracking reads current retained cases without submitting a financial command.](../../assets/screenshots/short-guides/company-cancellation-cases-filters-refresh-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The heading counts two total approved cases, rather than the number visible under each filter.](../../assets/screenshots/short-guides/company-cancellation-cases-filters-retained-count-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

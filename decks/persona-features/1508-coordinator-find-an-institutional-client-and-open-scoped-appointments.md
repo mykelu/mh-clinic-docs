@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1508` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1508` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/ihc` · **Path:** action
 
@@ -22,7 +22,7 @@ You are signed in as a Front desk coordinator for the institutional brand you ma
 
 ![Find client](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-client-find-action-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the client in the selected brand
 
@@ -30,7 +30,7 @@ Enter the client name, mobile or email and select Find client.
 
 ![Find client](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-client-find-action-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open appointments for the matching client
 
@@ -38,7 +38,7 @@ Use Open appointments for the intended client in the selected brand.
 
 ![Open appointments for Synthetic ADB client 7384e22a](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-open-exact-appointments-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the Appointments workspace
 
@@ -46,7 +46,7 @@ Confirm you arrived at Appointments with the matching client and institutional b
 
 ![Appointments](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-filtered-appointment-page-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Appointments](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-filtered-appointment-page-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Find an institutional client and open scoped appointments: confirm the recorded outcome above before leaving your assigned brand and the selected client.
+Summary — Find an institutional client and open scoped appointments: confirm the recorded outcome above within your assigned brand and the selected client.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Find client](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-client-find-action-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

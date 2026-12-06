@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1347` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1347` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an authorized assigned client. In the synthetic example, the same client rec
 
 ![Episode #2 · awaiting review](../../assets/screenshots/short-guides/professional-history-follow-up-participation-psychotherapist-reloaded-2026-12-02.png)
 
-*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the tracking action
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Episode #2 · awaiting review](../../assets/screenshots/short-guides/professional-history-follow-up-participation-psychotherapist-reloaded-2026-12-02.png)
 
-*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a professional concern from **Clinical history**: confirm the recorded outcome above before leaving your assigned client and verified psychotherapy capabilities.
+Summary — Record a professional concern from **Clinical history**: confirm the recorded outcome above within your assigned client and verified psychotherapy capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Episode #2 · awaiting review](../../assets/screenshots/short-guides/professional-history-follow-up-participation-psychotherapist-reloaded-2026-12-02.png)
 
-*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

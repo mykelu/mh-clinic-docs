@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1604` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1604` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in to the exact specialty account for a confirmed fictional coupl
 
 ![My schedule](../../assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-my-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Return to My schedule
 
@@ -30,7 +30,7 @@ Open **My schedule** and find the clinic-confirmed appointment for you.
 
 ![My schedule](../../assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-my-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the exact appointment
 
@@ -38,7 +38,7 @@ Use the clinic’s approved route for the participant record. The confirmed appo
 
 ![Confirmed](../../assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-assigned-confirmed-visit-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Recognize the unavailable addenda page
 
@@ -46,7 +46,7 @@ Use the clinic’s approved route for the participant record. The confirmed appo
 
 ![This page isn’t available](../../assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-participant-addenda-unavailable-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-participant-addenda-unavailable-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule](../../assets/screenshots/short-guides/group-chart-care-and-signing-lifestyle-medicine-physician-my-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

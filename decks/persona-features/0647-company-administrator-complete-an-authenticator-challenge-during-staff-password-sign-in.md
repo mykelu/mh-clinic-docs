@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-647` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-647` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Company administrator has already completed multi-factor authenti
 
 ![Verify your sign-in identifies the inline second-factor challenge on the staff sign-in page.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-heading-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize the inline sign-in challenge
 
@@ -30,7 +30,7 @@ Use the permitted email and password sign-in method for your already enrolled ac
 
 ![Verification method selects Authenticator code for the inline password sign-in challenge.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-method-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the authenticator method and enter your code
 
@@ -38,7 +38,7 @@ In **Verification method**, select **Authenticator code**. Enter the current cod
 
 ![The native Verify your sign-in form shows Authenticator code, Verify code and the separate Restart sign-in control. No entered code is captured.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-code-form-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify the code and check your workspace
 
@@ -46,7 +46,7 @@ Select **Verify code**. Check that **Your workspace** opens and **Your active ro
 
 ![Your workspace opens after accepted inline authenticator verification and remains available after reload.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-workspace-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Your workspace opens after accepted inline authenticator verification and remains available after reload.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-workspace-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Complete an authenticator challenge during staff password sign-in: confirm the recorded outcome above before leaving your existing company-wide Company administrator account.
+Summary — Complete an authenticator challenge during staff password sign-in: confirm the recorded outcome above within your existing company-wide Company administrator account.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Verify your sign-in identifies the inline second-factor challenge on the staff sign-in page.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-verify-heading-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/46-counselor-coach-assessment-workspaces.md)
 >
-> **Doc ID:** `MHD-DCK-893` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-893` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ The fictional account has one same-brand professional grant and only a verified 
 
 ![Reviews and drafts identifies the native assessment workspace for the separately checked account.](../../assets/screenshots/short-guides/assessment-empty-workspaces-counselor-entry-2026-12-01.png)
 
-*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open your assigned review workspace
 
@@ -30,7 +30,7 @@ Use your existing assigned Counselor account and complete its required sign-in c
 
 ![Reviews and drafts identifies the native assessment workspace for the separately checked account.](../../assets/screenshots/short-guides/assessment-empty-workspaces-counselor-entry-2026-12-01.png)
 
-*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the draft-review empty state
 
@@ -38,7 +38,7 @@ Under **Draft assessment reviews** read **No draft assessment versions need your
 
 ![No draft assessment versions need your review is the native empty-state message; it does not prove no original drafts exist elsewhere.](../../assets/screenshots/short-guides/assessment-empty-workspaces-counselor-draft-empty-2026-12-01.png)
 
-*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Distinguish progress and assigned-response empty states
 
@@ -46,7 +46,7 @@ Read **Comparable assessment progress** and its No approved scoring results are 
 
 ![No approved scoring results are available for your assigned clients is the native progress empty state, not a zero score or a clinical finding.](../../assets/screenshots/short-guides/assessment-empty-workspaces-counselor-progress-empty-2026-12-01.png)
 
-*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload No assessment responses are waiting for your review remains visible, matching fresh current-account reads without a business submission.](../../assets/screenshots/short-guides/assessment-empty-workspaces-counselor-response-empty-2026-12-01.png)
 
-*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reviews and drafts identifies the native assessment workspace for the separately checked account.](../../assets/screenshots/short-guides/assessment-empty-workspaces-counselor-entry-2026-12-01.png)
 
-*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor reviewing an empty assessment workspace, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1614` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1614` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Front desk coordinator for the selected clinic brand.
 
 ![Your workspace](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-home-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Your workspace
 
@@ -30,7 +30,7 @@ Start at Your workspace after signing in as the coordinator.
 
 ![Your workspace](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-home-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check your authorized scope
 
@@ -38,7 +38,7 @@ Review Your authorized scope before opening work for a brand.
 
 ![YOUR AUTHORIZED SCOPE](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-home-extra-3-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read Needs your attention
 
@@ -46,7 +46,7 @@ Use **Needs your attention** to find work for the authorized brand.
 
 ![Needs your attention](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-home-extra-4-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Counts are derived from current appointment and inquiry status. Work stays within your authorized brand access.](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-home-extra-5-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Your workspace](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-home-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

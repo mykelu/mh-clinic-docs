@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1737` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1737` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/evaluations/scorebook` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked lead psychologist had the assigned case and a verified session.
 
 ![Psychometric scorebook](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the assigned Psychometric scorebook
 
@@ -30,7 +30,7 @@ Select the intended approved edition in the exact case.
 
 ![Psychometric scorebook](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select an index or subscale and enter the reviewed score
 
@@ -38,7 +38,7 @@ Use the field available for the authorized metric. The checked index accepted a 
 
 ![Record an index or subscale](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-entry-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Record scores
 
@@ -46,7 +46,7 @@ Verify the reviewed metric under **Recorded results** for the same case.
 
 ![Record scores](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-save-score-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Recorded results](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-saved-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a reviewed standard score as the lead psychologist: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — Record a reviewed standard score as the lead psychologist: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Psychometric scorebook](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-scorebook-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

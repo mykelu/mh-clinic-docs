@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-568` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-568` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has Finance administrator only in the original book; no ownership the
 
 ![The native original-book account has only Finance administrator access and no ownership before separate organization creation.](../../assets/screenshots/short-guides/accounting-root-readers-administrator-access-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the original book’s Finance administrator grant
 
@@ -30,7 +30,7 @@ Check Finance administrator only in **Your access to this book**, without owners
 
 ![The native original-book account has only Finance administrator access and no ownership before separate organization creation.](../../assets/screenshots/short-guides/accounting-root-readers-administrator-access-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the separate fictional organization and book
 
@@ -38,7 +38,7 @@ In **Set up an organization**, enter **Organization name** Synthetic Separate Or
 
 ![The native standalone form is prepared with Synthetic Separate Organization and Synthetic Separate Book, before creation.](../../assets/screenshots/short-guides/accounting-root-readers-organization-prepared-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Create the book and check its new owner scope
 
@@ -46,7 +46,7 @@ Read Organization and first book created. Open Synthetic Separate Book and check
 
 ![In the newly created book, the same account now has Organization owner access. This is a different book and organization from its original Finance administrator grant.](../../assets/screenshots/short-guides/accounting-root-readers-new-book-owner-access-2026-11-30.png)
 
-*Synthetic Same standalone Accounting account acting as Organization owner in the newly created separate organization and book; original-book Finance administrator grant unchanged capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Same standalone Accounting account acting as Organization owner in the newly created separate organization and book; original-book Finance administrator grant unchanged capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![In the newly created book, the same account now has Organization owner access. This is a different book and organization from its original Finance administrator grant.](../../assets/screenshots/short-guides/accounting-root-readers-new-book-owner-access-2026-11-30.png)
 
-*Synthetic Same standalone Accounting account acting as Organization owner in the newly created separate organization and book; original-book Finance administrator grant unchanged capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Same standalone Accounting account acting as Organization owner in the newly created separate organization and book; original-book Finance administrator grant unchanged capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Create a separate organization from a Finance administrator account: confirm the recorded outcome above before leaving the selected fictional accounting book with Finance administrator only in the original book; no ownership there.
+Summary — Create a separate organization from a Finance administrator account: confirm the recorded outcome above within the selected fictional accounting book with Finance administrator only in the original book; no ownership there.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native original-book account has only Finance administrator access and no ownership before separate organization creation.](../../assets/screenshots/short-guides/accounting-root-readers-administrator-access-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

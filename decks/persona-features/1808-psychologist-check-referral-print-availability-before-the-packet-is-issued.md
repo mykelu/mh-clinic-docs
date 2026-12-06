@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1808` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1808` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/referrals/[referralId]/print` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked professional authored the referral for the selected appointment.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/referral-consent-and-print-psychologist-before-issue-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read This page isn’t available if the print link opened early
 
@@ -30,7 +30,7 @@ The checked saved draft could be reviewed in the appointment. It did not open a 
 
 ![This page isn’t available](../../assets/screenshots/short-guides/referral-consent-and-print-psychologist-before-issue-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find Open printable issued packet after the separate issue action
 
@@ -38,7 +38,7 @@ Return to the selected referral after the clinic issues the reviewed revision. C
 
 ![Open printable issued packet](../../assets/screenshots/short-guides/referral-consent-and-print-psychologist-open-issued-packet-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check Continuity of care referral
 
@@ -46,7 +46,7 @@ The printable view opens only after the exact consented referral revision was is
 
 ![Continuity of care referral](../../assets/screenshots/short-guides/referral-consent-and-print-psychologist-issued-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/referral-consent-and-print-psychologist-before-issue-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![This page isn’t available](../../assets/screenshots/short-guides/referral-consent-and-print-psychologist-before-issue-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

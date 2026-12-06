@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/41-company-administrator-assessment-rights.md)
 >
-> **Doc ID:** `MHD-DCK-853` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-853` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Assessment versions identifies the administrator page for the original fictional rights-record example.](../../assets/screenshots/short-guides/company-assessment-rights-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the blank-looking reference
 
@@ -30,7 +30,7 @@ On the intended v1 **Draft** enter five spaces in **Terms or permission referenc
 
 ![The reference looks blank because the checked input contains five spaces; the picture alone does not prove the space count.](../../assets/screenshots/short-guides/company-assessment-rights-reference-blank-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the required confirmation and submit
 
@@ -38,7 +38,7 @@ Enter **APPROVE RIGHTS** and select **Record rights approval**. The exact confir
 
 ![The whitespace-reference attempt uses the correct APPROVE RIGHTS confirmation.](../../assets/screenshots/short-guides/company-assessment-rights-reference-confirmation-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the error and retain the existing draft
 
@@ -46,7 +46,7 @@ Read **Required assessment fields or approval evidence are invalid.** Reload and
 
 ![The generic required-fields-or-evidence error appears for the checked whitespace-only reference.](../../assets/screenshots/short-guides/company-assessment-rights-reference-error-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Demo original only is the fictional reference entered for this original nonclinical practice version.](../../assets/screenshots/short-guides/company-assessment-rights-record-reference-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Replace a whitespace-only source-rights reference: confirm the recorded outcome above before leaving your existing verified Company administrator authority for the selected brand and exact original fictional assessment version.
+Summary — Replace a whitespace-only source-rights reference: confirm the recorded outcome above within your existing verified Company administrator authority for the selected brand and exact original fictional assessment version.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assessment versions identifies the administrator page for the original fictional rights-record example.](../../assets/screenshots/short-guides/company-assessment-rights-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

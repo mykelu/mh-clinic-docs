@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-56` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-56` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/appointments` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your assigned brand and the selected client. The page and action mus
 
 ![Fictional staff-booked appointment at 9 AM, pending confirmation with Confirm and Reschedule controls.](../../assets/screenshots/short-guides/clinic-staff-scheduled-booking-pending-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended appointment
 
@@ -30,7 +30,7 @@ Open the intended appointment card and check the current client, service, date a
 
 ![Fictional staff-booked appointment at 9 AM, pending confirmation with Confirm and Reschedule controls.](../../assets/screenshots/short-guides/clinic-staff-scheduled-booking-pending-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the replacement time
 
@@ -38,7 +38,7 @@ Enter the permitted replacement time. Check the displayed appointment and time-z
 
 ![First move: current 9 AM appointment with proposed 10 AM replacement and Save new time.](../../assets/screenshots/short-guides/journey-staff-reschedule-form-1-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the moved receipt
 
@@ -46,7 +46,7 @@ Select **Save new time** once and wait for the moved notice. Read the new saved 
 
 ![Saved move receipt says the appointment is pending staff confirmation again and the former time is available.](../../assets/screenshots/short-guides/journey-staff-reschedule-receipt-1-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved move receipt says the appointment is pending staff confirmation again and the former time is available.](../../assets/screenshots/short-guides/journey-staff-reschedule-receipt-1-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Move an appointment back to pending confirmation: confirm the recorded outcome above before leaving your assigned brand and the selected client.
+Summary — Move an appointment back to pending confirmation: confirm the recorded outcome above within your assigned brand and the selected client.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Fictional staff-booked appointment at 9 AM, pending confirmation with Confirm and Reschedule controls.](../../assets/screenshots/short-guides/clinic-staff-scheduled-booking-pending-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

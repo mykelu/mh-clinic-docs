@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1969` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1969` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked appointment was an exact institutional no-charge case. The test did 
 
 ![Consultations to attest](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-encounter-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Consultations to attest and confirm the program
 
@@ -30,7 +30,7 @@ Identify the exact visit and confirm whether it is in-house or covered by a spon
 
 ![Consultations to attest](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-encounter-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the confirmed in-house visit in IHC Today
 
@@ -38,7 +38,7 @@ The checked no-charge visit used the institutional calendar and notes route.
 
 ![IHC Today](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-ihc-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Send an actual sponsored benefit decision to the approved staff workflow
 
@@ -46,7 +46,7 @@ If a sponsor decision is needed, check the case with the clinic team that handle
 
 ![Open session notes](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-open-session-notes-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![IHC Today](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-ihc-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Consultations to attest](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-ihc-professional-encounter-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-219` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-219` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/subledgers` · **Path:** review
 
@@ -22,7 +22,7 @@ Use fictional records and reviewed posted evidence. This sequence allocates a cr
 
 ![The selected-book access card shows the actual grants for these fictional examples.](../../assets/screenshots/short-guides/accounting-settlement-operator-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the current credit-only document history
 
@@ -30,7 +30,7 @@ Open QA-SALE-HANDOFF after the fictional PHP 2.00 credit. Its open balance is PH
 
 ![After rejection, the retained history still contains only the earlier PHP 2.00 credit.](../../assets/screenshots/short-guides/accounting-settlement-refund-no-cash-history-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Attempt the fictional refund against posted evidence
 
@@ -38,7 +38,7 @@ Choose **Refund a prior settlement**. The fictional attempt enters 100 in **Amou
 
 ![The attempted PHP 1.00 refund uses posted refund evidence before any cash settlement has been allocated to this document.](../../assets/screenshots/short-guides/accounting-settlement-refund-no-cash-form-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the rejection and inspect the unchanged record
 
@@ -46,7 +46,7 @@ Select **Allocate settlement** and read **Check the posted control line, date an
 
 ![The native form gives the broad posted-control-line/date/remaining-balance validation message for this no-cash refund attempt.](../../assets/screenshots/short-guides/accounting-settlement-refund-no-cash-feedback-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the rejected refund and reload, the receivable remains open at PHP 15.00.](../../assets/screenshots/short-guides/accounting-settlement-refund-no-cash-readback-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The selected-book access card shows the actual grants for these fictional examples.](../../assets/screenshots/short-guides/accounting-settlement-operator-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

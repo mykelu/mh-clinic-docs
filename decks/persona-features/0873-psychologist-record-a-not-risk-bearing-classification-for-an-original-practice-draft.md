@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/43-psychologist-assessment-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-873` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-873` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing assigned Psychologist account and complete its required sign-i
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the original version and proposed classification
 
@@ -30,7 +30,7 @@ Find Demo review form v1 and its Proposed risk classification. The proposal is n
 
 ![Demo review form v1 is the intended original version for the not-risk-bearing safety-choice exercise.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-safety-no-version-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the final practice classification and prepare evidence
 
@@ -38,7 +38,7 @@ In **Safety workflow review** choose **Not risk-bearing after review**. Enter De
 
 ![Not risk-bearing after review is explicitly selected in the native Safety classification field.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-safety-no-choice-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Record and check the retained classification
 
@@ -46,7 +46,7 @@ Select **Record safety approval**. Read the safety review recorded notice, then 
 
 ![Record safety approval directly submits the selected not-risk-bearing classification and fictional reference.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-safety-no-submit-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native safety review recorded notice is immediate feedback; the retained false choice is checked independently after reload.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-safety-no-notice-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a not-risk-bearing classification for an original practice draft: confirm the recorded outcome above before leaving your existing same-brand professional access and verified Psychologist qualification for an independently authored original draft.
+Summary — Record a not-risk-bearing classification for an original practice draft: confirm the recorded outcome above within your existing same-brand professional access and verified Psychologist qualification for an independently authored original draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

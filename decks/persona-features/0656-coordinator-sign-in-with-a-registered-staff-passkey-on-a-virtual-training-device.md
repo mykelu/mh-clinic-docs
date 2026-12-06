@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-656` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-656` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Front desk coordinator has only its existing staff grant and alre
 
 ![Sign in with a passkey is the actual web control for the registered virtual training credential; no real device chooser is pictured.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-button-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the offered staff passkey sign-in control
 
@@ -30,7 +30,7 @@ Open **Staff sign-in** in a fresh signed-out browser state with your own registe
 
 ![Sign in with a passkey is the actual web control for the registered virtual training credential; no real device chooser is pictured.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-button-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select passkey sign-in for your registered training credential
 
@@ -38,7 +38,7 @@ Select **Sign in with a passkey** and complete your own device’s requested ver
 
 ![Sign in with a passkey is the actual web control for the registered virtual training credential; no real device chooser is pictured.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-button-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the verified workspace after reload
 
@@ -46,7 +46,7 @@ Check that **Your workspace** opens and **Your active roles** still shows Coordi
 
 ![Your workspace opens after accepted native passkey sign-in by the intended training account.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-workspace-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Your workspace opens after accepted native passkey sign-in by the intended training account.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-workspace-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Sign in with a registered staff passkey on a virtual training device: confirm the recorded outcome above before leaving your existing Coordinator account for its assigned brand.
+Summary — Sign in with a registered staff passkey on a virtual training device: confirm the recorded outcome above within your existing Coordinator account for its assigned brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Sign in with a passkey is the actual web control for the registered virtual training credential; no real device chooser is pictured.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-signin-button-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

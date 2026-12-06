@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-541` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-541` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only the Finance approver book grant and a current owner-recorded
 
 ![After a separate owner designation, the native Finance approver selects the other author’s edition for accountant signoff.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-selected-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the independently reviewed contribution edition
 
@@ -30,7 +30,7 @@ The owner has separately recorded a synthetic qualification reference and design
 
 ![After a separate owner designation, the native Finance approver selects the other author’s edition for accountant signoff.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-selected-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the designated reviewer’s synthetic signoff evidence
 
@@ -38,7 +38,7 @@ Enter Synthetic designated accountant signoff in **Accountant signoff evidence**
 
 ![The native designated signoff evidence is explicitly synthetic training evidence.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-evidence-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and distinguish signoff from module activation
 
@@ -46,7 +46,7 @@ Select **Record accountant signoff** and read **Record saved.** Reload: readines
 
 ![The retained native signoff moves readiness to Confirm module acceptance and release evidence. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-release-review-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The retained native signoff moves readiness to Confirm module acceptance and release evidence. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-release-review-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a synthetic accountant signoff with current designation: confirm the recorded outcome above before leaving the selected fictional accounting book with only the Finance approver book grant and a current owner-recorded synthetic statutory reviewer designation, without ownership.
+Summary — Record a synthetic accountant signoff with current designation: confirm the recorded outcome above within the selected fictional accounting book with only the Finance approver book grant and a current owner-recorded synthetic statutory reviewer designation, without ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After a separate owner designation, the native Finance approver selects the other author’s edition for accountant signoff.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-signoff-selected-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

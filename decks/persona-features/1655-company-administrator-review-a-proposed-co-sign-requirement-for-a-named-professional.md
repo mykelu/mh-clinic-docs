@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1655` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1655` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/supervision` · **Path:** action
 
@@ -22,7 +22,7 @@ You are a Company administrator with access to the selected clinic catalog or br
 
 ![Professional co-sign requirement](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-requirement-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Professional co-sign requirement
 
@@ -30,7 +30,7 @@ In the brand’s **Clinical supervision setup**, open Professional co-sign requi
 
 ![Professional co-sign requirement](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-requirement-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the requested change
 
@@ -38,7 +38,7 @@ In the checked Optional case, select Require supervisor co-sign and enter the re
 
 ![Saved setting: Optional · Revision 0](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-optional-before-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open Review co-sign requirement
 
@@ -46,7 +46,7 @@ Select Review co-sign requirement and verify the professional, change, reason an
 
 ![Review co-sign requirement](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-review-action-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Optional → Required · Revision 0](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-review-change-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review a proposed co-sign requirement for a named professional: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Review a proposed co-sign requirement for a named professional: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Professional co-sign requirement](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-cosign-requirement-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

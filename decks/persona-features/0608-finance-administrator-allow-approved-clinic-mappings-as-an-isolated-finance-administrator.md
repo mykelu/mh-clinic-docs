@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-608` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-608` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/book` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing standalone Accounting session with **Finance administrator** onl
 
 ![The native standalone operator has Finance administrator only without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-settings-administrator-access-2026-11-30.png)
 
-*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the standalone administrator and intended book
 
@@ -30,7 +30,7 @@ Open Synthetic Clinic Settings Training directly in Accounting. Check **Finance 
 
 ![The native standalone operator has Finance administrator only without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-settings-administrator-access-2026-11-30.png)
 
-*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the disconnected Clinic access setting
 
@@ -38,7 +38,7 @@ Find **Connected Clinic access**. Read Connected access is off. Members can sign
 
 ![Before the explicit Finance administrator action, the native panel says connected access is off.](../../assets/screenshots/short-guides/accounting-clinic-settings-administrator-connection-off-2026-11-30.png)
 
-*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Enable explicitly and reload the saved setting
 
@@ -46,7 +46,7 @@ Choose **Allow approved Clinic mappings**. Read This book accepts approved Clini
 
 ![The explicit native Finance administrator action returns the enabled book acceptance state.](../../assets/screenshots/short-guides/accounting-clinic-settings-administrator-enabled-receipt-2026-11-30.png)
 
-*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![A native reload retains this book’s enabled acceptance setting after the Finance administrator action.](../../assets/screenshots/short-guides/accounting-clinic-settings-administrator-enabled-reloaded-2026-11-30.png)
 
-*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Allow approved Clinic mappings** as an isolated **Finance administrator**: confirm the recorded outcome above before leaving the fictional Synthetic Clinic Settings Training book with **Finance administrator** only and no ownership.
+Summary — **Allow approved Clinic mappings** as an isolated **Finance administrator**: confirm the recorded outcome above within the fictional Synthetic Clinic Settings Training book with **Finance administrator** only and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native standalone operator has Finance administrator only without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-settings-administrator-access-2026-11-30.png)
 
-*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Standalone Finance administrator only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

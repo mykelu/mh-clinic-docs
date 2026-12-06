@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/22-branch-formulary-preparation.md)
 >
-> **Doc ID:** `MHD-DCK-714` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-714` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/formulary` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![Prepare formulary entries identifies the branch preparation workspace, not a clinical publication page.](../../assets/screenshots/short-guides/branch-formulary-preparation-read-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the assigned preparation catalog
 
@@ -30,7 +30,7 @@ Open **Prepare formulary entries** and check **Brand catalog**. This fictional B
 
 ![Brand catalog identifies the one assigned fictional branch; the scope illustration is also used on the result slide.](../../assets/screenshots/short-guides/branch-formulary-preparation-read-scope-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find entries with a name or item-key filter
 
@@ -38,7 +38,7 @@ Enter the fictional training-no-entry filter and select **Find entries**. Check 
 
 ![Find entries performs the native catalog filter read.](../../assets/screenshots/short-guides/branch-formulary-preparation-read-find-button-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the unchanged empty selection
 
@@ -46,7 +46,7 @@ Reload the page and check the same assigned catalog and empty **Prepared entry**
 
 ![After full reload the assigned catalog still has no saved prepared entry.](../../assets/screenshots/short-guides/branch-formulary-preparation-read-retained-empty-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Brand catalog identifies the one assigned fictional branch; the scope illustration is also used on the result slide.](../../assets/screenshots/short-guides/branch-formulary-preparation-read-scope-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Prepare formulary entries identifies the branch preparation workspace, not a clinical publication page.](../../assets/screenshots/short-guides/branch-formulary-preparation-read-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

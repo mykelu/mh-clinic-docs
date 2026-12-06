@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1781` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1781` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/supervision` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked psychologist authored the saved session note and had a named supervi
 
 ![Author review of feedback](../../assets/screenshots/short-guides/supervision-and-monitoring-author-feedback-review-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Author review of feedback
 
@@ -30,7 +30,7 @@ Open the exact request from My supervision requests and review the feedback from
 
 ![Author review of feedback](../../assets/screenshots/short-guides/supervision-and-monitoring-author-feedback-review-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter your response and select Review feedback acknowledgement
 
@@ -38,7 +38,7 @@ Record the permitted acknowledgement or clarification. Review the intended chang
 
 ![Review feedback acknowledgement](../../assets/screenshots/short-guides/supervision-and-monitoring-author-review-ack-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Confirm reviewed supervision change
 
@@ -46,7 +46,7 @@ Reopen the status for the same request. Find **Review completed actions** for th
 
 ![Confirm reviewed supervision change](../../assets/screenshots/short-guides/supervision-and-monitoring-author-ack-confirm-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review completed actions](../../assets/screenshots/short-guides/supervision-and-monitoring-author-completed-actions-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Acknowledge the assigned supervisor’s feedback: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — Acknowledge the assigned supervisor’s feedback: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Author review of feedback](../../assets/screenshots/short-guides/supervision-and-monitoring-author-feedback-review-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

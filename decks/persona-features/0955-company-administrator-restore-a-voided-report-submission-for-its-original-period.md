@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/53-company-administrator-institutional-workplan-registers.md)
 >
-> **Doc ID:** `MHD-DCK-955` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-955` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your Company administrator account and complete the required sign-in checks.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-registers-workplan-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Restore submission
 
@@ -30,7 +30,7 @@ Find the intended **Voided** monthly card and select **Restore submission**.
 
 ![Restore submission action on the voided monthly record.](../../assets/screenshots/short-guides/company-workplan-registers-reportrestore-open-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Recheck the original period and submission time
 
@@ -38,7 +38,7 @@ Check the original **Monthly** cadence and December period. Verify the actual Ma
 
 ![Restore editor retains the original monthly period and corrected January submission time.](../../assets/screenshots/short-guides/company-workplan-registers-reportrestore-fields-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm and save the restored entry
 
@@ -46,7 +46,7 @@ Check **Confirm this report was already submitted externally** and select **Save
 
 ![External submission attested again before restoring the original slot.](../../assets/screenshots/short-guides/company-workplan-registers-reportrestore-attest-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Restored original monthly slot shows Submitted.](../../assets/screenshots/short-guides/company-workplan-registers-reportrestore-saved-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Restore a voided report submission for its original period: confirm the recorded outcome above before leaving the selected fictional institutional brand and Manila year.
+Summary — Restore a voided report submission for its original period: confirm the recorded outcome above within the selected fictional institutional brand and Manila year.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-registers-workplan-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

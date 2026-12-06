@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/53-company-administrator-institutional-workplan-registers.md)
 >
-> **Doc ID:** `MHD-DCK-952` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-952` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your Company administrator account and complete the required sign-in checks.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-registers-workplan-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the report submission register
 
@@ -30,7 +30,7 @@ Choose the intended **Institutional brand** and the year the report was submitte
 
 ![Report submission register heading and the Record report submission button in the same view.](../../assets/screenshots/short-guides/company-workplan-print-monthly-register-context-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the monthly period and actual submission time
 
@@ -38,7 +38,7 @@ Choose **Monthly** and the December reporting period. Enter the fictional actual
 
 ![Monthly reporting period and January Manila submission time entered for the fictional December report.](../../assets/screenshots/short-guides/company-workplan-registers-reportmonthly-fields-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the existing submission and save
 
@@ -46,7 +46,7 @@ Check **Confirm this report was already submitted externally** and select **Save
 
 ![Confirmation that the monthly report was already submitted externally.](../../assets/screenshots/short-guides/company-workplan-registers-reportmonthly-attest-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Submitted monthly report card shows December coverage and a January submission date.](../../assets/screenshots/short-guides/company-workplan-registers-reportmonthly-saved-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a submitted monthly report in its Manila submission year: confirm the recorded outcome above before leaving the selected fictional institutional brand and Manila year.
+Summary — Record a submitted monthly report in its Manila submission year: confirm the recorded outcome above within the selected fictional institutional brand and Manila year.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-registers-workplan-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

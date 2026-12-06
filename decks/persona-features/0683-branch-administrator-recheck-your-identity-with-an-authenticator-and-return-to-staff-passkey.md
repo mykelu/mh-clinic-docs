@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/15-branch-administrator-authentication.md)
 >
-> **Doc ID:** `MHD-DCK-683` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-683` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/verify` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Branch administrator has one explicit branch grant and no clinica
 
 ![Staff passkeys identifies the starting page for the already signed-in branch administrator account.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-entry-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the offered identity recheck
 
@@ -30,7 +30,7 @@ On **Staff passkeys** for your already signed-in, authenticator-enrolled account
 
 ![Verify MFA again is the actual offered link to the separate identity recheck.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-entry-link-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the authenticator method and enter your current code
 
@@ -38,7 +38,7 @@ In **Verification method**, select **Authenticator code**. Enter the current pri
 
 ![The separate identity-check form offers Authenticator code and Verify and continue; the private code field is empty and concealed.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-identity-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify and check the return to Staff passkeys
 
@@ -46,7 +46,7 @@ Select **Verify and continue**. Check that **Staff passkeys** opens again with *
 
 ![Staff passkeys reopens after the accepted purpose-specific identity recheck.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-result-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Staff passkeys reopens after the accepted purpose-specific identity recheck.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-result-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recheck your identity with an authenticator and return to **Staff passkeys**: confirm the recorded outcome above before leaving your existing branch_administrator grant for one explicit branch; no company-wide administrator or clinical role.
+Summary — Recheck your identity with an authenticator and return to **Staff passkeys**: confirm the recorded outcome above within your existing branch_administrator grant for one explicit branch; no company-wide administrator or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Staff passkeys identifies the starting page for the already signed-in branch administrator account.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-identity-entry-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

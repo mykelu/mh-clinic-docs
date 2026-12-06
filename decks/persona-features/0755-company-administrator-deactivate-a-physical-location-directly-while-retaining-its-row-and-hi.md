@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/28-company-locations.md)
 >
-> **Doc ID:** `MHD-DCK-755` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-755` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/locations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Locations is the company administrator’s location-configuration entry point.](../../assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the saved active physical location
 
@@ -30,7 +30,7 @@ Find Demo revised room under the intended brand. Select **Edit** and read the **
 
 ![The physical location starts with Active for future setup selected.](../../assets/screenshots/short-guides/company-locations-deactivate-before-active-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Clear Active for future setup and save
 
@@ -38,7 +38,7 @@ Clear **Active for future setup**, then select **Save location** directly. Check
 
 ![Clearing Active for future setup is an unsent local change until saved.](../../assets/screenshots/short-guides/company-locations-deactivate-draft-inactive-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and inspect inactive state and history
 
@@ -46,7 +46,7 @@ Reload the page and find Demo revised room (Inactive). Reopen **Edit** to check 
 
 ![Location updated follows native receipt matching for the inactive state.](../../assets/screenshots/short-guides/company-locations-deactivate-notice-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reopening retains the location code, UTC timezone and Inactive state.](../../assets/screenshots/short-guides/company-locations-deactivate-saved-summary-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Deactivate a physical location directly while retaining its row and history: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions.
+Summary — Deactivate a physical location directly while retaining its row and history: confirm the recorded outcome above within your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Locations is the company administrator’s location-configuration entry point.](../../assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

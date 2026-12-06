@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1873` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1873` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/work-email/confirm` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked adult had an exact linked clinic account for the eligible synthetic 
 
 ![Confirm your work email](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-email-confirm-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Return to the exact sponsored benefit
 
@@ -30,7 +30,7 @@ Confirm you are signed in to the relevant linked clinic account.
 
 ![Confirm your work email](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-email-confirm-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the earlier claim details
 
@@ -38,7 +38,7 @@ Identify the claimed benefit before relying on it for a new booking.
 
 ![Sponsored benefit claimed. It includes 6 sessions from 2027-01-31 through 2027-03-02.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-claimed-after-reload-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the current availability notice
 
@@ -46,7 +46,7 @@ Follow the clinic’s current booking help path when new bookings have closed.
 
 ![This sponsored benefit is no longer available for new bookings.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-benefit-new-booking-unavailable-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This sponsored benefit is no longer available for new bookings.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-benefit-new-booking-unavailable-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Confirm your work email](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-email-confirm-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

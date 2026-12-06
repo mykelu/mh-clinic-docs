@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-563` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-563` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has Bookkeeper only; no ownership. Use the intended fictional PHP boo
 
 ![The native Bookkeeper prepares 1 January 2001, before the fictional rule’s effective date.](../../assets/screenshots/short-guides/accounting-root-readers-bookkeeper-earlier-date-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare a date before the fictional rule starts
 
@@ -30,7 +30,7 @@ In **Posting rules**, enter **As-of date** 1 January 2001 and select **View publ
 
 ![The native Bookkeeper prepares 1 January 2001, before the fictional rule’s effective date.](../../assets/screenshots/short-guides/accounting-root-readers-bookkeeper-earlier-date-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read that no published rule applies
 
@@ -38,7 +38,7 @@ Read No published rule applies on 2001-01-01. This is a date-scoped absence; it 
 
 ![The native Bookkeeper read states No published rule applies on 2001-01-01 without deleting the current rule.](../../assets/screenshots/short-guides/accounting-root-readers-bookkeeper-earlier-none-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Restore the illustrated current date
 
@@ -46,7 +46,7 @@ Restore **As-of date** 30 November 2026 and select **View published rule** again
 
 ![The native Bookkeeper restores 30 November 2026 and reads the original threshold and source unchanged.](../../assets/screenshots/short-guides/accounting-root-readers-bookkeeper-restored-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native Bookkeeper restores 30 November 2026 and reads the original threshold and source unchanged.](../../assets/screenshots/short-guides/accounting-root-readers-bookkeeper-restored-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Restore the published rule after an earlier date as Bookkeeper: confirm the recorded outcome above before leaving the selected fictional accounting book with Bookkeeper only; no ownership.
+Summary — Restore the published rule after an earlier date as Bookkeeper: confirm the recorded outcome above within the selected fictional accounting book with Bookkeeper only; no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native Bookkeeper prepares 1 January 2001, before the fictional rule’s effective date.](../../assets/screenshots/short-guides/accounting-root-readers-bookkeeper-earlier-date-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

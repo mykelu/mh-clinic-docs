@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1886` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1886` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sites/[company]/[target]` · **Path:** review
 
@@ -22,7 +22,7 @@ This walkthrough began without signing in on the checked Clinic configuration.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended clinic page address
 
@@ -30,7 +30,7 @@ Check the clinic page you were given.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the unavailable-page explanation
 
@@ -38,7 +38,7 @@ If the page is unavailable, check the address or open the current clinic home.
 
 ![The link may be incorrect or the page may have moved. Check the address or return to the home page.](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-cause-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Go to home page
 
@@ -46,7 +46,7 @@ Use the verified clinic contact path when you need the current public address.
 
 ![Go to home page](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-home-link-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![This page isn’t available](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-unpublished-site-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

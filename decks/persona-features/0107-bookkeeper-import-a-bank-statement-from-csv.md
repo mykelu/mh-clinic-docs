@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-107` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-107` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/controls` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within the accounting book and permissions granted to you. The page and act
 
 ![Selected Bank account 1010, fictional statement dates and minor-unit opening 0 and closing 2500 with PHP 25.00 conversion.](../../assets/screenshots/short-guides/accounting-guide-bank-import-period-balances-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check account, period and minor-unit balances
 
@@ -30,7 +30,7 @@ Open **Reconciliation and close** for the intended book with Bookkeeper access. 
 
 ![Selected Bank account 1010, fictional statement dates and minor-unit opening 0 and closing 2500 with PHP 25.00 conversion.](../../assets/screenshots/short-guides/accounting-guide-bank-import-period-balances-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare and select the bank-template CSV
 
@@ -38,7 +38,7 @@ Use the bank template with headers sourceRef, valueOn, amountMinor in that order
 
 ![Bank statement CSV file input shows statement.csv; this filename example does not reveal whether its contents are valid.](../../assets/screenshots/short-guides/accounting-guide-bank-import-file-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Import and verify the saved statement
 
@@ -46,7 +46,7 @@ Select **Import statement** and wait for **Statement imported.** Check the saved
 
 ![Saved fictional statement has PHP 0.00 opening, PHP 25.00 closing and one QA,BANK-1 deposit marked Unmatched.](../../assets/screenshots/short-guides/accounting-guide-bank-imported-statement-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved fictional statement has PHP 0.00 opening, PHP 25.00 closing and one QA,BANK-1 deposit marked Unmatched.](../../assets/screenshots/short-guides/accounting-guide-bank-imported-statement-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Import a bank statement** from CSV: confirm the recorded outcome above before leaving the accounting book and permissions granted to you.
+Summary — **Import a bank statement** from CSV: confirm the recorded outcome above within the accounting book and permissions granted to you.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Selected Bank account 1010, fictional statement dates and minor-unit opening 0 and closing 2500 with PHP 25.00 conversion.](../../assets/screenshots/short-guides/accounting-guide-bank-import-period-balances-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

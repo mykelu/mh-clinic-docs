@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/14-platform-company-administrator-access.md)
 >
-> **Doc ID:** `MHD-DCK-674` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-674` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-admins` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Platform administrator selects one company explicitly. A known ex
 
 ![Following the actual revocation, the account picker still offers no recipient for reactivation.](../../assets/screenshots/short-guides/platform-company-access-reactivate-account-empty-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the empty picker after the known revocation
 
@@ -30,7 +30,7 @@ After the known fictional company administrator grant has been natively **revoke
 
 ![Following the actual revocation, the account picker still offers no recipient for reactivation.](../../assets/screenshots/short-guides/platform-company-access-reactivate-account-empty-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a reason and check the disabled grant control
 
@@ -38,7 +38,7 @@ Enter a fictional **Reason for grant**. Check that **Grant access** remains disa
 
 ![A fictional reactivation reason is entered only in the form; it is not submitted or saved.](../../assets/screenshots/short-guides/platform-company-access-reactivate-reason-filled-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check that reactivation has not occurred
 
@@ -46,7 +46,7 @@ Reload, select the same company again, and check the empty picker and native una
 
 ![The native unavailable-account message remains after reload, while the known grant stays inactive.](../../assets/screenshots/short-guides/platform-company-access-reactivate-retained-message-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native unavailable-account message remains after reload, while the known grant stays inactive.](../../assets/screenshots/short-guides/platform-company-access-reactivate-retained-message-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Following the actual revocation, the account picker still offers no recipient for reactivation.](../../assets/screenshots/short-guides/platform-company-access-reactivate-account-empty-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

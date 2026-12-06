@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1800` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1800` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked professional had the assigned visit, applicable scope, and a verifie
 
 ![BMI 22.2 kg/m²](../../assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-retained-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended saved monitoring observation
 
@@ -30,7 +30,7 @@ Use the exact visit and observation revision in Physical health monitoring.
 
 ![Session notes](../../assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-appointment-title-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the form and scoring release message
 
@@ -38,7 +38,7 @@ Open the GASS score section. The checked brand required a current form and scori
 
 ![This brand needs a current GASS form and scoring release before new scores can be recorded.](../../assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-gass-missing-release-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the saved observation
 
@@ -46,7 +46,7 @@ Keep the collected observation. Use the clinic’s instrument governance handoff
 
 ![BMI 22.2 kg/m²](../../assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-retained-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This brand needs a current GASS form and scoring release before new scores can be recorded.](../../assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-gass-missing-release-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![BMI 22.2 kg/m²](../../assets/screenshots/short-guides/supervision-and-monitoring-ihc-professional-observations-retained-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

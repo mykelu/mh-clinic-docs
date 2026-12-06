@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/02-scheduling-and-hmo-operations.md)
 >
-> **Doc ID:** `MHD-DCK-1627` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1627` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/waitlist/preferences` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Front desk coordinator reviewing the exact client, service and clini
 
 ![Manage waitlist preferences](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-preferences-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the client and service in Appointments
 
@@ -30,7 +30,7 @@ Select the exact client and service in the authorized brand. Open Manage waitlis
 
 ![Manage waitlist preferences](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-preferences-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check Waitlist preferences
 
@@ -38,7 +38,7 @@ Verify that Waitlist preferences opened for the intended client and service.
 
 ![Waitlist preferences](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-preferences-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the preferred time guidance
 
@@ -46,7 +46,7 @@ Read the appointment location’s local-time guidance before entering a preferre
 
 ![Use the appointment location’s local time. Leave both fields blank for any time.](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-local-time-guidance-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Join the waitlist](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-join-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Manage waitlist preferences](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-preferences-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

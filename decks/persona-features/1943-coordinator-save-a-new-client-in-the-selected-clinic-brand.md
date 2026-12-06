@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1943` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1943` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/appointments` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked front desk coordinator had access to the selected brand and used fic
 
 ![Appointments](../../assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-appointments-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Appointments and confirm the brand
 
@@ -30,7 +30,7 @@ Check that the coordinator account is working in the requested brand.
 
 ![Appointments](../../assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-appointments-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open Add client and enter the reviewed details
 
@@ -38,7 +38,7 @@ Use the provided name and mobile number in international format. Include the ema
 
 ![+ Add client](../../assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-add-client-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Save client in this brand
 
@@ -46,7 +46,7 @@ Wait for the notice and confirm the client appears in the selected brand.
 
 ![Save client in this brand](../../assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-save-client-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Client added to this brand. Mobile number is recorded but not OTP-verified.](../../assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-client-saved-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a new client in the selected Clinic brand: confirm the recorded outcome above before leaving your assigned brand and the selected client.
+Summary — Save a new client in the selected Clinic brand: confirm the recorded outcome above within your assigned brand and the selected client.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Appointments](../../assets/screenshots/short-guides/staff-booking-and-delivery-workflows-coordinator-appointments-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

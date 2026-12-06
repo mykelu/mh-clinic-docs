@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1421` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1421` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/verification` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an issued certificate for your assigned client. Signing actions require rece
 
 ![Intended recipient field with a fictional training recipient](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-recipient-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter the intended recipient
 
@@ -30,7 +30,7 @@ Under Request client permission, enter the recipient for this request.
 
 ![Intended recipient field with a fictional training recipient](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-recipient-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Explain the purpose
 
@@ -38,7 +38,7 @@ Enter the verification purpose so the client can review the request.
 
 ![Purpose of verification field with fictional training text](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-purpose-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Sign and request permission
 
@@ -46,7 +46,7 @@ Enter your full account name and the displayed signing confirmation, then select
 
 ![Sign and request permission](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-submit-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Synthetic verification recipient · Awaiting client permission Verify attendance for the requested synthetic program Permission window ends Dec 9, 2026, 10:52 AM Manila time](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-pending-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Sign and request client permission to verify a certificate: confirm the recorded outcome above before leaving your assigned client and verified psychotherapy capabilities.
+Summary — Sign and request client permission to verify a certificate: confirm the recorded outcome above within your assigned client and verified psychotherapy capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Intended recipient field with a fictional training recipient](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-recipient-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1282` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1282` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/follow-up` · **Path:** action
 
@@ -22,7 +22,7 @@ Open **Disclosure and follow-up** for an assigned client. Use your clinic proced
 
 ![Assigned clients](../../assets/screenshots/short-guides/professional-client-follow-up-coach-assigned-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the tracking action
 
@@ -30,7 +30,7 @@ Choose Record disclosure or professional concern under **Tracking action**.
 
 ![Record disclosure or professional concern](../../assets/screenshots/short-guides/professional-client-follow-up-coach-record-action-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Complete the concern fields
 
@@ -38,7 +38,7 @@ Select **Professional concern** as Source. Enter the observed time, explicit rev
 
 ![Professional concern](../../assets/screenshots/short-guides/professional-client-follow-up-coach-source-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save the record
 
@@ -46,7 +46,7 @@ Select **Save record disclosure or professional concern** and check the on-scree
 
 ![Save record disclosure or professional concern](../../assets/screenshots/short-guides/professional-client-follow-up-coach-save-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Episode #5 · awaiting review](../../assets/screenshots/short-guides/professional-client-follow-up-persisted-coach-reloaded-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a professional concern for an assigned client: confirm the recorded outcome above before leaving your assigned coaching client and explicitly permitted records.
+Summary — Record a professional concern for an assigned client: confirm the recorded outcome above within your assigned coaching client and explicitly permitted records.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assigned clients](../../assets/screenshots/short-guides/professional-client-follow-up-coach-assigned-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1497` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1497` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/statutory-sales` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as Company administrator for the workspace you manage.
 
 ![Statutory sales evidence](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Statutory sales evidence
 
@@ -30,7 +30,7 @@ Open Statutory sales evidence in Configuration and permissions.
 
 ![Statutory sales evidence](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the settlement prerequisite
 
@@ -38,7 +38,7 @@ The page records an issued invoice against a settled statutory checkout.
 
 ![Record the issued invoice against a settled statutory checkout.](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-settled-checkout-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the billing prompt
 
@@ -46,7 +46,7 @@ The checked page asked to select a statutory-priced appointment in billing befor
 
 ![Select a statutory-priced appointment in billing to continue.](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-select-billing-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Select a statutory-priced appointment in billing to continue.](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-select-billing-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Statutory sales evidence](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-statutory-sales-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

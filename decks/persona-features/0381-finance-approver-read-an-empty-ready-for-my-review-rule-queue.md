@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-381` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-381` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ The synthetic account has only a Finance approver grant, without organization ow
 
 ![The native selected-book access panel identifies the isolated Finance approver scope.](../../assets/screenshots/short-guides/accounting-rule-reviewer-access-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select Ready for my review for the intended book
 
@@ -30,7 +30,7 @@ Open the intended training book and select **Ready for my review** in **Rule ver
 
 ![The native Ready for my review filter shows no eligible versions after the initial proposal is withdrawn.](../../assets/screenshots/short-guides/accounting-rule-reviewer-review-empty-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the empty queue after the initial withdrawal
 
@@ -38,7 +38,7 @@ Read No versions are ready for your review. This view filters eligible proposals
 
 ![The native Ready for my review filter shows no eligible versions after the initial proposal is withdrawn.](../../assets/screenshots/short-guides/accounting-rule-reviewer-review-empty-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Recheck the current queue after separate publication
 
@@ -46,7 +46,7 @@ After a separate later proposal has been published, the same current queue is em
 
 ![After separate publication, the native current Ready for my review queue is empty again.](../../assets/screenshots/short-guides/accounting-rule-reviewer-publication-empty-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After separate publication, the native current Ready for my review queue is empty again.](../../assets/screenshots/short-guides/accounting-rule-reviewer-publication-empty-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Read an empty **Ready for my review** rule queue: confirm the recorded outcome above before leaving the selected fictional Accounting book and illustrated current rule version.
+Summary — Read an empty **Ready for my review** rule queue: confirm the recorded outcome above within the selected fictional Accounting book and illustrated current rule version.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access panel identifies the isolated Finance approver scope.](../../assets/screenshots/short-guides/accounting-rule-reviewer-access-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-463` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-463` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** review
 
@@ -22,7 +22,7 @@ This standalone Accounting example uses Synthetic Ledger Access Training under S
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check isolated Bookkeeper access
 
@@ -30,7 +30,7 @@ Check Bookkeeper in **Your access to this book** for the intended book, then ope
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the mapping section
 
@@ -38,7 +38,7 @@ Inspect **[HMO](../../GLOSSARY.md) journal account mapping**. The section explai
 
 ![The native HMO mapping section has explanatory text without configuration inputs for Bookkeeper.](../../assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-hmo-boundary-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep journal preparation separate from mapping configuration
 
@@ -46,7 +46,7 @@ Inspect **[HMO](../../GLOSSARY.md) journal account mapping**. The section explai
 
 ![Bookkeeper has a separate blank journal-preparation form whose native message requires book currency before guided amounts.](../../assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-available-prepare-form-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Bookkeeper has a separate blank journal-preparation form whose native message requires book currency before guided amounts.](../../assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-available-prepare-form-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

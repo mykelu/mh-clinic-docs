@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-469` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-469` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -22,7 +22,7 @@ This standalone Accounting example uses Synthetic Isolated Journal Training. **B
 
 ![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the current balanced preview
 
@@ -30,7 +30,7 @@ Review the fictional PHP 100.00 balanced opening-journal preview before saving. 
 
 ![The native unsaved preview lists the exact two PHP 100.00 lines and equal balanced totals.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-balanced-preview-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Change the intended memo and recognize invalidation
 
@@ -38,7 +38,7 @@ Change **Journal memo** to Synthetic isolated opening journal reviewed. The prev
 
 ![The native memo input is changed to the reviewed fictional label after the earlier preview.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-changed-memo-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Preview the current draft again
 
@@ -46,7 +46,7 @@ Select **Preview journal** again and review the current lines and equal PHP 100.
 
 ![The new current unsaved preview retains the reviewed two PHP 100.00 lines.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-current-preview-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The new current unsaved preview retains the reviewed two PHP 100.00 lines.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-current-preview-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Refresh a changed journal preview with isolated **Bookkeeper** access: confirm the recorded outcome above before leaving the selected fictional accounting book and isolated named role.
+Summary — Refresh a changed journal preview with isolated **Bookkeeper** access: confirm the recorded outcome above within the selected fictional accounting book and isolated named role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

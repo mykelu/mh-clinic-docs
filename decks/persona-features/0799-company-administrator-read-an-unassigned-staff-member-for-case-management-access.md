@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/35-company-case-management-assignments.md)
 >
-> **Doc ID:** `MHD-DCK-799` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-799` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/case-management` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Case management assignments is the Company administrator entry point for separate operational designations.](../../assets/screenshots/short-guides/company-case-assignments-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the intended preconfigured brand
 
@@ -30,7 +30,7 @@ Open **Case management assignments** with your verified Company administrator ac
 
 ![The selected company and fictional Demo case team brand identify the intended assignment scope.](../../assets/screenshots/short-guides/company-case-assignments-read-brand-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the eligible fictional staff member
 
@@ -38,7 +38,7 @@ Choose Synthetic case colleague under **Staff member**. Read **Unassigned** and 
 
 ![Synthetic case colleague appears as Unassigned under Staff member in the populated fictional brand.](../../assets/screenshots/short-guides/company-case-assignments-read-staff-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and reselect the same brand and member
 
@@ -46,7 +46,7 @@ Reload the page. Explicitly reselect the same **Brand** and **Staff member** bec
 
 ![Reload and explicit brand/member reselection retain Synthetic case colleague as Unassigned.](../../assets/screenshots/short-guides/company-case-assignments-read-reloaded-staff-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The selected member remains Unassigned after reload without an assignment save.](../../assets/screenshots/short-guides/company-case-assignments-read-reloaded-status-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Case management assignments is the Company administrator entry point for separate operational designations.](../../assets/screenshots/short-guides/company-case-assignments-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

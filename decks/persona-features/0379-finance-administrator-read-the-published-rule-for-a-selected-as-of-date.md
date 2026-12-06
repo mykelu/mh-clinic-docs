@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-379` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-379` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ The synthetic account has only a Finance administrator grant, without organizati
 
 ![The native selected-book access panel identifies this captured author’s exact grant scope.](../../assets/screenshots/short-guides/accounting-rule-finance-admin-access-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended book and As-of date
 
@@ -30,7 +30,7 @@ Open **Posting rules** for the intended book after a different Finance approver 
 
 ![The native As-of date form is reviewed before the explicit published-rule lookup.](../../assets/screenshots/short-guides/accounting-rule-finance-admin-published-form-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Load the published rule explicitly
 
@@ -38,7 +38,7 @@ Select **View published rule**. This is a dated read, not a publish or journal-p
 
 ![The native dated lookup returns the separately published fictional threshold and source summary.](../../assets/screenshots/short-guides/accounting-rule-finance-admin-published-retained-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read its threshold and dated source summary
 
@@ -46,7 +46,7 @@ Read the summary: independent approval is required from 7000 PHP minor units, wi
 
 ![The native dated lookup returns the separately published fictional threshold and source summary.](../../assets/screenshots/short-guides/accounting-rule-finance-admin-published-retained-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native dated lookup returns the separately published fictional threshold and source summary.](../../assets/screenshots/short-guides/accounting-rule-finance-admin-published-retained-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Read the published rule for a selected as-of date: confirm the recorded outcome above before leaving the selected fictional Accounting book and illustrated current rule version.
+Summary — Read the published rule for a selected as-of date: confirm the recorded outcome above within the selected fictional Accounting book and illustrated current rule version.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access panel identifies this captured author’s exact grant scope.](../../assets/screenshots/short-guides/accounting-rule-finance-admin-access-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

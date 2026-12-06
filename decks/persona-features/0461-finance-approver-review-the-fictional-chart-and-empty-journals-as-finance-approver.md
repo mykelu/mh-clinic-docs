@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-461` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-461` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** review
 
@@ -22,7 +22,7 @@ This standalone Accounting example uses Synthetic Ledger Access Training under S
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact book access
 
@@ -30,7 +30,7 @@ In the intended book, check **Your access to this book** shows Finance approver.
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the two existing chart accounts
 
@@ -38,7 +38,7 @@ Review SYN100 · Synthetic training cash and SYN600 · Synthetic training expens
 
 ![The exact reader role sees the two fictional active chart accounts and their categories.](../../assets/screenshots/short-guides/accounting-ledger-access-finance-approver-accounts-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the empty journal list
 
@@ -46,7 +46,7 @@ In **Journals**, read No journals are recorded for this book. This is the select
 
 ![The selected book’s native journal list states that no journals are recorded.](../../assets/screenshots/short-guides/accounting-ledger-access-finance-approver-empty-journals-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The selected book’s native journal list states that no journals are recorded.](../../assets/screenshots/short-guides/accounting-ledger-access-finance-approver-empty-journals-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

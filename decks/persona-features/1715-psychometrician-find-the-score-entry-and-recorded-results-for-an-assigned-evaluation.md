@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1715` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1715` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/evaluations/scorebook` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked psychometrician had the explicit case assignment and a verified sess
 
 ![Record an index or subscale](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-score-entry-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Psychometric scorebook
 
@@ -30,7 +30,7 @@ In your assigned evaluation, open the scorebook and verify the selected case.
 
 ![Psychometric scorebook](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-scorebook-heading-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find Record an index or subscale
 
@@ -38,7 +38,7 @@ Check the approved instrument and allowed index or subscale in the score entry a
 
 ![Record an index or subscale](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-score-entry-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check Recorded results
 
@@ -46,7 +46,7 @@ Use **Recorded results** to review entries belonging to the exact case.
 
 ![Recorded results](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-recorded-results-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Recorded results](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-recorded-results-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Record an index or subscale](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-score-entry-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

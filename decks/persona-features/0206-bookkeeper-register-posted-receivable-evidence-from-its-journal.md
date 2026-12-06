@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-206` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-206` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/subledgers` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. Registering posted evidence, viewing
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the posted-journal handoff
 
@@ -30,7 +30,7 @@ Open the intended posted journal and select **Register in Receivables**. Inspect
 
 ![The posted-journal handoff preselects document type and source control line; the fictional journal identifier is masked.](../../assets/screenshots/short-guides/accounting-subledger-receivable-handoff-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Complete the fictional document details
 
@@ -38,7 +38,7 @@ In **Register a document**, enter QA-SALE-HANDOFF for **Reference**, Synthetic c
 
 ![Register a document contains the fictional reference, counterparty, date and prefilled posted-source relationship.](../../assets/screenshots/short-guides/accounting-subledger-receivable-form-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Register and reopen the retained evidence
 
@@ -46,7 +46,7 @@ Select **Register document** and read **Posted evidence recorded.** Reload **Rec
 
 ![The native registration action confirms Posted evidence recorded.](../../assets/screenshots/short-guides/accounting-subledger-receivable-receipt-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the fictional document retains its type, counterparty, original/open amount and posted Journal line link.](../../assets/screenshots/short-guides/accounting-subledger-receivable-readback-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Register posted receivable evidence from its journal: confirm the recorded outcome above before leaving your selected book and the displayed current grants.
+Summary — Register posted receivable evidence from its journal: confirm the recorded outcome above within your selected book and the displayed current grants.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

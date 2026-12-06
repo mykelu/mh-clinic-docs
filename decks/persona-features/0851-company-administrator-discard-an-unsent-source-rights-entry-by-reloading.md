@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/41-company-administrator-assessment-rights.md)
 >
-> **Doc ID:** `MHD-DCK-851` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-851` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Assessment versions identifies the administrator page for the original fictional rights-record example.](../../assets/screenshots/short-guides/company-assessment-rights-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter fictional source-rights review text
 
@@ -30,7 +30,7 @@ On the intended draft enter the fictional **Terms or permission reference** and 
 
 ![Unsent reference is fictional text entered without recording a rights review.](../../assets/screenshots/short-guides/company-assessment-rights-unsent-reference-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Keep the entry unsent
 
@@ -38,7 +38,7 @@ Keep these values unsent. Do not select **Record rights approval** for this path
 
 ![APPROVE RIGHTS is typed but not submitted in this unsent path.](../../assets/screenshots/short-guides/company-assessment-rights-unsent-confirmation-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the cleared fields
 
@@ -46,7 +46,7 @@ Use your browser’s Reload. Check that the reference and confirmation fields ar
 
 ![Standard browser Reload clears the unsent Terms or permission reference without recording rights.](../../assets/screenshots/short-guides/company-assessment-rights-unsent-cleared-reference-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The confirmation field is also blank after reloading the unsent entry.](../../assets/screenshots/short-guides/company-assessment-rights-unsent-cleared-confirmation-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Assessment versions identifies the administrator page for the original fictional rights-record example.](../../assets/screenshots/short-guides/company-assessment-rights-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing original fictional assessment rights and exact-version preservation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

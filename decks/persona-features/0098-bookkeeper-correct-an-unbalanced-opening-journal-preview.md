@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-98` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-98` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within the accounting book and permissions granted to you. The page and act
 
 ![Example opening-equity credit is 99.99 while the separate debit is 100.00.](../../assets/screenshots/short-guides/accounting-guide-journal-unbalanced-credit-line-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Compare the unequal example lines
 
@@ -30,7 +30,7 @@ Review the current lines before saving. This fictional example has a PHP 100.00 
 
 ![Example opening-equity credit is 99.99 while the separate debit is 100.00.](../../assets/screenshots/short-guides/accounting-guide-journal-unbalanced-credit-line-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the exact difference
 
@@ -38,7 +38,7 @@ Select **Preview journal** and read the displayed debit, credit and Difference v
 
 ![Preview reports debit PHP 100.00, credit PHP 99.99 and Difference PHP 0.01.](../../assets/screenshots/short-guides/accounting-guide-journal-unbalanced-receipt-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Correct and obtain a new balanced preview
 
@@ -46,7 +46,7 @@ Correct the intended amount in the current draft, then select **Preview journal*
 
 ![Current preview lists both PHP 100.00 lines, Book level scope, Balanced total and Save balanced draft.](../../assets/screenshots/short-guides/accounting-guide-journal-balanced-summary-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current preview lists both PHP 100.00 lines, Book level scope, Balanced total and Save balanced draft.](../../assets/screenshots/short-guides/accounting-guide-journal-balanced-summary-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct an unbalanced opening-journal preview: confirm the recorded outcome above before leaving the accounting book and permissions granted to you.
+Summary — Correct an unbalanced opening-journal preview: confirm the recorded outcome above within the accounting book and permissions granted to you.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Example opening-equity credit is 99.99 while the separate debit is 100.00.](../../assets/screenshots/short-guides/accounting-guide-journal-unbalanced-credit-line-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

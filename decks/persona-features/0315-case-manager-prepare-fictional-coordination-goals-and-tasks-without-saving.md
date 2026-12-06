@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-315` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-315` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes/shared-care-plan` · **Path:** action
 
@@ -22,7 +22,7 @@ This operational example uses a professional staff account with an explicit bran
 
 ![The intended assigned case episode links to its own Shared care plan.](../../assets/screenshots/short-guides/clinic-case-plan-plan-entry-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended episode’s plan and enter the goal
 
@@ -30,7 +30,7 @@ From the intended case episode, open **Shared care plan** and enter the fictiona
 
 ![The unsaved coordination goal contains a fictional operational follow-up objective.](../../assets/screenshots/short-guides/clinic-case-plan-goal-input-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the intended member and coordination stages
 
@@ -38,7 +38,7 @@ In **Share with assigned professionals**, select the intended existing participa
 
 ![The native plan draft selects the intended existing professional as a member.](../../assets/screenshots/short-guides/clinic-case-plan-sharing-checked-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Prepare the task before the separate save action
 
@@ -46,7 +46,7 @@ Select **Add task** and fill the fictional **Task title**, **Due date** of 15 Ja
 
 ![The unsaved task contains the fictional title, status, recipient and due date.](../../assets/screenshots/short-guides/clinic-case-plan-task-input-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The unsaved task contains the fictional title, status, recipient and due date.](../../assets/screenshots/short-guides/clinic-case-plan-task-input-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare fictional coordination goals and tasks without saving: confirm the recorded outcome above before leaving the exact fictional client, selected case episode and current shared plan.
+Summary — Prepare fictional coordination goals and tasks without saving: confirm the recorded outcome above within the exact fictional client, selected case episode and current shared plan.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The intended assigned case episode links to its own Shared care plan.](../../assets/screenshots/short-guides/clinic-case-plan-plan-entry-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-159` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-159` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/professionals/[profileId]/specialty-credentials` · **Path:** review
 
@@ -22,7 +22,7 @@ Use this boundary example only when the application asks for recent multi-factor
 
 ![Credential decision reports that a current administrator session with recent MFA is required.](../../assets/screenshots/short-guides/specialty-prerequisite-mfa-feedback-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the administrator verification stop
 
@@ -30,7 +30,7 @@ If a credential decision reports A current administrator session with recent [MF
 
 ![Credential decision reports that a current administrator session with recent MFA is required.](../../assets/screenshots/short-guides/specialty-prerequisite-mfa-feedback-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Use the offered verification link
 
@@ -38,7 +38,7 @@ Select **Verify administrator [MFA](../../GLOSSARY.md)** on the review page. Kee
 
 ![The stopped credential decision offers Verify administrator MFA while the existing evidence remains visible.](../../assets/screenshots/short-guides/specialty-prerequisite-mfa-link-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Stop at the identity challenge
 
@@ -46,7 +46,7 @@ Confirm **Verify your identity** opens. This example stops at the challenge: it 
 
 ![Verify your identity is the next page; this capture does not show a completed challenge.](../../assets/screenshots/short-guides/specialty-prerequisite-mfa-challenge-heading-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Verify your identity is the next page; this capture does not show a completed challenge.](../../assets/screenshots/short-guides/specialty-prerequisite-mfa-challenge-heading-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Credential decision reports that a current administrator session with recent MFA is required.](../../assets/screenshots/short-guides/specialty-prerequisite-mfa-feedback-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

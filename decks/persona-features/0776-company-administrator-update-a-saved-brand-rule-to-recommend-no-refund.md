@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/32-company-cancellation-policies.md)
 >
-> **Doc ID:** `MHD-DCK-776` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-776` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/cancellation-refunds` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Cancellation refund policies is the Company administrator configuration entry point.](../../assets/screenshots/short-guides/company-cancellation-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the saved brand-wide policy
 
@@ -30,7 +30,7 @@ Choose the intended **Brand** and **All services in this brand**. Read the exist
 
 ![The saved brand policy is Version 1.](../../assets/screenshots/short-guides/company-cancellation-policy-create-version-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Change the fictional notice range and recommendation
 
@@ -38,7 +38,7 @@ Set **Minimum hours before session** to 0 and **Maximum hours before session** t
 
 ![No refund is the edited recommendation, not a recorded individual decision.](../../assets/screenshots/short-guides/company-cancellation-policy-edit-recommendation-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save a new reasoned policy version
 
@@ -46,7 +46,7 @@ Enter Demo edit as **Reason for policy change** and select **Save versioned poli
 
 ![The native saved notice follows the brand-rule update and workspace refresh.](../../assets/screenshots/short-guides/company-cancellation-policy-edit-notice-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reload retains No refund as the brand-level configuration recommendation.](../../assets/screenshots/short-guides/company-cancellation-policy-edit-retained-recommendation-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Update a saved brand rule to recommend no refund: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting cancellation recommendation policies at one fictional brand and its preconfigured service.
+Summary — Update a saved brand rule to recommend no refund: confirm the recorded outcome above within your existing company-wide administrator grant, targeting cancellation recommendation policies at one fictional brand and its preconfigured service.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Cancellation refund policies is the Company administrator configuration entry point.](../../assets/screenshots/short-guides/company-cancellation-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

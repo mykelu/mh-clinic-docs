@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-613` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-613` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ These synthetic examples use a standalone invitation accepted by a synthetic ema
 
 ![After explicit native acceptance, Account created instructs the recipient to sign in and later share its Accounting member ID; the form is hidden.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-account-created-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare the separate standalone sign-in
 
@@ -30,7 +30,7 @@ After the separate Account created instruction, select **Go to Accounting sign-i
 
 ![The newly created fictional recipient prepares a separate standalone sign-in; the password is concealed.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-sign-in-prepared-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm that the new account has no assigned books
 
@@ -38,7 +38,7 @@ Read No books are assigned to this account. The native sign-in succeeded, but th
 
 ![After successful separate native sign-in, the recipient has no assigned books. Invitation acceptance did not grant access.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-no-books-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the member ID to share with the intended administrator
 
@@ -46,7 +46,7 @@ Select **Show my Accounting member ID**. Read the instruction to share that ID w
 
 ![The signed-in unassigned recipient reads Show my Accounting member ID. The ID is concealed; this read grants no book role.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-member-id-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The signed-in unassigned recipient reads Show my Accounting member ID. The ID is concealed; this read grants no book role.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-member-id-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Sign in** after invitation setup and read your Accounting member ID: confirm the recorded outcome above before leaving your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
+Summary — **Sign in** after invitation setup and read your Accounting member ID: confirm the recorded outcome above within your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After explicit native acceptance, Account created instructs the recipient to sign in and later share its Accounting member ID; the form is hidden.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-account-created-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/50-company-administrator-self-pay-plans.md)
 >
-> **Doc ID:** `MHD-DCK-935` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-935` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/self-pay-plans` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose a recurring membership draft
 
@@ -30,7 +30,7 @@ Select **Create another plan** and choose **Recurring membership**. Use code dem
 
 ![Recurring membership selects the separate catalog plan type for the new fictional monthly example.](../../assets/screenshots/short-guides/company-self-pay-plans-member-type-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the monthly call limit
 
@@ -38,7 +38,7 @@ Choose Monthly, discount 12.5%, two monthly check-ins and **Limited calls per mo
 
 ![Include learning hub access is checked in the separate native unsent monthly exercise.](../../assets/screenshots/short-guides/company-membership-details-limited-learning-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review all terms and confirm the catalog save
 
@@ -46,7 +46,7 @@ Select **Review plan** and check the displayed monthly, discount, check-in, call
 
 ![The complete unsent monthly review shows the fictional name/code, price, discount, check-ins, two calls, learning inclusion and reason before Confirm save.](../../assets/screenshots/short-guides/company-membership-details-limited-full-review-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The saved fictional membership card shows PHP 500.25 and monthly cadence without a funded period.](../../assets/screenshots/short-guides/company-self-pay-plans-member-saved-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a monthly membership with a limited helpline term and learning access: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand’s self-pay catalog.
+Summary — Save a monthly membership with a limited helpline term and learning access: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand’s self-pay catalog.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

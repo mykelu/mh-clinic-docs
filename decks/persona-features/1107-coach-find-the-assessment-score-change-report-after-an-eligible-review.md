@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1107` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1107` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments/paired-score-change` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an assigned synthetic client in your current care. This QA walkthrough follo
 
 ![Reviews and drafts before the synthetic assignment was reviewed.](../../assets/screenshots/short-guides/professional-paired-score-more-roles-coach-review-workspace-before-eligibility-2026-12-02.png)
 
-*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Reviews and drafts
 
@@ -30,7 +30,7 @@ Open **Reviews and drafts** as the assigned professional.
 
 ![Reviews and drafts before the synthetic assignment was reviewed.](../../assets/screenshots/short-guides/professional-paired-score-more-roles-coach-review-workspace-before-eligibility-2026-12-02.png)
 
-*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check for Assessment score changes
 
@@ -38,7 +38,7 @@ After an eligible assessment assignment is reviewed, return to **Reviews and dra
 
 ![Assessment score changes appears after an eligible review.](../../assets/screenshots/short-guides/professional-paired-score-more-roles-coach-assessment-score-changes-link-2026-12-02.png)
 
-*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open the report
 
@@ -46,7 +46,7 @@ Open **Assessment score changes**. Check the closed Manila month instruction bef
 
 ![The Assessment score changes page opens.](../../assets/screenshots/short-guides/professional-paired-score-more-roles-coach-report-heading-2026-12-02.png)
 
-*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The page asks for one or two closed Manila months.](../../assets/screenshots/short-guides/professional-paired-score-more-roles-coach-closed-month-hint-2026-12-02.png)
 
-*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reviews and drafts before the synthetic assignment was reviewed.](../../assets/screenshots/short-guides/professional-paired-score-more-roles-coach-review-workspace-before-eligibility-2026-12-02.png)
 
-*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

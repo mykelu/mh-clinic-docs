@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1702` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1702` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/clients/[clientId]/statutory-eligibility` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Front desk coordinator for the selected clinic brand and the exact c
 
 ![Statutory checkout eligibility](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-statutory-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the client and brand
 
@@ -30,7 +30,7 @@ Open the exact client workspace for the intended clinic brand and choose the sta
 
 ![Statutory checkout eligibility](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-statutory-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the reviewed evidence section
 
@@ -38,7 +38,7 @@ Check the evidence status. Use **Record reviewed identity evidence** when review
 
 ![Record reviewed identity evidence](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-statutory-review-record-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the stored verification state
 
@@ -46,7 +46,7 @@ Reopen the same record when needed. An existing verified revision shows a masked
 
 ![verified · revision 1 · Synthetic LGU · ending 7518](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-statutory-revised-masked-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![verified · revision 1 · Synthetic LGU · ending 7518](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-statutory-revised-masked-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Statutory checkout eligibility](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-statutory-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-332` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-332` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/integration-status` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic lookup account has administrator, coordinator and professional st
 
 ![The native lookup exposes Brand as a separate scope choice.](../../assets/screenshots/short-guides/clinic-integration-status-brand-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended brand and source type
 
@@ -30,7 +30,7 @@ Open **Integration status** with the current authorized account. Confirm **Brand
 
 ![The native referral lookup contains its source type, fictional reference and separate Check current status action.](../../assets/screenshots/short-guides/clinic-integration-status-source-referral-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the exact fictional source reference
 
@@ -38,7 +38,7 @@ Use the numeric Clinic inquiry ID from the fictional source. Select **Check curr
 
 ![The native referral lookup contains its source type, fictional reference and separate Check current status action.](../../assets/screenshots/short-guides/clinic-integration-status-source-referral-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the current result and its specific meaning
 
@@ -46,7 +46,7 @@ Read **Follow-up recorded** and its explanatory text. [CRM](../../GLOSSARY.md) r
 
 ![The exact fictional Clinic referral native result reads Follow-up recorded with its explanatory text. The opaque training referral reference is minimized.](../../assets/screenshots/short-guides/clinic-integration-status-referral-follow-up-recorded-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The exact fictional Clinic referral native result reads Follow-up recorded with its explanatory text. The opaque training referral reference is minimized.](../../assets/screenshots/short-guides/clinic-integration-status-referral-follow-up-recorded-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native lookup exposes Brand as a separate scope choice.](../../assets/screenshots/short-guides/clinic-integration-status-brand-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/36-case-manager-operational-episodes.md)
 >
-> **Doc ID:** `MHD-DCK-811` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-811` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing verified account with multi-factor authentication ([MFA](../../G
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the existing fictional client
 
@@ -30,7 +30,7 @@ Select **New case episode**, search **Client name** for Demo episode Two and sel
 
 ![Select Demo episode Two chooses the intended existing fictional client.](../../assets/screenshots/short-guides/case-manager-episodes-open-2-client-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the tier and enter an operational reason
 
@@ -38,7 +38,7 @@ In **Open case episode** choose **Tier 2** under **Tier** and enter Demo two und
 
 ![The complete native creation form shows Tier 2, Demo two, the instruction to leave clinical notes out, and Open case episode/Cancel controls.](../../assets/screenshots/short-guides/case-manager-episodes-open-2-choice-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open, then check the recorded follow-up window
 
@@ -46,7 +46,7 @@ Select **Open case episode**. Read **Case episode opened.** The card shows **Tie
 
 ![Open case episode directly submits the intended fictional episode after its tier and reason have been selected.](../../assets/screenshots/short-guides/case-manager-episodes-open-2-submit-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The saved Tier 2 Follow-up window shows complete Philippine-time dates derived from its actual recorded time; the episode is independently retained after full reload.](../../assets/screenshots/short-guides/case-manager-episodes-open-2-window-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Open a fictional **Tier 2** operational case episode: confirm the recorded outcome above before leaving your existing active verified brand Coordinator staff grant and separate case-management assignment in one preconfigured fictional brand.
+Summary — Open a fictional **Tier 2** operational case episode: confirm the recorded outcome above within your existing active verified brand Coordinator staff grant and separate case-management assignment in one preconfigured fictional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

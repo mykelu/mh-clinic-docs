@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-439` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-439` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Download a scoped CRM pipeline CSV as Member
 
-Use this short guide as crm member.
+Use this short guide as [CRM](../../GLOSSARY.md) member.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Report Training with exact Member access. An Administrator sets up two stages and three fictional leads as prerequisites; a peer account is used successively as Manager, Member and Read-only. One lead belongs to the Administrator and two to the peer. The empty Closed stage has no leads or history. Report dates use Coordinated Universal Time ([UTC](../../GLOSSARY.md)); downloads use comma-separated values ([CSV](../../GLOSSARY.md)). Current totals and currently overdue counts are a present snapshot; the selected activity dates filter stage-entry and move history. These are different measures. The downloaded bytes were checked for both stage rows, scope, dates and workspace. The screenshots show the native control and current report, not a separate spreadsheet viewer.
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the role and current report filters
 
@@ -30,7 +30,7 @@ Check Your access · Member in Synthetic [CRM](../../GLOSSARY.md) Report Trainin
 
 ![The native current-role label precedes each report task.](../../assets/screenshots/short-guides/crm-report-member-access-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Download the current pipeline CSV
 
@@ -38,7 +38,7 @@ Select **Download pipeline [CSV](../../GLOSSARY.md)**. The native browser downlo
 
 ![The native pipeline CSV download link is used after checking the report filters.](../../assets/screenshots/short-guides/crm-report-member-download-link-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Inspect the downloaded summary and scope
 
@@ -46,17 +46,17 @@ Open the comma-separated values ([CSV](../../GLOSSARY.md)) file in your usual vi
 
 ![The native current table distinguishes present totals, overdue counts, selected-period entries and moves.](../../assets/screenshots/short-guides/crm-report-member-current-table-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
 The actual downloaded file has two stage-summary rows in the exact current role scope. It contains current totals and selected-period activity measures; it does not export the on-screen detailed activity list or establish external contact, clinical care or a historical snapshot.
 
-If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+If the intended result is not shown, read the message and keep the current record until the outcome is clear. On-screen report table pictured; downloaded [CSV](../../GLOSSARY.md) file bytes and filters were verified separately outside the screenshot.
 
 ![The native current table distinguishes present totals, overdue counts, selected-period entries and moves.](../../assets/screenshots/short-guides/crm-report-member-current-table-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

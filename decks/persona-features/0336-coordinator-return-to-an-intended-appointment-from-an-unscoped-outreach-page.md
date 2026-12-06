@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-336` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-336` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic account has coordinator and professional staff grants; it is not 
 
 ![Without an appointment, the native outreach page instructs the reader to select one in Clinic operations.](../../assets/screenshots/short-guides/clinic-outreach-request-select-appointment-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize that an appointment has not been selected
 
@@ -30,7 +30,7 @@ If **Outreach requests** opens without an appointment, read Select an appointmen
 
 ![Without an appointment, the native outreach page instructs the reader to select one in Clinic operations.](../../assets/screenshots/short-guides/clinic-outreach-request-select-appointment-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Use the Appointments return link
 
@@ -38,7 +38,7 @@ Select the **Appointments** return link. The native sequence returns to Clinic o
 
 ![The native unscoped outreach page provides its Appointments return link.](../../assets/screenshots/short-guides/clinic-outreach-request-appointments-return-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open outreach for the intended existing appointment
 
@@ -46,7 +46,7 @@ From the intended existing appointment, select **View outreach requests for this
 
 ![The intended existing appointment has a native View outreach requests for this appointment link.](../../assets/screenshots/short-guides/clinic-outreach-request-appointment-entry-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native outreach workspace displays its intended appointment’s brand.](../../assets/screenshots/short-guides/clinic-outreach-request-appointment-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Without an appointment, the native outreach page instructs the reader to select one in Clinic operations.](../../assets/screenshots/short-guides/clinic-outreach-request-select-appointment-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

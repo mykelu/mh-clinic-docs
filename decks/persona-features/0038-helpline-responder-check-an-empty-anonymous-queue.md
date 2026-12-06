@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-38` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-38` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/helpline-desk` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within a configured company and brand where your account can open the respo
 
 ![Settled queue shows zero open anonymous sessions in the selected fictional training workspace.](../../assets/screenshots/short-guides/helpline-empty-queue-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open your assigned desk
 
@@ -30,7 +30,7 @@ Open the responder desk only where your company and brand access have been confi
 
 ![Settled queue shows zero open anonymous sessions in the selected fictional training workspace.](../../assets/screenshots/short-guides/helpline-empty-queue-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Refresh the selected scope
 
@@ -38,7 +38,7 @@ Confirm the selected company and brand. Select **Refresh queue** and wait until 
 
 ![Settled queue shows zero open anonymous sessions in the selected fictional training workspace.](../../assets/screenshots/short-guides/helpline-empty-queue-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the empty state
 
@@ -46,7 +46,7 @@ Read Active anonymous queue (0) and No open anonymous sessions. This describes t
 
 ![Settled queue shows zero open anonymous sessions in the selected fictional training workspace.](../../assets/screenshots/short-guides/helpline-empty-queue-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Settled queue shows zero open anonymous sessions in the selected fictional training workspace.](../../assets/screenshots/short-guides/helpline-empty-queue-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Settled queue shows zero open anonymous sessions in the selected fictional training workspace.](../../assets/screenshots/short-guides/helpline-empty-queue-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

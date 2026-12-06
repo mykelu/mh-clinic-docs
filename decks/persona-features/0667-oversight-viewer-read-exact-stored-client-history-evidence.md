@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/12-company-oversight-viewer.md)
 >
-> **Doc ID:** `MHD-DCK-667` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-667` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/oversight/clients/[clientId]` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Company oversight viewer has only its existing company-wide overs
 
 ![The native Exact stored evidence (JSON) disclosure is initially collapsed.](../../assets/screenshots/short-guides/oversight-records-json-toggle-closed-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the exact stored evidence disclosure
 
@@ -30,7 +30,7 @@ On the intended **client history** record, select **Exact stored evidence ([JSON
 
 ![The native Exact stored evidence (JSON) disclosure is initially collapsed.](../../assets/screenshots/short-guides/oversight-records-json-toggle-closed-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Compare the native After fields
 
@@ -38,7 +38,7 @@ Compare the **After** fields with the structured record view. The public image i
 
 ![Native DOM-range screenshot crop of the opened exact evidence’s After object; the fictional name/status match the structured reader. The whole JSON object is not pictured.](../../assets/screenshots/short-guides/oversight-records-json-after-fields-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and reopen the same evidence
 
@@ -46,7 +46,7 @@ Close the disclosure if needed. Reload collapses it in this captured flow. Selec
 
 ![After reopening following reload, the native After-object crop contains the same unchanged fictional fields.](../../assets/screenshots/short-guides/oversight-records-json-reopened-after-fields-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening following reload, the native After-object crop contains the same unchanged fictional fields.](../../assets/screenshots/short-guides/oversight-records-json-reopened-after-fields-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native Exact stored evidence (JSON) disclosure is initially collapsed.](../../assets/screenshots/short-guides/oversight-records-json-toggle-closed-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

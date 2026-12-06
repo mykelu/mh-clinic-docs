@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1524` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1524` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional-invite` · **Path:** action
 
@@ -22,7 +22,7 @@ Your clinic sent a professional access invitation for your intended brand. This 
 
 ![A clinic invitation is ready. Accept it only with the verified email invited by your clinic.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-ready-instructions-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Return after completing the identity check
 
@@ -30,7 +30,7 @@ Complete staff sign-in and the required MFA. Return to the professional invitati
 
 ![A clinic invitation is ready. Accept it only with the verified email invited by your clinic.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-ready-instructions-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Accept professional invitation
 
@@ -38,7 +38,7 @@ Confirm you are using the invited account before accepting.
 
 ![Accept professional invitation](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-accept-invitation-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the brand-access confirmation
 
@@ -46,7 +46,7 @@ Look for Professional workspace access activated for the pre-approved brands. Th
 
 ![Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-activated-message-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-activated-message-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Accept a pre-approved professional invitation after MFA: confirm the recorded outcome above before leaving your assigned coaching client and explicitly permitted records.
+Summary — Accept a pre-approved professional invitation after MFA: confirm the recorded outcome above within your assigned coaching client and explicitly permitted records.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![A clinic invitation is ready. Accept it only with the verified email invited by your clinic.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-coach-ready-instructions-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

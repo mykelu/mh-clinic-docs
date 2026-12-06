@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-416` · **Type:** Explanation · **Audience:** CRM read-only member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-416` · **Type:** Explanation · **Audience:** CRM read-only member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Review CRM leads due today
 
-Use this short guide as crm read-only member.
+Use this short guide as CRM read-only member.
 
 This standalone Read-only view is scoped to the current member’s owned leads. One account remains Administrator; a second synthetic account changes sequentially through Manager, Member and Read-only in the same training workspace. The peer’s earlier leads remain owned by that account when its membership becomes Read-only; ownership does not restore write controls. Workspace creation and membership changes are prerequisites unless explicitly illustrated. Queue dates use UTC; the captured current date is 2026-11-29. Public identifiers are minimized.
 
 ![The native heading identifies the intended fictional pipeline workspace.](../../assets/screenshots/short-guides/crm-pipeline-read-only-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the Due today queue
 
@@ -30,7 +30,7 @@ In **Follow-up queue**, choose **Due today** in the intended workspace. This Rea
 
 ![The native queue form selects the intended UTC follow-up filter before Apply filter.](../../assets/screenshots/short-guides/crm-pipeline-read-only-due-prepared-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Apply the queue filter
 
@@ -38,7 +38,7 @@ Select **Apply filter**. This changes the displayed queue without saving or chan
 
 ![The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.](../../assets/screenshots/short-guides/crm-pipeline-read-only-due-result-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review the records within your lead scope
 
@@ -46,7 +46,7 @@ Review the visible lead names, stage, timing and next step. With captured UTC to
 
 ![The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.](../../assets/screenshots/short-guides/crm-pipeline-read-only-due-result-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native filtered lead list shows only the qualifying records within this role’s checked ownership scope.](../../assets/screenshots/short-guides/crm-pipeline-read-only-due-result-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review CRM leads due today: confirm the recorded outcome above before leaving the selected standalone training workspace at the illustrated membership and ownership scope.
+Summary — Review CRM leads due today: confirm the recorded outcome above within the selected standalone training workspace at the illustrated membership and ownership scope.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native heading identifies the intended fictional pipeline workspace.](../../assets/screenshots/short-guides/crm-pipeline-read-only-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

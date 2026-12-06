@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-101` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-101` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within the accounting book and permissions granted to you. The page and act
 
 ![Eligible opening journal still displays draft and PHP 100.00, with Post journal available.](../../assets/screenshots/short-guides/accounting-guide-journal-ready-to-post-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the eligible journal
 
@@ -30,7 +30,7 @@ Open **Ready to post** for the intended book and select the eligible opening jou
 
 ![Eligible opening journal still displays draft and PHP 100.00, with Post journal available.](../../assets/screenshots/short-guides/accounting-guide-journal-ready-to-post-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the posting summary
 
@@ -38,7 +38,7 @@ Select **Post journal**. In **Confirm posting**, compare the book and organizati
 
 ![Confirm posting identifies the exact fictional book, date, memo, PHP 100.00 total and reporting scope.](../../assets/screenshots/short-guides/accounting-guide-journal-posting-review-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm and read back the posted journal
 
@@ -46,7 +46,7 @@ Select **Confirm posting** only after that review. Wait for **Journal posted.**,
 
 ![Recent journal readback retains the same fictional opening memo and date with posted status and PHP 100.00.](../../assets/screenshots/short-guides/accounting-guide-journal-posted-readback-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Recent journal readback retains the same fictional opening memo and date with posted status and PHP 100.00.](../../assets/screenshots/short-guides/accounting-guide-journal-posted-readback-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Post a reviewed opening journal: confirm the recorded outcome above before leaving the accounting book and permissions granted to you.
+Summary — Post a reviewed opening journal: confirm the recorded outcome above within the accounting book and permissions granted to you.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Eligible opening journal still displays draft and PHP 100.00, with Post journal available.](../../assets/screenshots/short-guides/accounting-guide-journal-ready-to-post-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

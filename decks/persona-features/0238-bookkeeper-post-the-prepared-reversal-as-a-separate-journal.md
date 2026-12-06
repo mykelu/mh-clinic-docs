@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-238` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-238` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. A **Finance intake** receipt is a st
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended saved reversal draft
 
@@ -30,7 +30,7 @@ Open the saved fictional reversal draft, expand **View journal lines** and inspe
 
 ![The saved reversal draft retains its original-journal relationship and still offers a separate posting action.](../../assets/screenshots/short-guides/accounting-finance-intake-reversal-draft-readback-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the posting confirmation
 
@@ -38,7 +38,7 @@ Select **Post journal** and inspect the action summary for the intended reversal
 
 ![The posting confirmation identifies the intended fictional reversal and its amount.](../../assets/screenshots/short-guides/accounting-finance-intake-reversal-post-form-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Post and reload the original-journal relationship
 
@@ -46,7 +46,7 @@ Select **Confirm posting** and read **Journal posted.** Reload the reversal and 
 
 ![The native reversal posting confirms Journal posted.](../../assets/screenshots/short-guides/accounting-finance-intake-reversal-post-receipt-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The reloaded posted reversal retains Open original journal and no longer offers posting.](../../assets/screenshots/short-guides/accounting-finance-intake-reversal-posted-readback-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Post the prepared reversal as a separate journal: confirm the recorded outcome above before leaving the selected book, current grants and exact source event.
+Summary — Post the prepared reversal as a separate journal: confirm the recorded outcome above within the selected book, current grants and exact source event.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

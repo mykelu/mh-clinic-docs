@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1966` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1966` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/verify/document/[token]` · **Path:** review
 
@@ -22,7 +22,7 @@ A guardian may use an issued verification link as its intended recipient. This c
 
 ![Certificate verification](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-page-heading-2026-12-02.png)
 
-*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the issued verification link from the clinic
 
@@ -30,7 +30,7 @@ Check the **Certificate verification** heading before reading the link result.
 
 ![Certificate verification](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-page-heading-2026-12-02.png)
 
-*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the current issuance status
 
@@ -38,7 +38,7 @@ The checked valid link showed **Valid issuance**. Use the actual status shown wh
 
 ![Valid issuance](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-valid-issuance-2026-12-02.png)
 
-*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Ask the clinic to verify the contents of a copy
 
@@ -46,7 +46,7 @@ The verification page confirms the recorded issuance. Contact the clinic for a q
 
 ![This page confirms the recorded issuance. Contact the clinic to verify the contents of a copy.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-scope-2026-12-02.png)
 
-*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Verification permission was revoked.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-revoked-2026-12-02.png)
 
-*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Certificate verification](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-public-page-heading-2026-12-02.png)
 
-*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Public verification link recipient using a signed-out browser, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

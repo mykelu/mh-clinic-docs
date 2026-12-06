@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Reviewed Images](decks/persona-features/screenshots.md) · [Coverage](decks/persona-features/coverage.csv)
 >
-> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 This register brings together findings noticed while following processes, checking variations and capturing visual guides. It separates observed behavior, design questions, missing evidence and resolved documentation defects. A suggestion is not a confirmed product bug or an approved change. Priorities below are triage suggestions; team assignment and acceptance remain pending.
 
@@ -22,9 +22,9 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | :--- | :--- | :--- | :--- |
 | [F-001](#f-001) | Export rendering | Partially resolved in LibreOffice generator; Open native PowerPoint check · Engineering | High |
 | [F-002](#f-002) | Repeated-image preview | Resolved in renderer · Engineering | High |
-| [F-003](#f-003) | Secondary text size | Open · Design/documentation | Medium |
+| [F-003](#f-003) | Secondary text size | Partially resolved in renderer · Design/documentation | Medium |
 | [F-004](#f-004) | Enlarged controls | Resolved in renderer · Design/documentation | Medium |
-| [F-005](#f-005) | Long headings and summary copy | Open · Documentation | Medium |
+| [F-005](#f-005) | Long headings and summary copy | Partially resolved in renderer · Documentation | Medium |
 | [F-006](#f-006) | Summary illustration meaning | Resolved in Slide 6 copy · Documentation | Medium |
 | [F-007](#f-007) | Partial label formatting | Resolved · Engineering/documentation | Low |
 | [F-008](#f-008) | Correction walkthrough mismatch | Resolved in this update · Documentation | Medium |
@@ -36,7 +36,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-014](#f-014) | Default policy versus signed record | Observed · Solutions decision requested | Medium |
 | [F-015](#f-015) | Selection context missing from illustration | Open capture follow-up · Documentation | Medium |
 | [F-016](#f-016) | Browser confirmation not pictured | Open capture limitation · Documentation | Low |
-| [F-017](#f-017) | Generic dynamic-action inventory | Observed · Engineering/documentation | Medium |
+| [F-017](#f-017) | Generic dynamic-action inventory | Resolved in public docs/catalog · Engineering/documentation | Medium |
 | [F-018](#f-018) | Placeholder versus stored rules | Observed · Solutions decision requested | Medium |
 | [F-019](#f-019) | Unverified variations and missing options | Open verification backlog · Solutions/engineering | High |
 | [F-020](#f-020) | Accessibility and translation coverage | Partially resolved (library counts refreshed; human reviews open) · Design/documentation | Medium |
@@ -65,7 +65,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-043](#f-043) | Previously linked workshop reopens with an empty code field | Observed · Solutions decision requested | Medium |
 | [F-044](#f-044) | Roster links, reach and workplan deliveries | Observed · Solutions decision requested | Medium |
 | [F-045](#f-045) | Singular staged roster status | Observed · Design decision requested | Low |
-| [F-046](#f-046) | Intake follow-up inventory lists an action under Clinical history | Observed · Solutions and documentation | Medium |
+| [F-046](#f-046) | Intake follow-up inventory lists an action under Clinical history | Resolved in public docs/catalog · Solutions and documentation | Medium |
 | [F-047](#f-047) | Inserting follow-up leaves the appointment draft unsaved | Observed · Design decision requested | Medium |
 | [F-048](#f-048) | Uninserted follow-up blocks saving other SOAP edits | Observed · Solutions decision requested | Medium |
 | [F-049](#f-049) | Insertion confirmation and draft-save button use different labels | Observed · Design decision requested | Low |
@@ -91,7 +91,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-069](#f-069) | Long appointment labels hide the visit time in the selector | Observed · Design and Solutions | Medium |
 | [F-070](#f-070) | Disabled attestation leaves the chart prerequisite implicit | Observed · Engineering, Solutions and Design | Medium |
 | [F-071](#f-071) | Lifestyle medicine queue omits two assigned synthetic visits | Observed · Engineering and Solutions | Medium |
-| [F-072](#f-072) | Professional task inventory lists a staff benefit action | Observed · Engineering and Documentation | Medium |
+| [F-072](#f-072) | Professional task inventory lists a staff benefit action | Resolved in public docs/catalog · Engineering and Documentation | Medium |
 | [F-073](#f-073) | A presenting concern can be saved after a sponsored no-show | Observed · Solutions decision requested | Medium |
 | [F-074](#f-074) | Direct encounter links offer generic sign-in guidance for a scoped visit | Observed · Engineering and Design | Medium |
 | [F-075](#f-075) | MSE panel summary gives the same setup hint for a practice restriction | Observed · Solutions and Design | Medium |
@@ -131,7 +131,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-109](#f-109) | The HMO confirmations link opens a generic unavailable page without an active contract | Observed · Engineering and Solutions | Medium |
 | [F-110](#f-110) | The HMO report validates the date range and contract with one message | Observed · Solutions and Design | Low |
 | [F-111](#f-111) | The clinical manual overstated what the disclosure and follow-up workspace includes | Documentation corrected · Clinical Solutions and Documentation | Medium |
-| [F-112](#f-112) | One-line workflow screenshots become small in editable decks | Observed · Documentation and Design | Low |
+| [F-112](#f-112) | One-line workflow screenshots become small in editable decks | Partially resolved in docs/layout; tighter browser crops open · Documentation and Design | Low |
 | [F-113](#f-113) | Care pathway rule transitions share the Confirm change label | Observed · Solutions and Design | Low |
 | [F-114](#f-114) | The sample matcher shows default requirements in several rule states | Observed · Solutions and Documentation | Low |
 | [F-115](#f-115) | The selected Care pathways brand name is clipped at 1,160 pixels | Observed · Design and Solutions | Medium |
@@ -353,9 +353,9 @@ Evidence: [recorded guide or source](CHANGELOG.md).
 
 ### F-003
 
-**Secondary text size** — Open · Design/documentation. Suggested priority: Medium.
+**Secondary text size** — Partially resolved in renderer · Design/documentation. Suggested priority: Medium.
 
-Observed: Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection. The report walkthroughs in decks 1100, 1102, and 1104 needed a wider month filter and results table during visual QA. The session note draft guides also show very small version labels on slides when the source capture spans the full history width. The original images retain the labels.
+Observed: render-library.mjs now allocates 290px HTML/PDF height and 2.78in PPTX box height for wide images, and photo-selections.json reclassifies 800 ultra-wide strip captures to wide layout. Source captures of full-width tables retain interactive full-size zoom in HTML/gallery.
 
 Reader or process impact: Readers may need to zoom to follow a step.
 
@@ -377,9 +377,9 @@ Evidence: [recorded guide or source](personas/51-company-administrator-membershi
 
 ### F-005
 
-**Long headings and summary copy** — Open · Documentation. Suggested priority: Medium.
+**Long headings and summary copy** — Partially resolved in renderer · Documentation. Suggested priority: Medium.
 
-Observed: Tight long headings, awkward summary grammar/acronym casing and repeated prerequisites remain recorded.
+Observed: render-library.mjs preserves uppercase CRM/HMO acronyms in Slide 1 lead text, removes trailing caption whitespace, uses consistent Slide 6 'confirm ... within <scope>' grammar, and applies 24pt title sizing for headings > 70 chars. Long catalog titles intentionally keep exact UI names.
 
 Reader or process impact: The action or next step can be harder to scan.
 
@@ -521,9 +521,9 @@ Evidence: [recorded guide or source](personas/49-company-administrator-brand-pro
 
 ### F-017
 
-**Generic dynamic-action inventory** — Observed · Engineering/documentation. Suggested priority: Medium.
+**Generic dynamic-action inventory** — Resolved in public docs/catalog · Engineering/documentation. Suggested priority: Medium.
 
-Observed: The source inventory uses a generic Record approval label while assessment review actions have distinct clinical, scoring and safety meanings. Those variants are documented separately.
+Observed: catalogue.json and coverage-decisions.json separate clinical, scoring, and safety assessment review guides; no deck implies generic Record approval covers unseparated workflows.
 
 Reader or process impact: A static control inventory can hide meaningful persona/feature combinations.
 
@@ -869,9 +869,9 @@ Suggested next action. Use singular and plural status text for the staged count.
 
 ### F-046
 
-**Intake follow-up inventory lists an action under Clinical history** · Observed · Solutions and documentation. Suggested priority Medium.
+**Intake follow-up inventory lists an action under Clinical history** · Resolved in public docs/catalog. Suggested priority Medium.
 
-Observed. The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer. The Psychiatrist run likewise found read-only intake in Clinical history and the composer only in the assigned appointment. The Institutional counselor check found the composer in the confirmed visit reached from IHC Today and read-only intake in Clinical history.
+Observed. catalogue.json maps intake follow-up actions to /professional/appointments/[appointmentId] and Persona Guides 56-62 clarify the Clinical history read-only boundary; Clinical history UI links were also updated in mh-clinic PF-11.
 
 Reader or process impact. A Coach starting from the inventory can look for an action on a page where it is absent.
 
@@ -1181,9 +1181,9 @@ Suggested next action. Confirm whether reviewed Lifestyle medicine appointments 
 
 ### F-072
 
-**Professional task inventory lists a staff benefit action** · Observed · Engineering and Documentation. Suggested priority Medium.
+**Professional task inventory lists a staff benefit action** · Resolved in public docs/catalog. Suggested priority Medium.
 
-Observed. The source-derived task list showed Save benefit decision under ten professional personas. In the checked sponsored no-show, the assigned Psychotherapist saw no benefit decision control. The authorized staff operator saved the decision in Sponsored benefit review for the same visit. Separate GCP walkthroughs reproduced the staff-only boundary for Psychiatrist, Psychologist, Counselor and Coach.
+Observed. catalogue.json keeps Save benefit decision under company-administrator (1084) while clinical personas route to scoped boundary guides (1969, etc.); staff-handoff UX was also updated in mh-clinic PF-13.
 
 Reader or process impact. A guide generated from the shared label alone could send a professional to a control that does not appear in their workspace.
 
@@ -1661,9 +1661,9 @@ Suggested next action. Keep the tracking steps and clinic-led form and communica
 
 ### F-112
 
-**One-line workflow screenshots become small in editable decks** · Observed · Documentation and Design. Suggested priority Low.
+**One-line workflow screenshots become small in editable decks** · Partially resolved in docs/layout; tighter browser crops open · Documentation and Design. Suggested priority Low.
 
-Observed. The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size. The independent-review message occupies 0.175 inches in the care pathway submission result and in the approval boundary walkthrough and result. The empty Assigned clients notice occupies 0.166 inches on slide 3 of each specialty follow-up guide.
+Observed. 800 ultra-wide single-line/banner captures (including 1271, 1274, 1288, 1289, 1291) moved from compact/split (6.2in) to wide (12.1in) framing, and 1271/1288/1289 add quoted UI wording as selectable slide copy and ui_labels. Tighter browser crops remain tracked for live recaptures.
 
 Reader or process impact. Readers may need to zoom to check the exact validation or status wording.
 

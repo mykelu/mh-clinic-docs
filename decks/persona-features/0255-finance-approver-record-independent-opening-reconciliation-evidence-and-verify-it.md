@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-255` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-255` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional rows in the intended configured book. Comma-separated values ([CSV
 
 ![The native access card identifies the actual grants used for the opening-import or independent-review example.](../../assets/screenshots/short-guides/accounting-opening-import-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check independence and the fully matching comparison
 
@@ -30,7 +30,7 @@ Use an authorized Finance approver who neither authored nor posted the opening j
 
 ![The independent reviewer compares the original rows and exact posted-batch reference.](../../assets/screenshots/short-guides/accounting-opening-import-matched-form-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter evidence and save the signoff
 
@@ -38,7 +38,7 @@ Enter **Signoff evidence** Synthetic source rows and posted opening balances che
 
 ![The matching original-row comparison includes a distinct fictional Signoff evidence value before saving.](../../assets/screenshots/short-guides/accounting-opening-import-signoff-form-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Rerun the comparison and inspect the retained record
 
@@ -46,7 +46,7 @@ Reload the workspace, rerun the same original-row comparison and read Signed off
 
 ![A fresh original-row comparison retains Signed off and the saved evidence without another signoff control.](../../assets/screenshots/short-guides/accounting-opening-import-signed-off-report-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![A fresh original-row comparison retains Signed off and the saved evidence without another signoff control.](../../assets/screenshots/short-guides/accounting-opening-import-signed-off-report-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record independent opening reconciliation evidence and verify it: confirm the recorded outcome above before leaving the selected import book, exact batch reference and original source rows.
+Summary — Record independent opening reconciliation evidence and verify it: confirm the recorded outcome above within the selected import book, exact batch reference and original source rows.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies the actual grants used for the opening-import or independent-review example.](../../assets/screenshots/short-guides/accounting-opening-import-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

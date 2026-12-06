@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1595` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1595` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in to the exact specialty account for a confirmed fictional coupl
 
 ![This page isn’t available](../../assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-no-secondary-care-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the confirmed appointment
 
@@ -30,7 +30,7 @@ Open **My schedule** and find the clinic-confirmed appointment for you.
 
 ![Confirmed](../../assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-assigned-confirmed-visit-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check whether the group chart opens
 
@@ -38,7 +38,7 @@ The checked **Group session chart** route displayed **This page isn’t availabl
 
 ![This page isn’t available](../../assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-no-secondary-care-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the signing outcome
 
@@ -46,7 +46,7 @@ The same page remained unavailable after refresh. No **Sign group chart** action
 
 ![This page isn’t available after refresh](../../assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-still-unavailable-after-reload-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available after refresh](../../assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-still-unavailable-after-reload-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![This page isn’t available](../../assets/screenshots/short-guides/group-chart-care-and-signing-nutritionist-dietitian-no-secondary-care-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

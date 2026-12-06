@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-312` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-312` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** review
 
@@ -22,7 +22,7 @@ This example uses a professional staff account with an explicit case-management 
 
 ![The native follow-up selector is set to Overdue for an episode that is upcoming.](../../assets/screenshots/short-guides/clinic-case-episode-overdue-filter-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the overdue follow-up filter
 
@@ -30,7 +30,7 @@ In the assigned episode queue, select Overdue in **Follow-up status**. The exist
 
 ![The native follow-up selector is set to Overdue for an episode that is upcoming.](../../assets/screenshots/short-guides/clinic-case-episode-overdue-filter-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the empty filtered result
 
@@ -38,7 +38,7 @@ Read No case episodes match this follow-up status. This is the selected filter�
 
 ![The queue reports no episodes matching the selected follow-up filter.](../../assets/screenshots/short-guides/clinic-case-episode-empty-filter-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the matching upcoming queue
 
@@ -46,7 +46,7 @@ Select Upcoming and check the intended existing episode with its retained **Tier
 
 ![Selecting Upcoming restores the intended retained episode without another save.](../../assets/screenshots/short-guides/clinic-case-episode-recovered-filter-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Selecting Upcoming restores the intended retained episode without another save.](../../assets/screenshots/short-guides/clinic-case-episode-recovered-filter-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native follow-up selector is set to Overdue for an episode that is upcoming.](../../assets/screenshots/short-guides/clinic-case-episode-overdue-filter-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

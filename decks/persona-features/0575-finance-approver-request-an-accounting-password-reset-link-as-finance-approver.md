@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-575` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-575` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/recover` · **Path:** action
 
@@ -22,7 +22,7 @@ Use a verified fictional standalone Accounting account with Finance approver onl
 
 ![The native standalone sign-in offers Forgot your password? for finance approver.](../../assets/screenshots/short-guides/accounting-recovery-finance-approver-forgot-link-2026-11-30.png)
 
-*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open standalone Accounting recovery
 
@@ -30,7 +30,7 @@ At the separate **Sign in** to Accounting screen, select **Forgot your password?
 
 ![The native standalone sign-in offers Forgot your password? for finance approver.](../../assets/screenshots/short-guides/accounting-recovery-finance-approver-forgot-link-2026-11-30.png)
 
-*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the verified fictional Accounting address
 
@@ -38,7 +38,7 @@ Enter **Accounting email** guide-finance-approver@example.test. Use the address 
 
 ![The native recovery form is prepared with the fictional verified address for finance approver.](../../assets/screenshots/short-guides/accounting-recovery-finance-approver-request-prepared-2026-11-30.png)
 
-*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Send the request and read its acknowledgement
 
@@ -46,7 +46,7 @@ Select **Send reset link**. Read the conditional acknowledgement beginning If yo
 
 ![The native conditional acknowledgement does not confirm account existence or real inbox delivery.](../../assets/screenshots/short-guides/accounting-recovery-finance-approver-request-acknowledged-2026-11-30.png)
 
-*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native conditional acknowledgement does not confirm account existence or real inbox delivery.](../../assets/screenshots/short-guides/accounting-recovery-finance-approver-request-acknowledged-2026-11-30.png)
 
-*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Request an Accounting password reset link as finance approver: confirm the recorded outcome above before leaving the standalone Accounting account and its existing fictional book access.
+Summary — Request an Accounting password reset link as finance approver: confirm the recorded outcome above within the standalone Accounting account and its existing fictional book access.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native standalone sign-in offers Forgot your password? for finance approver.](../../assets/screenshots/short-guides/accounting-recovery-finance-approver-forgot-link-2026-11-30.png)
 
-*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

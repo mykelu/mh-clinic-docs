@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-522` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-522` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** review
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access and no ownership. Use the intend
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the current operator scope
 
@@ -30,7 +30,7 @@ Check **Payroll** operator in **Your access to this book** for the intended book
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the retained linked pay run
 
@@ -38,7 +38,7 @@ Read the linked row for 30 November: gross 1250, deductions 0 and net 1250 minor
 
 ![The native Payroll operator read retains the same linked run, 1250 gross and net, and zero entered deductions.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-linked-read-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Compare the selected year-to-date totals
 
@@ -46,7 +46,7 @@ In **Year-to-date posted pay** for this selected book and cutoff, check one run,
 
 ![The native wider annual accounting table shows one linked run and the exact fictional minor-unit totals; print and CSV controls are not used.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-year-to-date-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native wider annual accounting table shows one linked run and the exact fictional minor-unit totals; print and CSV controls are not used.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-year-to-date-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

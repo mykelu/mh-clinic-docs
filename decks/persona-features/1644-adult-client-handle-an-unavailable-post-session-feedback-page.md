@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1644` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1644` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/post-session-survey` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as the adult linked to this clinic account.
 
 ![Welcome to your MindWell.PH account.](../../assets/screenshots/short-guides/adult-portal-and-booking-account-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start in your linked clinic account
 
@@ -30,7 +30,7 @@ Look for feedback instructions for the specific completed visit. The checked acc
 
 ![Welcome to your MindWell.PH account.](../../assets/screenshots/short-guides/adult-portal-and-booking-account-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Recognize the unavailable page
 
@@ -38,7 +38,7 @@ If a feedback address shows This page isn’t available, check the address provi
 
 ![This page isn’t available](../../assets/screenshots/short-guides/adult-portal-and-booking-feedback-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return and check with the clinic
 
@@ -46,7 +46,7 @@ Use Go to home page or reopen your clinic account. Ask the clinic how to give fe
 
 ![Go to home page](../../assets/screenshots/short-guides/adult-portal-and-booking-feedback-cue-3-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The link may be incorrect or the page may have moved. Check the address or return to the home page.](../../assets/screenshots/short-guides/adult-portal-and-booking-feedback-cue-2-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Welcome to your MindWell.PH account.](../../assets/screenshots/short-guides/adult-portal-and-booking-account-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

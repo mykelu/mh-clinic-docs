@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-113` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-113` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your selected organization and accounting book. The page and action 
 
 ![Period starts on and Period ends on are both the fictional 28 November 2026, with Open period available.](../../assets/screenshots/short-guides/accounting-guide-period-open-form-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check book configuration and ledger access
 
@@ -30,7 +30,7 @@ Open **Chart and journals** for the intended book. This example uses the book ow
 
 ![Period starts on and Period ends on are both the fictional 28 November 2026, with Open period available.](../../assets/screenshots/short-guides/accounting-guide-period-open-form-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the reviewed nonoverlapping dates
 
@@ -38,7 +38,7 @@ In **Accounting periods**, enter **Period starts on** and **Period ends on**. Us
 
 ![Period starts on and Period ends on are both the fictional 28 November 2026, with Open period available.](../../assets/screenshots/short-guides/accounting-guide-period-open-form-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open and verify the configured period
 
@@ -46,7 +46,7 @@ Select **Open period** and wait for **Accounting period opened.** Find the same 
 
 ![Accounting periods lists the newly configured 28 November range as Open with Review close readiness, alongside the separate 29 November period.](../../assets/screenshots/short-guides/accounting-guide-period-opened-readback-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Accounting periods lists the newly configured 28 November range as Open with Review close readiness, alongside the separate 29 November period.](../../assets/screenshots/short-guides/accounting-guide-period-opened-readback-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Open a configured accounting period: confirm the recorded outcome above before leaving your selected organization and accounting book.
+Summary — Open a configured accounting period: confirm the recorded outcome above within your selected organization and accounting book.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Period starts on and Period ends on are both the fictional 28 November 2026, with Open period available.](../../assets/screenshots/short-guides/accounting-guide-period-open-form-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

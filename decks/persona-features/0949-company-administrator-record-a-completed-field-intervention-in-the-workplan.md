@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/53-company-administrator-institutional-workplan-registers.md)
 >
-> **Doc ID:** `MHD-DCK-949` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-949` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your Company administrator account and complete the required sign-in checks.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-registers-workplan-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the field intervention register
 
@@ -30,7 +30,7 @@ Choose the intended **Institutional brand** and **Workplan year**. In **Field in
 
 ![Field intervention register heading and the Record field intervention button in the same view.](../../assets/screenshots/short-guides/company-workplan-print-field-register-context-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter office, delivery and Manila times
 
@@ -38,7 +38,7 @@ Choose **Resident mission** and **Remote**. Enter the training start at 11:30 p.
 
 ![Completed intervention editor with Resident mission, Remote and a cross-midnight date range.](../../assets/screenshots/short-guides/company-workplan-registers-fieldrecord-fields-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm and save the delivered intervention
 
@@ -46,7 +46,7 @@ Check **Confirm this field intervention was delivered** and select **Save delive
 
 ![Checked delivery confirmation for the fictional field intervention.](../../assets/screenshots/short-guides/company-workplan-registers-fieldrecord-attest-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Delivered resident mission card with remote mode and Manila start and end.](../../assets/screenshots/short-guides/company-workplan-registers-fieldrecord-saved-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a completed field intervention in the workplan: confirm the recorded outcome above before leaving the selected fictional institutional brand and Manila year.
+Summary — Record a completed field intervention in the workplan: confirm the recorded outcome above within the selected fictional institutional brand and Manila year.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Institutional workplan heading at the verified administration destination.](../../assets/screenshots/short-guides/company-workplan-registers-workplan-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-202` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-202` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/obligations` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the selected accounting book and the permissions granted for it. Dates, sour
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-role-2026-11-29.png)
 
-*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the book and calendar context
 
@@ -30,7 +30,7 @@ Open **Obligations calendar** for the intended book and inspect your granted acc
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-role-2026-11-29.png)
 
-*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the overdue scope
 
@@ -38,7 +38,7 @@ Set **Show obligations** to **Overdue**. Read **No obligations recorded.** for t
 
 ![The overdue filter shows no obligations for the selected book and current cutoff.](../../assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-overdue-empty-2026-11-29.png)
 
-*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep an empty filtered result distinct from all records
 
@@ -46,7 +46,7 @@ Use **Show obligations** to choose **Completed** when reviewing the retained **c
 
 ![Show obligations is set to Completed for the retained-record review.](../../assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-completed-filter-2026-11-29.png)
 
-*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Show obligations is set to Completed for the retained-record review.](../../assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-completed-filter-2026-11-29.png)
 
-*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-payroll-reviewer-role-2026-11-29.png)
 
-*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1453` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1453` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/print` · **Path:** review
 
@@ -22,7 +22,7 @@ You have an assigned specialty visit. This guide describes the access checked fo
 
 ![My schedule](../../assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-assigned-schedule-2026-12-02.png)
 
-*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find your assigned visit
 
@@ -30,7 +30,7 @@ Start from the confirmed specialty visit in My schedule.
 
 ![My schedule](../../assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-assigned-schedule-2026-12-02.png)
 
-*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check Clinical history availability
 
@@ -38,7 +38,7 @@ The checked account saw This page isn’t available for the general Clinical his
 
 ![This page isn’t available](../../assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-history-unavailable-2026-12-02.png)
 
-*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Ask for the issued prescription through your care team
 
@@ -46,7 +46,7 @@ The checked account also saw This page isn’t available for the issued print vi
 
 ![This page isn’t available](../../assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-print-result-2026-12-02.png)
 
-*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-print-result-2026-12-02.png)
 
-*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule](../../assets/screenshots/short-guides/professional-prescription-reconciliation-specialty-boundaries-retry-dietitian-assigned-schedule-2026-12-02.png)
 
-*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned specialty visit and prescription access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

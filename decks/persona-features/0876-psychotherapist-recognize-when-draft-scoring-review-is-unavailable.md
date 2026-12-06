@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/44-psychotherapist-assessment-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-876` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-876` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing assigned Psychotherapist account and complete its required sig
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the original draft without scoring
 
@@ -30,7 +30,7 @@ Under **Draft assessment reviews** find Demo unscored form in Demo review traini
 
 ![Demo unscored form is a separate original v1 practice draft in the same training brand.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-blocked-version-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read why scoring review is blocked
 
@@ -38,7 +38,7 @@ Open **Versioned scoring definition for review**. Read No scoring definition has
 
 ![The native disclosure says no scoring definition has been authored and scoring approval remains blocked.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-blocked-definition-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the unavailable recording control
 
@@ -46,7 +46,7 @@ Read the separate explanation that an administrator must save a versioned scorin
 
 ![The scoring form explains that an administrator must first save a versioned scoring definition.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-blocked-explanation-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Record scoring approval is disabled on the checked unscored draft and sends no scoring submission.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-blocked-button-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

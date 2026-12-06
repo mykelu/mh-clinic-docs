@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1273` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1273` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/follow-up` · **Path:** review
 
@@ -22,7 +22,7 @@ The tested professional has an active care assignment for this synthetic client.
 
 ![Assigned clients](../../assets/screenshots/short-guides/professional-client-follow-up-psychologist-assigned-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Assigned clients
 
@@ -30,7 +30,7 @@ From My schedule, select **Assigned clients**.
 
 ![Assigned clients](../../assets/screenshots/short-guides/professional-client-follow-up-psychologist-assigned-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open Disclosure and follow-up
 
@@ -38,7 +38,7 @@ Choose **Disclosure and follow-up** for the assigned client.
 
 ![Disclosure and follow-up](../../assets/screenshots/short-guides/professional-client-follow-up-psychologist-menu-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the clinical reviewer status
 
@@ -46,7 +46,7 @@ Read the scope notice. A professional without an active designation can record t
 
 ![Clinical reviewer designation is not active. You may record your own concerns and authorized coordination attempts; clinical review and closure are unavailable.](../../assets/screenshots/short-guides/professional-client-follow-up-psychologist-reviewer-scope-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No disclosure episodes are currently authorized for you for this client.](../../assets/screenshots/short-guides/professional-client-follow-up-psychologist-empty-reloaded-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Assigned clients](../../assets/screenshots/short-guides/professional-client-follow-up-psychologist-assigned-2026-12-02.png)
 
-*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Professional in a role-specific synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

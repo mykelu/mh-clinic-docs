@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1514` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1514` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the assigned Institutional counselor. Open the exact appointment from IH
 
 ![Safety review Select if applicable No imminent risk identified Concern identified Unable to assess](../../assets/screenshots/short-guides/institutional-session-note-save-verified-frames-safety-review-2026-12-02.png)
 
-*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find Safety review
 
@@ -30,7 +30,7 @@ In the draft editor, look for Safety review under Ethics and safety review.
 
 ![Safety review Select if applicable No imminent risk identified Concern identified Unable to assess](../../assets/screenshots/short-guides/institutional-session-note-save-verified-frames-safety-review-2026-12-02.png)
 
-*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find Confidentiality limits
 
@@ -38,7 +38,7 @@ Review the Confidentiality limits field in the same section.
 
 ![Confidentiality limits Select if applicable Limits reviewed Limits not reviewed](../../assets/screenshots/short-guides/institutional-session-note-save-verified-frames-confidentiality-limits-2026-12-02.png)
 
-*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Consent for this session
 
@@ -46,7 +46,7 @@ Review the Consent for this session field. The guide leaves all selections blank
 
 ![Consent for this session Select if applicable Consent obtained Consent not obtained](../../assets/screenshots/short-guides/institutional-session-note-save-verified-frames-consent-for-session-2026-12-02.png)
 
-*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Finalize and lock](../../assets/screenshots/short-guides/institutional-session-note-save-verified-frames-disabled-finalize-2026-12-02.png)
 
-*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Safety review Select if applicable No imminent risk identified Concern identified Unable to assess](../../assets/screenshots/short-guides/institutional-session-note-save-verified-frames-safety-review-2026-12-02.png)
 
-*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor appointment draft, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

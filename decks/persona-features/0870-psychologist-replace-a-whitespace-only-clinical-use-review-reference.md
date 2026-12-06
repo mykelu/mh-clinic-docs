@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/43-psychologist-assessment-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-870` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-870` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing assigned Psychologist account and complete its required sign-i
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Inspect the blank-looking practice reference
 
@@ -30,7 +30,7 @@ For this validation exercise enter five spaces in the clinical **Evidence/refere
 
 ![The clinical-use reference looks blank because the checked request contains five spaces; the picture alone cannot prove their count.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-reference-blank-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Try recording with the exact confirmation
 
@@ -38,7 +38,7 @@ Enter **APPROVE** and select **Record clinical approval**. Read **Check the appr
 
 ![Record clinical approval submits the whitespace-only reference for trimmed-reference validation.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-reference-submit-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the rejection and prepare a meaningful reference
 
@@ -46,7 +46,7 @@ Reload and check the same original v1. Enter Demo clinical review and **APPROVE*
 
 ![Check the approval type, reference, and safety classification is the checked whitespace-reference error, distinct from the confirmation error.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-reference-error-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Demo clinical review replaces the spaces after reload; the corrected reference and APPROVE remain unsent.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-reference-corrected-unsent-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Replace a whitespace-only clinical-use review reference: confirm the recorded outcome above before leaving your existing same-brand professional access and verified Psychologist qualification for an independently authored original draft.
+Summary — Replace a whitespace-only clinical-use review reference: confirm the recorded outcome above within your existing same-brand professional access and verified Psychologist qualification for an independently authored original draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychologist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

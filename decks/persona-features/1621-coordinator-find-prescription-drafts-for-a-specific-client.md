@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1621` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1621` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/prescription-drafts` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Front desk coordinator for the selected clinic brand.
 
 ![Prescription draft encoding](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-prescriptions-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Prescription draft encoding
 
@@ -30,7 +30,7 @@ Open the workspace for preparing prescription text for the reviewing psychiatris
 
 ![Prescription draft encoding](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-prescriptions-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Use the clinic record within the brand
 
@@ -38,7 +38,7 @@ The page asks for the record ID from the client’s brand workspace.
 
 ![Enter the record ID from the client’s brand workspace. Access is checked when you load the record.](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-prescriptions-extra-3-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Locate Load client drafts
 
@@ -46,7 +46,7 @@ Use Load client drafts for that record. The workspace describes drafts prepared 
 
 ![Load client drafts](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-prescriptions-extra-4-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Prepare prescription text for a psychiatrist to review and sign. This workspace shows only prescription drafts you prepared for the selected client.](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-prescriptions-extra-2-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Prescription draft encoding](../../assets/screenshots/short-guides/coordinator-operations-and-waitlist-prescriptions-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

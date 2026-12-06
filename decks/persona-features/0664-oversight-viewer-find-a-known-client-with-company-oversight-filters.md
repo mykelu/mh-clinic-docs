@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/12-company-oversight-viewer.md)
 >
-> **Doc ID:** `MHD-DCK-664` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-664` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/oversight/overview` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Company oversight viewer has only its existing company-wide overs
 
 ![Cross-brand oversight identifies the read-only company workspace.](../../assets/screenshots/short-guides/oversight-records-matching-heading-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the intended brand
 
@@ -30,7 +30,7 @@ On **Cross-brand oversight**, check the read-only notice and choose the intended
 
 ![Brand selects the intended training brand while Search is empty.](../../assets/screenshots/short-guides/oversight-records-matching-filter-empty-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Search for the known training client
 
@@ -38,7 +38,7 @@ In **Search**, enter the known fictional client name. Check the matching **clien
 
 ![Brand and Search contain the selected brand and exact known fictional client name.](../../assets/screenshots/short-guides/oversight-records-matching-filter-filled-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the result and reapply after reload
 
@@ -46,7 +46,7 @@ Check the matched client. Reload resets **Brand** to **All brands** and clears *
 
 ![The native clients shown count is one for the selected brand and known client name.](../../assets/screenshots/short-guides/oversight-records-matching-totals-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native clients shown count is one for the selected brand and known client name.](../../assets/screenshots/short-guides/oversight-records-matching-totals-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Cross-brand oversight identifies the read-only company workspace.](../../assets/screenshots/short-guides/oversight-records-matching-heading-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

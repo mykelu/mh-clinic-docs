@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/40-company-administrator-assessment-drafts.md)
 >
-> **Doc ID:** `MHD-DCK-842` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-842` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Assessment versions identifies the Company administrator setup page.](../../assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Assessment versions
 
@@ -30,7 +30,7 @@ Open **Assessment versions** with your existing verified Company administrator a
 
 ![Assessment activation gate identifies the separate exact-version review requirements.](../../assets/screenshots/short-guides/company-assessment-drafts-read-gate-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the separate review requirements
 
@@ -38,7 +38,7 @@ Read **Assessment activation gate**. Source/rights review belongs here; a verifi
 
 ![The native rule separates Company administrator source/rights review from the verified same-brand professional’s clinical, scoring and safety reviews.](../../assets/screenshots/short-guides/company-assessment-drafts-read-review-rule-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Choose the intended brand for a custom draft
 
@@ -46,7 +46,7 @@ In **Create a draft version** select the intended **Brand**. This example uses D
 
 ![Demo assessment training is explicitly selected as the custom draft’s Brand; one company is allowed and no Company selector is shown.](../../assets/screenshots/short-guides/company-assessment-drafts-read-brand-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native gate requires exact-language, source-rights, clinical, scoring and safety review before activation and says never to enter client answers here.](../../assets/screenshots/short-guides/company-assessment-drafts-read-gate-rule-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Assessment versions identifies the Company administrator setup page.](../../assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-268` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-268` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a s
 
 ![The native access card identifies the actual preparer or independent-review grant combination.](../../assets/screenshots/short-guides/accounting-hmo-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the posted receivable and matching details
 
@@ -30,7 +30,7 @@ Open the intended **[HMO](../../GLOSSARY.md) settlement** workspace after its ac
 
 ![The native access card identifies the actual preparer or independent-review grant combination.](../../assets/screenshots/short-guides/accounting-hmo-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the date and accounting destinations
 
@@ -38,7 +38,7 @@ Expand **Prepare [HMO](../../GLOSSARY.md) settlement draft**. Choose synthetic-h
 
 ![The matching synthetic file, exact posted receivable, accounting date, cash account and withholding account are selected.](../../assets/screenshots/short-guides/accounting-hmo-prepare-form-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and reload the separate settlement draft
 
@@ -46,7 +46,7 @@ Select **Prepare [HMO](../../GLOSSARY.md) settlement draft** and read **Record s
 
 ![The native settlement-draft save confirms Record saved.](../../assets/screenshots/short-guides/accounting-hmo-prepare-receipt-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, Settlement journals retains Draft with deposit 980 and withholding 20 minor units.](../../assets/screenshots/short-guides/accounting-hmo-draft-readback-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare an **[HMO](../../GLOSSARY.md) settlement** draft from matching reviewed details: confirm the recorded outcome above before leaving the selected book, accepted fictional sale and exact posted receivable.
+Summary — Prepare an **[HMO](../../GLOSSARY.md) settlement** draft from matching reviewed details: confirm the recorded outcome above within the selected book, accepted fictional sale and exact posted receivable.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies the actual preparer or independent-review grant combination.](../../assets/screenshots/short-guides/accounting-hmo-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

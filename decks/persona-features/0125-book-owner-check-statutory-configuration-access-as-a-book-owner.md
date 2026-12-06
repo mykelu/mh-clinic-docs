@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-125` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-125` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your selected organization and accounting book. The page and action 
 
 ![Your access to this book displays Organization owner; the synthetic accounting member reference is hidden.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-owner-role-2026-11-29.png)
 
-*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check your actual book access
 
@@ -30,7 +30,7 @@ Open your selected Book home. Check the book and organization, then read **Your 
 
 ![Your access to this book displays Organization owner; the synthetic accounting member reference is hidden.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-owner-role-2026-11-29.png)
 
-*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the module’s current status
 
@@ -38,7 +38,7 @@ Open **Statutory preparation** from the book’s work areas. Read **Module statu
 
 ![Organization owner view of all nine Module status rows: Income tax has No active edition; the other modules request source and edition setup.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-owner-modules-2026-11-29.png)
 
-*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Separate readiness from permission
 
@@ -46,7 +46,7 @@ Inspect the fictional **Rule drafts** row. **Configure the book time zone** is a
 
 ![Organization owner view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-owner-readiness-2026-11-29.png)
 
-*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Organization owner view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-owner-readiness-2026-11-29.png)
 
-*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Your access to this book displays Organization owner; the synthetic accounting member reference is hidden.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-owner-role-2026-11-29.png)
 
-*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

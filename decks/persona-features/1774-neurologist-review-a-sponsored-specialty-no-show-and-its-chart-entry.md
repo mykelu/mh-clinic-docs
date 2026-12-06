@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1774` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1774` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** review
 
@@ -22,7 +22,7 @@ The coordinator recorded the sponsored no-show before the assigned specialist re
 
 ![Consultations to attest](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-header-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Consultations to attest
 
@@ -30,7 +30,7 @@ Open the intended sponsored specialty appointment.
 
 ![Consultations to attest](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-header-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check Current outcome
 
@@ -38,7 +38,7 @@ The checked appointment displayed no show after staff recorded the operational o
 
 ![Booking: confirmed · Current outcome: no show](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-no-show-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Open neurological exam
 
@@ -46,7 +46,7 @@ Use the specialty chart link for the assigned clinical record. Direct any benefi
 
 ![Open neurological exam](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-specialty-chart-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Booking: confirmed · Current outcome: no show](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-no-show-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Consultations to attest](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-neurologist-sponsor-professional-header-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

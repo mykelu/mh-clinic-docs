@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-224` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-224` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/subledgers` · **Path:** review
 
@@ -22,7 +22,7 @@ Use fictional records and reviewed posted evidence. This sequence allocates a cr
 
 ![The selected-book access card shows the actual grants for these fictional examples.](../../assets/screenshots/short-guides/accounting-settlement-operator-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the still-partially-open receivable
 
@@ -30,7 +30,7 @@ Open QA-SALE-HANDOFF after the fictional credit, payment and refund allocations.
 
 ![The fictional receivable row retains original amount and current remaining balance after settlement activity.](../../assets/screenshots/short-guides/accounting-settlement-operator-receivable-balance-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the empty offered-receipt scope
 
@@ -38,7 +38,7 @@ Choose **Payment**. Read **No eligible posted receipts found. You can enter a jo
 
 ![After the original receipt is fully allocated, Payment offers no eligible posted receipts and leaves manual evidence blank.](../../assets/screenshots/short-guides/accounting-settlement-receipt-fully-used-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep missing choices separate from new evidence
 
@@ -46,7 +46,7 @@ Do not invent another journal identifier or reuse exhausted evidence. Review whe
 
 ![After the original receipt is fully allocated, Payment offers no eligible posted receipts and leaves manual evidence blank.](../../assets/screenshots/short-guides/accounting-settlement-receipt-fully-used-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the original receipt is fully allocated, Payment offers no eligible posted receipts and leaves manual evidence blank.](../../assets/screenshots/short-guides/accounting-settlement-receipt-fully-used-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The selected-book access card shows the actual grants for these fictional examples.](../../assets/screenshots/short-guides/accounting-settlement-operator-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

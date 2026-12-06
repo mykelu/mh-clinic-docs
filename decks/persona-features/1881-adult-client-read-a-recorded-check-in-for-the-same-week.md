@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1881` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1881` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/lifestyle-rx` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked adult had an exact linked clinic account and a current lifestyle pla
 
 ![My lifestyle plans](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-lifestyle-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open My lifestyle plans
 
@@ -30,7 +30,7 @@ Select the same shared plan and read the current week.
 
 ![My lifestyle plans](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-lifestyle-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open Recorded check-ins
 
@@ -38,7 +38,7 @@ Find the list for the exact shared plan.
 
 ![Recorded check-ins (1)](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-one-checkin-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the week and recorded progress
 
@@ -46,7 +46,7 @@ Check the previously saved outcome for the intended week.
 
 ![Week 1 · I met my goal](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-confirmed-weekly-result-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Week 1 · I met my goal](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-confirmed-weekly-result-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My lifestyle plans](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-lifestyle-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

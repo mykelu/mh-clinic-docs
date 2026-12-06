@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1044` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1044` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/passkeys` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic Registered nutritionist-dietitian had one verified specialty and 
 
 ![Staff passkeys heading.](../../assets/screenshots/short-guides/staff-identity-dietitian-passkeys-heading-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the passkey page
 
@@ -30,7 +30,7 @@ From your verified staff session, open **Staff passkeys** and check the page tit
 
 ![Staff passkeys heading.](../../assets/screenshots/short-guides/staff-identity-dietitian-passkeys-heading-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the starting list
 
@@ -38,7 +38,7 @@ Read the current list. This synthetic account begins with **No passkeys added ye
 
 ![Empty passkey status for the assigned account.](../../assets/screenshots/short-guides/staff-identity-dietitian-passkeys-empty-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Locate the identity recheck
 
@@ -46,7 +46,7 @@ Find **Verify MFA again**. Use the separate recheck guide when Crew asks you to 
 
 ![Verify MFA again link on Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-dietitian-passkeys-verify-again-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Verify MFA again link on Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-dietitian-passkeys-verify-again-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Staff passkeys heading.](../../assets/screenshots/short-guides/staff-identity-dietitian-passkeys-heading-2026-12-02.png)
 
-*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

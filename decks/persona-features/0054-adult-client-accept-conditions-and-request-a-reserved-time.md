@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-54` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-54` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your own linked client record and chosen brand. The page and action 
 
 ![Available start times in Asia/Manila, with 9 AM GMT+8 selected.](../../assets/screenshots/short-guides/journey-client-booking-offered-times-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the offered time
 
@@ -30,7 +30,7 @@ Choose an offered appointment time and review the current clinic booking conditi
 
 ![Available start times in Asia/Manila, with 9 AM GMT+8 selected.](../../assets/screenshots/short-guides/journey-client-booking-offered-times-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Accept the current conditions
 
@@ -38,7 +38,7 @@ If you accept the displayed conditions, choose **I accept these conditions**, en
 
 ![Explicit booking decision confirmation field containing ACCEPT.](../../assets/screenshots/short-guides/journey-client-booking-accept-typed-confirmation-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the pending request
 
@@ -46,7 +46,7 @@ Select **Accept and reserve selected time** once. Wait for **Awaiting clinic con
 
 ![Accept and reserve selected time control.](../../assets/screenshots/short-guides/journey-client-booking-accept-submit-control-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Fictional client request at 9 AM marked Awaiting clinic confirmation.](../../assets/screenshots/short-guides/journey-client-booking-pending-card-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Accept conditions and request a reserved time: confirm the recorded outcome above before leaving your own linked client record and chosen brand.
+Summary — Accept conditions and request a reserved time: confirm the recorded outcome above within your own linked client record and chosen brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Available start times in Asia/Manila, with 9 AM GMT+8 selected.](../../assets/screenshots/short-guides/journey-client-booking-offered-times-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

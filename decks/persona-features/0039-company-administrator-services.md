@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-39` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-39` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/services` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your authorized company and the selected service brand. The page and
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open your scoped catalog
 
@@ -30,7 +30,7 @@ Open **Services** with company-administrator access. Confirm the company and **B
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the selected service
 
@@ -38,7 +38,7 @@ Read a service card: code, duration, **Client charge**, billing, modes, professi
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Choose the permitted next task
 
@@ -46,7 +46,7 @@ Use **Add service** or Edit only for your authorized task. Professional qualific
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

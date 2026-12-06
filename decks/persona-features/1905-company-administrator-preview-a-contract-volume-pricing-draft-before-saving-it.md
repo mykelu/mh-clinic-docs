@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1905` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1905` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-services` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the exact company and intended brand. Verify the service, professional or co
 
 ![Volume-based contract pricing drafts](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-hmo-volume-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Volume pricing drafts
 
@@ -30,7 +30,7 @@ Choose the exact contract and consultation category.
 
 ![Volume-based contract pricing drafts](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-hmo-volume-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Preview volume pricing draft
 
@@ -38,7 +38,7 @@ Enter the period, counting scope, rate calculation, tiers and the reason.
 
 ![Preview volume pricing draft](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-hmo-volume-preview-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read Review draft only
 
@@ -46,7 +46,7 @@ Check the proposed draft, then decide whether to use the separate **Save volume 
 
 ![Review draft only](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-hmo-volume-review-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Save volume pricing draft](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-hmo-volume-separate-save-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Volume-based contract pricing drafts](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-hmo-volume-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1759` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1759` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/shared-care-plan` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked professional already had current care for the selected client.
 
 ![Shared care plans](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-heading-2026-12-02.png)
 
-*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Shared care plans from the selected client
 
@@ -30,7 +30,7 @@ Use Clinical history for the intended client. Find the plan shared with your pro
 
 ![Shared care plans](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-heading-2026-12-02.png)
 
-*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the coordination goal and current stages
 
@@ -38,7 +38,7 @@ Check the plan’s objective, hardship assignment stage and return-to-work statu
 
 ![Demo coordination check-in](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-shared-goal-2026-12-02.png)
 
-*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Coordination tasks
 
@@ -46,7 +46,7 @@ Check the task status. Assigned to you identifies the task assigned to your acco
 
 ![Coordination tasks](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-tasks-heading-2026-12-02.png)
 
-*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Confirm the next follow-up · Open · Assigned to you](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-assigned-task-2026-12-02.png)
 
-*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Shared care plans](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-psychotherapist-heading-2026-12-02.png)
 
-*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

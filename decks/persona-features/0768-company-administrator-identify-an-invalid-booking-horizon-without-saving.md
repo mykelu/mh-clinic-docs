@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/31-company-booking-policies.md)
 >
-> **Doc ID:** `MHD-DCK-768` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-768` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/booking-policies` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Booking policies is the Company administrator policy entry point.](../../assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the current booking horizon
 
@@ -30,7 +30,7 @@ Find the intended brand and read **Maximum booking horizon (days)**. The fiction
 
 ![The unconfigured brand shows its initial 30-day maximum horizon.](../../assets/screenshots/short-guides/company-booking-policy-read-maximum-horizon-days-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter an invalid zero-day draft
 
@@ -38,7 +38,7 @@ For this deliberate validation example, enter 0 in **Maximum booking horizon (da
 
 ![Zero days is a deliberately invalid unsaved horizon.](../../assets/screenshots/short-guides/company-booking-policy-invalid-horizon-value-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review and inspect the retained error
 
@@ -46,7 +46,7 @@ Select **Review policy changes**. Read the field-error summary and linked maximu
 
 ![The linked field error requires whole days between 1 and 366 and retains the invalid draft.](../../assets/screenshots/short-guides/company-booking-policy-invalid-horizon-errors-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The unconfigured default policy has no recorded changes.](../../assets/screenshots/short-guides/company-booking-policy-read-history-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Identify an invalid booking horizon without saving: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand.
+Summary — Identify an invalid booking horizon without saving: confirm the recorded outcome above within your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Booking policies is the Company administrator policy entry point.](../../assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

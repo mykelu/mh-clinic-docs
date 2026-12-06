@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/33-company-cancellation-cases.md)
 >
-> **Doc ID:** `MHD-DCK-780` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-780` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/cancellation-refunds` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the intended cancelled appointment
 
@@ -30,7 +30,7 @@ Open **Cancellation refund policies** with your verified Company administrator a
 
 ![The pending fictional psychotherapy appointment is identified as appointment 2.](../../assets/screenshots/short-guides/company-cancellation-cases-read-case-header-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read its saved quote and recommendation
 
@@ -38,7 +38,7 @@ Read the saved full-payment quote, cancellation reason and **Manual review requi
 
 ![The pending case retains a PHP 100.00 full-payment quote and 96.00 hours cancellation notice.](../../assets/screenshots/short-guides/company-cancellation-cases-read-quote-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the recommendation and pending count
 
@@ -46,7 +46,7 @@ Read **Manual review required**, then check the **Awaiting financial review** co
 
 ![Client requested is the cancellation reason; Manual review required is the recommendation, not a decision.](../../assets/screenshots/short-guides/company-cancellation-cases-read-recommendation-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Three fictional cancellation cases await financial review before any decision.](../../assets/screenshots/short-guides/company-cancellation-cases-read-pending-count-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

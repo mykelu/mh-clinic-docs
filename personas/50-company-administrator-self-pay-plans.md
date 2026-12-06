@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Short Deck Library](../decks/04-persona-feature-library.md) · [Configuration and Reference](../manuals/11-configurations-and-reference.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-50` · **Type:** How-to guide · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-50` · **Type:** How-to guide · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 Open `/admin/configuration/self-pay-plans` with your existing Company administrator account and complete its required [multi-factor authentication (MFA)](../GLOSSARY.md). Choose the intended **Brand for self-pay plans** before preparing catalog terms. These examples use Demo plan training in Demo plan company; all prices are fictional [Philippine peso (PHP)](../GLOSSARY.md) training amounts.
 
@@ -228,9 +228,9 @@ The two correction decks now continue from native validation stops to actual row
 
 ## 18. Export rendering limitation
 
-Converted PowerPoint previews can omit persona labels, leading letters or words in headings or body copy, or text at the left edge of an embedded screenshot. All 84 checked slide titles and the persona text remain present in editable PowerPoint and converted PDF extraction. Original screenshot files retain the text seen in the native capture review. Independent rasterization is not a complete visual-rendering correction.
+The generator applies padded PowerPoint text boxes, 96 DPI screenshot caps (`F-004`), widened strip framing (`F-003`/`F-112`), and verified LibreOffice Impress exports (`0926`), retaining leading glyphs and source wording across Markdown, HTML, PDF, and `.pptx` extraction.
 
-Microsoft PowerPoint itself is not visually verified. Use browser HTML or the browser-generated printable PDF when converted preview text is unclear. Shared small secondary text, soft enlarged controls, tight long headings, summary wording and reused heading illustrations remain recorded for the final library review.
+Microsoft PowerPoint itself is not yet visually verified (`F-001`). Use browser HTML or the browser-generated printable PDF when checking desktop print layout or zoomed screenshots.
 
 ---
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-659` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-659` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Company oversight viewer has only its existing company-wide overs
 
 ![Verify your sign-in identifies the inline staff password challenge.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-verify-heading-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize the inline sign-in challenge
 
@@ -30,7 +30,7 @@ Use the permitted email and password sign-in method for your already enrolled ac
 
 ![Verification method selects Authenticator code for the inline password challenge.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-verify-method-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the authenticator method and enter your code
 
@@ -38,7 +38,7 @@ In **Verification method**, select **Authenticator code**. Enter the current cod
 
 ![The actual inline challenge offers Authenticator code and Verify code; its private code input is empty and concealed.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-verify-code-form-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify the code and check your workspace
 
@@ -46,7 +46,7 @@ Select **Verify code**. Check that **Cross-brand oversight** opens with **COMPAN
 
 ![Cross-brand oversight opens after accepted inline authenticator verification.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-verify-workspace-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Cross-brand oversight opens after accepted inline authenticator verification.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-verify-workspace-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Complete an authenticator challenge during staff password sign-in: confirm the recorded outcome above before leaving your existing company-wide Company oversight viewer grant; its native oversight destination is read-only.
+Summary — Complete an authenticator challenge during staff password sign-in: confirm the recorded outcome above within your existing company-wide Company oversight viewer grant; its native oversight destination is read-only.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Verify your sign-in identifies the inline staff password challenge.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-verify-heading-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

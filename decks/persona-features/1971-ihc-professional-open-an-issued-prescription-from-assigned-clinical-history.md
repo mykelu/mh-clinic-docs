@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1971` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1971` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/print` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked counselor had assigned care in the same institution. A separately qu
 
 ![Clinical history](../../assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-clinical-history-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the assigned Clinical history
 
@@ -30,7 +30,7 @@ Confirm the intended client and issued prescription under your current care assi
 
 ![Clinical history](../../assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-clinical-history-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Print / Save as PDF
 
@@ -38,7 +38,7 @@ Find the existing print link under Document signatures and issuance.
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-print-link-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the Prescription heading on the issued copy
 
@@ -46,7 +46,7 @@ Use the clinic’s approved disclosure process before sharing the copy with an i
 
 ![Prescription](../../assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-print-result-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Prescription](../../assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-print-result-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical history](../../assets/screenshots/short-guides/institutional-prescription-handoffs-ihc-professional-ihc-professional-clinical-history-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

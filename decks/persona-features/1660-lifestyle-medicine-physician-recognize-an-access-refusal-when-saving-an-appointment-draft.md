@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1660` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1660` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ You have a confirmed appointment and a current care relationship with the client
 
 ![Session notes](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-appointment-note-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the appointment notes context
 
@@ -30,7 +30,7 @@ Open **Session notes** for the intended confirmed visit from the clinic’s auth
 
 ![Session notes](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-appointment-note-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find Save current draft
 
@@ -38,7 +38,7 @@ The checked editor offered **Save current draft**. If the application declines t
 
 ![Current appointment note Unsaved current-appointment draft. Save explicitly; this tab does not autosave. Save current draft](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-create-draft-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Follow the access message
 
@@ -46,7 +46,7 @@ If Note access was denied appears, stop and ask the clinic to check your note-wr
 
 ![Note access was denied. Local note drafts were cleared. Reload after your access is restored.](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-draft-save-refused-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No session notes are recorded for Synthetic clinical session client 2225a161.](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-empty-history-after-refusal-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Session notes](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-appointment-note-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

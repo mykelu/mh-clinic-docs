@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/37-case-manager-care-gap-summary.md)
 >
-> **Doc ID:** `MHD-DCK-818` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-818` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes/care-gap` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing account with verified multi-factor authentication ([MFA](../../G
 
 ![Care-gap summary is the native Case manager aggregate workspace.](../../assets/screenshots/short-guides/case-manager-care-gap-common-heading-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the assigned empty-brand summary
 
@@ -30,7 +30,7 @@ From **Case episodes** confirm the assigned Demo A empty caseload brand and sele
 
 ![Care-gap summary opens the active aggregate for the selected assigned brand.](../../assets/screenshots/short-guides/case-manager-care-gap-entry-summary-link-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the table headings and privacy explanation
 
@@ -38,7 +38,7 @@ Read **Case episodes by tier and follow-up state** and its **Upcoming**, **Due n
 
 ![The fixed matrix has Acuity tier, Upcoming, Due now, Overdue and On hold headings, without a Closed column.](../../assets/screenshots/short-guides/case-manager-care-gap-common-headers-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the scoped withheld matrix
 
@@ -46,7 +46,7 @@ Check the scope sentence naming Demo A empty caseload and the sixteen cells. Thi
 
 ![The native scope sentence identifies Demo A empty caseload for the active episode summary.](../../assets/screenshots/short-guides/case-manager-care-gap-empty-scope-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The complete fixed sixteen-cell matrix for Demo A empty caseload shows only eligible reported episode counts or Withheld for privacy; withheld values are not numeric zeros.](../../assets/screenshots/short-guides/case-manager-care-gap-empty-matrix-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Care-gap summary is the native Case manager aggregate workspace.](../../assets/screenshots/short-guides/case-manager-care-gap-common-heading-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

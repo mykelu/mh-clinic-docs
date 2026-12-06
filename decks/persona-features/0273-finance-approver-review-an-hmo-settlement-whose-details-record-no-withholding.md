@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-273` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-273` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ This separate health maintenance organization ([HMO](../../GLOSSARY.md)) example
 
 ![The native access card identifies the exact grant combination used for this separate no-withholding example.](../../assets/screenshots/short-guides/accounting-hmo-zero-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the other preparer’s zero-withholding draft
 
@@ -30,7 +30,7 @@ Open the separate intended **[HMO](../../GLOSSARY.md) settlement** as the indepe
 
 ![The native access card identifies the exact grant combination used for this separate no-withholding example.](../../assets/screenshots/short-guides/accounting-hmo-zero-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the amount and enter the independent reason
 
@@ -38,7 +38,7 @@ Expand **Approve [HMO](../../GLOSSARY.md) settlement**. This zero-withholding fo
 
 ![The zero-withholding independent-review form contains a reason without payer, certificate-reference or certificate-period fields.](../../assets/screenshots/short-guides/accounting-hmo-zero-review-form-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and reload the distinct review-recorded state
 
@@ -46,7 +46,7 @@ Select **Approve [HMO](../../GLOSSARY.md) settlement** and read **Record saved.*
 
 ![The native independent reason-only review confirms Record saved.](../../assets/screenshots/short-guides/accounting-hmo-zero-review-receipt-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the separate zero-withholding settlement retains Review recorded.](../../assets/screenshots/short-guides/accounting-hmo-zero-review-readback-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review an **[HMO](../../GLOSSARY.md) settlement** whose details record no withholding: confirm the recorded outcome above before leaving a separate fictional invoice whose reviewed details record zero withholding.
+Summary — Review an **[HMO](../../GLOSSARY.md) settlement** whose details record no withholding: confirm the recorded outcome above within a separate fictional invoice whose reviewed details record zero withholding.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies the exact grant combination used for this separate no-withholding example.](../../assets/screenshots/short-guides/accounting-hmo-zero-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

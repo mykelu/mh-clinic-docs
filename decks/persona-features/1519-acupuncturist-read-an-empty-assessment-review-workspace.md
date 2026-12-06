@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/04-assessments-and-specialty-tracks.md)
 >
-> **Doc ID:** `MHD-DCK-1519` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1519` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in with a verified specialty credential and a professional grant 
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-entry-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Reviews and drafts
 
@@ -30,7 +30,7 @@ Go to Reviews and drafts in the professional workspace.
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-entry-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check Comparable assessment progress
 
@@ -38,7 +38,7 @@ Read the message for approved scoring results for clients in your current scope.
 
 ![No approved scoring results are available for your assigned clients.](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-progress-empty-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check Submitted client responses
 
@@ -46,7 +46,7 @@ Read the queue for submitted responses that require your review.
 
 ![No assessment responses are waiting for your review.](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-response-empty-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No assessment responses are waiting for your review.](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-response-empty-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-acupuncturist-entry-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

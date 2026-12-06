@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/36-case-manager-operational-episodes.md)
 >
-> **Doc ID:** `MHD-DCK-808` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-808` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing verified account with multi-factor authentication ([MFA](../../G
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the existing fictional client
 
@@ -30,7 +30,7 @@ Select **New case episode**, search **Client name** for Demo episode One and sel
 
 ![Select Demo episode One chooses an existing fictional client for an unsent episode draft.](../../assets/screenshots/short-guides/case-manager-episodes-draft-client-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter an unsent tier and reason
 
@@ -38,7 +38,7 @@ In **Open case episode** choose **Tier 2** under **Tier** and enter Demo draft u
 
 ![The complete native draft form shows Tier 2, Demo draft, the operational-only reason instruction and Open case episode/Cancel controls.](../../assets/screenshots/short-guides/case-manager-episodes-draft-tier-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Cancel without opening an episode
 
@@ -46,7 +46,7 @@ Select **Cancel**. The queue is still empty. This path offers no separate discar
 
 ![Cancel discards the unsent episode tier and reason without a separate confirmation.](../../assets/screenshots/short-guides/case-manager-episodes-draft-cancel-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The empty episode queue is retained after discarding the unsent draft.](../../assets/screenshots/short-guides/case-manager-episodes-draft-retained-empty-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Cancel** an unsent operational episode tier and reason: confirm the recorded outcome above before leaving your existing active verified brand Coordinator staff grant and separate case-management assignment in one preconfigured fictional brand.
+Summary — **Cancel** an unsent operational episode tier and reason: confirm the recorded outcome above within your existing active verified brand Coordinator staff grant and separate case-management assignment in one preconfigured fictional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

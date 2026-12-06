@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/49-company-administrator-brand-programs.md)
 >
-> **Doc ID:** `MHD-DCK-917` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-917` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-programs` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose Edit reviewed draft
 
@@ -30,7 +30,7 @@ On the frozen review select **Edit reviewed draft**. This is separate from **Pub
 
 ![Edit reviewed draft returns from the frozen preview without sending the publication.](../../assets/screenshots/short-guides/company-brand-programs-edit-control-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the template is editable again
 
@@ -38,7 +38,7 @@ Check the frozen preview is removed and **Template** can be edited, retaining **
 
 ![After Edit reviewed draft the Hybrid care template is retained and editable again.](../../assets/screenshots/short-guides/company-brand-programs-edit-template-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the retained reason and expiry
 
@@ -46,7 +46,7 @@ Check Demo hybrid program and expiry 48 remain. Returning to the editor does not
 
 ![The fictional reason remains editable after returning from the frozen review.](../../assets/screenshots/short-guides/company-brand-programs-edit-reason-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Expiry 48 remains in the editable local draft, with no program version created.](../../assets/screenshots/short-guides/company-brand-programs-edit-expiry-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Return from a frozen program review to the unsent editable draft: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand program.
+Summary — Return from a frozen program review to the unsent editable draft: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand program.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

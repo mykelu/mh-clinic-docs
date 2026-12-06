@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-291` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-291` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo/statements` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Open the provided statement and compare its submitted charges
 
-Use this short guide as hmo scheduler.
+Use this short guide as [HMO](../../GLOSSARY.md) scheduler.
 
 This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a separate payer with one assigned synthetic contract and no active staff grants. Use the exact clinic-provided statement link. Two fictional visits total PHP 2,500.70. Reading, downloading and confirming are separate actions; confirmation does not issue an invoice or record payment.
 
 ![The separate payer account has the intended synthetic program assigned before opening the statement link.](../../assets/screenshots/short-guides/clinic-hmo-statement-payer-program-2026-11-30.png)
 
-*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Use the assigned contract and exact clinic-provided link
 
@@ -30,7 +30,7 @@ Sign in with the account assigned to the intended synthetic contract and open th
 
 ![The separate payer account has the intended synthetic program assigned before opening the statement link.](../../assets/screenshots/short-guides/clinic-hmo-statement-payer-program-2026-11-30.png)
 
-*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the statement period and revision
 
@@ -38,7 +38,7 @@ Read the statement’s selected period and revision. This submitted example open
 
 ![The exact provided statement opens with its period, revision, charges and separate confirmation control.](../../assets/screenshots/short-guides/clinic-hmo-statement-payer-open-statement-2026-11-30.png)
 
-*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Compare the grouped charges without confirming
 
@@ -46,7 +46,7 @@ Read **Statement charges**: Synthetic Employer, two psychological consultations 
 
 ![The submitted statement groups two fictional consultations and the PHP 2,500.70 total.](../../assets/screenshots/short-guides/clinic-hmo-statement-payer-charges-2026-11-30.png)
 
-*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The submitted statement groups two fictional consultations and the PHP 2,500.70 total.](../../assets/screenshots/short-guides/clinic-hmo-statement-payer-charges-2026-11-30.png)
 
-*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The separate payer account has the intended synthetic program assigned before opening the statement link.](../../assets/screenshots/short-guides/clinic-hmo-statement-payer-program-2026-11-30.png)
 
-*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic separate payer account with an assigned synthetic contract and no active staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/26-company-brand-themes.md)
 >
-> **Doc ID:** `MHD-DCK-743` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-743` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Brand portal profiles contains separate company and brand theme controls.](../../assets/screenshots/short-guides/company-brand-theme-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the saved company palette
 
@@ -30,7 +30,7 @@ Select **Edit company theme** for the intended company with the separately check
 
 ![The company editor begins with its own separately saved palette.](../../assets/screenshots/short-guides/company-brand-theme-company-reset-before-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a reason and restore company defaults
 
@@ -38,7 +38,7 @@ Enter a fictional **Change reason** and select **Restore default colors** in the
 
 ![Restore default colors submits an empty palette only for the company scope.](../../assets/screenshots/short-guides/company-brand-theme-company-reset-button-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and compare the separate theme scopes
 
@@ -46,7 +46,7 @@ Check **Default colors restored.** Reload and reopen **Edit company theme**. Bui
 
 ![The company editor confirms Default colors restored.](../../assets/screenshots/short-guides/company-brand-theme-company-reset-notice-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reload and reopening display the company’s built-in default after its reset.](../../assets/screenshots/short-guides/company-brand-theme-company-reset-retained-light-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Restore default company colors without changing the brand theme: confirm the recorded outcome above before leaving your existing company-wide administrator grant, with separate company-level and intended fictional-brand theme targets.
+Summary — Restore default company colors without changing the brand theme: confirm the recorded outcome above within your existing company-wide administrator grant, with separate company-level and intended fictional-brand theme targets.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Brand portal profiles contains separate company and brand theme controls.](../../assets/screenshots/short-guides/company-brand-theme-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-586` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-586` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/recover` · **Path:** action
 
@@ -22,7 +22,7 @@ Use a verified fictional standalone Accounting account with Organization owner; 
 
 ![The separate native book owner account starts with Organization owner; no additional book role in Synthetic Recovery Training.](../../assets/screenshots/short-guides/accounting-recovery-owner-before-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the fresh link for this Accounting account
 
@@ -30,7 +30,7 @@ Open the fresh recovery link for this same account. Check the Reset your Account
 
 ![The native fresh-link password form instructs book owner to choose at least 15 characters.](../../assets/screenshots/short-guides/accounting-recovery-owner-reset-empty-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare matching password entries
 
@@ -38,7 +38,7 @@ Enter matching **New password** and **Confirm new password** values with at leas
 
 ![The native book owner password entries now match and are ready for a separate explicit save; values are concealed.](../../assets/screenshots/short-guides/accounting-recovery-owner-matching-prepared-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save explicitly and sign in again
 
@@ -46,7 +46,7 @@ Select **Save new password** and read **Password** saved. **Sign in** with your 
 
 ![After saving and signing in with the new password, the native book owner account retains Organization owner; no additional book role in the same fictional book.](../../assets/screenshots/short-guides/accounting-recovery-owner-retained-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After saving and signing in with the new password, the native book owner account retains Organization owner; no additional book role in the same fictional book.](../../assets/screenshots/short-guides/accounting-recovery-owner-retained-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a new Accounting password and retain access as book owner: confirm the recorded outcome above before leaving the standalone Accounting account and its existing fictional book access.
+Summary — Save a new Accounting password and retain access as book owner: confirm the recorded outcome above within the standalone Accounting account and its existing fictional book access.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The separate native book owner account starts with Organization owner; no additional book role in Synthetic Recovery Training.](../../assets/screenshots/short-guides/accounting-recovery-owner-before-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

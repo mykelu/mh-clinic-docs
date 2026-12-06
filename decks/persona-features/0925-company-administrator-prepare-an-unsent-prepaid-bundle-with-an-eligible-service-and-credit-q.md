@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/50-company-administrator-self-pay-plans.md)
 >
-> **Doc ID:** `MHD-DCK-925` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-925` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/self-pay-plans` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter a fictional bundle code
 
@@ -30,7 +30,7 @@ In **Create a plan** enter plan code demo-care-bundle and plan name Demo care bu
 
 ![The fictional plan code demo-care-bundle identifies this unsent bundle draft.](../../assets/screenshots/short-guides/company-self-pay-plans-prepare-code-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the training price
 
@@ -38,7 +38,7 @@ Enter the fictional price 3000.50 in **Price in [PHP](../../GLOSSARY.md)**. This
 
 ![The fictional 3000.50 PHP price is entered as a training value before any save or payment.](../../assets/screenshots/short-guides/company-self-pay-plans-prepare-price-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Choose the eligible service and credits
 
@@ -46,7 +46,7 @@ Choose Demo consultation as **Eligible service 1**, enter two credits and expiry
 
 ![Demo consultation is the eligible active PHP full-payment service selected for this draft.](../../assets/screenshots/short-guides/company-self-pay-plans-prepare-service-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Two credits are entered for the one eligible service; no usable client credits are issued.](../../assets/screenshots/short-guides/company-self-pay-plans-prepare-credits-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare an unsent prepaid bundle with an eligible service and credit quantity: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand’s self-pay catalog.
+Summary — Prepare an unsent prepaid bundle with an eligible service and credit quantity: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand’s self-pay catalog.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

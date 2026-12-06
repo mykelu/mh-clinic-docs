@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1705` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1705` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/corporate-events` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked staff account had the Front desk coordinator assignment for the inte
 
 ![PAGE NOT FOUND](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-unavailable-caption-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the intended role and branch
 
@@ -30,7 +30,7 @@ If you receive a corporate event link, verify your workspace and the intended br
 
 ![PAGE NOT FOUND](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-unavailable-caption-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the unavailable-page message
 
@@ -38,7 +38,7 @@ The checked Front desk coordinator saw **This page isn’t available**. Check wi
 
 ![This page isn’t available](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-unavailable-coordinator-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return home and hand off the event work
 
@@ -46,7 +46,7 @@ Use **Go to home page** to return to your workspace. Ask the company administrat
 
 ![Go to home page](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-unavailable-home-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-unavailable-coordinator-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![PAGE NOT FOUND](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-corporate-unavailable-caption-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

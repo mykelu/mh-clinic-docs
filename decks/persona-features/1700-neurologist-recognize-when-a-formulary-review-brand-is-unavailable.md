@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1700` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1700` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/formulary` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked account was a neurologist for the branch.
 
 ![Review formulary entries](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-neurologist-formulary-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the current professional workspace
 
@@ -30,7 +30,7 @@ If a formulary review link opens, check that the workspace is **Review formulary
 
 ![Review formulary entries](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-neurologist-formulary-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the review purpose
 
@@ -38,7 +38,7 @@ This workspace releases reviewed entries to the brand formulary. Worksheet prepa
 
 ![Check the exact product identity and classification before releasing an entry to the brand formulary.](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-neurologist-formulary-review-purpose-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the available brand message
 
@@ -46,7 +46,7 @@ If No brands are available for this activity appears, ask the clinic to route pr
 
 ![No brands are available for this activity.](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-neurologist-formulary-no-brands-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No brands are available for this activity.](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-neurologist-formulary-no-brands-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Review formulary entries](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-neurologist-formulary-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-565` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-565` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** review
 
@@ -22,7 +22,7 @@ This actor has Auditor only; no ownership. Use the intended fictional PHP book. 
 
 ![The native separate Auditor account has only Auditor access and no ownership.](../../assets/screenshots/short-guides/accounting-root-readers-auditor-access-2026-11-30.png)
 
-*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the isolated reader grant
 
@@ -30,7 +30,7 @@ Check only Auditor in the intended book, without ownership. The published rule i
 
 ![The native separate Auditor account has only Auditor access and no ownership.](../../assets/screenshots/short-guides/accounting-root-readers-auditor-access-2026-11-30.png)
 
-*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the available date-review controls
 
@@ -38,7 +38,7 @@ Open **Posting rules**. **As-of date** and **View published rule** are available
 
 ![The native Auditor date form selects 30 November 2026 and offers View published rule; it does not offer draft comparison.](../../assets/screenshots/short-guides/accounting-root-readers-auditor-current-date-2026-11-30.png)
 
-*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the published rule as the supported read
 
@@ -46,7 +46,7 @@ Read the published threshold and source. Use this supported date view without tr
 
 ![The native Auditor reads the independently published fictional 5000 PHP minor-unit threshold, source and effective/verification date.](../../assets/screenshots/short-guides/accounting-root-readers-auditor-published-2026-11-30.png)
 
-*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native Auditor reads the independently published fictional 5000 PHP minor-unit threshold, source and effective/verification date.](../../assets/screenshots/short-guides/accounting-root-readers-auditor-published-2026-11-30.png)
 
-*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native separate Auditor account has only Auditor access and no ownership.](../../assets/screenshots/short-guides/accounting-root-readers-auditor-access-2026-11-30.png)
 
-*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only; no ownership; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

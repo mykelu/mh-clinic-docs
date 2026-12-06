@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-271` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-271` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a s
 
 ![The native access card identifies the actual preparer or independent-review grant combination.](../../assets/screenshots/short-guides/accounting-hmo-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the independently reviewed settlement journal
 
@@ -30,7 +30,7 @@ After the separate reviewer records the evidence review, open the intended settl
 
 ![The posting confirmation identifies the intended independently reviewed settlement journal.](../../assets/screenshots/short-guides/accounting-hmo-post-form-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm and post the exact journal
 
@@ -38,7 +38,7 @@ Review the confirmation for this exact fictional settlement and choose **Confirm
 
 ![The posting confirmation identifies the intended independently reviewed settlement journal.](../../assets/screenshots/short-guides/accounting-hmo-post-form-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload the settlement and retained document allocations
 
@@ -46,7 +46,7 @@ Reload the journal and **[HMO](../../GLOSSARY.md) settlement** workspace to veri
 
 ![View settlements retains the exact payment 980 and credit 20 minor-unit allocations for the original receivable.](../../assets/screenshots/short-guides/accounting-hmo-allocation-history-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![View settlements retains the exact payment 980 and credit 20 minor-unit allocations for the original receivable.](../../assets/screenshots/short-guides/accounting-hmo-allocation-history-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Post a reviewed **[HMO](../../GLOSSARY.md) settlement** and inspect its allocations: confirm the recorded outcome above before leaving the selected book, accepted fictional sale and exact posted receivable.
+Summary — Post a reviewed **[HMO](../../GLOSSARY.md) settlement** and inspect its allocations: confirm the recorded outcome above within the selected book, accepted fictional sale and exact posted receivable.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies the actual preparer or independent-review grant combination.](../../assets/screenshots/short-guides/accounting-hmo-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1957` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1957` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked accounts had separate verified specialty access in the same brand. T
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-entry-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Reviews and drafts
 
@@ -30,7 +30,7 @@ Use your verified professional account in the selected clinic brand.
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-entry-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the assigned assessment list
 
@@ -38,7 +38,7 @@ The checked account displayed **No assessment responses are waiting for your rev
 
 ![No assessment responses are waiting for your review.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-responses-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Ask the designated reviewer to check the release
 
@@ -46,7 +46,7 @@ Confirm which reviewer owns the assessment and the portability action. Use the a
 
 ![No draft assessment versions need your review.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-drafts-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No assessment responses are waiting for your review.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-responses-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-lifestyle-medicine-physician-lifestyle-medicine-physician-entry-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

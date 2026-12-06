@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-387` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-387` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Add a fictional contact linked to a directory organization
 
-Use this short guide as crm administrator.
+Use this short guide as CRM administrator.
 
 This synthetic standalone workspace currently shows Administrator access and permits create records and assign directory ownership. The Administrator uses one account; Manager, Member and Read-only views are successive memberships of a second synthetic account in the same training workspace. Existing records and membership changes are prerequisites rather than new illustrated access changes. Public captures minimize identifiers: inspect the actual workspace and record IDs before copying or assigning them. A directory organization is a business record, separate from a CRM workspace or Clinic brand.
 
 ![The native selected-workspace heading states this capture’s exact current CRM membership role.](../../assets/screenshots/short-guides/crm-directory-admin-access-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review contact fields and the selected organization
 
@@ -30,7 +30,7 @@ Enter Synthetic admin directory contact and directory-admin@example.test. Select
 
 ![The native contact form contains the reviewed fictional fields before the explicit add action.](../../assets/screenshots/short-guides/crm-directory-admin-contact-prepared-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Add the contact explicitly
 
@@ -38,7 +38,7 @@ Select **Add contact** and read **Contact added.** This records the fictional di
 
 ![The native explicit add action returns its saved contact receipt.](../../assets/screenshots/short-guides/crm-directory-admin-contact-receipt-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and compare the retained linked contact
 
@@ -46,7 +46,7 @@ Reload and reopen the same workspace. Read the retained contact name, fictional 
 
 ![After reopening, the native contact row retains the fictional values and available linked context.](../../assets/screenshots/short-guides/crm-directory-admin-contact-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening, the native contact row retains the fictional values and available linked context.](../../assets/screenshots/short-guides/crm-directory-admin-contact-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add a fictional contact linked to a directory organization: confirm the recorded outcome above before leaving the selected fictional standalone CRM workspace at the illustrated membership state.
+Summary — Add a fictional contact linked to a directory organization: confirm the recorded outcome above within the selected fictional standalone CRM workspace at the illustrated membership state.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-workspace heading states this capture’s exact current CRM membership role.](../../assets/screenshots/short-guides/crm-directory-admin-access-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

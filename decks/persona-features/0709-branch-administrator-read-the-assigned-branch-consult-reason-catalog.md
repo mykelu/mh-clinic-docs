@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/21-branch-consult-reasons.md)
 >
-> **Doc ID:** `MHD-DCK-709` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-709` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/clinical-catalog` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![Consult reason catalog identifies the assigned-branch administration workspace.](../../assets/screenshots/short-guides/branch-consult-reasons-view-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the assigned catalog scope
 
@@ -30,7 +30,7 @@ Open **Consult reason catalog** and check **Catalog scope**. This fictional Bran
 
 ![Catalog scope identifies the one assigned fictional branch; no company-wide scope is offered.](../../assets/screenshots/short-guides/branch-consult-reasons-view-scope-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read an inherited catalog reason
 
@@ -38,7 +38,7 @@ Read the reason label, category, display order and Availability. The illustrated
 
 ![An inherited default catalog row shows its label, category, order and Available status; it is not a patient record.](../../assets/screenshots/short-guides/branch-consult-reasons-view-inherited-row-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload the page and check the same catalog
 
@@ -46,7 +46,7 @@ Reload the page and check the same assigned scope and inherited row. The twenty 
 
 ![The same inherited reason remains after native page reload.](../../assets/screenshots/short-guides/branch-consult-reasons-view-retained-row-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Catalog scope identifies the one assigned fictional branch; no company-wide scope is offered.](../../assets/screenshots/short-guides/branch-consult-reasons-view-scope-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Consult reason catalog identifies the assigned-branch administration workspace.](../../assets/screenshots/short-guides/branch-consult-reasons-view-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

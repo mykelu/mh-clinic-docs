@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1586` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1586` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/guardian-enrollment` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as the Front desk coordinator for the selected clinic brand.
 
 ![Enrollment cases](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-case-queue-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the held enrollment case
 
@@ -30,7 +30,7 @@ On the brand’s enrollment queue, find the case you placed on hold.
 
 ![Enrollment cases](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-case-queue-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the case status
 
@@ -38,7 +38,7 @@ The checked case remained **On hold**. It offered no **Review authority** or **G
 
 ![Synthetic Family Desk Learner · · · On hold · · Recent case history (2 of 2)](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-held-case-actions-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use your clinic’s review process
 
@@ -46,7 +46,7 @@ Hand the case to the authorized reviewer for the brand. Keep identity and consen
 
 ![On hold](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-retained-on-hold-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Synthetic Family Desk Learner · · · On hold · · Recent case history (2 of 2)](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-held-case-actions-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Enrollment cases](../../assets/screenshots/short-guides/guardian-enrollment-staff-desk-case-queue-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

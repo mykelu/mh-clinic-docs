@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/34-company-staff-domain-eligibility.md)
 >
-> **Doc ID:** `MHD-DCK-793` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-793` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-staff-domains` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing **Company** administrator account with verified multi-factor aut
 
 ![Company staff domains is the entry point for company-wide staff eligibility rules.](../../assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter a fictional unsent domain and reason
 
@@ -30,7 +30,7 @@ Enter example.test under **Exact email domain** and Demo draft under **Change re
 
 ![example.test is entered as a fictional unsent domain.](../../assets/screenshots/short-guides/company-staff-domains-draft-domain-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Decline discarding the draft
 
@@ -38,7 +38,7 @@ Select **Reload policy** and decline its discard confirmation. The local Demo dr
 
 ![Declining the native discard confirmation retains Demo draft.](../../assets/screenshots/short-guides/company-staff-domains-draft-retained-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Accept the reload confirmation and inspect retained fields
 
@@ -46,7 +46,7 @@ Select **Reload policy** again and accept its discard confirmation. The current 
 
 ![Accepting the policy reload confirmation clears Change reason without saving a rule.](../../assets/screenshots/short-guides/company-staff-domains-draft-cleared-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The policy reload retains example.test in the unsaved editor even after its reason clears.](../../assets/screenshots/short-guides/company-staff-domains-draft-retained-domain-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Keep or clear an unsent staff-domain change reason: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting fictional example.test eligibility for separate **Coordinator** and **Professional** grants.
+Summary — Keep or clear an unsent staff-domain change reason: confirm the recorded outcome above within your existing company-wide administrator grant, targeting fictional example.test eligibility for separate **Coordinator** and **Professional** grants.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Company staff domains is the entry point for company-wide staff eligibility rules.](../../assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

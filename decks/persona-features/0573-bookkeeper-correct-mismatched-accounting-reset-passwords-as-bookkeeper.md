@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-573` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-573` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/recover` · **Path:** action
 
@@ -22,7 +22,7 @@ Use a verified fictional standalone Accounting account with Bookkeeper only; no 
 
 ![The native bookkeeper form has deliberately different password entries; both values are concealed for privacy.](../../assets/screenshots/short-guides/accounting-recovery-bookkeeper-mismatch-prepared-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare the two password entries from a fresh link
 
@@ -30,7 +30,7 @@ Open the fresh recovery link received for this account. **New password** and **C
 
 ![The native bookkeeper form has deliberately different password entries; both values are concealed for privacy.](../../assets/screenshots/short-guides/accounting-recovery-bookkeeper-mismatch-prepared-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the mismatch feedback
 
@@ -38,7 +38,7 @@ Select **Save new password**. Read The passwords must match. The local mismatch 
 
 ![The native bookkeeper recovery returns The passwords must match. locally without a reset request.](../../assets/screenshots/short-guides/accounting-recovery-bookkeeper-mismatch-feedback-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Correct the confirmation before saving
 
@@ -46,7 +46,7 @@ Re-enter **Confirm new password** to match **New password**. Both entries are pr
 
 ![The native bookkeeper password entries now match and are ready for a separate explicit save; values are concealed.](../../assets/screenshots/short-guides/accounting-recovery-bookkeeper-matching-prepared-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native bookkeeper password entries now match and are ready for a separate explicit save; values are concealed.](../../assets/screenshots/short-guides/accounting-recovery-bookkeeper-matching-prepared-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct mismatched Accounting reset passwords as bookkeeper: confirm the recorded outcome above before leaving the standalone Accounting account and its existing fictional book access.
+Summary — Correct mismatched Accounting reset passwords as bookkeeper: confirm the recorded outcome above within the standalone Accounting account and its existing fictional book access.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native bookkeeper form has deliberately different password entries; both values are concealed for privacy.](../../assets/screenshots/short-guides/accounting-recovery-bookkeeper-mismatch-prepared-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership; native 900px responsive capture, independent synthetic account recovery sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

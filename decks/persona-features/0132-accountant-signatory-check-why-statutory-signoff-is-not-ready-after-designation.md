@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-132` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-132` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your selected book, **Finance approver** grant and current owner-rec
 
 ![Your access to this book displays Finance approver; the synthetic accounting member reference is hidden.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-accountant-signatory-role-2026-11-29.png)
 
-*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check your Finance approver grant
 
@@ -30,7 +30,7 @@ Open your selected Book home. Check the book and organization, then read **Your 
 
 ![Your access to this book displays Finance approver; the synthetic accounting member reference is hidden.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-accountant-signatory-role-2026-11-29.png)
 
-*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm the separate designation
 
@@ -46,7 +46,7 @@ Open **Statutory preparation** and inspect **Rule drafts**. The example still sa
 
 ![Finance approver view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-accountant-signatory-readiness-2026-11-29.png)
 
-*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Finance approver view of the complete fictional Income tax draft row, with Configure the book time zone and review evidence Pending; no active or filed edition is demonstrated.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-accountant-signatory-readiness-2026-11-29.png)
 
-*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Your access to this book displays Finance approver; the synthetic accounting member reference is hidden.](../../assets/screenshots/short-guides/accounting-guide-statutory-access-accountant-signatory-role-2026-11-29.png)
 
-*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current owner-recorded statutory designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1509` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1509` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/ihc` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as a Front desk coordinator for the institutional brand you ma
 
 ![IHC walk-in desk](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-heading-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open IHC walk-in desk
 
@@ -30,7 +30,7 @@ Open the desk and confirm your institutional brand.
 
 ![IHC walk-in desk](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-heading-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Search with Find client
 
@@ -38,7 +38,7 @@ Search using the client name, mobile or email.
 
 ![Find client](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-client-find-action-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the empty result
 
@@ -46,7 +46,7 @@ The checked search showed No clients found in this brand. Confirm the selected b
 
 ![No clients found in this brand.](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-no-match-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No clients found in this brand.](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-no-match-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![IHC walk-in desk](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-desk-heading-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-169` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-169` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/acupuncture-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your own assigned confirmed visit and current reviewed specialty capability.
 
 ![The chart explicitly says the needle counts differ and must be reconciled before signing.](../../assets/screenshots/short-guides/acupuncture-draft-count-mismatch-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the retained count discrepancy
 
@@ -30,7 +30,7 @@ On the saved fictional draft, read Needle counts differ. Reconcile them before s
 
 ![The chart explicitly says the needle counts differ and must be reconciled before signing.](../../assets/screenshots/short-guides/acupuncture-draft-count-mismatch-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Distinguish matching counts from reviewed screening
 
@@ -38,7 +38,7 @@ A later unsaved fictional example has matching count values, but signing remains
 
 ![The later unsaved fictional count example records 2 removed, matching the inserted count of 2. This supporting view is a separate fictional replay of the same task.](../../assets/screenshots/short-guides/acupuncture-draft-reconciled-count-review-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit in a separate fictional replay capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit in a separate fictional replay capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Stop at the unresolved screening state
 
@@ -46,7 +46,7 @@ Inspect the illustrated **Implanted device** value **Unresolved**, **Screening d
 
 ![The later unsaved review example records Implanted device as Unresolved.](../../assets/screenshots/short-guides/acupuncture-draft-unresolved-screening-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review and sign remains disabled for the later unsaved unresolved-screening example.](../../assets/screenshots/short-guides/acupuncture-draft-screening-boundary-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The chart explicitly says the needle counts differ and must be reconciled before signing.](../../assets/screenshots/short-guides/acupuncture-draft-count-mismatch-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

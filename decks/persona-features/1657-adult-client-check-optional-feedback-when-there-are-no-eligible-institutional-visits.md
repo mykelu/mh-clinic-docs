@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1657` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1657` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/post-session-survey` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as an adult linked to a clinic that offers feedback for instit
 
 ![Post-session feedback](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Post-session feedback
 
@@ -30,7 +30,7 @@ From your linked clinic account, choose **Post-session feedback** if it is avail
 
 ![Post-session feedback](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read Your feedback is optional
 
@@ -38,7 +38,7 @@ You can leave the feedback page without entering a rating.
 
 ![Your feedback is optional.](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-optional-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the sessions list
 
@@ -46,7 +46,7 @@ The tested page showed There are no sessions to show on this page before the enc
 
 ![There are no sessions to show on this page.](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-empty-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![There are no sessions to show on this page.](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-empty-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Post-session feedback](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-feedback-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

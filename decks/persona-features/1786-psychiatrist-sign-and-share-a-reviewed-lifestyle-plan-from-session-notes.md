@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/03-psychiatrist-and-prescriber.md)
 >
-> **Doc ID:** `MHD-DCK-1786` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1786` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked professional had the assigned visit, applicable scope, and a verifie
 
 ![Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits](../../assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-domain-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Lifestyle plans for the exact appointment
 
@@ -30,7 +30,7 @@ Check the intended patient and visit. Select the reviewed lifestyle domain.
 
 ![Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits](../../assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-domain-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the agreed plan details
 
@@ -38,7 +38,7 @@ Record the specific habit, frequency, duration and confidence fields shown by th
 
 ![Specific habit](../../assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-habit-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Sign and share
 
@@ -46,7 +46,7 @@ Complete the displayed signature and reopen the same appointment. Check Current 
 
 ![Sign and share](../../assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-sign-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current shared plan · revision 1](../../assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-retained-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Sign and share** a reviewed lifestyle plan from Session notes: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — **Sign and share** a reviewed lifestyle plan from Session notes: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits](../../assets/screenshots/short-guides/supervision-and-monitoring-psychiatrist-plans-domain-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

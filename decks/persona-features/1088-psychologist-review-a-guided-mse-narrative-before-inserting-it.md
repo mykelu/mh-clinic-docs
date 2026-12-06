@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1088` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1088` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic brand used the v1 guided form with a recorded review for this pra
 
 ![Mental Status Examination shows Guided form available.](../../assets/screenshots/short-guides/mse-narrative-review-focused-psychologist-disclosure-2026-12-02.png)
 
-*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the guided MSE panel
 
@@ -30,7 +30,7 @@ Open Session notes and expand **Mental Status Examination (MSE)**. Check that th
 
 ![Mental Status Examination shows Guided form available.](../../assets/screenshots/short-guides/mse-narrative-review-focused-psychologist-disclosure-2026-12-02.png)
 
-*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter an example and choose its source
 
@@ -38,7 +38,7 @@ Open the mood domain and enter fictional text. Choose **Client report** as the i
 
 ![Client report is selected in the information source field.](../../assets/screenshots/short-guides/mse-narrative-review-focused-psychologist-source-selected-2026-12-02.png)
 
-*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review and clear the unsaved narrative
 
@@ -46,7 +46,7 @@ Select **Review MSE narrative** and check the labelled destination. Select **Cle
 
 ![Preview labels the fictional line as a client report.](../../assets/screenshots/short-guides/mse-narrative-review-focused-psychologist-review-synthetic-text-2026-12-02.png)
 
-*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review MSE narrative is disabled again after clearing the unsaved entry.](../../assets/screenshots/short-guides/mse-narrative-review-focused-psychologist-clear-uninserted-2026-12-02.png)
 
-*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Mental Status Examination shows Guided form available.](../../assets/screenshots/short-guides/mse-narrative-review-focused-psychologist-disclosure-2026-12-02.png)
 
-*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

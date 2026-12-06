@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-123` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-123` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your selected book and Finance approver review grant; drafting and r
 
 ![Reviewer selects the exact Edition for acceptance and records Synthetic reconciliation results QA-01.](../../assets/screenshots/short-guides/accounting-guide-statutory-acceptance-form-2026-11-29.png)
 
-*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the edition with current prerequisite reviews
 
@@ -38,7 +38,7 @@ Expand **Record module acceptance**. Select the exact **Edition for acceptance**
 
 ![Reviewer selects the exact Edition for acceptance and records Synthetic reconciliation results QA-01.](../../assets/screenshots/short-guides/accounting-guide-statutory-acceptance-form-2026-11-29.png)
 
-*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Record and retain the awaiting-release boundary
 
@@ -46,7 +46,7 @@ Select **Record module acceptance** and wait for **Record saved.** Read back **A
 
 ![Saved fictional edition reads Acceptance recorded awaiting release with configuration, signoff and acceptance evidence retained.](../../assets/screenshots/short-guides/accounting-guide-statutory-acceptance-awaiting-release-2026-11-29.png)
 
-*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved fictional edition reads Acceptance recorded awaiting release with configuration, signoff and acceptance evidence retained.](../../assets/screenshots/short-guides/accounting-guide-statutory-acceptance-awaiting-release-2026-11-29.png)
 
-*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Record module acceptance** while release remains pending: confirm the recorded outcome above before leaving your selected book and Finance approver review grant; drafting and release remain separate.
+Summary — **Record module acceptance** while release remains pending: confirm the recorded outcome above within your selected book and Finance approver review grant; drafting and release remain separate.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Reviewer selects the exact Edition for acceptance and records Synthetic reconciliation results QA-01.](../../assets/screenshots/short-guides/accounting-guide-statutory-acceptance-form-2026-11-29.png)
 
-*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver with current statutory reviewer designation capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

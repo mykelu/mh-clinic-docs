@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-40` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-40` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/services` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your authorized company and the selected service brand. The page and
 
 ![Retained draft with duration corrected to 60; the earlier validation message remains until a fresh review.](../../assets/screenshots/short-guides/service-valid-form-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare the draft
 
@@ -30,7 +30,7 @@ Open **Add service** for the intended **Brand**. Enter a unique **Service code**
 
 ![Retained draft with duration corrected to 60; the earlier validation message remains until a fresh review.](../../assets/screenshots/short-guides/service-valid-form-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the comparison
 
@@ -38,7 +38,7 @@ Select **Review service change**. Compare the target brand and each before/after
 
 ![First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.](../../assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return or cancel without saving
 
@@ -46,7 +46,7 @@ Use **Back to draft** if a value is wrong, or **Cancel** to leave without confir
 
 ![First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.](../../assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.](../../assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Retained draft with duration corrected to 60; the earlier validation message remains until a fresh review.](../../assets/screenshots/short-guides/service-valid-form-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

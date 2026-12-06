@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1606` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1606` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Coach assigned to a fictional couples appointment.
 
 ![Group session chart](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-group-chart-link-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select Group session chart
 
@@ -30,7 +30,7 @@ In Session notes for the exact visit, select **Group session chart**.
 
 ![Group session chart](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-group-chart-link-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the full roster access
 
@@ -38,7 +38,7 @@ The chart displayed **This page isn’t available** before the second participan
 
 ![This page isn’t available](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-no-secondary-care-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen after the care review
 
@@ -46,7 +46,7 @@ After authorized staff recorded current care for both participants, the same lin
 
 ![Group session chart](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-group-chart-heading-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Couples · 2 participants](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-couples-participants-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Group session chart](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-group-chart-link-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

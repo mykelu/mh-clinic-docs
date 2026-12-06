@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-305` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-305` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** action
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a p
 
 ![The native invoice settings show the out-of-range 101 percent input before saving.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-invalid-withholding-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Inspect the invoice settings containing the invalid percentage
 
@@ -30,7 +30,7 @@ Open **Invoice and statement terms** for the intended **Payer contract**. The ex
 
 ![The native invoice settings show the out-of-range 101 percent input before saving.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-invalid-withholding-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the native validation without creating a draft
 
@@ -38,7 +38,7 @@ Select **Save document terms for review**. Read Check the issuer, numbering, pay
 
 ![The native document validation asks to check issuer, numbering, payment terms and reason without saving.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-validation-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Correct the fictional percentage and recheck the settings
 
@@ -46,7 +46,7 @@ Correct **Withholding (%)** to the fictional training value 10 and recheck the i
 
 ![The corrected fictional invoice proposal shows numbering, ten-percent withholding and seven-day payment settings.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-invoice-settings-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The corrected fictional invoice proposal shows numbering, ten-percent withholding and seven-day payment settings.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-invoice-settings-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct an out-of-range fictional withholding percentage before saving: confirm the recorded outcome above before leaving the selected fictional payer contract and exact proposed terms revision.
+Summary — Correct an out-of-range fictional withholding percentage before saving: confirm the recorded outcome above within the selected fictional payer contract and exact proposed terms revision.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native invoice settings show the out-of-range 101 percent input before saving.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-invalid-withholding-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

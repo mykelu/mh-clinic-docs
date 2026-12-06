@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1885` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1885` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/operations/referrals` · **Path:** review
 
@@ -22,7 +22,7 @@ This walkthrough began without signing in on the checked Clinic configuration.
 
 ![A secure place for your appointments.](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-client-access-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the clinic’s public access screen
 
@@ -30,7 +30,7 @@ Start from your clinic’s public access page or approved contact path.
 
 ![A secure place for your appointments.](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-client-access-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the heading if you reach the referrals operations entry
 
@@ -38,7 +38,7 @@ The checked operations address opened **Staff sign-in** while the visitor was si
 
 ![Staff sign-in](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-referrals-visitor-boundary-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the public clinic entry for help
 
@@ -46,7 +46,7 @@ Use the public account guidance or your clinic’s contact path when you need he
 
 ![New here? You can create a profile after signing in. If you’ve visited before, ask the clinic for a one-time link to your existing record.](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-new-or-returning-account-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Staff sign-in](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-referrals-visitor-boundary-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![A secure place for your appointments.](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-root-client-access-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

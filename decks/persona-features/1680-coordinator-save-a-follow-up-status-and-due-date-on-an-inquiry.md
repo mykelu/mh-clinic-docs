@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1680` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1680` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/inquiries` · **Path:** action
 
@@ -22,7 +22,7 @@ You are the Front desk coordinator for the selected clinic brand. The inquiry is
 
 ![Inquiries](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-inquiries-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the exact inquiry in the selected brand
 
@@ -30,7 +30,7 @@ In Inquiries, locate the existing entry and check the scope and current status b
 
 ![Inquiries](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-inquiries-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose Follow-up and set the date
 
@@ -38,7 +38,7 @@ Choose Follow-up, enter the intended next follow-up date, and use Save in that r
 
 ![Save](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-save-follow-up-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the result after reopening
 
@@ -46,7 +46,7 @@ Check Inquiry status updated. Reopen the same branch and inquiry to verify the d
 
 ![Inquiry status updated.](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-follow-up-saved-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Due Dec 6, 2026](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-follow-up-due-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a follow-up status and due date on an inquiry: confirm the recorded outcome above before leaving your assigned brand and the selected client.
+Summary — Save a follow-up status and due date on an inquiry: confirm the recorded outcome above within your assigned brand and the selected client.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Inquiries](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-inquiries-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

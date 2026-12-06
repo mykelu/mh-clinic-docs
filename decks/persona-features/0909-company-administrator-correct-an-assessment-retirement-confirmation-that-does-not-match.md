@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/48-company-administrator-assessment-publication.md)
 >
-> **Doc ID:** `MHD-DCK-909` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-909` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Assessment versions identifies the native Company administrator workspace for the fictional publication exercise.](../../assets/screenshots/short-guides/company-assessment-publication-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter a different retirement confirmation
 
@@ -30,7 +30,7 @@ For this fictional validation exercise enter **REVIEW LATER** in the original v1
 
 ![REVIEW LATER is deliberately entered instead of RETIRE for the fictional retirement validation exercise.](../../assets/screenshots/short-guides/company-assessment-publication-wrong-retire-filled-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the rejected retirement attempt
 
@@ -38,7 +38,7 @@ Select **Retire version**. Read **You are not authorized for this assessment act
 
 ![You are not authorized for this assessment action is the generic native rejection after the checked wrong retirement confirmation; the administrator grant remains valid.](../../assets/screenshots/short-guides/company-assessment-publication-wrong-retire-error-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Enter RETIRE without submitting
 
@@ -46,7 +46,7 @@ Replace the confirmation with **RETIRE** and leave it unsent. Retirement is a se
 
 ![RETIRE replaces the mismatched retirement confirmation and is pictured still unsent.](../../assets/screenshots/short-guides/company-assessment-publication-wrong-retire-corrected-unsent-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the rejected retirement attempt and reload the original v1 remains Active.](../../assets/screenshots/short-guides/company-assessment-publication-wrong-retire-retained-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct an assessment retirement confirmation that does not match: confirm the recorded outcome above before leaving your company-wide administrator workspace and the exact prepared original practice assessment versions.
+Summary — Correct an assessment retirement confirmation that does not match: confirm the recorded outcome above within your company-wide administrator workspace and the exact prepared original practice assessment versions.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assessment versions identifies the native Company administrator workspace for the fictional publication exercise.](../../assets/screenshots/short-guides/company-assessment-publication-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic original assessment publication and retirement, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

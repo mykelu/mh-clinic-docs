@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/12-company-oversight-viewer.md)
 >
-> **Doc ID:** `MHD-DCK-668` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-668` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/oversight/clients/[clientId]` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Company oversight viewer has only its existing company-wide overs
 
 ![The initial native range is Records 1–25, newest first.](../../assets/screenshots/short-guides/oversight-records-pagination-first-range-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the first record range
 
@@ -30,7 +30,7 @@ On the intended read-only client record page, check **Records 1–25, newest fir
 
 ![The initial native range is Records 1–25, newest first.](../../assets/screenshots/short-guides/oversight-records-pagination-first-range-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the next page of records
 
@@ -38,7 +38,7 @@ Select **Next 25 records**. Check **Records 26–27, newest first.** Reload and 
 
 ![Next 25 records is the actual offered link to the second record page.](../../assets/screenshots/short-guides/oversight-records-pagination-next-link-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the previous page and check reload
 
@@ -46,7 +46,7 @@ Select **Previous 25 records**. Check **Records 1–25, newest first.**, then re
 
 ![The Previous link returns to Records 1–25, newest first.](../../assets/screenshots/short-guides/oversight-records-pagination-previous-range-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The Previous link returns to Records 1–25, newest first.](../../assets/screenshots/short-guides/oversight-records-pagination-previous-range-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The initial native range is Records 1–25, newest first.](../../assets/screenshots/short-guides/oversight-records-pagination-first-range-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

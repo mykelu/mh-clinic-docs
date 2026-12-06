@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-211` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-211` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/subledgers` · **Path:** review
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. Registering posted evidence, viewing
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the current document view
 
@@ -30,7 +30,7 @@ In **Receivables and payables**, confirm the selected book, current **As of** da
 
 ![The workspace names the fictional selected book.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-scope-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Refresh balances for the earlier date
 
@@ -38,7 +38,7 @@ Set **As of** to the earlier fictional date and select **Refresh balances**. Rea
 
 ![The As of form contains the earlier fictional date after Refresh balances.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-past-cutoff-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Restore the current cutoff
 
@@ -46,7 +46,7 @@ Restore today’s **As of** date and select **Refresh balances**. The current do
 
 ![After restoring today and refreshing, the current document count returns.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-returned-count-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After restoring today and refreshing, the current document count returns.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-returned-count-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

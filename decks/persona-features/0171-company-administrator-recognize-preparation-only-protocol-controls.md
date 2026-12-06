@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-171` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-171` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/acupuncture-protocols` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the authorized brand and the workspace available to your account. All protoc
 
 ![Prepare acupuncture protocols explains that a versioned draft is prepared for clinical review.](../../assets/screenshots/short-guides/acupuncture-protocol-admin-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the preparation workspace
 
@@ -30,7 +30,7 @@ Confirm **Prepare acupuncture protocols** and the intended **Brand**. The shown 
 
 ![Prepare acupuncture protocols explains that a versioned draft is prepared for clinical review.](../../assets/screenshots/short-guides/acupuncture-protocol-admin-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Distinguish saving a draft from a release
 
@@ -38,7 +38,7 @@ Inspect **Save protocol draft**. This preparation view does not offer **Publish 
 
 ![The administrator preparation view offers Save protocol draft as its save control.](../../assets/screenshots/short-guides/acupuncture-protocol-admin-save-control-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the separate authorized review workflow
 
@@ -46,7 +46,7 @@ Use the separate clinical review workflow when a release decision is needed and 
 
 ![After reload and reselecting the protocol, Edit protocol draft is available.](../../assets/screenshots/short-guides/acupuncture-protocol-draft-readback-heading-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload and reselecting the protocol, Edit protocol draft is available.](../../assets/screenshots/short-guides/acupuncture-protocol-draft-readback-heading-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Prepare acupuncture protocols explains that a versioned draft is prepared for clinical review.](../../assets/screenshots/short-guides/acupuncture-protocol-admin-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

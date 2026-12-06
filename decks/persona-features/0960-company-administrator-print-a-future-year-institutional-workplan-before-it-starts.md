@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/54-company-administrator-institutional-workplan-print.md)
 >
-> **Doc ID:** `MHD-DCK-960` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-960` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Company administrator account and choose the fictional Demo workp
 
 ![Preview quantitative workplan button in the future-year workspace.](../../assets/screenshots/short-guides/company-workplan-print-future-preview-control-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Switch to the intended future year
 
@@ -30,7 +30,7 @@ Choose the intended **Institutional brand**. Enter the future **Workplan year** 
 
 ![Fictional brand and future workplan year above the future-year workspace.](../../assets/screenshots/short-guides/company-workplan-print-future-year-scope-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the future-year preview
 
@@ -38,7 +38,7 @@ Select **Preview quantitative workplan**. Check the Manila timestamp and **Annua
 
 ![Future-year quantitative preview shows no targets and Not started for all nine actuals.](../../assets/screenshots/short-guides/company-workplan-print-future-dialog-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Print workplan
 
@@ -46,7 +46,7 @@ Select **Print workplan** and check the future year and actual states in the pri
 
 ![Print workplan button for the checked future-year preview.](../../assets/screenshots/short-guides/company-workplan-print-future-print-control-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Future-year browser print-media view shows nine rows with No target and Not started.](../../assets/screenshots/short-guides/company-workplan-print-future-print-view-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Print a future-year institutional workplan before it starts: confirm the recorded outcome above before leaving the selected fictional institutional brand and Manila year.
+Summary — Print a future-year institutional workplan before it starts: confirm the recorded outcome above within the selected fictional institutional brand and Manila year.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Preview quantitative workplan button in the future-year workspace.](../../assets/screenshots/short-guides/company-workplan-print-future-preview-control-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1718` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1718` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/evaluations/report` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked lead psychologist had current care for the selected client and a ver
 
 ![Psychological evaluation report](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-report-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the exact evaluation report
 
@@ -30,7 +30,7 @@ Confirm the intended case and current report revision.
 
 ![Psychological evaluation report](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-report-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Complete the lead interpretation
 
@@ -38,7 +38,7 @@ Enter the reviewed content in **Clinical integration and formulation** and the o
 
 ![Clinical integration and formulation](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-integration-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Save report draft
 
@@ -46,7 +46,7 @@ Check the resulting revision or signature stage before handing the report to the
 
 ![Save report draft](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-save-draft-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Awaiting psychometrician signature](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-await-tester-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save the evaluation report draft for the lead psychologist: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — Save the evaluation report draft for the lead psychologist: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Psychological evaluation report](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-report-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

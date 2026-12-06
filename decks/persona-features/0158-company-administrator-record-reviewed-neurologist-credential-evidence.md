@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-158` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-158` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/professionals/[profileId]/specialty-credentials` · **Path:** action
 
@@ -22,7 +22,7 @@ This example records a neurologist review on an already linked fictional profile
 
 ![Specialty credential review names the fictional profile and explains that access, scheduling and signing are separate.](../../assets/screenshots/short-guides/specialty-prerequisite-credential-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the existing linked profile review
 
@@ -30,7 +30,7 @@ Start with an existing linked professional profile that already has **Neurologis
 
 ![Specialty credential review names the fictional profile and explains that access, scheduling and signing are separate.](../../assets/screenshots/short-guides/specialty-prerequisite-credential-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Record references, expiry and reason
 
@@ -38,7 +38,7 @@ Enter the **Physician license verification reference** and **Neurology qualifica
 
 ![Neurologist credential form contains fictional physician and specialty references, expiry, reason and Record verified credentials.](../../assets/screenshots/short-guides/specialty-prerequisite-neurology-credential-form-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the retained evidence
 
@@ -46,7 +46,7 @@ Select **Record verified credentials** with a current administrator session. Rel
 
 ![Reloaded neurologist review shows Evidence verified, retained fictional references and the valid-through date.](../../assets/screenshots/short-guides/specialty-prerequisite-neurology-credential-readback-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reloaded neurologist review shows Evidence verified, retained fictional references and the valid-through date.](../../assets/screenshots/short-guides/specialty-prerequisite-neurology-credential-readback-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record reviewed neurologist credential evidence: confirm the recorded outcome above before leaving your assigned company and brand, an authorized professional profile and a current administrator session.
+Summary — Record reviewed neurologist credential evidence: confirm the recorded outcome above within your assigned company and brand, an authorized professional profile and a current administrator session.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Specialty credential review names the fictional profile and explains that access, scheduling and signing are separate.](../../assets/screenshots/short-guides/specialty-prerequisite-credential-context-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

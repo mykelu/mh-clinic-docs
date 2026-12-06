@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/45-psychometrician-assessment-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-890` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-890` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing assigned Psychometrician account and complete its required sig
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the exact versioned practice rules
 
@@ -30,7 +30,7 @@ On Demo review form v1 open **Versioned scoring definition for review**. Check t
 
 ![The complete original read-only practice scoring definition is opened before recording scoring review.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-definition-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the scoring reference and confirmation
 
@@ -38,7 +38,7 @@ Enter Demo scoring review and the exact confirmation **APPROVE** in the scoring 
 
 ![Demo scoring review is the fictional evidence reference in the exact-version scoring form.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-reference-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Record and reload the original version
 
@@ -46,7 +46,7 @@ Select **Record scoring approval**. Read the scoring review recorded notice, the
 
 ![Record scoring approval directly submits the fictional review of the existing original rules.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-submit-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native scoring review recorded notice is immediate feedback, not a client score, publication or expanded record.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-scoring-notice-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record scoring review for an original practice definition: confirm the recorded outcome above before leaving your existing same-brand professional access and verified Psychometrician qualification for an independently authored original draft.
+Summary — Record scoring review for an original practice definition: confirm the recorded outcome above within your existing same-brand professional access and verified Psychometrician qualification for an independently authored original draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

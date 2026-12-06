@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-493` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-493` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/reports` · **Path:** review
 
@@ -22,7 +22,7 @@ This example uses Synthetic Financial Reports Training with only Auditor access 
 
 ![The native selected-book access card identifies the single named role; the synthetic member ID is hidden.](../../assets/screenshots/short-guides/accounting-financial-reports-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the selected book and exact role
 
@@ -30,7 +30,7 @@ Check Auditor in **Your access to this book** for the intended book. Open **Tran
 
 ![The native selected-book access card identifies the single named role; the synthetic member ID is hidden.](../../assets/screenshots/short-guides/accounting-financial-reports-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the explicit statement period
 
@@ -38,7 +38,7 @@ Choose **Income statement**. Set **From** and **Through** to 30 November 2026, l
 
 ![The native report fields select the exact report type, training dates and all-branch scope before running it.](../../assets/screenshots/short-guides/accounting-financial-reports-auditor-income-prepared-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Run and distinguish zero income activity from opening balances
 
@@ -46,7 +46,7 @@ Select **Run report** and read **Report ready.** Revenue, cost of sales, gross m
 
 ![The native income result displays the checked fictional opening-journal figures for the selected scope.](../../assets/screenshots/short-guides/accounting-financial-reports-auditor-income-result-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native income result displays the checked fictional opening-journal figures for the selected scope.](../../assets/screenshots/short-guides/accounting-financial-reports-auditor-income-result-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies the single named role; the synthetic member ID is hidden.](../../assets/screenshots/short-guides/accounting-financial-reports-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1557` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1557` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the assigned professional for a sponsored visit. The checked visit shows
 
 ![Presenting concern category](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-heading-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Consultations to attest
 
@@ -30,7 +30,7 @@ Go to Consultations to attest for the assigned sponsored visit.
 
 ![Consultations to attest](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-header-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the attendance outcome
 
@@ -38,7 +38,7 @@ For the checked visit, Booking was confirmed and Current outcome showed no show.
 
 ![Booking: confirmed · Current outcome: no show](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-no-show-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find the professional concern control
 
@@ -46,7 +46,7 @@ The professional workspace offered Presenting concern category. Use your clinic�
 
 ![Presenting concern category](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-heading-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Booking: confirmed · Current outcome: no show](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-no-show-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Presenting concern category](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-coach-professional-concern-heading-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

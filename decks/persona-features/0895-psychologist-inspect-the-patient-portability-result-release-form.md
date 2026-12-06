@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/47-psychologist-patient-result-release.md)
 >
-> **Doc ID:** `MHD-DCK-895` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-895` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing assigned Psychologist account and complete its required sign-i
 
 ![GAD-7 result for patient portability identifies the result-release panel, separate from original draft review.](../../assets/screenshots/short-guides/psychologist-result-release-read-heading-2026-12-01.png)
 
-*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the exact patient-result panel
 
@@ -30,7 +30,7 @@ Open /professional/assessments with your existing assigned Psychologist account.
 
 ![GAD-7 result for patient portability identifies the result-release panel, separate from original draft review.](../../assets/screenshots/short-guides/psychologist-result-release-read-heading-2026-12-01.png)
 
-*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the separate feedback requirement
 
@@ -38,7 +38,7 @@ Read Release this reviewed score for inclusion in an approved patient portabilit
 
 ![The native panel describes release of the reviewed score for an approved patient portability export; no export is generated in this exercise.](../../assets/screenshots/short-guides/psychologist-result-release-read-intro-2026-12-01.png)
 
-*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the initial selection and attestation
 
@@ -46,7 +46,7 @@ Check **Served feedback visit** is unselected. The feedback attestation is disab
 
 ![Served feedback visit starts at Choose the separate feedback visit, with no visit selected.](../../assets/screenshots/short-guides/psychologist-result-release-read-empty-choice-2026-12-01.png)
 
-*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The feedback-discussion attestation is unchecked and disabled before choosing a separate served visit.](../../assets/screenshots/short-guides/psychologist-result-release-read-disabled-attestation-2026-12-01.png)
 
-*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![GAD-7 result for patient portability identifies the result-release panel, separate from original draft review.](../../assets/screenshots/short-guides/psychologist-result-release-read-heading-2026-12-01.png)
 
-*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist exercising synthetic reviewed-result release and revocation, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

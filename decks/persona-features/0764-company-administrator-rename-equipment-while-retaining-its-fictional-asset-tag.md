@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/30-company-equipment.md)
 >
-> **Doc ID:** `MHD-DCK-764` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-764` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/equipment` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Equipment is the Company administrator equipment-configuration entry point.](../../assets/screenshots/short-guides/company-equipment-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended saved equipment item
 
@@ -30,7 +30,7 @@ Find Demo training device at the intended physical location and select **Edit**.
 
 ![The saved summary identifies the equipment before its name is changed.](../../assets/screenshots/short-guides/company-equipment-edit-before-summary-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Change its fictional name and keep the tag
 
@@ -38,7 +38,7 @@ Change **Equipment name** to Demo revised device. Leave **Asset tag (optional)**
 
 ![Demo revised device is the new fictional name in the unsent edit.](../../assets/screenshots/short-guides/company-equipment-edit-name-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and reopen the renamed item
 
@@ -46,7 +46,7 @@ Select **Save equipment** and check **Equipment updated.** Reload and reopen **E
 
 ![Equipment updated follows native receipt matching for the rename.](../../assets/screenshots/short-guides/company-equipment-edit-notice-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The saved equipment summary retains the revised name, fictional tag and Active state.](../../assets/screenshots/short-guides/company-equipment-edit-saved-summary-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Rename equipment while retaining its fictional asset tag: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location.
+Summary — Rename equipment while retaining its fictional asset tag: confirm the recorded outcome above within your existing company-wide administrator grant, targeting fictional equipment definitions at one explicitly selected fictional brand and preconfigured physical location.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Equipment is the Company administrator equipment-configuration entry point.](../../assets/screenshots/short-guides/company-equipment-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

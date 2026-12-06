@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-189` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-189` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/obligations` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the selected accounting book and the permissions granted for it. Dates, sour
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-finance-approver-role-2026-11-29.png)
 
-*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm your selected-book access
 
@@ -30,7 +30,7 @@ Open your assigned book and inspect **Your access to this book**. The shown case
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-finance-approver-role-2026-11-29.png)
 
-*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the calendar for the intended book
 
@@ -38,7 +38,7 @@ Select **Obligations calendar** in **Book work areas** and confirm the selected 
 
 ![The read-only calendar exposes the retained fictional completed obligation.](../../assets/screenshots/short-guides/accounting-obligation-finance-approver-completed-title-2026-11-29.png)
 
-*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read records within the available calendar scope
 
@@ -46,7 +46,7 @@ Inspect the fictional recorded obligation. View controls such as **Show obligati
 
 ![Show obligations is set to Completed for the retained-record review.](../../assets/screenshots/short-guides/accounting-obligation-finance-approver-completed-filter-2026-11-29.png)
 
-*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Show obligations is set to Completed for the retained-record review.](../../assets/screenshots/short-guides/accounting-obligation-finance-approver-completed-filter-2026-11-29.png)
 
-*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-finance-approver-role-2026-11-29.png)
 
-*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-511` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-511` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** review
 
@@ -22,7 +22,7 @@ This actor has only Bookkeeper access and no ownership. Use the intended fiction
 
 ![The native selected-book access card identifies only Bookkeeper access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the single Bookkeeper grant
 
@@ -30,7 +30,7 @@ Check Bookkeeper in **Your access to this book** for the intended book. The acto
 
 ![The native selected-book access card identifies only Bookkeeper access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the unavailable Payroll outcome
 
@@ -38,7 +38,7 @@ Opening **Payroll** shows Accounting record not found or unavailable for this ac
 
 ![The native unavailable Payroll message appears for the isolated Bookkeeper without payroll access.](../../assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-payroll-unavailable-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the supported ledger work area
 
@@ -46,7 +46,7 @@ Open **Chart and journals** for the same book and check its native heading. This
 
 ![The native Chart and journals heading identifies the supported Bookkeeper ledger entrance.](../../assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-ledger-fallback-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native Chart and journals heading identifies the supported Bookkeeper ledger entrance.](../../assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-ledger-fallback-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies only Bookkeeper access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

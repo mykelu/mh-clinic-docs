@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-214` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-214` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/subledgers` · **Path:** review
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. Registering posted evidence, viewing
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended fictional document
 
@@ -30,7 +30,7 @@ In **Allocate a settlement**, choose QA-SALE-HANDOFF · Synthetic customer. This
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the guidance type
 
@@ -38,7 +38,7 @@ Set **Settlement type** to **Credit against the balance**. Read the guidance: Us
 
 ![The settlement form selects the fictional receivable and credit guidance while required posted settlement evidence remains blank.](../../assets/screenshots/short-guides/accounting-subledger-credit-guidance-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep required posted evidence and a saved allocation distinct
 
@@ -46,7 +46,7 @@ Review the required **Amount in minor units**, **Settlement journal ID** and **S
 
 ![The settlement form selects the fictional receivable and credit guidance while required posted settlement evidence remains blank.](../../assets/screenshots/short-guides/accounting-subledger-credit-guidance-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The settlement form selects the fictional receivable and credit guidance while required posted settlement evidence remains blank.](../../assets/screenshots/short-guides/accounting-subledger-credit-guidance-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

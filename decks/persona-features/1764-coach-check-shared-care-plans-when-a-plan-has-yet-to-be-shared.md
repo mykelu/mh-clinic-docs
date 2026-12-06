@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1764` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1764` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/shared-care-plan` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked professional already had current care for the selected client.
 
 ![Shared care plans](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-heading-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the selected client’s Shared care plans
 
@@ -30,7 +30,7 @@ From the intended client’s Clinical history, select **Shared care plans**.
 
 ![Shared care plans](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-heading-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the sharing status
 
@@ -38,7 +38,7 @@ The checked account saw There are no care plans shared with you for this client 
 
 ![There are no care plans shared with you for this client.](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-empty-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to Clinical history
 
@@ -46,7 +46,7 @@ Use the separate link for the same client’s clinical history. Follow your case
 
 ![← Clinical history](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-clinical-history-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![There are no care plans shared with you for this client.](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-empty-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Shared care plans](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-coach-heading-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

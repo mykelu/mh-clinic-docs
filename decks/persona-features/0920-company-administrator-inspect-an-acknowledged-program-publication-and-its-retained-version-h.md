@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/49-company-administrator-brand-programs.md)
 >
-> **Doc ID:** `MHD-DCK-920` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-920` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-programs` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the current-configuration review
 
@@ -30,7 +30,7 @@ After publication read **Review current configuration before another change**. T
 
 ![Review current configuration before another change identifies the authoritative publication readback.](../../assets/screenshots/short-guides/company-brand-programs-readback-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the returned current values
 
@@ -38,7 +38,7 @@ Read current template **Hybrid care**, expiry 48 hours and current version 1. Ma
 
 ![The current readback states Hybrid care, expiry 48 hours and version 1.](../../assets/screenshots/short-guides/company-brand-programs-readback-current-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Inspect the first version-history entry
 
@@ -46,7 +46,7 @@ Inspect the open **Version history (1)** entry, including template, expiry, nati
 
 ![The first history entry shows version 1, Hybrid care, 48 hours, a native clinic date/time and Demo hybrid program.](../../assets/screenshots/short-guides/company-brand-programs-readback-history-entry-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Version history (1) confirms one returned program revision after the acknowledged first publication.](../../assets/screenshots/short-guides/company-brand-programs-readback-history-one-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

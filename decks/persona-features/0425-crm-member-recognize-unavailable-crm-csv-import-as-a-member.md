@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-425` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-425` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Recognize unavailable CRM CSV import as a Member
 
-Use this short guide as crm member.
+Use this short guide as [CRM](../../GLOSSARY.md) member.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) workspace shows Member access in Synthetic [CRM](../../GLOSSARY.md) Contact Data Training. One Administrator sets up the workspace and access; the same peer account is used successively as Manager, Member and Read-only. Those workspace and membership actions are prerequisites. All names, email addresses and comma-separated values ([CSV](../../GLOSSARY.md)) rows are fictional. Public identifiers are minimized: check the actual workspace and records rather than copying a hidden placeholder. These examples do not carry out retention disposition or send external messages.
 
 ![The native heading identifies the selected fictional contact-data training workspace.](../../assets/screenshots/short-guides/crm-contact-data-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the current Member role
 
@@ -30,7 +30,7 @@ Open the intended workspace and check Your access · Member. This same peer prev
 
 ![The native workspace access label states the exact current CRM membership before checking its controls.](../../assets/screenshots/short-guides/crm-contact-data-member-access-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the current contact-data controls
 
@@ -38,7 +38,7 @@ Inspect **Contact data controls**. **Download contacts [CSV](../../GLOSSARY.md)*
 
 ![The native Member contact-data panel shows the CSV-download control without import or retention forms.](../../assets/screenshots/short-guides/crm-contact-data-member-boundary-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep CSV import separate from manual directory entry
 
@@ -46,7 +46,7 @@ The existing Synthetic imported contact remains in the directory. Use the separa
 
 ![After inspecting the role’s control boundary, the native fictional contact retains its email and minimized owner.](../../assets/screenshots/short-guides/crm-contact-data-member-retained-contact-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After inspecting the role’s control boundary, the native fictional contact retains its email and minimized owner.](../../assets/screenshots/short-guides/crm-contact-data-member-retained-contact-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native heading identifies the selected fictional contact-data training workspace.](../../assets/screenshots/short-guides/crm-contact-data-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

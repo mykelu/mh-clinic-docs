@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-321` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-321` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/shared-care-plan` · **Path:** review
 
@@ -22,7 +22,7 @@ This example uses a different professional staff account with a fictional verifi
 
 ![The intended client’s native clinical-history page links to Shared care plans.](../../assets/screenshots/short-guides/clinic-case-plan-professional-entry-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open shared care plans from the intended client’s history
 
@@ -30,7 +30,7 @@ From the intended client’s Clinical history, select **Shared care plans**. Thi
 
 ![The intended client’s native clinical-history page links to Shared care plans.](../../assets/screenshots/short-guides/clinic-case-plan-professional-entry-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the empty shared-plan message
 
@@ -38,7 +38,7 @@ Read There are no care plans shared with you for this client. In this sequence t
 
 ![Before plan membership exists, the native recipient view has no shared plans for the selected client.](../../assets/screenshots/short-guides/clinic-case-plan-professional-unshared-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification before plan membership capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification before plan membership capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep plan membership separate from other access
 
@@ -46,7 +46,7 @@ Coordinate with the responsible case manager if a plan should be shared. This gu
 
 ![Before plan membership exists, the native recipient view has no shared plans for the selected client.](../../assets/screenshots/short-guides/clinic-case-plan-professional-unshared-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification before plan membership capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification before plan membership capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Before plan membership exists, the native recipient view has no shared plans for the selected client.](../../assets/screenshots/short-guides/clinic-case-plan-professional-unshared-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification before plan membership capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification before plan membership capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The intended client’s native clinical-history page links to Shared care plans.](../../assets/screenshots/short-guides/clinic-case-plan-professional-entry-2026-11-30.png)
 
-*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic treating psychologist account with a fictional training qualification capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-630` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-630` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -38,7 +38,7 @@ In **Link multi-bill withholding evidence**, enter the existing Posted batch jou
 
 ![The corrected two-row batch uses 1200/1080/120 and 1800/1620/180 minor units with fictional bill, tax and classification references.](../../assets/screenshots/short-guides/accounting-supplier-withholding-batch-correct-rows-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Link the corrected batch and review the retained group
 
@@ -46,7 +46,7 @@ Select **Link multi-bill withholding evidence** and check **Record saved.** Run 
 
 ![The linked batch group shows SYN-TAX-B, SYN-CLASS, PHP and gross 3000, cash 2700 and withheld 300 minor units.](../../assets/screenshots/short-guides/accounting-supplier-withholding-batch-linked-group-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,11 +56,11 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The linked batch group shows SYN-TAX-B, SYN-CLASS, PHP and gross 3000, cash 2700 and withheld 300 minor units. Reload retains this linked evidence.](../../assets/screenshots/short-guides/accounting-supplier-withholding-batch-linked-retained-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Link corrected multi-bill supplier withholding evidence: confirm the recorded outcome above before leaving the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites.
+Summary — Link corrected multi-bill supplier withholding evidence: confirm the recorded outcome above within the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-176` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-176` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/acupuncture-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the authorized brand and the workspace available to your account. All protoc
 
 ![Reloaded review shows Retired release 2, based on draft 1.](../../assets/screenshots/short-guides/acupuncture-protocol-retired-readback-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the selected protocol’s retired status
 
@@ -30,7 +30,7 @@ In **Review acupuncture protocols**, confirm the intended **Brand** and **Protoc
 
 ![Reloaded review shows Retired release 2, based on draft 1.](../../assets/screenshots/short-guides/acupuncture-protocol-retired-readback-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Reopen the assigned chart’s reference list
 
@@ -38,7 +38,7 @@ Return to your assigned Acupuncture chart and inspect **Published protocol**. Th
 
 ![The scoped new chart selector no longer offers the retired fictional protocol.](../../assets/screenshots/short-guides/acupuncture-protocol-retired-chart-choices-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Interpret the current scoped choices
 
@@ -46,7 +46,7 @@ In this fictional brand there are no other published choices, so the selector sh
 
 ![The scoped new chart selector no longer offers the retired fictional protocol.](../../assets/screenshots/short-guides/acupuncture-protocol-retired-chart-choices-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The scoped new chart selector no longer offers the retired fictional protocol.](../../assets/screenshots/short-guides/acupuncture-protocol-retired-chart-choices-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reloaded review shows Retired release 2, based on draft 1.](../../assets/screenshots/short-guides/acupuncture-protocol-retired-readback-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-182` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-182` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/obligations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the selected accounting book and the permissions granted for it. Dates, sour
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-finance-admin-role-2026-11-29.png)
 
-*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the intended open obligation
 
@@ -30,7 +30,7 @@ In today’s **Obligations calendar** for the selected book, expand **Adjust dea
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-finance-admin-role-2026-11-29.png)
 
-*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the revised date and supporting context
 
@@ -38,7 +38,7 @@ Enter the fictional **Revised due date**, Synthetic finance-admin revised notice
 
 ![Adjust deadline contains the selected obligation, revised date, fictional source and reason.](../../assets/screenshots/short-guides/accounting-obligation-finance-admin-adjust-form-2026-11-29.png)
 
-*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect retained date-change details
 
@@ -46,7 +46,7 @@ Select **Adjust deadline** and read **Record saved.** Reload and inspect the obl
 
 ![The native deadline-change action confirms Record saved.](../../assets/screenshots/short-guides/accounting-obligation-finance-admin-adjusted-receipt-2026-11-29.png)
 
-*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The reloaded Source cell retains original context alongside the revised notice and change reason.](../../assets/screenshots/short-guides/accounting-obligation-finance-admin-adjusted-source-2026-11-29.png)
 
-*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Adjust a recorded deadline with a source and reason: confirm the recorded outcome above before leaving your selected book configuration and role-management permissions, the selected obligations calendar and its current date/filter.
+Summary — Adjust a recorded deadline with a source and reason: confirm the recorded outcome above within your selected book configuration and role-management permissions, the selected obligations calendar and its current date/filter.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-finance-admin-role-2026-11-29.png)
 
-*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance administrator with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

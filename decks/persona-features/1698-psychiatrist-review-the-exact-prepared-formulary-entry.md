@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/03-psychiatrist-and-prescriber.md)
 >
-> **Doc ID:** `MHD-DCK-1698` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1698` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/formulary` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the reviewing psychiatrist with the selected brand in Formulary review.
 
 ![Review formulary entries](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-psychiatrist-formulary-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Formulary review
 
@@ -30,7 +30,7 @@ Go to Formulary review in the professional workspace. Choose the intended brand 
 
 ![Review formulary entries](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-psychiatrist-formulary-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the prepared entry
 
@@ -38,7 +38,7 @@ Check the record under **Review exact prepared evidence**. Compare the product a
 
 ![Review exact prepared evidence](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-psychiatrist-review-group-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the prepared revision
 
@@ -46,7 +46,7 @@ Confirm the current prepared version before publication. Ask administration to a
 
 ![Prepared version 1 · Release for use](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-psychiatrist-checked-prepared-revision-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Prepared version 1 · Release for use](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-psychiatrist-checked-prepared-revision-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Review formulary entries](../../assets/screenshots/short-guides/formulary-statutory-and-corporate-workflows-psychiatrist-formulary-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

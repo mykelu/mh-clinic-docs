@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-209` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-209` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/invoice-preview` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. Registering posted evidence, viewing
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the intended invoice draft
 
@@ -30,7 +30,7 @@ Open the intended **Sales invoice draft**. Inspect the fictional customer and PH
 
 ![The unnumbered fictional Sales invoice draft shows its customer, PHP 17.00 total, posted evidence link and internal-record action.](../../assets/screenshots/short-guides/accounting-subledger-invoice-draft-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm permanent internal numbering
 
@@ -38,7 +38,7 @@ Select **Record internal invoice** and accept the browser confirmation to record
 
 ![The native purpose says the draft is for review only and has not been issued.](../../assets/screenshots/short-guides/accounting-subledger-invoice-draft-purpose-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and verify the accounting copy
 
@@ -46,7 +46,7 @@ Read **Internal sales invoice** and **Internal number** INV-0001, then reload. T
 
 ![The numbered fictional Internal sales invoice retains INV-0001 after reload.](../../assets/screenshots/short-guides/accounting-subledger-invoice-recorded-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The numbered fictional Internal sales invoice retains INV-0001 after reload.](../../assets/screenshots/short-guides/accounting-subledger-invoice-recorded-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record and reopen a permanent internal invoice number: confirm the recorded outcome above before leaving your selected book and the displayed current grants.
+Summary — Record and reopen a permanent internal invoice number: confirm the recorded outcome above within your selected book and the displayed current grants.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-bookkeeper-role-2026-11-29.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants with organization ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

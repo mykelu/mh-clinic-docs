@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-629` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-629` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** review
 
@@ -38,7 +38,7 @@ In **Link multi-bill withholding evidence**, use the Posted batch journal ID. Bi
 
 ![The deliberately inconsistent first training row contains 1200 gross, 1079 cash and 120 withheld minor units; its cash plus withheld does not equal gross.](../../assets/screenshots/short-guides/accounting-supplier-withholding-batch-invalid-rows-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the rejection and stop before assuming a save
 
@@ -46,7 +46,7 @@ Select **Link multi-bill withholding evidence**. Read Check the submitted fields
 
 ![The inconsistent training batch reports Check the submitted fields, current status, and review requirements.; its entered rows remain.](../../assets/screenshots/short-guides/accounting-supplier-withholding-batch-invalid-rejected-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The inconsistent training batch reports Check the submitted fields, current status, and review requirements.; its entered rows remain.](../../assets/screenshots/short-guides/accounting-supplier-withholding-batch-invalid-rejected-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 

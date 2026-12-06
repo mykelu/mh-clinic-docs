@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-341` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-341` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** action
 
@@ -22,7 +22,7 @@ This synthetic account has coordinator and professional staff grants; it is not 
 
 ![The native Other client contact draft uses a fictional operational coordination reason.](../../assets/screenshots/short-guides/clinic-outreach-request-other-contact-prepared-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare the intended other-contact request
 
@@ -30,7 +30,7 @@ For the intended appointment, choose **Other client contact** and enter the fict
 
 ![The native Other client contact draft uses a fictional operational coordination reason.](../../assets/screenshots/short-guides/clinic-outreach-request-other-contact-prepared-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Record the request explicitly
 
@@ -38,7 +38,7 @@ Select **Record outreach request** and read Outreach request recorded in Clinic.
 
 ![The native other-contact record action returns Outreach request recorded in Clinic.](../../assets/screenshots/short-guides/clinic-outreach-request-other-contact-receipt-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and inspect the retained other-contact entry
 
@@ -46,7 +46,7 @@ Reload and inspect that retained entry and its separate **Check [CRM](../../GLOS
 
 ![After reload, the fictional Other client contact request remains in Clinic history.](../../assets/screenshots/short-guides/clinic-outreach-request-other-contact-retained-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the fictional Other client contact request remains in Clinic history.](../../assets/screenshots/short-guides/clinic-outreach-request-other-contact-retained-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a fictional other-contact request and verify retained history: confirm the recorded outcome above before leaving the intended fictional appointment and its appointment brand.
+Summary — Record a fictional other-contact request and verify retained history: confirm the recorded outcome above within the intended fictional appointment and its appointment brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native Other client contact draft uses a fictional operational coordination reason.](../../assets/screenshots/short-guides/clinic-outreach-request-other-contact-prepared-2026-11-30.png)
 
-*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with a professional staff grant capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

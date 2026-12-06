@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/29-company-rooms.md)
 >
-> **Doc ID:** `MHD-DCK-756` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-756` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/rooms` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Rooms is the Company administrator room-configuration entry point.](../../assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the intended brand and physical location
 
@@ -30,7 +30,7 @@ Open **Rooms** with your existing verified Company administrator account. Find t
 
 ![The fictional brand and preconfigured active physical location identify the intended room catalog.](../../assets/screenshots/short-guides/company-rooms-read-location-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the room rule and empty catalog
 
@@ -38,7 +38,7 @@ Read the note that in-person booking requires a room when at least one active ro
 
 ![The native note describes conditional in-person room requirements and states that teleconsults do not reserve rooms.](../../assets/screenshots/short-guides/company-rooms-read-rule-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the same location
 
@@ -46,7 +46,7 @@ Reload the page and find the same brand and physical location. Its room catalog 
 
 ![Reload retains the empty room catalog without a configuration save.](../../assets/screenshots/short-guides/company-rooms-read-retained-empty-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native note describes conditional in-person room requirements and states that teleconsults do not reserve rooms.](../../assets/screenshots/short-guides/company-rooms-read-rule-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Rooms is the Company administrator room-configuration entry point.](../../assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

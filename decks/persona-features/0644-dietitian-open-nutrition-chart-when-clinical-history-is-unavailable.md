@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-644` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-644` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ This independently captured fictional Registered nutritionist-dietitian has Prof
 
 ![The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.](../../assets/screenshots/short-guides/specialist-history-access-dietitian-history-unavailable-2026-11-30.png)
 
-*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize the unavailable Clinical history destination
 
@@ -30,7 +30,7 @@ If an existing **Clinical history** link for the known client opens **PAGE NOT F
 
 ![The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.](../../assets/screenshots/short-guides/specialist-history-access-dietitian-history-unavailable-2026-11-30.png)
 
-*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Return to the known appointment in My schedule
 
@@ -38,7 +38,7 @@ Return to **My schedule**. Match the known client, service, appointment date and
 
 ![The confirmed fictional appointment row shows its client, service and Philippine Time, with Nutrition chart offered and no Session notes link.](../../assets/screenshots/short-guides/specialist-history-access-dietitian-returned-appointment-2026-11-30.png)
 
-*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open the offered Nutrition chart
 
@@ -46,7 +46,7 @@ Select **Nutrition chart** in that appointment row. Check the **Nutrition chart*
 
 ![Nutrition chart opens with the matching fictional client, service and appointment time in Philippine Time; no chart content is edited.](../../assets/screenshots/short-guides/specialist-history-access-dietitian-chart-context-2026-11-30.png)
 
-*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Nutrition chart opens with the matching fictional client, service and appointment time in Philippine Time; no chart content is edited.](../../assets/screenshots/short-guides/specialist-history-access-dietitian-chart-context-2026-11-30.png)
 
-*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native Clinical history destination shows PAGE NOT FOUND and This page isn’t available, including after reload; the known appointment remains visible separately.](../../assets/screenshots/short-guides/specialist-history-access-dietitian-history-unavailable-2026-11-30.png)
 
-*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian with Professional grant and matching reviewed specialty booking; native capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

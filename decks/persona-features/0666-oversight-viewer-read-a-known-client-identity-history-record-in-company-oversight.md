@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/12-company-oversight-viewer.md)
 >
-> **Doc ID:** `MHD-DCK-666` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-666` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/oversight/clients/[clientId]` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Company oversight viewer has only its existing company-wide overs
 
 ![The actual Read client records link identifies the intended fictional client before navigation.](../../assets/screenshots/short-guides/oversight-records-records-link-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the actual client-record link
 
@@ -30,7 +30,7 @@ Find the known fictional client in **Cross-brand oversight** and select its **Re
 
 ![The actual Read client records link identifies the intended fictional client before navigation.](../../assets/screenshots/short-guides/oversight-records-records-link-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the structured identity-history evidence
 
@@ -38,7 +38,7 @@ Read the **client history** record and its **After** fields, including **Full na
 
 ![The structured After Full name field shows the current known fictional client name.](../../assets/screenshots/short-guides/oversight-records-records-after-name-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the same client and record
 
@@ -46,7 +46,7 @@ Reload and check the same client and read-only record page. The legacy parent cl
 
 ![The canonical client-record heading remains after reload without changing the stored record.](../../assets/screenshots/short-guides/oversight-records-records-retained-heading-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The canonical client-record heading remains after reload without changing the stored record.](../../assets/screenshots/short-guides/oversight-records-records-retained-heading-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The actual Read client records link identifies the intended fictional client before navigation.](../../assets/screenshots/short-guides/oversight-records-records-link-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only its existing company-wide oversight grant; fictional client identity-history fixture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

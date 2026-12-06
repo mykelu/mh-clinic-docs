@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-676` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-676` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Sign in to an assigned HMO workspace and check the setup boundary
 
-Use this short guide as hmo scheduler.
+Use this short guide as [HMO](../../GLOSSARY.md) scheduler.
 
 This fictional health maintenance organization ([HMO](../../GLOSSARY.md)) scheduler has one assigned contract and no staff role or clinical qualification. This account is not required to enroll an authenticator for multi-factor authentication ([MFA](../../GLOSSARY.md)). The direct setup-address check is a boundary example. It does not instruct this [HMO](../../GLOSSARY.md)-only account to enroll an authenticator.
 
 ![HMO coordinator sign-in identifies the empty password-entry page; filled account details are omitted.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-setup-signin-heading-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Sign in with the existing HMO account
 
@@ -30,7 +30,7 @@ Open **[HMO](../../GLOSSARY.md) coordinator sign-in** with the intended [HMO](..
 
 ![HMO coordinator sign-in identifies the empty password-entry page; filled account details are omitted.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-setup-signin-heading-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the assigned HMO program
 
@@ -38,7 +38,7 @@ Check **Consultation requests** and the selected **[HMO](../../GLOSSARY.md) prog
 
 ![HMO program shows the one fictional assigned payer and brand.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-setup-program-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the authenticator setup boundary
 
@@ -46,7 +46,7 @@ In this checked example, opening /mfa/setup with the [HMO](../../GLOSSARY.md) re
 
 ![Opening the setup address returns this exact HMO account to Consultation requests without a setup form.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-setup-address-returned-workspace-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Opening the setup address returns this exact HMO account to Consultation requests without a setup form.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-setup-address-returned-workspace-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![HMO coordinator sign-in identifies the empty password-entry page; filled account details are omitted.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-setup-signin-heading-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-614` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-614` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/accept-invitation` · **Path:** action
 
@@ -22,7 +22,7 @@ These synthetic examples use a standalone invitation accepted by a synthetic ema
 
 ![The already-used invitation still shows the native setup form before repeated submission; form visibility does not prove usability.](../../assets/screenshots/short-guides/accounting-invitation-recipient-used-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the same invitation after its successful acceptance
 
@@ -30,7 +30,7 @@ In this known fictional sequence, the same invitation has already created the re
 
 ![The already-used invitation still shows the native setup form before repeated submission; form visibility does not prove usability.](../../assets/screenshots/short-guides/accounting-invitation-recipient-used-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the form without assuming the link is still usable
 
@@ -38,7 +38,7 @@ Enter matching **Choose a password** and **Confirm your password** values, then 
 
 ![The recipient deliberately prepares a repeated acceptance using the already-used invitation; password values are concealed.](../../assets/screenshots/short-guides/accounting-invitation-recipient-used-prepared-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the rejection and use the existing account’s sign-in path
 
@@ -46,7 +46,7 @@ Read Could not accept this invitation. Ask your Accounting administrator for hel
 
 ![The native repeated acceptance returns the generic could-not-accept message. This known sequence used the link once already; the sign-in link remains available.](../../assets/screenshots/short-guides/accounting-invitation-recipient-used-feedback-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native repeated acceptance returns the generic could-not-accept message. This known sequence used the link once already; the sign-in link remains available.](../../assets/screenshots/short-guides/accounting-invitation-recipient-used-feedback-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recognize rejection of an already-used Accounting invitation: confirm the recorded outcome above before leaving your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
+Summary — Recognize rejection of an already-used Accounting invitation: confirm the recorded outcome above within your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The already-used invitation still shows the native setup form before repeated submission; form visibility does not prove usability.](../../assets/screenshots/short-guides/accounting-invitation-recipient-used-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

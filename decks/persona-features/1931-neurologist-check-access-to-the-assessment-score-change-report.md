@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1931` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1931` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments/paired-score-change` · **Path:** review
 
@@ -22,7 +22,7 @@ This check used current same-brand professional access and the relevant verified
 
 ![This page isn’t available](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-unavailable-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the Assessment score changes entry
 
@@ -30,7 +30,7 @@ Use the professional account and the intended Clinic brand. Check current report
 
 ![This page isn’t available](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-unavailable-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the unavailable page
 
@@ -38,7 +38,7 @@ In the checked specialty-only account, the direct report entry showed **This pag
 
 ![The link may be incorrect or the page may have moved. Check the address or return to the home page.](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-guidance-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use Go to home page
 
@@ -46,7 +46,7 @@ Return to Clinic and use the reports authorized for your assignment. If report a
 
 ![Go to home page](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-return-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-unavailable-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![This page isn’t available](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-neurologist-neurologist-unavailable-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

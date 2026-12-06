@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-450` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-450` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Disconnect a fictional Clinic status connection
 
-Use this short guide as crm administrator.
+Use this short guide as [CRM](../../GLOSSARY.md) administrator.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Connection Training with exact Administrator access. One Administrator owns the workspace; one peer has successive Manager, Member and Read-only states. A fictional organization and peer-owned contact already exist. The received inquiry is a synthetic fixture prerequisite, not a demonstrated Clinic export or real scope approval. Actual identifiers, credentials and generated handoff values are minimized in public images; use the actual intended records and current values in your authorized workspace. Connection creation, the fictional received inquiry and earlier link removal are prerequisites for this example.
 
 ![The native heading identifies the fictional connection-training workspace.](../../assets/screenshots/short-guides/crm-connection-admin-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the exact Active connection
 
@@ -30,7 +30,7 @@ Check Administrator access and identify Synthetic Clinic status training in **Cl
 
 ![The native access label states the exact current membership before the relevant controls are inspected.](../../assets/screenshots/short-guides/crm-connection-admin-access-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm the native disconnect request
 
@@ -38,7 +38,7 @@ Select **Disconnect**. Review the native confirmation: **Disconnect** Synthetic 
 
 ![The native exact Active connection offers Disconnect before the browser confirmation.](../../assets/screenshots/short-guides/crm-connection-admin-disconnect-prepared-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen the Disconnected connection
 
@@ -46,7 +46,7 @@ After confirmation, check that the same connection shows **Disconnected** and ha
 
 ![After reopening, the native same connection remains Disconnected.](../../assets/screenshots/short-guides/crm-connection-admin-disconnect-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening, the native same connection remains Disconnected.](../../assets/screenshots/short-guides/crm-connection-admin-disconnect-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Disconnect** a fictional Clinic status connection: confirm the recorded outcome above before leaving the selected standalone fictional [CRM](../../GLOSSARY.md) workspace and exact current membership.
+Summary — **Disconnect** a fictional Clinic status connection: confirm the recorded outcome above within the selected standalone fictional [CRM](../../GLOSSARY.md) workspace and exact current membership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native heading identifies the fictional connection-training workspace.](../../assets/screenshots/short-guides/crm-connection-admin-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-97` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-97` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within the accounting book and permissions granted to you. The page and act
 
 ![The first line highlights missing Account and Amount with the exact eligible-account and positive-amount feedback.](../../assets/screenshots/short-guides/accounting-guide-journal-missing-account-line-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the highlighted line feedback
 
@@ -30,7 +30,7 @@ If **Preview journal** marks a line with Choose an eligible account. Enter a pos
 
 ![The first line highlights missing Account and Amount with the exact eligible-account and positive-amount feedback.](../../assets/screenshots/short-guides/accounting-guide-journal-missing-account-line-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Correct account, side and amount
 
@@ -38,7 +38,7 @@ Choose an eligible account and the intended **Debit** or **Credit** side for eve
 
 ![Reviewed example line selects 1000 Cash, Debit and Amount 100.00.](../../assets/screenshots/short-guides/accounting-guide-journal-debit-line-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Preview the corrected lines
 
@@ -46,7 +46,7 @@ Select **Preview journal** again and review the new line summary and totals. In 
 
 ![Current preview lists both PHP 100.00 lines, Book level scope, Balanced total and Save balanced draft.](../../assets/screenshots/short-guides/accounting-guide-journal-balanced-summary-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current preview lists both PHP 100.00 lines, Book level scope, Balanced total and Save balanced draft.](../../assets/screenshots/short-guides/accounting-guide-journal-balanced-summary-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Resolve incomplete opening-journal lines: confirm the recorded outcome above before leaving the accounting book and permissions granted to you.
+Summary — Resolve incomplete opening-journal lines: confirm the recorded outcome above within the accounting book and permissions granted to you.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The first line highlights missing Account and Amount with the exact eligible-account and positive-amount feedback.](../../assets/screenshots/short-guides/accounting-guide-journal-missing-account-line-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

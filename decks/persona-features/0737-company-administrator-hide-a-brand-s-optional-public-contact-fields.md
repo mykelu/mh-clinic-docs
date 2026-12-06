@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/25-company-brand-profiles.md)
 >
-> **Doc ID:** `MHD-DCK-737` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-737` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Brand portal profiles is the company administrator identity workspace.](../../assets/screenshots/short-guides/company-brand-profiles-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the saved brand profile with fictional contacts
 
@@ -30,7 +30,7 @@ Select **Edit profile** for the intended fictional brand that already has traini
 
 ![The editor starts with the existing fictional public identity and contacts.](../../assets/screenshots/short-guides/company-brand-profiles-clear-before-fields-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Clear optional fields and enter a change reason
 
@@ -38,7 +38,7 @@ Clear Public address, Contact phone and Public contact email. Enter a new Reason
 
 ![The three optional contact fields are cleared while keeping the public name.](../../assets/screenshots/short-guides/company-brand-profiles-clear-empty-fields-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save, reload and inspect the hidden-contact preview
 
@@ -46,7 +46,7 @@ Select **Save profile** directly and check **Brand portal profile saved.** Reloa
 
 ![The native saved notice follows the second verified profile save.](../../assets/screenshots/short-guides/company-brand-profiles-clear-notice-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The administrator preview explains that address and contact details are hidden because they are not configured.](../../assets/screenshots/short-guides/company-brand-profiles-clear-preview-hidden-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Hide a brand’s optional public contact fields: confirm the recorded outcome above before leaving your existing company-wide administrator grant; this example edits only the intended fictional brand without reducing the grant.
+Summary — Hide a brand’s optional public contact fields: confirm the recorded outcome above within your existing company-wide administrator grant; this example edits only the intended fictional brand without reducing the grant.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Brand portal profiles is the company administrator identity workspace.](../../assets/screenshots/short-guides/company-brand-profiles-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

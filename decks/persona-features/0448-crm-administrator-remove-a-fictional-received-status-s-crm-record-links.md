@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-448` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-448` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Remove a fictional received status’s CRM record links
 
-Use this short guide as crm administrator.
+Use this short guide as [CRM](../../GLOSSARY.md) administrator.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Connection Training with exact Administrator access. One Administrator owns the workspace; one peer has successive Manager, Member and Read-only states. A fictional organization and peer-owned contact already exist. The received inquiry is a synthetic fixture prerequisite, not a demonstrated Clinic export or real scope approval. Actual identifiers, credentials and generated handoff values are minimized in public images; use the actual intended records and current values in your authorized workspace.
 
 ![The native heading identifies the fictional connection-training workspace.](../../assets/screenshots/short-guides/crm-connection-admin-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the received reference and clear both links
 
@@ -30,7 +30,7 @@ Check Administrator access. Select the previously linked fictional **Received re
 
 ![The native unlink form is prepared before its explicit save.](../../assets/screenshots/short-guides/crm-connection-admin-unlink-prepared-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Save the removal explicitly
 
@@ -38,7 +38,7 @@ Select **Save link** and read **Record link saved.** The blank fields apply to t
 
 ![The native explicit unlink save returns its own status receipt.](../../assets/screenshots/short-guides/crm-connection-admin-unlink-receipt-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen the same unlinked received status
 
@@ -46,7 +46,7 @@ Reload and reopen the workspace. The same received inquiry remains present with 
 
 ![After reopening, the native unlink result retains the exact illustrated configuration or associations.](../../assets/screenshots/short-guides/crm-connection-admin-unlink-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening, the native unlink result retains the exact illustrated configuration or associations.](../../assets/screenshots/short-guides/crm-connection-admin-unlink-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Remove a fictional received status’s [CRM](../../GLOSSARY.md) record links: confirm the recorded outcome above before leaving the selected standalone fictional [CRM](../../GLOSSARY.md) workspace and exact current membership.
+Summary — Remove a fictional received status’s [CRM](../../GLOSSARY.md) record links: confirm the recorded outcome above within the selected standalone fictional [CRM](../../GLOSSARY.md) workspace and exact current membership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native heading identifies the fictional connection-training workspace.](../../assets/screenshots/short-guides/crm-connection-admin-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

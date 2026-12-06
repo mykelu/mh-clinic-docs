@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1436` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1436` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Work in an assigned client’s Clinical history as a qualified psychiatrist. Com
 
 ![Review structured prescription](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-open-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Review structured prescription
 
@@ -30,7 +30,7 @@ Open the structured prescription review in Clinical history.
 
 ![Review structured prescription](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-open-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the exact draft and decision
 
@@ -38,7 +38,7 @@ Check the displayed revision. Select the decision and enter the reason.
 
 ![Draft revision 1](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-revision-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Record clinical review
 
@@ -46,7 +46,7 @@ Enter your full account name and the displayed signing confirmation. Select Reco
 
 ![Record clinical review](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-record-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Clinical review recorded. The draft remains unsigned.](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-recorded-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a clinical review of a structured prescription draft: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — Record a clinical review of a structured prescription draft: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Review structured prescription](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-review-open-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

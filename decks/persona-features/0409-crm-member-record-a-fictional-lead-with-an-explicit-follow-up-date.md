@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-409` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-409` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Record a fictional lead with an explicit follow-up date
 
-Use this short guide as crm member.
+Use this short guide as CRM member.
 
 This standalone Member view is scoped to the current member’s owned leads. One account remains Administrator; a second synthetic account changes sequentially through Manager, Member and Read-only in the same training workspace. The peer’s earlier leads remain owned by that account when its membership becomes Read-only; ownership does not restore write controls. Workspace creation and membership changes are prerequisites unless explicitly illustrated. Queue dates use UTC; the captured current date is 2026-11-29. Public identifiers are minimized.
 
 ![The native heading identifies the intended fictional pipeline workspace.](../../assets/screenshots/short-guides/crm-pipeline-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare the lead in the intended workspace
 
@@ -30,7 +30,7 @@ In Add lead, enter Synthetic member lead. Select Synthetic initial, enter Review
 
 ![The native lead prepared view shows the fictional fields, save receipt, reopened row or retained creation event.](../../assets/screenshots/short-guides/crm-pipeline-member-lead-prepared-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Save the lead explicitly
 
@@ -38,7 +38,7 @@ Select **Save lead** and read **Lead saved.** This records a fictional pipeline 
 
 ![The native lead receipt view shows the fictional fields, save receipt, reopened row or retained creation event.](../../assets/screenshots/short-guides/crm-pipeline-member-lead-receipt-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen the recorded lead and its history
 
@@ -46,7 +46,7 @@ Reload and reopen the same workspace. Find Synthetic member lead and compare its
 
 ![The native lead retained view shows the fictional fields, save receipt, reopened row or retained creation event.](../../assets/screenshots/short-guides/crm-pipeline-member-lead-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native lead retained view shows the fictional fields, save receipt, reopened row or retained creation event.](../../assets/screenshots/short-guides/crm-pipeline-member-lead-retained-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a fictional lead with an explicit follow-up date: confirm the recorded outcome above before leaving the selected standalone training workspace at the illustrated membership and ownership scope.
+Summary — Record a fictional lead with an explicit follow-up date: confirm the recorded outcome above within the selected standalone training workspace at the illustrated membership and ownership scope.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native heading identifies the intended fictional pipeline workspace.](../../assets/screenshots/short-guides/crm-pipeline-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

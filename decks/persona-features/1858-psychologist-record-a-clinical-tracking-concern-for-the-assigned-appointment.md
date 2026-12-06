@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1858` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1858` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked professional was assigned to the exact visit and did not have an act
 
 ![Safety follow-up for this client](../../assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-entry-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Safety follow-up for this client
 
@@ -30,7 +30,7 @@ Open the intended appointment’s Session notes. Expand **Safety follow-up for t
 
 ![Safety follow-up for this client](../../assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-entry-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the tracking action and current role message
 
@@ -38,7 +38,7 @@ Choose Record disclosure or professional concern. Check the source and complete 
 
 ![Tracking action · Record disclosure or professional concern](../../assets/screenshots/short-guides/appointment-safety-tracking-psychologist-selected-tracking-action-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Save record disclosure or professional concern
 
@@ -46,7 +46,7 @@ Check that the application confirms the save for this appointment. Reopen the sa
 
 ![Save record disclosure or professional concern](../../assets/screenshots/short-guides/appointment-safety-tracking-psychologist-record-concern-action-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Synthetic appointment tracking example](../../assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-history-retained-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a clinical tracking concern for the assigned appointment: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — Record a clinical tracking concern for the assigned appointment: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Safety follow-up for this client](../../assets/screenshots/short-guides/appointment-safety-tracking-psychologist-tracking-entry-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

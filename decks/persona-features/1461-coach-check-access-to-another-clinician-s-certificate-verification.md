@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1461` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1461` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/verification` · **Path:** review
 
@@ -22,7 +22,7 @@ You have care access to a client with a certificate issued by another clinician.
 
 ![Clinical history](../../assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-clinical-history-2026-12-02.png)
 
-*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Clinical history
 
@@ -30,7 +30,7 @@ Locate the certificate under Document signatures and issuance in Clinical histor
 
 ![Clinical history](../../assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-clinical-history-2026-12-02.png)
 
-*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the issued certificate for printing
 
@@ -38,7 +38,7 @@ Check the certificate’s heading in the print view. The checked account did not
 
 ![Synthetic supervised certificate for exact browser visit](../../assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-print-outcome-2026-12-02.png)
 
-*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Contact the certificate issuer
 
@@ -46,7 +46,7 @@ Ask the issuer to request client permission. The verification workspace was unav
 
 ![This page isn’t available](../../assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-verification-outcome-2026-12-02.png)
 
-*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-verification-outcome-2026-12-02.png)
 
-*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical history](../../assets/screenshots/short-guides/professional-certificate-verification-assigned-role-boundaries-coach-clinical-history-2026-12-02.png)
 
-*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic issued certificate verification access, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

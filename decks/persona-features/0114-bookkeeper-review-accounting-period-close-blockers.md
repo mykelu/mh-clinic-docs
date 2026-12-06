@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-114` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-114` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/controls` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within the accounting book and permissions granted to you. The page and act
 
 ![The owner with Bookkeeper access selects the fictional 29 November accounting period for readiness review.](../../assets/screenshots/short-guides/accounting-guide-period-blocked-selection-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the intended book and period
 
@@ -30,7 +30,7 @@ Open **Reconciliation and close** for the intended book with ledger access. Unde
 
 ![The owner with Bookkeeper access selects the fictional 29 November accounting period for readiness review.](../../assets/screenshots/short-guides/accounting-guide-period-blocked-selection-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the exact current readiness checks
 
@@ -38,7 +38,7 @@ Read the current period state and readiness checks: whether the period ended, un
 
 ![Current-day readiness says Period ended No, one unmatched posted bank movement and one blocking statement, with specific statement, journal and subledger links.](../../assets/screenshots/short-guides/accounting-guide-period-blocking-checks-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Follow the affected evidence for review
 
@@ -46,7 +46,7 @@ Use the specific blocker links to review the affected statement or journal, or *
 
 ![Current-day readiness says Period ended No, one unmatched posted bank movement and one blocking statement, with specific statement, journal and subledger links.](../../assets/screenshots/short-guides/accounting-guide-period-blocking-checks-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current-day readiness says Period ended No, one unmatched posted bank movement and one blocking statement, with specific statement, journal and subledger links.](../../assets/screenshots/short-guides/accounting-guide-period-blocking-checks-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The owner with Bookkeeper access selects the fictional 29 November accounting period for readiness review.](../../assets/screenshots/short-guides/accounting-guide-period-blocked-selection-2026-11-29.png)
 
-*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Book owner with Bookkeeper access capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1673` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1673` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked account could review Company administrator configuration for this sy
 
 ![Policy registry](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-registry-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Policy registry
 
@@ -30,7 +30,7 @@ In Configuration and permissions, open **Policy registry**. Check the selected c
 
 ![Policy registry](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-registry-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open Review change
 
@@ -38,7 +38,7 @@ Choose Billing operating mode. Enter the authorized change and reason, then sele
 
 ![Review change](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-review-change-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the reviewed draft
 
@@ -46,7 +46,7 @@ Check **Save override draft** and use **Confirm change** if the proposed draft m
 
 ![Confirm change](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-confirm-draft-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Save override draft](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-override-draft-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review and save a scoped billing policy override draft: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Review and save a scoped billing policy override draft: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Policy registry](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-policy-registry-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

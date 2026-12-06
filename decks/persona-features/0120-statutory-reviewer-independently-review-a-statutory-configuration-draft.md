@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-120` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-120` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your selected book and Finance approver review grant; drafting and r
 
 ![Independent configuration review selects the exact fictional module, edition and effective date with Synthetic independent configuration review as evidence.](../../assets/screenshots/short-guides/accounting-guide-statutory-configuration-review-form-2026-11-29.png)
 
-*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review another author’s exact edition
 
@@ -30,7 +30,7 @@ Open **Statutory preparation** for the intended book with Finance approver revie
 
 ![Independent configuration review selects the exact fictional module, edition and effective date with Synthetic independent configuration review as evidence.](../../assets/screenshots/short-guides/accounting-guide-statutory-configuration-review-form-2026-11-29.png)
 
-*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the draft and review evidence
 
@@ -38,7 +38,7 @@ Expand **Approve configuration**. Select that exact **Draft** and enter **Config
 
 ![Independent configuration review selects the exact fictional module, edition and effective date with Synthetic independent configuration review as evidence.](../../assets/screenshots/short-guides/accounting-guide-statutory-configuration-review-form-2026-11-29.png)
 
-*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Record and check the next readiness requirement
 
@@ -46,7 +46,7 @@ Select **Approve configuration** and wait for **Record saved.** Read back the re
 
 ![Saved Rule drafts row retains independent configuration evidence and reads Needs current accountant signoff.](../../assets/screenshots/short-guides/accounting-guide-statutory-configuration-reviewed-2026-11-29.png)
 
-*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved Rule drafts row retains independent configuration evidence and reads Needs current accountant signoff.](../../assets/screenshots/short-guides/accounting-guide-statutory-configuration-reviewed-2026-11-29.png)
 
-*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Independently review a statutory configuration draft: confirm the recorded outcome above before leaving your selected book and Finance approver review grant; drafting and release remain separate.
+Summary — Independently review a statutory configuration draft: confirm the recorded outcome above within your selected book and Finance approver review grant; drafting and release remain separate.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Independent configuration review selects the exact fictional module, edition and effective date with Synthetic independent configuration review as evidence.](../../assets/screenshots/short-guides/accounting-guide-statutory-configuration-review-form-2026-11-29.png)
 
-*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver independently reviewing configuration capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

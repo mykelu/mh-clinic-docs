@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/03-psychiatrist-and-prescriber.md)
 >
-> **Doc ID:** `MHD-DCK-1807` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1807` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/referrals/[referralId]/print` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked professional authored the referral for the selected appointment.
 
 ![Open printable issued packet](../../assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-open-issued-packet-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select Open printable issued packet
 
@@ -30,7 +30,7 @@ From the exact appointment and its issued referral, confirm the intended revisio
 
 ![Open printable issued packet](../../assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-open-issued-packet-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check Continuity of care referral
 
@@ -38,7 +38,7 @@ Review the current issued revision and the intended receiving service.
 
 ![Continuity of care referral](../../assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-issued-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Print / Save as PDF
 
@@ -46,7 +46,7 @@ Use your authorized print destination. The action is part of the on-screen view 
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-print-action-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Continuity of care referral](../../assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-issued-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Open printable issued packet](../../assets/screenshots/short-guides/referral-consent-and-print-psychiatrist-open-issued-packet-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

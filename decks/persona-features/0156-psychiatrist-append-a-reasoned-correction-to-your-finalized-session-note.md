@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/03-psychiatrist-and-prescriber.md)
 >
-> **Doc ID:** `MHD-DCK-156` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-156` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your assigned client and verified professional capabilities, your as
 
 ![The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.](../../assets/screenshots/short-guides/clinical-note-psychiatrist-finalized-header-2026-11-29.png)
 
-*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review your own finalized note
 
@@ -30,7 +30,7 @@ Open your own **Finalized · version 3** note for the intended client and appoin
 
 ![The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.](../../assets/screenshots/short-guides/clinical-note-psychiatrist-finalized-header-2026-11-29.png)
 
-*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Write the correction and its reason
 
@@ -38,7 +38,7 @@ In **Add correction**, enter **New addendum** and a specific **Correction reason
 
 ![Add correction includes the fictional New addendum, specific Correction reason and Append addendum control before saving.](../../assets/screenshots/short-guides/clinical-note-psychiatrist-addendum-form-2026-11-29.png)
 
-*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Inspect the retained addendum
 
@@ -46,7 +46,7 @@ Select **Append addendum**, then reload. Read **Version 4: Amended · addendum**
 
 ![Reloaded Version 4 Amended addendum retains the fictional correction text, Correction reason and author timestamp without replacing earlier versions.](../../assets/screenshots/short-guides/clinical-note-psychiatrist-amended-version-2026-11-29.png)
 
-*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reloaded Version 4 Amended addendum retains the fictional correction text, Correction reason and author timestamp without replacing earlier versions.](../../assets/screenshots/short-guides/clinical-note-psychiatrist-amended-version-2026-11-29.png)
 
-*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Append a reasoned correction to your finalized session note: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities, your assigned appointment and your own authored note.
+Summary — Append a reasoned correction to your finalized session note: confirm the recorded outcome above within your assigned client and verified professional capabilities, your assigned appointment and your own authored note.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The reloaded author card reads Finalized version 3, the locked note state rather than an editable draft.](../../assets/screenshots/short-guides/clinical-note-psychiatrist-finalized-header-2026-11-29.png)
 
-*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/60-psychiatrist-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-1007` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1007` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Psychiatrist account and use an assigned appointment. This exerci
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/psychiatrist-intake-followup-appointment-heading-2026-12-01.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start with the saved appointment
 
@@ -30,7 +30,7 @@ After saving, stay in the assigned appointment and confirm that the screen says 
 
 ![Saved confirmation in the appointment note workspace.](../../assets/screenshots/short-guides/psychiatrist-intake-followup-save-result-2026-12-01.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Reload Session notes
 
@@ -38,7 +38,7 @@ Reload the appointment page in the browser when you have no unsaved changes. Wai
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/psychiatrist-intake-followup-appointment-heading-2026-12-01.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the reopened draft
 
@@ -46,7 +46,7 @@ Find **Version 1: Draft** and review your saved follow-up in the section where y
 
 ![Version 1: Draft is visible after a full page reload.](../../assets/screenshots/short-guides/psychiatrist-intake-followup-reopen-version-2026-12-01.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The reloaded appointment shows saved draft version 1 and no local changes.](../../assets/screenshots/short-guides/psychiatrist-intake-followup-reopen-status-2026-12-01.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Reopen an appointment and check the saved intake follow-up: confirm the recorded outcome above before leaving the assigned fictional client and appointment.
+Summary — Reopen an appointment and check the saved intake follow-up: confirm the recorded outcome above within the assigned fictional client and appointment.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/psychiatrist-intake-followup-appointment-heading-2026-12-01.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

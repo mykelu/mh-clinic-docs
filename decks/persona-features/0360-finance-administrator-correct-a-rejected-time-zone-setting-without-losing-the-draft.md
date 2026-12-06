@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-360` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-360` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ This synthetic account has a Finance administrator grant without organization ow
 
 ![The native selected-book access panel identifies this captured account’s exact configuration role.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-access-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Inspect the fictional unrecognized time-zone value
 
@@ -30,7 +30,7 @@ The training settings form contains Synthetic/NotAZone in **Time zone**, with th
 
 ![The native training draft contains the fictional unrecognized Synthetic/NotAZone time zone.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-settings-invalid-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the broad settings validation feedback
 
@@ -38,7 +38,7 @@ Select **Save book settings** and read Check the currency, time zone and dates. 
 
 ![The rejected native settings attempt displays broad currency, time-zone and date validation feedback.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-settings-invalid-message-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Restore the intended time zone before a later save
 
@@ -46,7 +46,7 @@ Replace the time zone with Asia/Manila and review the corrected fields. This gui
 
 ![The native corrected draft restores Asia/Manila before the separate successful save.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-settings-corrected-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native corrected draft restores Asia/Manila before the separate successful save.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-settings-corrected-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct a rejected time-zone setting without losing the draft: confirm the recorded outcome above before leaving the selected fictional organization and Accounting book at this captured configuration stage.
+Summary — Correct a rejected time-zone setting without losing the draft: confirm the recorded outcome above within the selected fictional organization and Accounting book at this captured configuration stage.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access panel identifies this captured account’s exact configuration role.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-access-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

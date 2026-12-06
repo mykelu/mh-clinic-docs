@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/04-assessments-and-specialty-tracks.md)
 >
-> **Doc ID:** `MHD-DCK-1558` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1558` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the professional assigned to this reviewed assessment. This checked acco
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/assessment-result-release-role-availability-psychiatrist-workspace-2026-12-02.png)
 
-*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Reviews and drafts
 
@@ -30,7 +30,7 @@ Go to Reviews and drafts in your professional workspace.
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/assessment-result-release-role-availability-psychiatrist-workspace-2026-12-02.png)
 
-*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the assigned reviewed result
 
@@ -38,7 +38,7 @@ Find the reviewed result for the correct client. The screenshot uses a fictional
 
 ![Demo portability training result](../../assets/screenshots/short-guides/assessment-result-release-role-availability-psychiatrist-assigned-result-2026-12-02.png)
 
-*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Open clinical history
 
@@ -46,7 +46,7 @@ Use the Open clinical history link to continue with the care record. The checked
 
 ![Open clinical history](../../assets/screenshots/short-guides/assessment-result-release-role-availability-psychiatrist-clinical-history-link-2026-12-02.png)
 
-*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Open clinical history](../../assets/screenshots/short-guides/assessment-result-release-role-availability-psychiatrist-clinical-history-link-2026-12-02.png)
 
-*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reviews and drafts](../../assets/screenshots/short-guides/assessment-result-release-role-availability-psychiatrist-workspace-2026-12-02.png)
 
-*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Reviewed assessment and portability, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

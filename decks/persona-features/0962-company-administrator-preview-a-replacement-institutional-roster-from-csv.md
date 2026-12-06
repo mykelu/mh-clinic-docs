@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/55-company-administrator-institutional-roster-training.md)
 >
-> **Doc ID:** `MHD-DCK-962` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-962` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-roster` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Company administrator account. Use the fictional Demo institution
 
 ![Current roster still reports no applied roster while the CSV is under review.](../../assets/screenshots/short-guides/company-institutional-roster-training-csv-still-empty-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter population and select the CSV
 
@@ -30,7 +30,7 @@ Enter the intended **Employee population**. Select the prepared CSV under **Rost
 
 ![Roster inputs show the chosen population and six entries staged after selecting a CSV.](../../assets/screenshots/short-guides/company-institutional-roster-training-csv-ready-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check that the entries are ready
 
@@ -38,7 +38,7 @@ Check the entries-ready message before selecting **Preview roster**. The file fi
 
 ![Status says six entries are ready for preview.](../../assets/screenshots/short-guides/company-institutional-roster-training-csv-ready-message-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open the roster preview
 
@@ -46,7 +46,7 @@ Select **Preview roster**. Check the brand, population, entries and **Linked to 
 
 ![Enabled Preview roster button after the CSV is staged.](../../assets/screenshots/short-guides/company-institutional-roster-training-csv-preview-button-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Roster preview shows the population, six entries, five linked entries and the affected brand.](../../assets/screenshots/short-guides/company-institutional-roster-training-csv-review-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Preview a replacement institutional roster from CSV: confirm the recorded outcome above before leaving the selected fictional institutional brand.
+Summary — Preview a replacement institutional roster from CSV: confirm the recorded outcome above within the selected fictional institutional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Current roster still reports no applied roster while the CSV is under review.](../../assets/screenshots/short-guides/company-institutional-roster-training-csv-still-empty-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

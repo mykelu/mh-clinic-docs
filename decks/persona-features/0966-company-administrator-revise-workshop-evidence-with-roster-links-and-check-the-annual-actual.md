@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/55-company-administrator-institutional-roster-training.md)
 >
-> **Doc ID:** `MHD-DCK-966` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-966` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Company administrator account. Use the fictional Demo institution
 
 ![Workplan D5 shows Withheld for privacy before the roster-backed revision.](../../assets/screenshots/short-guides/company-institutional-roster-training-revise-original-actual-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the existing workshop designation
 
@@ -30,7 +30,7 @@ In **Training evidence**, find the intended completed workshop. Start from **Des
 
 ![Completed fictional workshop is designated and shows attendance evidence is absent.](../../assets/screenshots/short-guides/company-institutional-roster-training-revise-before-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Add the reviewed roster codes
 
@@ -38,7 +38,7 @@ Enter **Reason**. Paste one approved roster code per line in **Approved roster c
 
 ![Revision form shows the reason and blank roster codes field before entry.](../../assets/screenshots/short-guides/company-institutional-roster-training-revise-fields-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm delivery and save the new revision
 
@@ -46,7 +46,7 @@ Check **Confirm training was delivered on this date** and select **Save designat
 
 ![Delivery confirmation checked before the roster-backed designation is saved.](../../assets/screenshots/short-guides/company-institutional-roster-training-revise-confirm-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Workplan D5 retains one training delivery after reload.](../../assets/screenshots/short-guides/company-institutional-roster-training-revise-reload-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Revise** workshop evidence with roster links and check the annual actual: confirm the recorded outcome above before leaving the selected fictional institutional brand.
+Summary — **Revise** workshop evidence with roster links and check the annual actual: confirm the recorded outcome above within the selected fictional institutional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Workplan D5 shows Withheld for privacy before the roster-backed revision.](../../assets/screenshots/short-guides/company-institutional-roster-training-revise-original-actual-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

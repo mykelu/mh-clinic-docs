@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1726` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1726` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/payments` · **Path:** action
 
@@ -22,7 +22,7 @@ You are the checked Front desk coordinator for the selected appointment’s bran
 
 ![Client add-on services](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Client add-on services for the appointment
 
@@ -30,7 +30,7 @@ Confirm the selected branch and appointment, then find **Client add-on services*
 
 ![Client add-on services](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the extra service and select Save additional service
 
@@ -38,7 +38,7 @@ Enter the reviewed service name, quantity, unit price and reason. Use **Save add
 
 ![Save additional service](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-save-action-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the saved additional total
 
@@ -46,7 +46,7 @@ Read Additional service saved, review the total, and open the printable statemen
 
 ![Additional service saved.](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-saved-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Total additional charges: ₱251.00](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-confirmed-total-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save and check an additional service on an appointment: confirm the recorded outcome above before leaving your assigned brand and the selected client.
+Summary — Save and check an additional service on an appointment: confirm the recorded outcome above within your assigned brand and the selected client.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Client add-on services](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-coordinator-addons-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

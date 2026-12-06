@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-314` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-314` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** review
 
@@ -22,7 +22,7 @@ This example starts with a professional staff account holding an explicit brand 
 
 ![After reload, the same episode retains Tier 4, its revised reason and revision 2.](../../assets/screenshots/short-guides/clinic-case-episode-updated-readback-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from the previously assigned episode workspace
 
@@ -30,7 +30,7 @@ This example starts from the previously accessible fictional episode queue. A se
 
 ![After reload, the same episode retains Tier 4, its revised reason and revision 2.](../../assets/screenshots/short-guides/clinic-case-episode-updated-readback-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Reload after the separate assignment change
 
@@ -38,7 +38,7 @@ Reload the case-episode page and read **This page isn’t available**. The nativ
 
 ![After the separate assignment revocation, the native page is unavailable and offers Go to home page.](../../assets/screenshots/short-guides/clinic-case-episode-revoked-unavailable-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment revoked before this readback capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment revoked before this readback capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the supported return and review the assignment
 
@@ -46,7 +46,7 @@ Use **Go to home page** if you need to leave the unavailable view, and have the 
 
 ![After the separate assignment revocation, the native page is unavailable and offers Go to home page.](../../assets/screenshots/short-guides/clinic-case-episode-revoked-unavailable-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment revoked before this readback capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment revoked before this readback capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the separate assignment revocation, the native page is unavailable and offers Go to home page.](../../assets/screenshots/short-guides/clinic-case-episode-revoked-unavailable-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment revoked before this readback capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment revoked before this readback capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![After reload, the same episode retains Tier 4, its revised reason and revision 2.](../../assets/screenshots/short-guides/clinic-case-episode-updated-readback-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

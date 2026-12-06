@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-1731` · **Type:** Explanation · **Audience:** Clinic finance officer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1731` · **Type:** Explanation · **Audience:** Clinic finance officer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/payments` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked Clinic finance officer had Company administrator access and a connec
 
 ![Client add-on services](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-heading-2026-12-02.png)
 
-*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the saved additional service
 
@@ -30,7 +30,7 @@ Review the exact appointment and choose Void on the intended service.
 
 ![Client add-on services](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-heading-2026-12-02.png)
 
-*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a reason and select Confirm void
 
@@ -38,7 +38,7 @@ Review the selected service and record the correction reason before selecting **
 
 ![Confirm void](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-confirm-void-2026-12-02.png)
 
-*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check Additional service voided
 
@@ -46,7 +46,7 @@ Verify the visible correction and updated total in the same appointment.
 
 ![Additional service voided.](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-voided-2026-12-02.png)
 
-*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Additional service voided.](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-voided-2026-12-02.png)
 
-*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Void a previously saved additional service: confirm the recorded outcome above before leaving the selected Clinic appointment and your assigned finance responsibilities.
+Summary — Void a previously saved additional service: confirm the recorded outcome above within the selected Clinic appointment and your assigned finance responsibilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Client add-on services](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-clinic-finance-addons-heading-2026-12-02.png)
 
-*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinic finance officer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

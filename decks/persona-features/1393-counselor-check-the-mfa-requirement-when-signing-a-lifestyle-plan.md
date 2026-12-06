@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1393` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1393` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ Open Session notes for an authorized assigned visit. This synthetic example uses
 
 ![Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits](../../assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-counselor-plans-domain-2026-12-02.png)
 
-*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Lifestyle plans
 
@@ -30,7 +30,7 @@ In Session notes, expand **Lifestyle plans** and select the domain for the examp
 
 ![Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits](../../assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-counselor-plans-domain-2026-12-02.png)
 
-*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a fictional habit
 
@@ -38,7 +38,7 @@ Complete the habit details for the synthetic training example.
 
 ![Specific habit field containing fictional training text](../../assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-counselor-plans-habit-2026-12-02.png)
 
-*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the signing result
 
@@ -46,7 +46,7 @@ Select **Sign and share** and read the message about the account name and recent
 
 ![Sign and share](../../assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-counselor-plans-sign-2026-12-02.png)
 
-*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The plan could not be signed. Check your account name and recent MFA.](../../assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-counselor-plans-mfa-message-2026-12-02.png)
 
-*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Lifestyle domain Nutrition Physical activity Sleep Stress management Social connection Substance use and digital habits](../../assets/screenshots/short-guides/professional-appointment-monitoring-recent-mfa-counselor-plans-domain-2026-12-02.png)
 
-*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace in the synthetic environment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

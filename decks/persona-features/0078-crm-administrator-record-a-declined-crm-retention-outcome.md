@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-78` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-78` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Record a declined CRM retention outcome
 
-Use this short guide as crm administrator.
+Use this short guide as CRM administrator.
 
 Work within your selected CRM workspace. The page and action must already be available to your account.
 
 ![Selected request reference with hidden Contact ID, Declined outcome, fictional Outcome reason and Record outcome.](../../assets/screenshots/short-guides/crm-guide-retention-outcome-form-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended request
 
@@ -30,7 +30,7 @@ As the workspace Administrator, find the intended recorded request in **Retentio
 
 ![Selected request reference with hidden Contact ID, Declined outcome, fictional Outcome reason and Record outcome.](../../assets/screenshots/short-guides/crm-guide-retention-outcome-form-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the declined outcome
 
@@ -38,7 +38,7 @@ Check the request and contact references. Select **Declined** in **Outcome** and
 
 ![Selected request reference with hidden Contact ID, Declined outcome, fictional Outcome reason and Record outcome.](../../assets/screenshots/short-guides/crm-guide-retention-outcome-form-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and read the request history
 
@@ -46,7 +46,7 @@ Select **Record outcome**. Read **Retention outcome recorded.** and check that t
 
 ![Saved receipt says Retention outcome recorded.](../../assets/screenshots/short-guides/crm-guide-retention-outcome-receipt-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Request history shows Declined and Requested entries and the fictional retention reasons.](../../assets/screenshots/short-guides/crm-retention-outcome-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a declined CRM retention outcome: confirm the recorded outcome above before leaving your selected CRM workspace.
+Summary — Record a declined CRM retention outcome: confirm the recorded outcome above within your selected CRM workspace.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Selected request reference with hidden Contact ID, Declined outcome, fictional Outcome reason and Record outcome.](../../assets/screenshots/short-guides/crm-guide-retention-outcome-form-2026-11-29.png)
 
-*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM administrator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

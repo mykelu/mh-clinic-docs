@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-599` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-599` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/clinic-entry` · **Path:** review
 
@@ -22,7 +22,7 @@ Use only the intended fictional training book. These synthetic illustrations beg
 
 ![The original standalone account has Finance approver only, without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-standalone-access-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the intended standalone role used for this exercise
 
@@ -30,7 +30,7 @@ In the fictional training exercise, first check Finance approver only, without o
 
 ![The original standalone account has Finance approver only, without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-standalone-access-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the prepared destination entry link
 
@@ -38,7 +38,7 @@ Open the prepared synthetic Accounting destination link. **Open Crew Accounting*
 
 ![The native destination entry page displays Checking your Clinic access… before its supplied synthetic handoff request completes. No normal latency is established.](../../assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-checking-handoff-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the mapped book and connected role
 
@@ -46,7 +46,7 @@ In the connected book, check finance approver in **Your access to this book**. O
 
 ![The connected destination account shows Finance approver only, without ownership for the selected mapped book. Its connected scope was checked independently of the similar standalone card.](../../assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-connected-access-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; connected destination capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; connected destination capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The connected destination account shows Finance approver only, without ownership for the selected mapped book. Its connected scope was checked independently of the similar standalone card.](../../assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-connected-access-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; connected destination capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; connected destination capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The original standalone account has Finance approver only, without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-finance-approver-standalone-access-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

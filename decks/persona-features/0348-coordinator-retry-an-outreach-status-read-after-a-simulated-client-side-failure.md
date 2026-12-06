@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-348` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-348` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic account has administrator, coordinator and professional staff gra
 
 ![The released native read shows Client reached and CRM task closure, with a minimized training reference.](../../assets/screenshots/short-guides/clinic-outreach-status-reached-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from the intended request’s readable current result
 
@@ -30,7 +30,7 @@ The intended fictional request initially displays **Client reached.** This seque
 
 ![The released native read shows Client reached and CRM task closure, with a minimized training reference.](../../assets/screenshots/short-guides/clinic-outreach-status-reached-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the failure message with the old result cleared
 
@@ -38,7 +38,7 @@ Select **Check [CRM](../../GLOSSARY.md) status** and read Could not verify the c
 
 ![A simulated client-side read failure replaces the earlier outcome with the native retry message.](../../assets/screenshots/short-guides/clinic-outreach-status-read-error-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Retry the same request’s status control
 
@@ -46,7 +46,7 @@ Select the same request’s **Check [CRM](../../GLOSSARY.md) status** control ag
 
 ![Retrying the same existing request restores its current client-reached result; the training reference is minimized.](../../assets/screenshots/short-guides/clinic-outreach-status-read-recovered-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Retrying the same existing request restores its current client-reached result; the training reference is minimized.](../../assets/screenshots/short-guides/clinic-outreach-status-read-recovered-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The released native read shows Client reached and CRM task closure, with a minimized training reference.](../../assets/screenshots/short-guides/clinic-outreach-status-reached-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

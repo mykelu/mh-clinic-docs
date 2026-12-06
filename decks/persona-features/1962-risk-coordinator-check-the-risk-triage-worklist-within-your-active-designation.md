@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-1962` · **Type:** Explanation · **Audience:** Trained risk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1962` · **Type:** Explanation · **Audience:** Trained risk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/risk-triage` · **Path:** review
 
@@ -22,7 +22,7 @@ An authorized administrator recorded a signed designation for the brand-scoped c
 
 ![Risk contact and triage](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-risk-coordinator-triage-heading-2026-12-02.png)
 
-*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Risk contact and triage
 
@@ -30,7 +30,7 @@ Sign in with the approved coordinator account and complete the required MFA.
 
 ![Risk contact and triage](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-risk-coordinator-triage-heading-2026-12-02.png)
 
-*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the current designation scope
 
@@ -38,7 +38,7 @@ Use the brand covered by the signed designation and read the available worklist.
 
 ![No open alerts are available in your current designation scope.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-risk-coordinator-triage-empty-2026-12-02.png)
 
-*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the worklist record count
 
@@ -46,7 +46,7 @@ If the page shows zero, confirm the designation scope with the reviewer before a
 
 ![0 worklist record(s).](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-risk-coordinator-triage-zero-2026-12-02.png)
 
-*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No open alerts are available in your current designation scope.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-risk-coordinator-triage-empty-2026-12-02.png)
 
-*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Risk contact and triage](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-risk-coordinator-triage-heading-2026-12-02.png)
 
-*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Trained risk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

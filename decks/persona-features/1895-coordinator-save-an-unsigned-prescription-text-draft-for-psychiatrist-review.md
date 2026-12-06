@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1895` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1895` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/prescription-drafts` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the client record ID from the intended clinic brand and a coordinator accoun
 
 ![Prescription draft encoding](../../assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Load the intended client drafts
 
@@ -30,7 +30,7 @@ In the encoding workspace, enter the client record ID and select Load client dra
 
 ![Prescription draft encoding](../../assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Prepare prescription draft
 
@@ -38,7 +38,7 @@ Enter the title and prepared text in the New prescription draft form.
 
 ![Prepare prescription draft](../../assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-open-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Save prescription draft
 
@@ -46,7 +46,7 @@ Read the save message. Reload the intended client and verify the Unsigned draft 
 
 ![Save prescription draft](../../assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-save-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Unsigned draft · revision 1](../../assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-simple-readback-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save an unsigned prescription text draft for psychiatrist review: confirm the recorded outcome above before leaving your assigned brand and the selected client.
+Summary — Save an unsigned prescription text draft for psychiatrist review: confirm the recorded outcome above within your assigned brand and the selected client.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Prescription draft encoding](../../assets/screenshots/short-guides/signed-clinical-administration-coordinator-coordinator-heading-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

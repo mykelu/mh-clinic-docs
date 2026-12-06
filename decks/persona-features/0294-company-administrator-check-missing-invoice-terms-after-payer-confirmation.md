@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-294` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-294` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** review
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses com
 
 ![The native payer filter selects the fictional contract and service period for saved-record review.](../../assets/screenshots/short-guides/clinic-hmo-invoice-scope-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the intended contract and period
 
@@ -30,7 +30,7 @@ Select the intended fictional **Payer contract**, **From** and **Through** dates
 
 ![The native payer filter selects the fictional contract and service period for saved-record review.](../../assets/screenshots/short-guides/clinic-hmo-invoice-scope-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the saved statement’s confirmation state
 
@@ -38,7 +38,7 @@ Read **Payer confirmed** on the intended saved statement. This state comes from 
 
 ![The saved statement is Payer confirmed before invoice issuance.](../../assets/screenshots/short-guides/clinic-hmo-invoice-confirmed-before-issuance-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Stop at the missing-terms prerequisite
 
@@ -46,7 +46,7 @@ Read **Approved invoice terms required**. This example offers no **Review invoic
 
 ![The native saved record requires invoice terms and offers no issuance review yet.](../../assets/screenshots/short-guides/clinic-hmo-invoice-missing-terms-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native saved record requires invoice terms and offers no issuance review yet.](../../assets/screenshots/short-guides/clinic-hmo-invoice-missing-terms-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native payer filter selects the fictional contract and service period for saved-record review.](../../assets/screenshots/short-guides/clinic-hmo-invoice-scope-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

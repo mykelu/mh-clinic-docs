@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1142` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1142` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ The note author granted this synthetic Psychologist read-only access with an exp
 
 ![The requester sees the generic Saved. confirmation.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-saved-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Return to the assigned client history
 
@@ -30,7 +30,7 @@ Return to the same assigned client’s **Clinical history** after the author rec
 
 ![The requester sees the generic Saved. confirmation.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-saved-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the note with an active grant
 
@@ -38,7 +38,7 @@ Find the colleague’s note again. The body is now available during the approved
 
 ![The exact fictional body is visible in the granted read-only view.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-read-only-note-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the note in the existing scope
 
@@ -46,7 +46,7 @@ Read within the permitted scope. The training requester has a read-only view.
 
 ![The exact fictional body is visible in the granted read-only view.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-read-only-note-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The exact fictional body is visible in the granted read-only view.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-read-only-note-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The requester sees the generic Saved. confirmation.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-saved-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

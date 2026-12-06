@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/06-reporting-and-analytics-guide.md)
 >
-> **Doc ID:** `MHD-DCK-1271` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1271` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/reports/hmo-loa-conversion` · **Path:** action
 
@@ -22,7 +22,7 @@ Use Company administrator access and choose an active **HMO contract** in your a
 
 ![Originally LOA-backed confirmations](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check Start month
 
@@ -30,15 +30,15 @@ Compare **Start month** with **End month**. The training example covered three c
 
 ![Start month](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-invalid-start-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the validation message
 
-Select **Run report** and read the message about contract and period requirements.
+Select **Run report** and read the validation message: "Choose an active **HMO contract** and keep the reporting period within two closed Manila months."
 
 ![Choose an HMO contract and up to two closed Manila months.](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-period-error-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Shorten the range and rerun
 
@@ -46,7 +46,7 @@ Keep the same contract, select up to two closed months and choose **Run report**
 
 ![Start month](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-correct-start-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![2026-10 Withheld for privacy Withheld for privacy 2026-11 Withheld for privacy Withheld for privacy](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-reloaded-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct an HMO report period longer than two months: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Correct an HMO report period longer than two months: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Originally LOA-backed confirmations](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

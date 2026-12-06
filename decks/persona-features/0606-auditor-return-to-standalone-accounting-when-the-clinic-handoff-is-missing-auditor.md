@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-606` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-606` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/clinic-entry` · **Path:** review
 
@@ -22,7 +22,7 @@ Use only the intended fictional training book. These synthetic illustrations beg
 
 ![The original standalone account has Auditor only, without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-auditor-standalone-access-2026-11-30.png)
 
-*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the existing standalone book access
 
@@ -30,7 +30,7 @@ Start with an existing standalone Accounting session in Synthetic Clinic Entry T
 
 ![The original standalone account has Auditor only, without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-auditor-standalone-access-2026-11-30.png)
 
-*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Recognize that the destination page has no Clinic handoff
 
@@ -38,7 +38,7 @@ Open the destination entry page without a Clinic entry link. Read Open Accountin
 
 ![The native destination page asks the user to open Accounting again from Clinic because no handoff was supplied; Return to Accounting is available.](../../assets/screenshots/short-guides/accounting-clinic-entry-auditor-missing-handoff-2026-11-30.png)
 
-*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to Accounting and reopen the same standalone book
 
@@ -46,7 +46,7 @@ Choose **Return to Accounting**, then open the same fictional book from Your acc
 
 ![After Return to Accounting and reopening the same book, the original standalone Auditor only, without ownership remains.](../../assets/screenshots/short-guides/accounting-clinic-entry-auditor-standalone-retained-2026-11-30.png)
 
-*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After Return to Accounting and reopening the same book, the original standalone Auditor only, without ownership remains.](../../assets/screenshots/short-guides/accounting-clinic-entry-auditor-standalone-retained-2026-11-30.png)
 
-*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The original standalone account has Auditor only, without ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-auditor-standalone-access-2026-11-30.png)
 
-*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Auditor only, without ownership; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

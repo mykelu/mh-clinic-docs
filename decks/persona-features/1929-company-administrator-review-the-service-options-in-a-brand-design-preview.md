@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1929` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1929` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/portal-preview/[brand]` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked organization preview was a brand design preview with client booking 
 
 ![Design preview · Client booking is not connected yet](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-flag-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended brand design preview
 
@@ -30,7 +30,7 @@ Read the preview banner before reading the service layout.
 
 ![Design preview · Client booking is not connected yet](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-flag-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Follow Support options
 
@@ -38,7 +38,7 @@ Jump to **Start with the kind of support you need.**
 
 ![Support options](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-navigation-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the approved service catalogue separately
 
@@ -46,7 +46,7 @@ Review the example copy and layout. Use the approved service catalogue to confir
 
 ![Start with the kind of support you need.](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-support-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Every person arrives with a different question. These examples show how this brand could introduce its services; the final options depend on the approved service catalogue.](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-catalogue-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Design preview · Client booking is not connected yet](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-portal-preview-flag-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

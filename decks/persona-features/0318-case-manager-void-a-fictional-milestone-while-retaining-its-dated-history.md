@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-318` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-318` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes/shared-care-plan` · **Path:** action
 
@@ -22,7 +22,7 @@ This operational example uses a professional staff account with an explicit bran
 
 ![After reload, the native history retains the selected stage and date marked Completed.](../../assets/screenshots/short-guides/clinic-case-plan-milestone-completed-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from the intended completed history row
 
@@ -30,7 +30,7 @@ Inspect the intended milestone’s stage, date and Completed state before select
 
 ![After reload, the native history retains the selected stage and date marked Completed.](../../assets/screenshots/short-guides/clinic-case-plan-milestone-completed-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the separate void confirmation
 
@@ -38,7 +38,7 @@ Read that the milestone will remain in history marked as voided. Confirm the int
 
 ![The native correction asks for Confirm void and says the record will remain in history.](../../assets/screenshots/short-guides/clinic-case-plan-milestone-void-confirm-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm and reload the retained voided record
 
@@ -46,7 +46,7 @@ Select **Confirm void** and read Milestone voided. Reload and check the same ret
 
 ![The native confirmation returns Milestone voided.](../../assets/screenshots/short-guides/clinic-case-plan-milestone-void-receipt-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the native row retains the original stage and date marked Voided without another void control.](../../assets/screenshots/short-guides/clinic-case-plan-milestone-voided-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Void a fictional milestone while retaining its dated history: confirm the recorded outcome above before leaving the exact fictional client, selected case episode and current shared plan.
+Summary — Void a fictional milestone while retaining its dated history: confirm the recorded outcome above within the exact fictional client, selected case episode and current shared plan.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After reload, the native history retains the selected stage and date marked Completed.](../../assets/screenshots/short-guides/clinic-case-plan-milestone-completed-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

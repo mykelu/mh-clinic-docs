@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1740` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1740` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/evaluations/turnaround` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked psychometrician had an assigned evaluation and a verified session.
 
 ![Assigned psychometrician](../../assets/screenshots/short-guides/governance-and-professional-schedules-tester-case-assignment-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the links in your assigned evaluation cases
 
@@ -30,7 +30,7 @@ The checked psychometrician could open their assigned case and its scorebook. Th
 
 ![Assigned psychometrician](../../assets/screenshots/short-guides/governance-and-professional-schedules-tester-case-assignment-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Recognize This page isn’t available
 
@@ -38,7 +38,7 @@ A link passed to the checked tester opened this message instead of a report.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/governance-and-professional-schedules-tester-turnaround-unavailable-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Go to home page
 
@@ -46,7 +46,7 @@ Return to the signed-in workspace. For an authorized reporting need, use your cl
 
 ![Go to home page](../../assets/screenshots/short-guides/governance-and-professional-schedules-tester-turnaround-home-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![PAGE NOT FOUND](../../assets/screenshots/short-guides/governance-and-professional-schedules-tester-turnaround-not-found-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Assigned psychometrician](../../assets/screenshots/short-guides/governance-and-professional-schedules-tester-case-assignment-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 
