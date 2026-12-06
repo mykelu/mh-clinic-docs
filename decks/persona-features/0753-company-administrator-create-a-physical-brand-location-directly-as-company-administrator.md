@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/28-company-locations.md)
 >
-> **Doc ID:** `MHD-DCK-753` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-753` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/locations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Locations is the company administrator’s location-configuration entry point.](../../assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Add location and select the intended brand
 
@@ -30,7 +30,7 @@ Select **+ Add location** for the company and explicitly choose the intended **B
 
 ![Add location opens a definition for the explicitly selected fictional brand.](../../assets/screenshots/short-guides/company-locations-create-heading-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the fictional physical-location definition
 
@@ -38,7 +38,7 @@ Enter Demo clinic room as **Location name** and demo-clinic-room as **Location c
 
 ![The demo-clinic-room code defines a physical rather than online location.](../../assets/screenshots/short-guides/company-locations-create-code-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save directly and check retained fields
 
@@ -46,7 +46,7 @@ Select **Save location** directly and check **Location added.** Reload the page,
 
 ![Location added follows native receipt matching for the create.](../../assets/screenshots/short-guides/company-locations-create-notice-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reopening shows the saved physical-location definition and active state.](../../assets/screenshots/short-guides/company-locations-create-saved-summary-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Create a physical brand location directly as Company administrator: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions.
+Summary — Create a physical brand location directly as Company administrator: confirm the recorded outcome above within your existing company-wide administrator grant, targeting one explicitly selected fictional brand’s location definitions.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Locations is the company administrator’s location-configuration entry point.](../../assets/screenshots/short-guides/company-locations-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator targeting one fictional brand’s location definitions, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

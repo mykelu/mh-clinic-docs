@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1178` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1178` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/connected-workspaces` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the company and brand in the **Connected workspace access** selectors. This 
 
 ![Connected workspace access](../../assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Connected workspace access
 
@@ -30,7 +30,7 @@ In Commercial, HMO & billing, choose **Connected workspace access**.
 
 ![Connected workspace access](../../assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the destination requirements
 
@@ -38,7 +38,7 @@ Read the Clinic mappings guidance about destination opt-in and a current destina
 
 ![Connected entry also requires destination opt-in and a current destination role.](../../assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-control-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the mapping list
 
@@ -46,7 +46,7 @@ Read the native list for the current scope. Reload to confirm No mappings on thi
 
 ![No mappings on this page.](../../assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-result-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No mappings on this page.](../../assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-reloaded-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Connected workspace access](../../assets/screenshots/short-guides/company-admin-operational-review-workspace-mappings-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

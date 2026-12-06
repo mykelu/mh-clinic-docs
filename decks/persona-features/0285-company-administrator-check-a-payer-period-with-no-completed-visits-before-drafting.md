@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-285` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-285` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** review
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a c
 
 ![The native payer-review filter selects the fictional contract and first service period.](../../assets/screenshots/short-guides/clinic-hmo-statement-initial-filters-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the intended contract and service period
 
@@ -30,7 +30,7 @@ Open Payer visit review and select the fictional **Payer contract**, **From** an
 
 ![The native payer-review filter selects the fictional contract and first service period.](../../assets/screenshots/short-guides/clinic-hmo-statement-initial-filters-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the completed-visit preview
 
@@ -38,7 +38,7 @@ Select **Prepare invoice draft**. The native check reads the completed visits av
 
 ![The native payer-review filter selects the fictional contract and first service period.](../../assets/screenshots/short-guides/clinic-hmo-statement-initial-filters-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the empty result before preparing a statement
 
@@ -46,7 +46,7 @@ Read **No completed visits for this contract and period.** Check the selected sc
 
 ![The native draft panel reports no completed visits for the selected contract and period.](../../assets/screenshots/short-guides/clinic-hmo-statement-no-completed-visits-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native draft panel reports no completed visits for the selected contract and period.](../../assets/screenshots/short-guides/clinic-hmo-statement-no-completed-visits-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native payer-review filter selects the fictional contract and first service period.](../../assets/screenshots/short-guides/clinic-hmo-statement-initial-filters-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

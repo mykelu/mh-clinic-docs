@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/16-branch-configuration.md)
 >
-> **Doc ID:** `MHD-DCK-688` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-688` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![The profile editor identifies the intended training branch.](../../assets/screenshots/short-guides/branch-configuration-core-draft-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter a fictional profile draft and review it
 
@@ -30,7 +30,7 @@ On the intended branch card, select **Edit profile**. Enter a fictional **Public
 
 ![The fictional public name, address and reason are entered as an unsent draft; contact phone remains empty and no logo is uploaded.](../../assets/screenshots/short-guides/branch-configuration-core-draft-filled-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose Back to draft on the review
 
@@ -38,7 +38,7 @@ On **Review profile change**, check the branch and reviewed revision. Select **B
 
 ![Review profile change shows the branch and reviewed revision with Confirm reviewed save and Back to draft; no save is submitted by this task.](../../assets/screenshots/short-guides/branch-configuration-core-draft-review-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check retained draft fields, then discard if intended
 
@@ -46,7 +46,7 @@ Check that the entered public name, address and reason remain in the editor. To 
 
 ![The same fictional public name, address and reason remain after Back to draft.](../../assets/screenshots/short-guides/branch-configuration-core-draft-returned-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the observed confirmed discard/reload, the original stored public profile name remains.](../../assets/screenshots/short-guides/branch-configuration-core-draft-reloaded-profile-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Return from profile review to an unsaved draft: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — Return from profile review to an unsaved draft: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The profile editor identifies the intended training branch.](../../assets/screenshots/short-guides/branch-configuration-core-draft-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

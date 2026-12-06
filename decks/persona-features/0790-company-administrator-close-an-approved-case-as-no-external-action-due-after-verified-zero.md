@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/33-company-cancellation-cases.md)
 >
-> **Doc ID:** `MHD-DCK-790` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-790` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/cancellation-refunds` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the eligible verified-zero case
 
@@ -30,7 +30,7 @@ Identify the intended approved appointment with current verified-zero funding an
 
 ![Close as no external action due is selected for the eligible approved zero-funded case.](../../assets/screenshots/short-guides/company-cancellation-cases-zero-close-action-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the closure reason
 
@@ -38,7 +38,7 @@ Enter Demo zero close under **Reason**. This action relies on the linked current
 
 ![Demo zero close is the explicit fictional reason entered before the native submission.](../../assets/screenshots/short-guides/company-cancellation-cases-zero-close-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Record the closure and find its retained history
 
@@ -46,7 +46,7 @@ Select **Close as no external action due**. Read the original-receipt-verified n
 
 ![The native notice confirms the original receipt was verified and current tracking refreshed; no money, invoice or credit action was performed by the app.](../../assets/screenshots/short-guides/company-cancellation-cases-zero-close-notice-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The retained approved case reads Verified no external action due.](../../assets/screenshots/short-guides/company-cancellation-cases-zero-close-status-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Close an approved case as no external action due after verified zero: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting owned fictional cancellation financial cases.
+Summary — Close an approved case as no external action due after verified zero: confirm the recorded outcome above within your existing company-wide administrator grant, targeting owned fictional cancellation financial cases.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

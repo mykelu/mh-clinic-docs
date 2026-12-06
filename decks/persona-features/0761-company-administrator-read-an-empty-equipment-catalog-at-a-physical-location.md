@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/30-company-equipment.md)
 >
-> **Doc ID:** `MHD-DCK-761` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-761` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/equipment` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Equipment is the Company administrator equipment-configuration entry point.](../../assets/screenshots/short-guides/company-equipment-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the intended brand and physical location
 
@@ -30,7 +30,7 @@ Open **Equipment** with your existing verified Company administrator account. Fi
 
 ![The fictional brand and preconfigured physical site identify the intended equipment catalog.](../../assets/screenshots/short-guides/company-equipment-read-location-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the equipment note and empty catalog
 
@@ -38,7 +38,7 @@ Read the note that equipment selection is optional for in-person appointments. T
 
 ![The native equipment note describes optional in-person selection and service-buffer overlap policy.](../../assets/screenshots/short-guides/company-equipment-read-rule-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the same location
 
@@ -46,7 +46,7 @@ Reload the page and find the same brand and physical site. Its equipment catalog
 
 ![Reload retains the empty equipment catalog without a save.](../../assets/screenshots/short-guides/company-equipment-read-retained-empty-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native equipment note describes optional in-person selection and service-buffer overlap policy.](../../assets/screenshots/short-guides/company-equipment-read-rule-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Equipment is the Company administrator equipment-configuration entry point.](../../assets/screenshots/short-guides/company-equipment-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional equipment at one brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-514` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-514` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access and no ownership. Use the intend
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare the completed training period
 
@@ -30,7 +30,7 @@ In the intended book’s **Payroll** workspace, expand **Prepare pay run**. Set 
 
 ![The native Period start field selects 30 November 2026 before preparing the draft.](../../assets/screenshots/short-guides/accounting-payroll-core-draft-period-start-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose accounts and enter the minor-unit pay line
 
@@ -38,7 +38,7 @@ Choose SYN500 · Synthetic payroll expense and SYN210 · Synthetic net pay liabi
 
 ![The native tab-separated pay-line field retains the hidden training employee reference, salary 1000, allowance 250 and deduction 0 minor units.](../../assets/screenshots/short-guides/accounting-payroll-core-draft-pay-lines-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the retained draft
 
@@ -46,7 +46,7 @@ Select **Prepare pay run** and read **Record saved.** Reload and check the draft
 
 ![The short native original-draft summary was captured at initial retained readback; native before-and-after reads prove it remains unchanged after the rejected overlap.](../../assets/screenshots/short-guides/accounting-payroll-core-draft-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The short native original-draft summary was captured at initial retained readback; native before-and-after reads prove it remains unchanged after the rejected overlap.](../../assets/screenshots/short-guides/accounting-payroll-core-draft-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare an exact fictional pay draft as **Payroll** operator: confirm the recorded outcome above before leaving the selected fictional accounting book with only **Payroll** operator access and no ownership.
+Summary — Prepare an exact fictional pay draft as **Payroll** operator: confirm the recorded outcome above within the selected fictional accounting book with only **Payroll** operator access and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/29-company-rooms.md)
 >
-> **Doc ID:** `MHD-DCK-760` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-760` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/rooms` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Rooms is the Company administrator room-configuration entry point.](../../assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended active room
 
@@ -30,7 +30,7 @@ Find Demo revised room at the intended physical location. Select **Edit** and re
 
 ![The room starts with Active for booking selected.](../../assets/screenshots/short-guides/company-rooms-deactivate-before-active-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Clear Active for booking and save directly
 
@@ -38,7 +38,7 @@ Clear **Active for booking** and select **Save room**. Check **Room updated.** T
 
 ![Clearing Active for booking is a local change until saved.](../../assets/screenshots/short-guides/company-rooms-deactivate-draft-inactive-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and inspect inactive state and history
 
@@ -46,7 +46,7 @@ Reload the page and find Demo revised room · Inactive. Reopen **Edit** to check
 
 ![Room updated follows native matching of the inactive-state receipt.](../../assets/screenshots/short-guides/company-rooms-deactivate-notice-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reopening retains the fictional room name and Inactive state.](../../assets/screenshots/short-guides/company-rooms-deactivate-saved-summary-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Deactivate an unused room and retain its saved details and history: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting room definitions at one explicitly selected fictional brand and preconfigured physical location.
+Summary — Deactivate an unused room and retain its saved details and history: confirm the recorded outcome above within your existing company-wide administrator grant, targeting room definitions at one explicitly selected fictional brand and preconfigured physical location.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Rooms is the Company administrator room-configuration entry point.](../../assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

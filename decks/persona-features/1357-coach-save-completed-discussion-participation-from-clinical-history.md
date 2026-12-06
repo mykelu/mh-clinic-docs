@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1357` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1357` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** action
 
@@ -60,7 +60,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-Summary — Save completed discussion participation from **Clinical history**: confirm the recorded outcome above before leaving your assigned coaching client and explicitly permitted records.
+Summary — Save completed discussion participation from **Clinical history**: confirm the recorded outcome above within your assigned coaching client and explicitly permitted records.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 

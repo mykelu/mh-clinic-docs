@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-42` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-42` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/services` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your authorized company and the selected service brand. The page and
 
 ![Retained draft with duration corrected to 60; the earlier validation message remains until a fresh review.](../../assets/screenshots/short-guides/service-valid-form-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the validation summary
 
@@ -30,7 +30,7 @@ If **Review service change** shows a duration error, read its summary. The examp
 
 ![Duration validation summary linking to its field and retaining entered values; allowed whole minutes 10–480.](../../assets/screenshots/short-guides/service-validation-summary-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Correct the retained field
 
@@ -38,7 +38,7 @@ Choose the linked Duration error to focus its field. Correct **Duration (minutes
 
 ![Retained draft with duration corrected to 60; the earlier validation message remains until a fresh review.](../../assets/screenshots/short-guides/service-valid-form-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review the corrected draft
 
@@ -46,7 +46,7 @@ Select **Review service change** again. Confirm that the comparison now shows du
 
 ![First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.](../../assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.](../../assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct service duration validation: confirm the recorded outcome above before leaving your authorized company and the selected service brand.
+Summary — Correct service duration validation: confirm the recorded outcome above within your authorized company and the selected service brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Retained draft with duration corrected to 60; the earlier validation message remains until a fresh review.](../../assets/screenshots/short-guides/service-valid-form-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

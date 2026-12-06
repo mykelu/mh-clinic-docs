@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/38-company-administrator-branch-access.md)
 >
-> **Doc ID:** `MHD-DCK-829` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-829` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/branch-administrators` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Branch administrator access is the Company administrator directory for reviewed brand-scoped assignments.](../../assets/screenshots/short-guides/company-branch-access-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the two intended brands
 
@@ -30,7 +30,7 @@ Under Synthetic branch colleague select Demo branch Alpha and Demo branch Beta. 
 
 ![Alpha and Beta are selected as unsent choices before the grant review.](../../assets/screenshots/short-guides/company-branch-access-draft-brands-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the unsent grant review
 
@@ -38,7 +38,7 @@ Select **Review branch administrator grant**. The **Review branch administrator 
 
 ![The unsent review is explicitly labeled Review branch administrator grant; private identifiers are outside this close-up.](../../assets/screenshots/short-guides/company-branch-access-draft-review-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Cancel the review and check the choices
 
@@ -46,7 +46,7 @@ Select **Cancel unsent review**. The review closes and the two brand checkboxes 
 
 ![Cancel unsent review closes the review without recording access.](../../assets/screenshots/short-guides/company-branch-access-draft-cancel-button-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Both brand choices remain selected after the unsent review is cancelled; they are not recorded assignments.](../../assets/screenshots/short-guides/company-branch-access-draft-retained-selections-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Cancel an unsent branch-administrator grant review while retaining selections: confirm the recorded outcome above before leaving your existing Company administrator authority and the known colleague in two preconfigured fictional brands.
+Summary — Cancel an unsent branch-administrator grant review while retaining selections: confirm the recorded outcome above within your existing Company administrator authority and the known colleague in two preconfigured fictional brands.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Branch administrator access is the Company administrator directory for reviewed brand-scoped assignments.](../../assets/screenshots/short-guides/company-branch-access-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

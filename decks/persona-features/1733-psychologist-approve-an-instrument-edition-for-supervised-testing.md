@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1733` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1733` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/evaluations/instruments` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked lead psychologist signed in with a verified session and had approval
 
 ![Evaluation instrument approvals](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the authorized brand catalog
 
@@ -30,7 +30,7 @@ Open **Evaluation instrument approvals**. Confirm the reviewed edition and the i
 
 ![Evaluation instrument approvals](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Complete Instrument approval
 
@@ -38,7 +38,7 @@ Record the edition, rights and norm references, the Authorized scoring scope, an
 
 ![Instrument approval](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-approval-form-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Record instrument approval
 
@@ -46,7 +46,7 @@ Review the exact details, enter your full account name and the displayed confirm
 
 ![Record instrument approval](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-approve-instrument-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Instrument revision 1 recorded.](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-approved-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Approve an instrument edition for supervised testing: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — Approve an instrument edition for supervised testing: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Evaluation instrument approvals](../../assets/screenshots/short-guides/governance-and-professional-schedules-lead-instrument-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

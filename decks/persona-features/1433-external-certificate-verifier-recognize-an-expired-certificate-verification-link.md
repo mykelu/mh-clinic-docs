@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1433` · **Type:** Explanation · **Audience:** External certificate verifier · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1433` · **Type:** Explanation · **Audience:** External certificate verifier · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/verify/document/[token]` · **Path:** review
 
@@ -22,7 +22,7 @@ Open the verification link shared with you through an authorized channel.
 
 ![This verification link expired.](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-expired-status-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Certificate verification
 
@@ -30,7 +30,7 @@ Open the received link in your browser.
 
 ![Certificate verification This verification link expired.](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-expired-page-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the expiry message
 
@@ -38,7 +38,7 @@ Look for This verification link expired.
 
 ![This verification link expired.](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-expired-status-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check what the page shows
 
@@ -46,7 +46,7 @@ Check that only the expiry result appears. Follow your authorized process for an
 
 ![Certificate verification This verification link expired.](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-expired-page-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Certificate verification This verification link expired.](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-expired-page-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![This verification link expired.](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-public-expired-status-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

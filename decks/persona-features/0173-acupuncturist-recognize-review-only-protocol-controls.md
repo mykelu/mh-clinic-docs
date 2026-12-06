@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-173` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-173` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/acupuncture-protocols` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the authorized brand and the workspace available to your account. All protoc
 
 ![Review acupuncture protocols asks the clinician to review the source and intended use.](../../assets/screenshots/short-guides/acupuncture-protocol-review-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the clinical review workspace
 
@@ -30,7 +30,7 @@ Confirm **Review acupuncture protocols**, the intended **Brand** and the selecte
 
 ![Review acupuncture protocols asks the clinician to review the source and intended use.](../../assets/screenshots/short-guides/acupuncture-protocol-review-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the retained draft evidence
 
@@ -38,7 +38,7 @@ Inspect the displayed draft evidence and the publication form. This view offers 
 
 ![The clinical review view displays fictional Draft 1 evidence and its publication form.](../../assets/screenshots/short-guides/acupuncture-protocol-draft-for-review-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep draft editing in its separate workflow
 
@@ -46,7 +46,7 @@ If the reference content needs changes, use your organization’s separate autho
 
 ![Review acupuncture protocols asks the clinician to review the source and intended use.](../../assets/screenshots/short-guides/acupuncture-protocol-review-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review acupuncture protocols asks the clinician to review the source and intended use.](../../assets/screenshots/short-guides/acupuncture-protocol-review-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Review acupuncture protocols asks the clinician to review the source and intended use.](../../assets/screenshots/short-guides/acupuncture-protocol-review-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

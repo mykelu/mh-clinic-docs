@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-589` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-589` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/book` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the intended fictional book with Organization owner; no additional book role
 
 ![The native invitation operator has Organization owner; no additional book role in the intended fictional book.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize the invitation already on the pending list
 
@@ -30,7 +30,7 @@ For this fictional exercise, the same recipient already has one active invitatio
 
 ![The native Organization owner pending list retains the exact fictional address and Revoke invitation control. The illustrated expiry is 1 December 2026 at 3:11:22 PM Philippine Time.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-invite-pending-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the repeated-send feedback
 
@@ -38,7 +38,7 @@ Select **Send invitation** and read An active invitation exists or this book rea
 
 ![The native Organization owner repeated send returns the active-invitation-or-daily-limit message; this known sequence has an existing active invitation.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-duplicate-feedback-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review the same pending invitation without repeating again
 
@@ -46,7 +46,7 @@ Review the existing pending row for the same fictional address. Its invitation r
 
 ![After the rejected native repeated send, the same pending invitation remains unchanged and no second synthetic-relay message is sent.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-duplicate-pending-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the rejected native repeated send, the same pending invitation remains unchanged and no second synthetic-relay message is sent.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-duplicate-pending-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Resolve an already-pending invitation as Organization owner: confirm the recorded outcome above before leaving the selected fictional Synthetic Invitation Training book and Organization owner; no additional book role.
+Summary — Resolve an already-pending invitation as Organization owner: confirm the recorded outcome above within the selected fictional Synthetic Invitation Training book and Organization owner; no additional book role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native invitation operator has Organization owner; no additional book role in the intended fictional book.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

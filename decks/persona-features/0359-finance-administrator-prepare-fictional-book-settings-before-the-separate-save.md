@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-359` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-359` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ This synthetic account has a Finance administrator grant without organization ow
 
 ![The native selected-book access panel identifies this captured account’s exact configuration role.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-access-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open settings for the intended book
 
@@ -30,7 +30,7 @@ Confirm the intended book and current access. From its book card, open **Book se
 
 ![The native settings heading identifies the selected fictional Accounting book.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-scope-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the fictional configuration fields
 
@@ -38,7 +38,7 @@ Enter php as the training **Base currency code**, Asia/Manila as **Time zone**, 
 
 ![The native unsaved configuration form contains the fictional currency, time zone, language, fiscal start and books start date.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-settings-prepared-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review the unsaved values before Save book settings
 
@@ -46,7 +46,7 @@ Review the fields and separate **Save book settings** action. The native prepara
 
 ![The native unsaved configuration form contains the fictional currency, time zone, language, fiscal start and books start date.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-settings-prepared-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native unsaved configuration form contains the fictional currency, time zone, language, fiscal start and books start date.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-settings-prepared-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare fictional book settings before the separate save: confirm the recorded outcome above before leaving the selected fictional organization and Accounting book at this captured configuration stage.
+Summary — Prepare fictional book settings before the separate save: confirm the recorded outcome above within the selected fictional organization and Accounting book at this captured configuration stage.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access panel identifies this captured account’s exact configuration role.](../../assets/screenshots/short-guides/accounting-book-config-finance-admin-access-2026-11-30.png)
 
-*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

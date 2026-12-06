@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-61` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-61` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your assigned client and verified psychotherapy capabilities. The pa
 
 ![Assigned invented response, descriptive training score, filled professional observations and Save observations to the client history control.](../../assets/screenshots/short-guides/clinic-assessment-professional-review-form-2026-11-29.png)
 
-*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the assigned response
 
@@ -30,7 +30,7 @@ Open **Reviews and drafts** and locate the submitted response for a client assig
 
 ![Assigned invented response, descriptive training score, filled professional observations and Save observations to the client history control.](../../assets/screenshots/short-guides/clinic-assessment-professional-review-form-2026-11-29.png)
 
-*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Write professional observations
 
@@ -38,7 +38,7 @@ Review the submitted responses and the computed descriptive result within your v
 
 ![Assigned invented response, descriptive training score, filled professional observations and Save observations to the client history control.](../../assets/screenshots/short-guides/clinic-assessment-professional-review-form-2026-11-29.png)
 
-*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check client history
 
@@ -46,7 +46,7 @@ Select **Save observations to the client history** once. Reopen the client’s *
 
 ![Client history readback shows the exact invented form, assigned reviewer, reviewed status and saved fictional observations.](../../assets/screenshots/short-guides/clinic-assessment-professional-reviewed-2026-11-29.png)
 
-*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Client history readback shows the exact invented form, assigned reviewer, reviewed status and saved fictional observations.](../../assets/screenshots/short-guides/clinic-assessment-professional-reviewed-2026-11-29.png)
 
-*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save observations on an assigned assessment: confirm the recorded outcome above before leaving your assigned client and verified psychotherapy capabilities.
+Summary — Save observations on an assigned assessment: confirm the recorded outcome above within your assigned client and verified psychotherapy capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assigned invented response, descriptive training score, filled professional observations and Save observations to the client history control.](../../assets/screenshots/short-guides/clinic-assessment-professional-review-form-2026-11-29.png)
 
-*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychotherapist workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

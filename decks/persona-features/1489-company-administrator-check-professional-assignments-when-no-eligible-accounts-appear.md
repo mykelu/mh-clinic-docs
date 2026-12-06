@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1489` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1489` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/professional-schedules` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as Company administrator for the workspace you manage.
 
 ![Professional assignments](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Professional assignments
 
@@ -30,7 +30,7 @@ Open Professional assignments from Company setup.
 
 ![Professional assignments](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read what assignments configure
 
@@ -38,7 +38,7 @@ The page describes brand specializations, available locations, rates, shared wee
 
 ![Set brand specializations, available locations, rates, shared weekly hours, and company-wide time off for each professional.](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-assignment-purpose-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the eligible account list
 
@@ -46,7 +46,7 @@ The checked directory showed No eligible professional accounts. Check the profes
 
 ![No eligible professional accounts](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-schedule-state-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No eligible professional accounts](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-schedule-state-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Professional assignments](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-professional-schedules-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

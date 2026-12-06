@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-177` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-177` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/obligations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the selected accounting book and the permissions granted for it. Dates, sour
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-owner-role-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the book and current calendar
 
@@ -30,7 +30,7 @@ Open your selected book’s **Obligations calendar**. Confirm the book and your 
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-owner-role-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the fictional schedule details
 
@@ -38,7 +38,7 @@ Expand **Schedule obligation**. Select **Books of accounts** for **Area** and en
 
 ![Schedule obligation contains the fictional title, manually entered date, Manual channel and source.](../../assets/screenshots/short-guides/accounting-obligation-owner-schedule-form-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the scheduled record
 
@@ -46,7 +46,7 @@ Select **Schedule obligation** and read **Record saved.** Reload and locate the 
 
 ![The native schedule action confirms Record saved.](../../assets/screenshots/short-guides/accounting-obligation-owner-scheduled-receipt-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the fictional obligation’s status remains scheduled.](../../assets/screenshots/short-guides/accounting-obligation-owner-scheduled-status-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Schedule and reopen an internal obligation record: confirm the recorded outcome above before leaving your selected organization and accounting book, the selected obligations calendar and its current date/filter.
+Summary — Schedule and reopen an internal obligation record: confirm the recorded outcome above within your selected organization and accounting book, the selected obligations calendar and its current date/filter.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-owner-role-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

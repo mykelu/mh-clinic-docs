@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/36-case-manager-operational-episodes.md)
 >
-> **Doc ID:** `MHD-DCK-806` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-806` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing verified account with multi-factor authentication ([MFA](../../G
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the assigned brand
 
@@ -30,7 +30,7 @@ Open **Case episodes** using the existing verified account with an active brand 
 
 ![The single assigned fictional Demo episode team brand and its company are selected; Switch brand is a native control, but multiple-brand switching is not exercised.](../../assets/screenshots/short-guides/case-manager-episodes-read-brand-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the empty follow-up queue
 
@@ -38,7 +38,7 @@ Read **Follow-up queue**, Times shown in Philippine time. and **No case episodes
 
 ![The native queue says Times shown in Philippine time.](../../assets/screenshots/short-guides/case-manager-episodes-read-timezone-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the same scope
 
@@ -46,7 +46,7 @@ Reload the page. In this one-assigned-brand example the same **Brand** remains s
 
 ![The scope sentence names the fictional Demo episode team for operational case status and follow-up tracking.](../../assets/screenshots/short-guides/case-manager-episodes-read-scope-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Full reload retains the same assigned brand and empty operational episode queue.](../../assets/screenshots/short-guides/case-manager-episodes-read-reloaded-empty-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

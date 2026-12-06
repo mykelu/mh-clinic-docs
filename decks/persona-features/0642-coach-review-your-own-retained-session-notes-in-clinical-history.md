@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-642` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-642` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Coach has Professional staff access, only the matching verified t
 
 ![The native Clinical history introduction identifies the fictional client and brand and explains the separate access needed for another professional’s note.](../../assets/screenshots/short-guides/clinical-history-own-notes-coach-client-context-2026-11-30.png)
 
-*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Match the client in Clinical history
 
@@ -30,7 +30,7 @@ Open **Clinical history** for your assigned client. Check the client and brand s
 
 ![The native Clinical history introduction identifies the fictional client and brand and explains the separate access needed for another professional’s note.](../../assets/screenshots/short-guides/clinical-history-own-notes-coach-client-context-2026-11-30.png)
 
-*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Use the Session notes section link
 
@@ -38,7 +38,7 @@ In **Client history sections**, select **Session notes**. The link moves to the 
 
 ![Client history sections offers the Session notes link within the client record.](../../assets/screenshots/short-guides/clinical-history-own-notes-coach-sections-2026-11-30.png)
 
-*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read your retained versions and reload
 
@@ -46,7 +46,7 @@ Read the original Version 1 and the Version 4 addendum, including its **Correcti
 
 ![The retained Version 4 addendum shows the fictional correction, its Correction reason and author timestamp.](../../assets/screenshots/short-guides/clinical-history-own-notes-coach-retained-addendum-2026-11-30.png)
 
-*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The retained Version 4 addendum shows the fictional correction, its Correction reason and author timestamp.](../../assets/screenshots/short-guides/clinical-history-own-notes-coach-retained-addendum-2026-11-30.png)
 
-*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native Clinical history introduction identifies the fictional client and brand and explains the separate access needed for another professional’s note.](../../assets/screenshots/short-guides/clinical-history-own-notes-coach-client-context-2026-11-30.png)
 
-*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach reading their own previously saved fictional basic note; Professional grant and matching training qualification with explicit active care, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

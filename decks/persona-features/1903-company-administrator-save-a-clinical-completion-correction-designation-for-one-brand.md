@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1903` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1903` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/encounter-approvers` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the exact company and intended brand. Verify the service, professional or co
 
 ![Clinical completion correction approvers](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-approver-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Clinical completion correction approvers
 
@@ -30,7 +30,7 @@ Choose the brand and the intended eligible professional. Check the current desig
 
 ![Clinical completion correction approvers](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-approver-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the correction designation details
 
@@ -38,7 +38,7 @@ Allow completion correction in the selected brand. Enter the reviewed qualificat
 
 ![No designation has been granted](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-approver-initial-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Save designation version
 
@@ -46,7 +46,7 @@ Reopen the exact professional and verify the saved designation and history.
 
 ![Save designation version](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-approver-save-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Designation v1](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-approver-retained-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a clinical completion correction designation for one brand: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Save a clinical completion correction designation for one brand: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Clinical completion correction approvers](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-approver-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

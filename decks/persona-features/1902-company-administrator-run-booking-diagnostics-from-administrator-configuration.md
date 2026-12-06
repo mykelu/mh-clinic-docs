@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1902` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1902` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the exact company and intended brand. Verify the service, professional or co
 
 ![Why can’t I book?](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-diagnostic-open-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Why can’t I book?
 
@@ -30,7 +30,7 @@ In Configuration and permissions, open the Booking diagnostics panel.
 
 ![Why can’t I book?](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-diagnostic-open-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the exact booking scenario
 
@@ -38,7 +38,7 @@ Choose the brand, service, channel and date. Enter the client age when you need 
 
 ![Check a service and date before booking. The result does not reserve an appointment.](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-diagnostic-read-only-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Run booking checks
 
@@ -46,7 +46,7 @@ Review the listed booking conditions and follow the matching workspace link for 
 
 ![Run booking checks](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-diagnostic-run-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Use the staff-assisted guardian workflow for a minor.](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-diagnostic-minor-result-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Why can’t I book?](../../assets/screenshots/short-guides/administrator-publication-and-booking-previews-diagnostic-open-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

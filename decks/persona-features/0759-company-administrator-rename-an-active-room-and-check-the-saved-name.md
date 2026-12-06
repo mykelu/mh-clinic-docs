@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/29-company-rooms.md)
 >
-> **Doc ID:** `MHD-DCK-759` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-759` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/rooms` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Rooms is the Company administrator room-configuration entry point.](../../assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended saved room
 
@@ -30,7 +30,7 @@ Find Demo consulting room under the intended brand and physical location, then s
 
 ![The saved summary identifies the room before its name is changed.](../../assets/screenshots/short-guides/company-rooms-edit-before-summary-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a different fictional room name
 
@@ -38,7 +38,7 @@ Change **Room name** to Demo revised room. Keep **Active for booking** selected.
 
 ![Demo revised room is the new fictional name in the unsent edit.](../../assets/screenshots/short-guides/company-rooms-edit-name-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and reopen the renamed room
 
@@ -46,7 +46,7 @@ Select **Save room** directly and check **Room updated.** Reload the page and re
 
 ![Room updated follows native matching of the rename receipt.](../../assets/screenshots/short-guides/company-rooms-edit-notice-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reopening retains the revised name and Active state.](../../assets/screenshots/short-guides/company-rooms-edit-saved-summary-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Rename an active room and check the saved name: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting room definitions at one explicitly selected fictional brand and preconfigured physical location.
+Summary — Rename an active room and check the saved name: confirm the recorded outcome above within your existing company-wide administrator grant, targeting room definitions at one explicitly selected fictional brand and preconfigured physical location.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Rooms is the Company administrator room-configuration entry point.](../../assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

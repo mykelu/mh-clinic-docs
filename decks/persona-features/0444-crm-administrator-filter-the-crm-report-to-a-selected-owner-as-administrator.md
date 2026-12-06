@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-444` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-444` · **Type:** Explanation · **Audience:** CRM administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Filter the CRM report to a selected owner as Administrator
 
-Use this short guide as crm administrator.
+Use this short guide as [CRM](../../GLOSSARY.md) administrator.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Report Training with exact Administrator access. An Administrator sets up two stages and three fictional leads as prerequisites; a peer account is used successively as Manager, Member and Read-only. One lead belongs to the Administrator and two to the peer. The empty Closed stage has no leads or history. Report dates use Coordinated Universal Time ([UTC](../../GLOSSARY.md)); downloads use comma-separated values ([CSV](../../GLOSSARY.md)). Current totals and currently overdue counts are a present snapshot; the selected activity dates filter stage-entry and move history. These are different measures. The same actual peer owns leads created in earlier Manager and Member states. Current record ownership, rather than the role at creation, defines this filter.
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-admin-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact team-reading role
 
@@ -30,7 +30,7 @@ Check Your access · Administrator in Synthetic [CRM](../../GLOSSARY.md) Report 
 
 ![The native current-role label precedes each report task.](../../assets/screenshots/short-guides/crm-report-admin-access-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the intended member and run the report
 
@@ -38,7 +38,7 @@ Use the current [UTC](../../GLOSSARY.md) dates and **All stages**. In **Report o
 
 ![The native owner filter selects the actual fictional peer; public identifiers are minimized.](../../assets/screenshots/short-guides/crm-report-admin-owner-prepared-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Compare the selected owner’s totals and history
 
@@ -46,7 +46,7 @@ Read Selected owner. Synthetic initial has two current leads, one currently over
 
 ![The native selected-owner table counts only the peer’s two fictional leads.](../../assets/screenshots/short-guides/crm-report-admin-owner-table-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native selected-owner table counts only the peer’s two fictional leads.](../../assets/screenshots/short-guides/crm-report-admin-owner-table-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-admin-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Administrator state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

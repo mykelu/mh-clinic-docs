@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1639` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1639` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/group-appointments` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as the adult linked to this clinic account.
 
 ![Group appointments](../../assets/screenshots/short-guides/adult-portal-and-booking-group-portal-link-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Group appointments
 
@@ -30,7 +30,7 @@ Select Group appointments from your linked clinic account.
 
 ![Group appointments](../../assets/screenshots/short-guides/adult-portal-and-booking-group-portal-link-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the shared list
 
@@ -38,7 +38,7 @@ Read the list and look for appointments the clinic has shared with you.
 
 ![You have no recent or upcoming group appointments shared here.](../../assets/screenshots/short-guides/adult-portal-and-booking-group-cue-2-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to your clinic account
 
@@ -46,7 +46,7 @@ Use Back to my clinic account after reviewing the list. Ask the clinic about a g
 
 ![Back to my clinic account](../../assets/screenshots/short-guides/adult-portal-and-booking-group-cue-1-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![You have no recent or upcoming group appointments shared here.](../../assets/screenshots/short-guides/adult-portal-and-booking-group-cue-2-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Group appointments](../../assets/screenshots/short-guides/adult-portal-and-booking-group-portal-link-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

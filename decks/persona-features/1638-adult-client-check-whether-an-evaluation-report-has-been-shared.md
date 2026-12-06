@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1638` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1638` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/evaluation-reports` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as the adult linked to this clinic account.
 
 ![Evaluation reports](../../assets/screenshots/short-guides/adult-portal-and-booking-reports-portal-link-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Evaluation reports
 
@@ -30,7 +30,7 @@ From the linked clinic account, choose Evaluation reports.
 
 ![Evaluation reports](../../assets/screenshots/short-guides/adult-portal-and-booking-reports-portal-link-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the reports list
 
@@ -38,7 +38,7 @@ Read the message below the Evaluation reports heading for this account.
 
 ![No evaluation reports are available yet.](../../assets/screenshots/short-guides/adult-portal-and-booking-reports-cue-2-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the clinic account
 
@@ -46,7 +46,7 @@ If the list is empty and you expected a report, return with Back to my account a
 
 ![Back to my account](../../assets/screenshots/short-guides/adult-portal-and-booking-reports-cue-1-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Evaluation reports](../../assets/screenshots/short-guides/adult-portal-and-booking-reports-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Evaluation reports](../../assets/screenshots/short-guides/adult-portal-and-booking-reports-portal-link-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

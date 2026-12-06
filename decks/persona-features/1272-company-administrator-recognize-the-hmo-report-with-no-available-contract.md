@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/06-reporting-and-analytics-guide.md)
 >
-> **Doc ID:** `MHD-DCK-1272` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1272` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/reports/hmo-loa-conversion` · **Path:** review
 
@@ -22,7 +22,7 @@ The synthetic Company administrator started with zero active HMO contracts in sc
 
 ![Originally LOA-backed confirmations](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the report link
 
@@ -30,7 +30,7 @@ Open **HMO consultation follow-up** and locate **Originally LOA-backed confirmat
 
 ![Originally LOA-backed confirmations](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Recognize the unavailable page
 
@@ -38,7 +38,7 @@ The report link opened This page isn’t available for the synthetic account.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-unavailable-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the contract prerequisite
 
@@ -46,7 +46,7 @@ Check whether an active contract is available for the intended brand. The compar
 
 ![Synthetic QA training payer · MindWell.PH](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-contract-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Originally LOA-backed confirmations](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-heading-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Originally LOA-backed confirmations](../../assets/screenshots/short-guides/company-admin-hmo-report-loa-conversion-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

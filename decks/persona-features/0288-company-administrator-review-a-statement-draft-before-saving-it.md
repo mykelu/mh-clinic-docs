@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-288` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-288` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** review
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a c
 
 ![The grouped native preview shows two fictional visits and PHP 2,500.70, before any statement save.](../../assets/screenshots/short-guides/clinic-hmo-statement-preview-total-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the current grouped preview
 
@@ -30,7 +30,7 @@ Check the intended period and the preview’s two fictional visits totaling PHP 
 
 ![The grouped native preview shows two fictional visits and PHP 2,500.70, before any statement save.](../../assets/screenshots/short-guides/clinic-hmo-statement-preview-total-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the statement review summary
 
@@ -38,7 +38,7 @@ Select **Review statement draft**. Read the native summary that proposes saving 
 
 ![The native statement review proposes two visits and PHP 2,500.70 without writing a saved draft.](../../assets/screenshots/short-guides/clinic-hmo-statement-review-before-save-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Distinguish the review from a saved draft
 
@@ -46,7 +46,7 @@ Keep the review open while checking the scope and amount. In this example, openi
 
 ![The native statement review proposes two visits and PHP 2,500.70 without writing a saved draft.](../../assets/screenshots/short-guides/clinic-hmo-statement-review-before-save-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native statement review proposes two visits and PHP 2,500.70 without writing a saved draft.](../../assets/screenshots/short-guides/clinic-hmo-statement-review-before-save-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The grouped native preview shows two fictional visits and PHP 2,500.70, before any statement save.](../../assets/screenshots/short-guides/clinic-hmo-statement-preview-total-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

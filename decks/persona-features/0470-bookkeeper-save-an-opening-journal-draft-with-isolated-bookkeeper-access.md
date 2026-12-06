@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-470` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-470` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** action
 
@@ -22,7 +22,7 @@ This standalone Accounting example uses Synthetic Isolated Journal Training. **B
 
 ![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the current balanced draft input
 
@@ -30,7 +30,7 @@ Check isolated **Bookkeeper** access in the intended book. Prepare the current f
 
 ![The new current unsaved preview retains the reviewed two PHP 100.00 lines.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-current-preview-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Save the draft explicitly
 
@@ -38,7 +38,7 @@ Select **Save balanced draft** once and read **Balanced journal draft saved.** P
 
 ![The explicit native save returns Balanced journal draft saved.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-draft-receipt-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen and check the retained draft
 
@@ -46,7 +46,7 @@ Reload the same book’s **Chart and journals**. Find the same memo, date, draft
 
 ![After reopening, the exact fictional journal remains draft with independent approval required.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-draft-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,22 +56,25 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening, the exact fictional journal remains draft with independent approval required.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-draft-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save an opening-journal draft with isolated **Bookkeeper** access: confirm the recorded outcome above before leaving the selected fictional accounting book and isolated named role.
+Summary — Save an opening-journal draft with isolated **Bookkeeper** access: confirm the recorded outcome above within the selected fictional accounting book and isolated named role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
+- **Next (Accounting finance approver):** [Approve an opening journal with isolated Finance approver access](0471-finance-approver-approve-an-opening-journal-with-isolated-finance-approver-access.md) (isolated Finance approver grant)
+
 ![The native selected-book access card identifies the single named role and hidden training member ID.](../../assets/screenshots/short-guides/accounting-isolated-journal-bookkeeper-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Bookkeeper only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 
 - Confirm the selected scope and recorded outcome.
 - Use the [role guide](../../manuals/08-accounting-invoicing-and-payouts.md) for context.
+- **Next (Accounting finance approver):** [Approve an opening journal with isolated Finance approver access](0471-finance-approver-approve-an-opening-journal-with-isolated-finance-approver-access.md) (isolated Finance approver grant).
 - Return to the [short deck library](../04-persona-feature-library.md) for another path.
 
 ---

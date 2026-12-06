@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/55-company-administrator-institutional-roster-training.md)
 >
-> **Doc ID:** `MHD-DCK-967` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-967` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Company administrator account. Use the fictional Demo institution
 
 ![Workshop card shows Voided and remains in the list.](../../assets/screenshots/short-guides/company-institutional-roster-training-void-result-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the void action
 
@@ -30,7 +30,7 @@ Find the workshop that shows **Attendance evidence recorded** in **Training evid
 
 ![Void designation control on the roster-backed workshop.](../../assets/screenshots/short-guides/company-institutional-roster-training-void-open-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a reason and check the history notice
 
@@ -38,7 +38,7 @@ Enter **Reason** and read the message about retaining the previous designation i
 
 ![Void review shows the reason and says the earlier designation remains in audit history.](../../assets/screenshots/short-guides/company-institutional-roster-training-void-reason-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the void and return to the workplan
 
@@ -46,7 +46,7 @@ Select **Confirm void**. Check that the workshop shows **Voided**. Reload the sa
 
 ![Confirm void button after the reason is entered.](../../assets/screenshots/short-guides/company-institutional-roster-training-void-confirm-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Workplan D5 shows Withheld for privacy after voiding the only reportable delivery.](../../assets/screenshots/short-guides/company-institutional-roster-training-void-withheld-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Void roster-backed workshop evidence and check the privacy state: confirm the recorded outcome above before leaving the selected fictional institutional brand.
+Summary — Void roster-backed workshop evidence and check the privacy state: confirm the recorded outcome above within the selected fictional institutional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Workshop card shows Voided and remains in the list.](../../assets/screenshots/short-guides/company-institutional-roster-training-void-result-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

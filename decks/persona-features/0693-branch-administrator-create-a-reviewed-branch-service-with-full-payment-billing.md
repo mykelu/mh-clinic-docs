@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/17-branch-services.md)
 >
-> **Doc ID:** `MHD-DCK-693` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-693` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/services` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![The fictional service name is entered for the intended branch.](../../assets/screenshots/short-guides/branch-services-core-create-name-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter the intended service definition
 
@@ -30,7 +30,7 @@ Select **Add service** on the intended branch. Enter the fictional name/code, 45
 
 ![The fictional service name is entered for the intended branch.](../../assets/screenshots/short-guides/branch-services-core-create-name-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the target branch and confirm
 
@@ -38,7 +38,7 @@ Select **Review service change**. Check the target branch, before/after values a
 
 ![Confirm reviewed service change is the actual native save action.](../../assets/screenshots/short-guides/branch-services-core-create-confirm-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the verified receipt notice and retained service
 
@@ -46,7 +46,7 @@ Check Save receipt verified; the current catalog revision matches and the create
 
 ![After page reload, the service retains PHP 100.00 client charge, 45 minutes and full payment.](../../assets/screenshots/short-guides/branch-services-core-create-retained-summary-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The new fictional service is listed after the confirmed save.](../../assets/screenshots/short-guides/branch-services-core-create-result-name-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Create a reviewed branch service with full-payment billing: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — Create a reviewed branch service with full-payment billing: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The fictional service name is entered for the intended branch.](../../assets/screenshots/short-guides/branch-services-core-create-name-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

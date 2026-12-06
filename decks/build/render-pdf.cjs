@@ -33,7 +33,7 @@ if(require.main===module)(async()=>{
  const selected=process.argv[3]?new Set(JSON.parse(await fs.readFile(process.argv[3],'utf8')).map(name=>name+'.html')):null;
  const files=(await fs.readdir(path.join(root,'decks/persona-features/formats'))).filter(n=>n.endsWith('.html')&&(!selected||selected.has(n)));
  if(selected&&files.length!==selected.size)throw new Error('A selected presentation is missing');
- const statePath=path.join(root,'decks/build/.pdf-state.json');
+ const statePath=process.env.PDF_STATE_PATH||path.join(root,'decks/build/.pdf-state.json');
  const state=await fs.readFile(statePath,'utf8').then(JSON.parse).catch(()=>({}));
  const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH?{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH}:{}),args:['--no-sandbox']});
  try{

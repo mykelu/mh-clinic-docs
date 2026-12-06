@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/50-company-administrator-self-pay-plans.md)
 >
-> **Doc ID:** `MHD-DCK-924` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-924` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/self-pay-plans` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Current plans for your brand
 
@@ -30,7 +30,7 @@ Open /admin/configuration/self-pay-plans with your existing Company administrato
 
 ![Current plans identifies the selected fictional brand’s catalog list.](../../assets/screenshots/short-guides/company-self-pay-plans-read-current-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the new-plan editor
 
@@ -38,7 +38,7 @@ Check **Create a plan** is available for the selected brand. The account, brand 
 
 ![Create a plan identifies the unsent editor for the intended fictional brand.](../../assets/screenshots/short-guides/company-self-pay-plans-read-create-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the initial plan type
 
@@ -46,7 +46,7 @@ Check **Plan type** starts at **Prepaid care bundle**. An editor default does no
 
 ![Prepaid care bundle is the initial editor Plan type, not a saved catalog entry.](../../assets/screenshots/short-guides/company-self-pay-plans-read-type-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No plans configured for this brand is the native empty state before any plan is saved.](../../assets/screenshots/short-guides/company-self-pay-plans-read-empty-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

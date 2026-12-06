@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1960` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1960` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/appointments/[appointmentId]/prepare` · **Path:** review
 
@@ -22,7 +22,7 @@ Clinic staff verified guardian authority and linked the assisted case to the chi
 
 ![Authority review recorded](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-staff-authority-reviewed-2026-12-02.png)
 
-*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the child’s appointment preparation link
 
@@ -30,7 +30,7 @@ Use the link provided for the exact appointment by the reviewing clinic.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-preparation-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the current self-service access
 
@@ -38,7 +38,7 @@ The checked link showed **This page isn’t available**, and the account still o
 
 ![I confirm that I am 18 years old or older. Online self-registration is for adults.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-adult-only-profile-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm preparation with the clinic
 
@@ -46,17 +46,17 @@ Ask the clinic how to provide the details for the child’s verified case and re
 
 ![Authority review recorded](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-staff-authority-reviewed-2026-12-02.png)
 
-*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
 The checked guardian account saw the unavailable page and no Save preparation action. The staff-verified guardian case remained linked to the child.
 
-If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+If the intended result is not shown, read the message and keep the current record until the outcome is clear. Unlinked guardian portal boundary pictured; clinic-side verified case record and staff workflow were confirmed separately under authorized Clinic staff access.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-preparation-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Authority review recorded](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-staff-authority-reviewed-2026-12-02.png)
 
-*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Authorized Clinic staff in synthetic guardian case, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

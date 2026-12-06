@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-307` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-307` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** review
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a p
 
 ![The saved document-terms draft retains the fictional issuer and settings for another administrator.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-author-draft-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the retained document-terms proposal
 
@@ -30,7 +30,7 @@ Start from the intended contract’s document-terms draft. Check the fictional i
 
 ![The saved document-terms draft retains the fictional issuer and settings for another administrator.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-author-draft-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read why another administrator must review it
 
@@ -38,7 +38,7 @@ Read Another company administrator must approve these terms. The captured prepar
 
 ![The document-draft author sees the separate-administrator requirement without an exact-review control.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-author-stop-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Preserve the draft for the separate reviewer
 
@@ -46,7 +46,7 @@ Leave the exact proposal for a separate authorized administrator. This guide sto
 
 ![The document-draft author sees the separate-administrator requirement without an exact-review control.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-author-stop-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The document-draft author sees the separate-administrator requirement without an exact-review control.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-author-stop-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The saved document-terms draft retains the fictional issuer and settings for another administrator.](../../assets/screenshots/short-guides/clinic-hmo-terms-document-author-draft-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

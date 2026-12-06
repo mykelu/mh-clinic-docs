@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/02-scheduling-and-hmo-operations.md)
 >
-> **Doc ID:** `MHD-DCK-1084` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1084` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/encounters` · **Path:** action
 
@@ -22,7 +22,7 @@ The synthetic operator had a company administrator grant and a coordinator grant
 
 ![Staff encounter workspace heading.](../../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-header-2026-12-02.png)
 
-*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Record the synthetic no-show
 
@@ -30,7 +30,7 @@ Open the staff encounter and confirm the visit. Enter the required operational r
 
 ![Record no-show on the staff encounter.](../../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-no-show-action-2026-12-02.png)
 
-*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the sponsored benefit
 
@@ -38,7 +38,7 @@ In **Sponsored benefit review**, choose **Unexcused · count the visit** for thi
 
 ![Unexcused selected in Benefit decision and the synthetic reason field.](../../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-benefit-choices-2026-12-02.png)
 
-*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save the unexcused decision
 
@@ -46,7 +46,7 @@ Select **Save benefit decision**. Check the confirmation and reload to verify it
 
 ![Save benefit decision on the staff encounter.](../../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-benefit-save-2026-12-02.png)
 
-*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The unexcused count confirmation stays visible after reload.](../../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-benefit-reload-2026-12-02.png)
 
-*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record an unexcused sponsored no-show decision: confirm the recorded outcome above before leaving your staff grants and authorized brand.
+Summary — Record an unexcused sponsored no-show decision: confirm the recorded outcome above within your staff grants and authorized brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Staff encounter workspace heading.](../../assets/screenshots/short-guides/sponsor-encounter-boundary-staff-header-2026-12-02.png)
 
-*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with a synthetic sponsored visit, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

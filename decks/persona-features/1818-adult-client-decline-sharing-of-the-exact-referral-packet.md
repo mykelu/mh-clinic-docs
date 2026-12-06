@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1818` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1818` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/referral-consents` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked adult had linked portal access and reviewed the exact Clinic referra
 
 ![Choose whether this exact packet may be shared.](../../assets/screenshots/short-guides/referral-consent-and-print-adult-choice-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Locate the intended referral under Referral sharing
 
@@ -30,7 +30,7 @@ Open the packet for the selected recipient and review exactly what the Clinic is
 
 ![Choose whether this exact packet may be shared.](../../assets/screenshots/short-guides/referral-consent-and-print-adult-choice-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Decline sharing
 
@@ -38,7 +38,7 @@ Review the recorded choice for this packet. Complete the separate confirmation s
 
 ![Decline sharing](../../assets/screenshots/short-guides/referral-consent-and-print-adult-decline-action-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Confirm decision
 
@@ -46,7 +46,7 @@ Reopen the exact packet and check the message for the saved decision.
 
 ![Confirm decision](../../assets/screenshots/short-guides/referral-consent-and-print-adult-decline-confirm-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![You declined to share this packet.](../../assets/screenshots/short-guides/referral-consent-and-print-adult-decline-saved-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Decline sharing** of the exact referral packet: confirm the recorded outcome above before leaving your own linked client record and chosen brand.
+Summary — **Decline sharing** of the exact referral packet: confirm the recorded outcome above within your own linked client record and chosen brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Choose whether this exact packet may be shared.](../../assets/screenshots/short-guides/referral-consent-and-print-adult-choice-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

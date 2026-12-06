@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-657` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-657` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/passkeys` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Front desk coordinator has only its existing staff grant and alre
 
 ![The exact named training passkey and its Remove control identify the intended credential; the native browser confirmation dialog is not pictured.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-list-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact training credential to remove
 
@@ -30,7 +30,7 @@ On **Staff passkeys**, find the exact **Synthetic training laptop** entry you in
 
 ![The exact named training passkey and its Remove control identify the intended credential; the native browser confirmation dialog is not pictured.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-list-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Remove the credential and confirm the request
 
@@ -38,7 +38,7 @@ Select **Remove** for that entry. The native confirmation asks **Remove** this C
 
 ![The exact named training passkey and its Remove control identify the intended credential; the native browser confirmation dialog is not pictured.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-list-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check sign-in and the empty passkey list
 
@@ -46,7 +46,7 @@ Check the return to **Staff sign-in**. Use your permitted password and current a
 
 ![Staff passkeys opens after a separate native password and authenticator sign-in following removal.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-result-heading-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Staff passkeys opens after a separate native password and authenticator sign-in following removal.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-result-heading-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Remove** a staff passkey and retain password and authenticator access: confirm the recorded outcome above before leaving your existing Coordinator account for its assigned brand.
+Summary — **Remove** a staff passkey and retain password and authenticator access: confirm the recorded outcome above within your existing Coordinator account for its assigned brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The exact named training passkey and its Remove control identify the intended credential; the native browser confirmation dialog is not pictured.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-remove-list-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1102` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1102` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments/paired-score-change` · **Path:** action
 
@@ -22,7 +22,7 @@ Start from **Assessment score changes** after eligibility for an assigned, revie
 
 ![The Assessment score changes page opens.](../../assets/screenshots/short-guides/professional-paired-score-guides-psychotherapist-report-heading-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Assessment score changes
 
@@ -30,7 +30,7 @@ Open **Assessment score changes** in Reviews and drafts.
 
 ![The Assessment score changes page opens.](../../assets/screenshots/short-guides/professional-paired-score-guides-psychotherapist-report-heading-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose a brand and closed Manila month
 
@@ -38,7 +38,7 @@ Select the eligible **Brand**. Enter the same closed Manila month as **Start mon
 
 ![Start month and End month match in this one-month example.](../../assets/screenshots/short-guides/professional-paired-score-guides-psychotherapist-closed-month-filter-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Run the report and read the privacy status
 
@@ -46,7 +46,7 @@ Select **Run report**. Read the PHQ-9 and GAD-7 rows in **Paired assessment scor
 
 ![Run report reads the selected filters.](../../assets/screenshots/short-guides/professional-paired-score-guides-psychotherapist-run-report-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Both instruments show Withheld for privacy in the paired score table.](../../assets/screenshots/short-guides/professional-paired-score-guides-psychotherapist-privacy-withheld-result-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Run a closed-month assessment score report with privacy withholding: confirm the recorded outcome above before leaving your assigned client and verified psychotherapy capabilities.
+Summary — Run a closed-month assessment score report with privacy withholding: confirm the recorded outcome above within your assigned client and verified psychotherapy capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The Assessment score changes page opens.](../../assets/screenshots/short-guides/professional-paired-score-guides-psychotherapist-report-heading-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic assessment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-316` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-316` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes/shared-care-plan` · **Path:** action
 
@@ -22,7 +22,7 @@ This operational example uses a professional staff account with an explicit bran
 
 ![The unsaved task contains the fictional title, status, recipient and due date.](../../assets/screenshots/short-guides/clinic-case-plan-task-input-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the prepared plan and selected participant
 
@@ -30,7 +30,7 @@ Review the fictional **Coordination goal**, selected participant, coordination s
 
 ![The unsaved task contains the fictional title, status, recipient and due date.](../../assets/screenshots/short-guides/clinic-case-plan-task-input-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the explicit plan save
 
@@ -38,7 +38,7 @@ Select **Save care plan** and wait for the refreshed plan. Read **Last saved**. 
 
 ![Save care plan remains a separate explicit action after editing the draft.](../../assets/screenshots/short-guides/clinic-case-plan-save-button-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and compare the retained goal and task
 
@@ -46,7 +46,7 @@ Reload the plan and read **Last saved**. Compare the retained goal and task titl
 
 ![After reload, the manager’s task retains its title, status, assignee and fictional due date.](../../assets/screenshots/short-guides/clinic-case-plan-retained-task-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the manager sees the retained fictional coordination goal.](../../assets/screenshots/short-guides/clinic-case-plan-retained-goal-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a fictional shared care plan and verify its retained tasks: confirm the recorded outcome above before leaving the exact fictional client, selected case episode and current shared plan.
+Summary — Save a fictional shared care plan and verify its retained tasks: confirm the recorded outcome above within the exact fictional client, selected case episode and current shared plan.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The unsaved task contains the fictional title, status, recipient and due date.](../../assets/screenshots/short-guides/clinic-case-plan-task-input-2026-11-30.png)
 
-*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with an explicit brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

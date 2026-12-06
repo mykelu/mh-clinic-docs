@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/13-platform-administrator-clinical-review.md)
 >
-> **Doc ID:** `MHD-DCK-670` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-670` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/platform/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Platform administrator has its existing platform grant, without a
 
 ![Reload notes is the actual native action for refreshing the saved reader.](../../assets/screenshots/short-guides/platform-note-history-refresh-button-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the intended client and saved note metadata
 
@@ -30,7 +30,7 @@ On the intended client’s **Session-note history** reader, check the read-only 
 
 ![The saved note header identifies the record before selecting Reload notes.](../../assets/screenshots/short-guides/platform-note-history-refresh-before-header-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Reload notes and check its message
 
@@ -38,7 +38,7 @@ Select **Reload notes**. Check **Notes reloaded.** after the native reader finis
 
 ![Reload notes is the actual native action for refreshing the saved reader.](../../assets/screenshots/short-guides/platform-note-history-refresh-button-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Compare the retained original and addendum
 
@@ -46,7 +46,7 @@ Check the same saved note header, original fictional wording, addendum and corre
 
 ![The same saved note header remains after selecting Reload notes.](../../assets/screenshots/short-guides/platform-note-history-refresh-after-header-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The same saved note header remains after selecting Reload notes.](../../assets/screenshots/short-guides/platform-note-history-refresh-after-header-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reload notes is the actual native action for refreshing the saved reader.](../../assets/screenshots/short-guides/platform-note-history-refresh-button-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/44-psychotherapist-assessment-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-875` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-875` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing assigned Psychotherapist account and complete its required sig
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find Draft assessment reviews
 
@@ -30,7 +30,7 @@ Open **Reviews and drafts** with your existing assigned Psychotherapist account.
 
 ![Demo review training, demo-review v1, English demo and Original demo 1 identify the prepared original practice version.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-read-version-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the exact practice version and items
 
@@ -38,7 +38,7 @@ Check the code, v1, English demo and Original demo 1. Read the practice question
 
 ![The original practice question asks Pick a practice option, with Practice A and Practice B; these are not clinical instrument items.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-read-items-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open the versioned scoring definition
 
@@ -46,7 +46,7 @@ Open **Versioned scoring definition for review**. Read the matching original rul
 
 ![Versioned scoring definition for review opens the native read-only disclosure for this exact draft.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-read-definition-toggle-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native disclosure shows the complete original demo-review scoring definition, definitionVersion 1 and the practice item mapping.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-read-definition-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychotherapist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

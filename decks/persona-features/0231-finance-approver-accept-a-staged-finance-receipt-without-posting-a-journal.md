@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-231` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-231` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. A **Finance intake** receipt is a st
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open work awaiting independent review
 
@@ -30,7 +30,7 @@ Set **Receipt view** to **Receipts awaiting my review**. Locate SYNTHETIC-BRANCH
 
 ![Receipt view selects work awaiting the actor’s independent review.](../../assets/screenshots/short-guides/accounting-finance-intake-review-filter-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the exact source and decision
 
@@ -38,7 +38,7 @@ Expand **Review staged receipt**. Choose the intended **Receipt** and **Accept v
 
 ![Review staged receipt selects the intended first event and Accept verified source decision.](../../assets/screenshots/short-guides/accounting-finance-intake-accept-form-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect accepted work awaiting evidence
 
@@ -46,7 +46,7 @@ Select **Review staged receipt** and read **Record saved.** The event leaves the
 
 ![The native independent acceptance action confirms Record saved.](../../assets/screenshots/short-guides/accounting-finance-intake-accept-receipt-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The first source event is accepted while still awaiting posted journal evidence.](../../assets/screenshots/short-guides/accounting-finance-intake-accepted-readback-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Accept a staged finance receipt without posting a journal: confirm the recorded outcome above before leaving the selected book, current grants and exact source event.
+Summary — Accept a staged finance receipt without posting a journal: confirm the recorded outcome above within the selected book, current grants and exact source event.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

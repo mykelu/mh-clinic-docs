@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1187` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1187` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/consultation-retention` · **Path:** action
 
@@ -22,7 +22,7 @@ Use a company administrator account, an authorized brand and a first-consultatio
 
 ![Consultation follow-up retention](../../assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the report scope
 
@@ -30,7 +30,7 @@ Review the Brand and the default Start first-consultation month and End first-co
 
 ![End first-consultation month](../../assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-end-month-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Run report
 
@@ -38,7 +38,7 @@ Choose **Run report**. Check the heading and row for the selected brand and mont
 
 ![Run report](../../assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-run-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the privacy result
 
@@ -46,7 +46,7 @@ The tested row showed **Withheld for privacy** across both outcome columns. Anot
 
 ![Withheld for privacy](../../assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-result-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Withheld for privacy](../../assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-result-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Run the consultation follow-up report and check a withheld result: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Run the consultation follow-up report and check a withheld result: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Consultation follow-up retention](../../assets/screenshots/short-guides/company-admin-operational-review-edges-consultation-retention-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

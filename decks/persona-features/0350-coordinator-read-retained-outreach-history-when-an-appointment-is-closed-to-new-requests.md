@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-350` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-350` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic account has administrator, coordinator and professional staff gra
 
 ![The separately closed training appointment still has its intended appointment brand.](../../assets/screenshots/short-guides/clinic-outreach-status-closed-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended separately closed training appointment
 
@@ -30,7 +30,7 @@ This sequence uses a different fictional appointment with an existing outreach r
 
 ![The separately closed training appointment still has its intended appointment brand.](../../assets/screenshots/short-guides/clinic-outreach-status-closed-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the closed-to-new-requests message
 
@@ -38,7 +38,7 @@ Read **This appointment is closed to new outreach requests.** The native view ha
 
 ![The native closed-appointment view explicitly says it is closed to new outreach requests.](../../assets/screenshots/short-guides/clinic-outreach-status-closed-message-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Inspect the retained history without a new-record control
 
@@ -46,7 +46,7 @@ Read the retained existing request in Recent requests. The closed-to-new-request
 
 ![The closed appointment retains its earlier request and separate status-read control, with a minimized training reference.](../../assets/screenshots/short-guides/clinic-outreach-status-closed-history-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The closed appointment retains its earlier request and separate status-read control, with a minimized training reference.](../../assets/screenshots/short-guides/clinic-outreach-status-closed-history-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The separately closed training appointment still has its intended appointment brand.](../../assets/screenshots/short-guides/clinic-outreach-status-closed-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

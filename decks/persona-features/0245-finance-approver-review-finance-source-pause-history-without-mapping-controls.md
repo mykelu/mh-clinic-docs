@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-245` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-245` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the intended book and an authorized source mapping. These examples use a fic
 
 ![The native book access card identifies the actual grants used to operate or review source intake.](../../assets/screenshots/short-guides/accounting-intake-controls-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the review account and retained receipt
 
@@ -30,7 +30,7 @@ Use the intended book and an authorized source mapping. These examples use a fic
 
 ![The review account’s Operator actions omit source pause and resume controls under its captured grants.](../../assets/screenshots/short-guides/accounting-intake-controls-reviewer-actions-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the source’s current intake state
 
@@ -38,7 +38,7 @@ After the authorized mapping operator resumes the source, reload **Finance intak
 
 ![The review account sees the resumed source’s Open intake state and latest history label.](../../assets/screenshots/short-guides/accounting-intake-controls-reviewer-open-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Expand the recorded pause and resume history
 
@@ -46,7 +46,7 @@ Expand **Status history** beside the latest reason. Read **Crew intake status hi
 
 ![Crew intake status history retains the newer Resumed and earlier Paused entries with separate reasons.](../../assets/screenshots/short-guides/accounting-intake-controls-reviewer-history-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Crew intake status history retains the newer Resumed and earlier Paused entries with separate reasons.](../../assets/screenshots/short-guides/accounting-intake-controls-reviewer-history-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native book access card identifies the actual grants used to operate or review source intake.](../../assets/screenshots/short-guides/accounting-intake-controls-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

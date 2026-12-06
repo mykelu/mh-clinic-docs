@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/31-company-booking-policies.md)
 >
-> **Doc ID:** `MHD-DCK-767` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-767` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/booking-policies` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Booking policies is the Company administrator policy entry point.](../../assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the intended brand policy
 
@@ -30,7 +30,7 @@ Open **Booking policies** using your verified Company administrator account. Fin
 
 ![The fictional brand heading identifies the intended policy among company brands.](../../assets/screenshots/short-guides/company-booking-policy-read-brand-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the booking and notice windows
 
@@ -38,7 +38,7 @@ Read the initial defaults: 24 hours minimum lead time, 30 days maximum booking h
 
 ![The unconfigured brand shows its initial 24-hour minimum lead time.](../../assets/screenshots/short-guides/company-booking-policy-read-minimum-lead-hours-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and inspect the saved baseline
 
@@ -46,7 +46,7 @@ Reload and find the same brand. The five defaults remain and **Saved change hist
 
 ![The default policy currency is PHP; reading does not transfer money.](../../assets/screenshots/short-guides/company-booking-policy-read-currency-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The unconfigured default policy has no recorded changes.](../../assets/screenshots/short-guides/company-booking-policy-read-history-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Booking policies is the Company administrator policy entry point.](../../assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

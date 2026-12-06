@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1654` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1654` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/supervision` · **Path:** action
 
@@ -22,7 +22,7 @@ You are a Company administrator with access to the selected clinic catalog or br
 
 ![Open payout preparation](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-open-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open payout preparation
 
@@ -30,7 +30,7 @@ Find the intended prepared packet in the payout preparation workspace for this b
 
 ![Open payout preparation](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-open-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review internal release
 
@@ -38,7 +38,7 @@ Select Review internal release for that packet. Review the item count and total 
 
 ![Review internal release](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-review-release-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm internal release
 
@@ -46,7 +46,7 @@ Select **Confirm internal release** and check the released status. Use the clini
 
 ![Confirm internal release](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-release-payout-confirm-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Internal payout packet released.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-released-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Release an internal payout packet after review: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Release an internal payout packet after review: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Open payout preparation](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-payout-open-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

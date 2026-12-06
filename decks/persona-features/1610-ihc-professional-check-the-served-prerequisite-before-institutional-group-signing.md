@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1610` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1610` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the assigned Institutional counselor for a confirmed no-charge couples a
 
 ![Couples · 2 participants](../../assets/screenshots/short-guides/institutional-couples-chart-two-participant-chart-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the couples chart scope
 
@@ -30,7 +30,7 @@ Open the chart for the exact couples appointment after reviewing the roster care
 
 ![Couples · 2 participants](../../assets/screenshots/short-guides/institutional-couples-chart-two-participant-chart-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the served prerequisite
 
@@ -38,7 +38,7 @@ The chart displayed Attest the consultation as served before signing the group c
 
 ![Attest the consultation as served before signing the group chart.](../../assets/screenshots/short-guides/institutional-couples-chart-session-served-prerequisite-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the recorded outcome
 
@@ -46,7 +46,7 @@ Record the appropriate outcome for the appointment. The fictional checked visit 
 
 ![Dec 2, 2026, 12:18 PM · Booking: confirmed · Current outcome: served](../../assets/screenshots/short-guides/institutional-couples-chart-served-attestation-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Sign group session](../../assets/screenshots/short-guides/institutional-couples-chart-sign-section-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Couples · 2 participants](../../assets/screenshots/short-guides/institutional-couples-chart-two-participant-chart-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

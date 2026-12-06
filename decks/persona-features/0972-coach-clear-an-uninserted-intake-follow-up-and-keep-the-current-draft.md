@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/56-coach-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-972` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-972` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Coach account and use an assigned appointment. Use this only for 
 
 ![Professional intake follow-up heading in an appointment note.](../../assets/screenshots/short-guides/coach-intake-followup-composer-heading-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check why saving is paused
 
@@ -30,7 +30,7 @@ If the save bar says **Follow-up is not inserted**, check the text still in **Pr
 
 ![Save bar asks the Coach to add the pending follow-up to SOAP or clear it before saving.](../../assets/screenshots/short-guides/coach-intake-followup-clear-save-status-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Decide what to keep
 
@@ -38,7 +38,7 @@ If you need to keep it, choose the missing **Information source** and add the wo
 
 ![Add follow-up to SOAP draft is disabled while the information source is absent.](../../assets/screenshots/short-guides/coach-intake-followup-clear-add-disabled-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Clear the pending follow-up
 
@@ -46,7 +46,7 @@ To discard the pending follow-up, select **Clear uninserted follow-up** and read
 
 ![Clear uninserted follow-up action.](../../assets/screenshots/short-guides/coach-intake-followup-clear-action-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Clear confirmation says saved notes and client submissions were unchanged.](../../assets/screenshots/short-guides/coach-intake-followup-clear-result-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Clear an uninserted intake follow-up and keep the current draft: confirm the recorded outcome above before leaving the assigned fictional client and appointment.
+Summary — Clear an uninserted intake follow-up and keep the current draft: confirm the recorded outcome above within the assigned fictional client and appointment.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Professional intake follow-up heading in an appointment note.](../../assets/screenshots/short-guides/coach-intake-followup-composer-heading-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

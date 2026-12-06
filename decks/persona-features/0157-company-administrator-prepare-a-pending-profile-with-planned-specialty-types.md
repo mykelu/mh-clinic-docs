@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-157` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-157` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/professionals` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an authorized company administrator account. **Planned types** are preparati
 
 ![Four planned specialties are selected under Planned professional types, explicitly marked not verified.](../../assets/screenshots/short-guides/specialty-prerequisite-planned-types-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the fictional pending profile
 
@@ -30,7 +30,7 @@ Open **Professional profiles** with company administrator access. Enter a fictio
 
 ![Four planned specialties are selected under Planned professional types, explicitly marked not verified.](../../assets/screenshots/short-guides/specialty-prerequisite-planned-types-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose planned specialties and brand
 
@@ -38,7 +38,7 @@ Under **Planned professional types · not verified**, select only the intended p
 
 ![Planned brands shows the fictional profile’s selected brand before the pending-profile save.](../../assets/screenshots/short-guides/specialty-prerequisite-planned-brands-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the pending state
 
@@ -46,7 +46,7 @@ Select **Save pending profile**. Read the receipt, reload, and inspect the saved
 
 ![The save receipt explicitly states that no clinic permissions, verified qualifications or bookable hours were activated.](../../assets/screenshots/short-guides/specialty-prerequisite-pending-profile-receipt-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The save receipt explicitly states that no clinic permissions, verified qualifications or bookable hours were activated.](../../assets/screenshots/short-guides/specialty-prerequisite-pending-profile-receipt-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare a pending profile with planned specialty types: confirm the recorded outcome above before leaving your assigned company and brand, an authorized professional profile and a current administrator session.
+Summary — Prepare a pending profile with planned specialty types: confirm the recorded outcome above within your assigned company and brand, an authorized professional profile and a current administrator session.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Four planned specialties are selected under Planned professional types, explicitly marked not verified.](../../assets/screenshots/short-guides/specialty-prerequisite-planned-types-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

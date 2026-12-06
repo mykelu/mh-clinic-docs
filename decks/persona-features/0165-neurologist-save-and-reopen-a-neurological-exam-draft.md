@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-165` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-165` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/neurology-chart` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your own assigned confirmed visit and current reviewed specialty capability.
 
 ![Neurological exam names the fictional client and neurology service.](../../assets/screenshots/short-guides/neurology-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the assigned chart context
 
@@ -30,7 +30,7 @@ Open **Neurological exam** from your assigned confirmed visit and check the clie
 
 ![Neurological exam names the fictional client and neurology service.](../../assets/screenshots/short-guides/neurology-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the fictional partial record
 
@@ -38,7 +38,7 @@ This example checks **Language** and enters Synthetic documented language findin
 
 ![Language is selected as a documented topic in the fictional draft.](../../assets/screenshots/short-guides/neurology-draft-language-form-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and verify the retained fields
 
@@ -46,7 +46,7 @@ Select **Save draft** and read **Draft saved.** Reload and verify that **Languag
 
 ![The neurological chart confirms Draft saved. for the fictional partial record.](../../assets/screenshots/short-guides/neurology-draft-draft-receipt-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The neurological chart confirms Draft saved. for the fictional partial record.](../../assets/screenshots/short-guides/neurology-draft-draft-receipt-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save and reopen a neurological exam draft: confirm the recorded outcome above before leaving your current reviewed specialty capability and your assigned confirmed visit.
+Summary — Save and reopen a neurological exam draft: confirm the recorded outcome above within your current reviewed specialty capability and your assigned confirmed visit.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Neurological exam names the fictional client and neurology service.](../../assets/screenshots/short-guides/neurology-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1777` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1777` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked confirmed appointment had no separate current care assignment for th
 
 ![Consultations to attest](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-header-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended consultation record
 
@@ -30,7 +30,7 @@ The checked staff coordinator had already recorded the no-show for the confirmed
 
 ![Consultations to attest](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-header-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the current encounter access message
 
@@ -38,7 +38,7 @@ The checked clinician saw Current encounter access could not be verified. Check 
 
 ![Current encounter access could not be verified. Sign in again or contact the clinic administrator.](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-access-alert-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Back to My schedule
 
@@ -46,7 +46,7 @@ Return to the professional schedule and use your clinic’s handoff for a needed
 
 ![Back to My schedule](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-back-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current encounter access could not be verified. Sign in again or contact the clinic administrator.](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-access-alert-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Consultations to attest](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-lifestyle-medicine-physician-sponsor-professional-header-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

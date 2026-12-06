@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1641` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1641` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/nutrition-summary` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as the adult linked to this clinic account.
 
 ![Welcome to your MindWell.PH account.](../../assets/screenshots/short-guides/adult-portal-and-booking-account-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start in the linked clinic account
 
@@ -30,7 +30,7 @@ Open your linked clinic account and select Nutrition summary.
 
 ![Welcome to your MindWell.PH account.](../../assets/screenshots/short-guides/adult-portal-and-booking-account-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the nutrition summary page
 
@@ -38,7 +38,7 @@ Confirm the heading reads Nutrition summary and read the message for your latest
 
 ![Nutrition summary](../../assets/screenshots/short-guides/adult-portal-and-booking-nutrition-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to your clinic account
 
@@ -46,7 +46,7 @@ Use Back to my clinic account. Ask the clinic if a summary you expected is missi
 
 ![Back to my clinic account](../../assets/screenshots/short-guides/adult-portal-and-booking-nutrition-cue-1-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No nutrition summary has been shared for your latest visit.](../../assets/screenshots/short-guides/adult-portal-and-booking-nutrition-cue-2-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Welcome to your MindWell.PH account.](../../assets/screenshots/short-guides/adult-portal-and-booking-account-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

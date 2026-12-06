@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-103` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-103` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within the accounting book and permissions granted to you. The page and act
 
 ![Current selected posting queue says No journals are ready to post.](../../assets/screenshots/short-guides/accounting-guide-journal-posting-queue-empty-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended posting queue
 
@@ -30,7 +30,7 @@ Open **Chart and journals** for the intended book with Bookkeeper access and cho
 
 ![Current selected posting queue says No journals are ready to post.](../../assets/screenshots/short-guides/accounting-guide-journal-posting-queue-empty-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read its empty-state message
 
@@ -38,7 +38,7 @@ Read **No journals are ready to post.** in the current queue. Check the selected
 
 ![Current selected posting queue says No journals are ready to post.](../../assets/screenshots/short-guides/accounting-guide-journal-posting-queue-empty-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Distinguish eligibility from overall completion
 
@@ -46,7 +46,7 @@ Use the appropriate journal view for other work. Other drafts may still need ind
 
 ![Current selected posting queue says No journals are ready to post.](../../assets/screenshots/short-guides/accounting-guide-journal-posting-queue-empty-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current selected posting queue says No journals are ready to post.](../../assets/screenshots/short-guides/accounting-guide-journal-posting-queue-empty-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Current selected posting queue says No journals are ready to post.](../../assets/screenshots/short-guides/accounting-guide-journal-posting-queue-empty-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

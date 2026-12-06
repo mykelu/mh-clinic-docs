@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/61-lifestyle-medicine-physician-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-1009` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1009` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients` · **Path:** review
 
@@ -22,7 +22,7 @@ The tested account had the Lifestyle medicine specialty only. The fixture had no
 
 ![Client clinical history heading in the assigned client list.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-assigned-clients-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the client list
 
@@ -30,7 +30,7 @@ Open **Clients** to reach **Client clinical history**.
 
 ![Client clinical history heading in the assigned client list.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-assigned-clients-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check for the matching client
 
@@ -38,7 +38,7 @@ Look for the client from the Lifestyle medicine appointment. In the checked exam
 
 ![The checked assigned client list says No assigned client relationships yet.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-history-empty-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the care scope
 
@@ -46,7 +46,7 @@ Check the account, brand and appointment with the clinic team if you expect a cl
 
 ![Client clinical history heading in the assigned client list.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-assigned-clients-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The checked assigned client list says No assigned client relationships yet.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-history-empty-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Client clinical history heading in the assigned client list.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-assigned-clients-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-63` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-63` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/appointments` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your assigned brand and the selected client. The page and action mus
 
 ![Assignment receipt shows the exact training assessment as assigned; staff see assignment status only.](../../assets/screenshots/short-guides/clinic-assessment-coordinator-assigned-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the assessment panel
 
@@ -30,7 +30,7 @@ Open the intended appointment and its assessment panel within your assigned bran
 
 ![Assignment receipt shows the exact training assessment as assigned; staff see assignment status only.](../../assets/screenshots/short-guides/clinic-assessment-coordinator-assigned-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read its current status
 
@@ -38,7 +38,7 @@ Match the assessment title and read its current assignment status. The example p
 
 ![Coordinator panel says reviewed while omitting response content and professional observations.](../../assets/screenshots/short-guides/clinic-assessment-coordinator-reviewed-status-only-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Coordinate with status only
 
@@ -46,7 +46,7 @@ Use the status to coordinate the next permitted workflow. **Professional** obser
 
 ![Coordinator panel says reviewed while omitting response content and professional observations.](../../assets/screenshots/short-guides/clinic-assessment-coordinator-reviewed-status-only-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Coordinator panel says reviewed while omitting response content and professional observations.](../../assets/screenshots/short-guides/clinic-assessment-coordinator-reviewed-status-only-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Assignment receipt shows the exact training assessment as assigned; staff see assignment status only.](../../assets/screenshots/short-guides/clinic-assessment-coordinator-assigned-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

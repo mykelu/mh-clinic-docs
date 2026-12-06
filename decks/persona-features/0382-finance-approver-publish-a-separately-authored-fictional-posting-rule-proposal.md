@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-382` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-382` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ The synthetic account has only a Finance approver grant, without organization ow
 
 ![The native selected-book access panel identifies the isolated Finance approver scope.](../../assets/screenshots/short-guides/accounting-rule-reviewer-access-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Inspect the eligible replacement and enter the review reason
 
@@ -30,7 +30,7 @@ Select the separate eligible replacement proposal in **Ready for my review** and
 
 ![The native reviewer form contains a fictional independent reason before selecting Publish rule.](../../assets/screenshots/short-guides/accounting-rule-reviewer-publish-prepared-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Publish the reviewed proposal explicitly
 
@@ -38,7 +38,7 @@ Select **Publish rule** and read Rule published. The action records the independ
 
 ![The explicit native independent publication returns Rule published.](../../assets/screenshots/short-guides/accounting-rule-reviewer-publish-receipt-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and inspect retained publication evidence
 
@@ -46,7 +46,7 @@ Reload, reopen the same book and select the replacement in **All versions**. Rea
 
 ![After reopening, the native replacement retains Published status, review reason and recorded publication time.](../../assets/screenshots/short-guides/accounting-rule-reviewer-publication-retained-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening, the native replacement retains Published status, review reason and recorded publication time.](../../assets/screenshots/short-guides/accounting-rule-reviewer-publication-retained-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Publish a separately authored fictional posting-rule proposal: confirm the recorded outcome above before leaving the selected fictional Accounting book and illustrated current rule version.
+Summary — Publish a separately authored fictional posting-rule proposal: confirm the recorded outcome above within the selected fictional Accounting book and illustrated current rule version.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access panel identifies the isolated Finance approver scope.](../../assets/screenshots/short-guides/accounting-rule-reviewer-access-2026-11-30.png)
 
-*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver without organization ownership or other book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

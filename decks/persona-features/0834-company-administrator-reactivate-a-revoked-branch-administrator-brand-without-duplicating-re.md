@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/38-company-administrator-branch-access.md)
 >
-> **Doc ID:** `MHD-DCK-834` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-834` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/branch-administrators` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Branch administrator access is the Company administrator directory for reviewed brand-scoped assignments.](../../assets/screenshots/short-guides/company-branch-access-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the revoked Alpha brand
 
@@ -30,7 +30,7 @@ Under **Grant branch administrator access** find Synthetic branch colleague. Sel
 
 ![Alpha is selected for reactivation while Beta remains checked, disabled and already assigned.](../../assets/screenshots/short-guides/company-branch-access-restore-brands-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review and confirm the new grant
 
@@ -38,7 +38,7 @@ Select **Review branch administrator grant**, then **Confirm reviewed branch adm
 
 ![Confirm reviewed branch administrator change submits the reviewed new Alpha grant after revocation.](../../assets/screenshots/short-guides/company-branch-access-restore-confirm-button-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check both brands and retained history
 
@@ -46,7 +46,7 @@ Read the verified-receipt/current-directory notice and check that Alpha and Beta
 
 ![The native notice verifies the command receipt and confirms that the current directory matches its outcome after the new Alpha reactivation.](../../assets/screenshots/short-guides/company-branch-access-restore-notice-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Full-page reload retains Alpha and Beta after the new Alpha reactivation.](../../assets/screenshots/short-guides/company-branch-access-restore-reloaded-brands-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Reactivate a revoked branch-administrator brand without duplicating retained access: confirm the recorded outcome above before leaving your existing Company administrator authority and the known colleague in two preconfigured fictional brands.
+Summary — Reactivate a revoked branch-administrator brand without duplicating retained access: confirm the recorded outcome above within your existing Company administrator authority and the known colleague in two preconfigured fictional brands.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Branch administrator access is the Company administrator directory for reviewed brand-scoped assignments.](../../assets/screenshots/short-guides/company-branch-access-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing explicit branch-administrator brand access in a synthetic directory, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

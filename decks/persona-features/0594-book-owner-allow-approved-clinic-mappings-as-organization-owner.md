@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-594` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-594` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/book` · **Path:** action
 
@@ -22,7 +22,7 @@ Use only the intended fictional training book. These synthetic illustrations beg
 
 ![The original standalone account has Organization owner without an additional book role in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-standalone-access-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the standalone owner and intended book
 
@@ -30,7 +30,7 @@ Open Synthetic Clinic Entry Training directly in Accounting. Check Organization 
 
 ![The original standalone account has Organization owner without an additional book role in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-standalone-access-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the disconnected Clinic access panel
 
@@ -38,7 +38,7 @@ Find **Connected Clinic access**. Read Connected access is off. Members can sign
 
 ![Before the owner opts in, the native panel says connected access is off and offers Allow approved Clinic mappings.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-connection-off-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Enable and read the book’s acceptance state
 
@@ -46,7 +46,7 @@ Choose **Allow approved Clinic mappings**. Confirm This book accepts approved Cl
 
 ![After the explicit owner action, the native panel confirms that this book accepts approved Clinic access mappings.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-connection-enabled-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the explicit owner action, the native panel confirms that this book accepts approved Clinic access mappings.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-connection-enabled-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Allow approved Clinic mappings** as Organization owner: confirm the recorded outcome above before leaving the fictional Synthetic Clinic Entry Training book with Organization owner without an additional book role.
+Summary — **Allow approved Clinic mappings** as Organization owner: confirm the recorded outcome above within the fictional Synthetic Clinic Entry Training book with Organization owner without an additional book role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The original standalone account has Organization owner without an additional book role in the fictional book.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-standalone-access-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

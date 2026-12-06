@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-655` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-655` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/passkeys` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Front desk coordinator has only its existing staff grant and alre
 
 ![Staff passkeys identifies the page for the intended signed-in staff account.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-heading-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the intended staff passkey page
 
@@ -30,7 +30,7 @@ Open **Staff passkeys** for your already signed-in, authenticator-enrolled staff
 
 ![Staff passkeys identifies the page for the intended signed-in staff account.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-heading-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Name and add your training passkey
 
@@ -38,7 +38,7 @@ Enter a recognizable name in **Passkey label** and select **Add a passkey**. Fol
 
 ![Passkey label and Add a passkey are the actual registration controls; the pictured label input is empty.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-form-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the saved passkey after reload
 
@@ -46,7 +46,7 @@ Check **Passkey added. You can use it on the staff sign-in page.** Check **Synth
 
 ![Passkey added. You can use it on the staff sign-in page. confirms the native training registration.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-status-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Passkey added. You can use it on the staff sign-in page. confirms the native training registration.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-status-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add a staff passkey with a virtual training device: confirm the recorded outcome above before leaving your existing Coordinator account for its assigned brand.
+Summary — Add a staff passkey with a virtual training device: confirm the recorded outcome above within your existing Coordinator account for its assigned brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Staff passkeys identifies the page for the intended signed-in staff account.](../../assets/screenshots/short-guides/staff-passkey-lifecycle-coordinator-register-heading-2026-11-30.png)
 
-*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator with only the stated existing staff grant; independently captured virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

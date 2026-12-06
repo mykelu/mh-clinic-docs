@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-650` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-650` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/verify` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Company administrator has already enrolled an authenticator and c
 
 ![Staff passkeys identifies the starting page for an already signed-in staff account.](../../assets/screenshots/short-guides/staff-identity-recheck-company-administrator-entry-heading-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the offered identity recheck
 
@@ -30,7 +30,7 @@ On **Staff passkeys** for your already signed-in, authenticator-enrolled account
 
 ![The native Verify MFA again link opens the separate identity recheck from Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-recheck-company-administrator-entry-link-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the authenticator method and enter your current code
 
@@ -38,7 +38,7 @@ In **Verification method**, select **Authenticator code**. Enter the current pri
 
 ![The native identity-check form offers Authenticator code and Verify and continue; its private input is empty and concealed.](../../assets/screenshots/short-guides/staff-identity-recheck-company-administrator-identity-form-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify and check the return to Staff passkeys
 
@@ -46,7 +46,7 @@ Select **Verify and continue**. Check that **Staff passkeys** opens again with *
 
 ![Staff passkeys opens again after accepted authenticator verification.](../../assets/screenshots/short-guides/staff-identity-recheck-company-administrator-result-heading-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Staff passkeys opens again after accepted authenticator verification.](../../assets/screenshots/short-guides/staff-identity-recheck-company-administrator-result-heading-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recheck your identity with an authenticator and return to **Staff passkeys**: confirm the recorded outcome above before leaving your existing company-wide Company administrator account.
+Summary — Recheck your identity with an authenticator and return to **Staff passkeys**: confirm the recorded outcome above within your existing company-wide Company administrator account.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Staff passkeys identifies the starting page for an already signed-in staff account.](../../assets/screenshots/short-guides/staff-identity-recheck-company-administrator-entry-heading-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator identity recheck, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/50-company-administrator-self-pay-plans.md)
 >
-> **Doc ID:** `MHD-DCK-933` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-933` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/self-pay-plans` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended late-client treatment
 
@@ -30,7 +30,7 @@ On the active bundle’s **Late credit policy** choose **Forfeit late client can
 
 ![Forfeit late client cancellations is selected for a signed policy on exact bundle plan revision 2.](../../assets/screenshots/short-guides/company-self-pay-plans-forfeit-choice-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the matching synthetic account name
 
@@ -38,7 +38,7 @@ Enter Synthetic plan learner as **Approver name**, matching this exercise’s si
 
 ![Synthetic plan learner matches the signed-in fictional account name for this signature exercise.](../../assets/screenshots/short-guides/company-self-pay-plans-forfeit-name-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Type the exact confirmation and save
 
@@ -46,7 +46,7 @@ Enter APPROVE LATE CREDIT POLICY exactly as **Confirmation**, then select **Save
 
 ![APPROVE LATE CREDIT POLICY is entered exactly for the reviewed fictional policy choice.](../../assets/screenshots/short-guides/company-self-pay-plans-forfeit-confirmation-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current policy Forfeit late client cancellations reflects signed policy revision 1 for bundle revision 2.](../../assets/screenshots/short-guides/company-self-pay-plans-forfeit-current-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a signed late-client credit policy for an exact bundle revision: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand’s self-pay catalog.
+Summary — Record a signed late-client credit policy for an exact bundle revision: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand’s self-pay catalog.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

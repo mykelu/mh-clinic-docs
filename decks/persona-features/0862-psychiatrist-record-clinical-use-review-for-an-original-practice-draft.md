@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/42-psychiatrist-assessment-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-862` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-862` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing assigned Psychiatrist account and complete its required sign-i
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact version and enter the practice reference
 
@@ -30,7 +30,7 @@ Find Demo review form v1 and review its exact item text, language, source editio
 
 ![The exact original practice v1 is identified before recording a fictional clinical-use review.](../../assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-version-2026-12-01.png)
 
-*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the required confirmation
 
@@ -38,7 +38,7 @@ Type **APPROVE** after checking this exact version. Typing prepares the entry; s
 
 ![The exact APPROVE words prepare the clinical-use entry; typing alone does not record it.](../../assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-confirmation-2026-12-01.png)
 
-*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Record and check the retained version
 
@@ -46,7 +46,7 @@ Select **Record clinical approval**. Read the clinical review recorded notice, t
 
 ![Record clinical approval directly submits the checked fictional clinical-use entry for this version.](../../assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-submit-2026-12-01.png)
 
-*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native clinical review recorded notice is immediate feedback; the exact retained record is checked independently and after reload.](../../assets/screenshots/short-guides/psychiatrist-assessment-reviews-clinical-notice-2026-12-01.png)
 
-*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record clinical-use review for an original practice draft: confirm the recorded outcome above before leaving your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft.
+Summary — Record clinical-use review for an original practice draft: confirm the recorded outcome above within your existing same-brand professional access and verified Psychiatrist qualification for an independently authored original draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychiatrist-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

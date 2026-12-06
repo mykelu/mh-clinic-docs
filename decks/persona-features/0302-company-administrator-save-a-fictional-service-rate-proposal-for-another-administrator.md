@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-302` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-302` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** action
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a p
 
 ![The native contract selector identifies the fictional contract for both terms workspaces.](../../assets/screenshots/short-guides/clinic-hmo-terms-contract-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the contract and review the intended service values
 
@@ -30,7 +30,7 @@ Select the intended **Payer contract** and open **Contract rate review**. Use **
 
 ![The native service fields contain the fictional flat rate and revenue share before proposing.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-inputs-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Record the proposal reason
 
@@ -38,7 +38,7 @@ Enter **Reason for the terms** so the other administrator can understand the pro
 
 ![The proposal reason is entered separately from the fictional service amounts.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-reason-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the retained draft
 
@@ -46,7 +46,7 @@ Select **Save terms for review**. Read Draft saved for another administrator to 
 
 ![The native receipt says the rate draft was saved for another administrator to review.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-saved-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The saved rate draft retains the fictional values, reason and separate-review requirement.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-author-draft-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a fictional service-rate proposal for another administrator: confirm the recorded outcome above before leaving the selected fictional payer contract and exact proposed terms revision.
+Summary — Save a fictional service-rate proposal for another administrator: confirm the recorded outcome above within the selected fictional payer contract and exact proposed terms revision.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native contract selector identifies the fictional contract for both terms workspaces.](../../assets/screenshots/short-guides/clinic-hmo-terms-contract-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

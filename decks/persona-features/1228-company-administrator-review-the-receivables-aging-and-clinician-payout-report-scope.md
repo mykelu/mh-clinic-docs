@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/06-reporting-and-analytics-guide.md)
 >
-> **Doc ID:** `MHD-DCK-1228` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1228` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/reports/ar-payout-reconciliation` · **Path:** review
 
@@ -22,7 +22,7 @@ Choose the authorized brand. This checked snapshot uses the current position wit
 
 ![R28 AR aging & payout reconciliation](../../assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the report from Clinic operations
 
@@ -30,7 +30,7 @@ Choose **R28 AR aging & payout reconciliation** and check the opened page title.
 
 ![R28 AR aging & payout reconciliation](../../assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the report scope
 
@@ -38,7 +38,7 @@ Read the **Brand** choice and verify which scope the report uses. Choose the aut
 
 ![MindWell.PH](../../assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-brand-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Locate the current report control
 
@@ -46,7 +46,7 @@ Locate **Load report** for the selected brand. The checked view has no month fil
 
 ![Load report](../../assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-load-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![AR Aging (Open HMO Invoice Balances, Minor Units)](../../assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-reloaded-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![R28 AR aging & payout reconciliation](../../assets/screenshots/short-guides/company-admin-report-workflows-retake-r28-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

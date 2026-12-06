@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/35-company-case-management-assignments.md)
 >
-> **Doc ID:** `MHD-DCK-803` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-803` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/case-management` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Case management assignments is the Company administrator entry point for separate operational designations.](../../assets/screenshots/short-guides/company-case-assignments-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the intended eligible staff member
 
@@ -30,7 +30,7 @@ Select the intended Demo case team brand and Synthetic case colleague. Confirm *
 
 ![The selected staff member is Synthetic case colleague; private account identifiers and email are not shown.](../../assets/screenshots/short-guides/company-case-assignments-read-member-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the fictional grant reason
 
@@ -38,7 +38,7 @@ Enter Demo grant under **Assignment reason**. Case-management access concerns op
 
 ![Demo grant is entered as the explicit fictional reason; the selected native action remains visible.](../../assets/screenshots/short-guides/company-case-assignments-grant-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Grant, read the notice and reload the assignment
 
@@ -46,7 +46,7 @@ Select **Grant case management access** and read **Case management access grante
 
 ![The native verified-receipt notice reads Case management access granted.](../../assets/screenshots/short-guides/company-case-assignments-grant-notice-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Full-page reload and explicit brand/member reselection retain Assigned after the grant command.](../../assets/screenshots/short-guides/company-case-assignments-grant-reloaded-status-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Grant operational case-management access to existing brand staff: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member.
+Summary — Grant operational case-management access to existing brand staff: confirm the recorded outcome above within your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Case management assignments is the Company administrator entry point for separate operational designations.](../../assets/screenshots/short-guides/company-case-assignments-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

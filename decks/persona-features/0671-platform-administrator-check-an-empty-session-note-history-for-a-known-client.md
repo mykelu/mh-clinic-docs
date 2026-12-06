@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/13-platform-administrator-clinical-review.md)
 >
-> **Doc ID:** `MHD-DCK-671` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-671` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/platform/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Platform administrator has its existing platform grant, without a
 
 ![Session-note history identifies the reader for the known fictional client with no prepared notes.](../../assets/screenshots/short-guides/platform-note-history-empty-heading-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the known client’s read-only note history
 
@@ -30,7 +30,7 @@ Open **Session-note history** for the known fictional client and check its name,
 
 ![The native client and brand context identifies the intended fictional client with no session notes.](../../assets/screenshots/short-guides/platform-note-history-empty-client-context-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the native no-notes message
 
@@ -38,7 +38,7 @@ Read No session notes are recorded for the named client. Check that no saved not
 
 ![The native no-notes message names the known fictional client; no saved note cards are displayed.](../../assets/screenshots/short-guides/platform-note-history-empty-message-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload notes and check the empty state again
 
@@ -46,7 +46,7 @@ Select **Reload notes** and check **Notes reloaded.** Reload the page and check 
 
 ![The same known-client no-notes message remains after page reload.](../../assets/screenshots/short-guides/platform-note-history-empty-retained-message-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The same known-client no-notes message remains after page reload.](../../assets/screenshots/short-guides/platform-note-history-empty-retained-message-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Session-note history identifies the reader for the known fictional client with no prepared notes.](../../assets/screenshots/short-guides/platform-note-history-empty-heading-2026-11-30.png)
 
-*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional read-only note-history example without an additional clinical role, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

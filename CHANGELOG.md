@@ -2,9 +2,17 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Document Register](DOCUMENT_REGISTER.md)
 >
-> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-06` · **Type:** Reference · **Audience:** Everyone · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 Dates are in Philippine Time (PHT).
+
+## 6 December 2026 — Wave E Part 2 renderer layout, cross-role links, evidence notes & FAQ hierarchy (`F-003`/`F-005`/`F-112`, `F-017`/`F-046`/`F-072`, `EGM-05`/`EGM-09`/`EGM-12`)
+
+Wiki revision `ac1417ec9ad4b155e66896d222c1bc0f084ea031`.
+
+- Upgraded [`photo-selections.json`](decks/persona-features/photo-selections.json) and [`render-library.mjs`](decks/build/render-library.mjs) to frame 800 ultra-wide banner/single-line captures as `wide` (`12.1in` / `290px` max-height) with selectable banner text and `24pt` long-title scaling (`F-003`, `F-112`), preserve `CRM`/`HMO` casing and Slide 6 action summary grammar + caption formatting (`F-005`), add Slide 5/gallery `evidence_note` annotations across 18 sampled download and unlinked-guardian captures (`EGM-05`), and wire Slide 6 / summary continuation links across 15 Bookkeeper ↔ Finance approver and CRM ↔ Accounting handoff decks (`EGM-09`).
+- Grouped all 261 flat Q&As in [`FAQ.md`](FAQ.md) under 9 role/domain sections with a top navigation index (`EGM-12`), updated [`personas/50-company-administrator-self-pay-plans.md`](personas/50-company-administrator-self-pay-plans.md) and [`personas/51-company-administrator-membership-draft-reviews.md`](personas/51-company-administrator-membership-draft-reviews.md) limitation notes, and aligned `F-017`/`F-046`/`F-072` statuses in [`PROCESS_FINDINGS.md`](PROCESS_FINDINGS.md).
+- Native Microsoft PowerPoint visual viewing (`F-001`), native-speaker Filipino/Taglish reviews (`F-020`), and live post-`Gate 35` UI recaptures (`PF-24` / Issue `#17`) remain open.
 
 ## 5 December 2026 — Wave E renderer, formatting, accessibility & canonical link sync (`PF-23`, `EGM-08`/`EGM-10`/`EGM-11`, `F-020`)
 

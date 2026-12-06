@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/66-sponsor-report-viewer.md)
 >
-> **Doc ID:** `MHD-DCK-1937` · **Type:** Explanation · **Audience:** Sponsor report viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1937` · **Type:** Explanation · **Audience:** Sponsor report viewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/partner-portal/[brandSlug]` · **Path:** review
 
@@ -22,7 +22,7 @@ The sponsor account could read the published aggregate for its own approved prog
 
 ![Sponsor utilization report](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-heading-2026-12-02.png)
 
-*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Sponsor utilization report
 
@@ -30,7 +30,7 @@ Confirm the sponsor program and month. Read the published aggregate before downl
 
 ![Sponsor utilization report](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-heading-2026-12-02.png)
 
-*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the privacy status of small groups
 
@@ -38,7 +38,7 @@ Under Department utilization, read Other / Suppressed and the confidentiality no
 
 ![Other / Suppressed < 5 (Protected for confidentiality)](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-small-cell-2026-12-02.png)
 
-*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Download monthly CSV when needed
 
@@ -46,7 +46,7 @@ Keep the privacy status with the exported summary. Apply the same interpretation
 
 ![Download monthly CSV](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-download-2026-12-02.png)
 
-*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Other / Suppressed < 5 (Protected for confidentiality)](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-small-cell-2026-12-02.png)
 
-*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Sponsor utilization report](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-sponsor-viewer-report-heading-2026-12-02.png)
 
-*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsor report viewer, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

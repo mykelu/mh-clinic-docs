@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-623` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-623` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/controls` · **Path:** review
 
@@ -22,7 +22,7 @@ The fictional book has a configured bank account and an already imported, open s
 
 ![The native account has Bookkeeper only, without ownership in the intended fictional book.](../../assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-access-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check Bookkeeper access
 
@@ -30,7 +30,7 @@ In Synthetic Controls Authority Training, check Bookkeeper only in **Your access
 
 ![The native account has Bookkeeper only, without ownership in the intended fictional book.](../../assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-access-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the existing open statement
 
@@ -38,7 +38,7 @@ In **Statement**, select the existing Synthetic authority bank statement for the
 
 ![The native Bookkeeper selects an existing open Synthetic authority bank statement rather than an empty placeholder.](../../assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-selected-statement-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Recognize the timing-review boundary
 
@@ -46,7 +46,7 @@ Read the zero opening and closing balances and No movements on this statement. T
 
 ![The selected open fictional statement has zero opening and closing balances and no movements; no timing decision is made.](../../assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-statement-detail-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The selected open fictional statement has zero opening and closing balances and no movements; no timing decision is made.](../../assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-statement-detail-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native account has Bookkeeper only, without ownership in the intended fictional book.](../../assets/screenshots/short-guides/accounting-controls-authority-bookkeeper-access-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

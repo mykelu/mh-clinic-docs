@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-536` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-536` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access and no ownership. Use the intend
 
 ![The native Payroll cutoff is explicitly 30 November 2026.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-cutoff-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the intended saved combined receipt
 
@@ -30,7 +30,7 @@ In the same fictional book, expand **Correct remittance amount**. Choose SYN-COM
 
 ![The native retained Combined receipt shows posted 100, remitted 90 and difference 10.](../../assets/screenshots/short-guides/accounting-payroll-remittance-combined-record-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the corrected minor-unit amount and reason
 
@@ -38,7 +38,7 @@ Enter **Corrected amount in minor units** 95 and **Correction reason** Synthetic
 
 ![The native correction form selects SYN-COMBINED-01, amount 95 and the synthetic recheck reason.](../../assets/screenshots/short-guides/accounting-payroll-remittance-correction-prepared-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect corrected totals and original history
 
@@ -46,7 +46,7 @@ Select **Correct remittance amount** and read **Record saved.** Reload: posted r
 
 ![The native retained combined receipt preserves posted 100 and displays corrected remitted 95 and difference 5.](../../assets/screenshots/short-guides/accounting-payroll-remittance-correction-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native retained combined receipt preserves posted 100 and displays corrected remitted 95 and difference 5.](../../assets/screenshots/short-guides/accounting-payroll-remittance-correction-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct a recorded remittance amount while retaining history: confirm the recorded outcome above before leaving the selected fictional accounting book with only **Payroll** operator access and no ownership.
+Summary — Correct a recorded remittance amount while retaining history: confirm the recorded outcome above within the selected fictional accounting book with only **Payroll** operator access and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native Payroll cutoff is explicitly 30 November 2026.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-cutoff-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

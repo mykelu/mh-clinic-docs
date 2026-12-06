@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-44` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-44` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/services` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your authorized company and the selected service brand. The page and
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the existing code
 
@@ -30,7 +30,7 @@ Check the existing catalog card and service code before creating another service
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Keep the conflicting draft
 
@@ -38,7 +38,7 @@ If a reviewed create returns the duplicate-code conflict, keep the retained draf
 
 ![Retained conflicting draft using the existing brand and training code, with Review service change available again.](../../assets/screenshots/short-guides/service-conflict-retained-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the conflict and review next steps
 
@@ -46,7 +46,7 @@ Read the message that the brand and code already exist. Check the current catalo
 
 ![Duplicate brand-and-code conflict notice explicitly says the draft is retained and must be checked and reviewed again.](../../assets/screenshots/short-guides/service-conflict-notice-detail-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Duplicate brand-and-code conflict notice explicitly says the draft is retained and must be checked and reviewed again.](../../assets/screenshots/short-guides/service-conflict-notice-detail-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Keep a service draft after duplicate-code conflict: confirm the recorded outcome above before leaving your authorized company and the selected service brand.
+Summary — Keep a service draft after duplicate-code conflict: confirm the recorded outcome above within your authorized company and the selected service brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Saved fictional service card: reviewed name, training code, 60 minutes, PHP 100.00, in-person delivery and Active status.](../../assets/screenshots/short-guides/service-saved-catalog-card-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

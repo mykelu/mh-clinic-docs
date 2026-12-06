@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1552` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1552` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** action
 
@@ -22,7 +22,7 @@ You are the assigned professional for a sponsored visit. The checked visit shows
 
 ![Presenting concern category](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-heading-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find Presenting concern category
 
@@ -30,7 +30,7 @@ Open the assigned sponsored visit and find Presenting concern category.
 
 ![Presenting concern category](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-heading-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the documented broad category
 
@@ -38,7 +38,7 @@ Use the category that matches what was recorded for this client. The screenshot 
 
 ![Presenting concern with Sleep selected](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-selected-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save the category and check the confirmation
 
@@ -46,7 +46,7 @@ Select Save concern category. Check Presenting concern category saved. and verif
 
 ![Save concern category](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-save-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Presenting concern category saved.](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-saved-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a presenting concern category for a sponsored visit: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — Save a presenting concern category for a sponsored visit: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Presenting concern category](../../assets/screenshots/short-guides/sponsor-encounter-role-variation-psychologist-professional-concern-heading-2026-12-02.png)
 
-*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Sponsored encounter workflow, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

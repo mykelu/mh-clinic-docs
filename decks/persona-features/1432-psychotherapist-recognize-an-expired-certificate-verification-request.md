@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1432` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1432` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/verification` · **Path:** review
 
@@ -22,7 +22,7 @@ Open Certificate verification for an issued certificate that has a previous requ
 
 ![Certificate verification](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-heading-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Certificate verification
 
@@ -30,7 +30,7 @@ Open the certificate verification workspace for the issued certificate.
 
 ![Certificate verification](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-heading-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find Previous requests
 
@@ -38,7 +38,7 @@ Find the section that lists recipients, purposes and permission windows.
 
 ![Previous requests](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-list-heading-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read Request expired
 
@@ -46,7 +46,7 @@ Find the recipient and review the status and end of the permission window.
 
 ![Fictional expired certificate recipient · Request expired Fictional expired verification for training Permission window ends Dec 1, 2026, 11:00 AM Manila time](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-request-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Fictional expired certificate recipient · Request expired Fictional expired verification for training Permission window ends Dec 1, 2026, 11:00 AM Manila time](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-request-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Certificate verification](../../assets/screenshots/short-guides/professional-certificate-verification-expiry-focused-issuer-expired-heading-2026-12-02.png)
 
-*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification expiry walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

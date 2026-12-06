@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1659` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1659` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ You have a confirmed appointment and a current care relationship with the client
 
 ![Clinical history](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-history-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find Clinical history
 
@@ -30,7 +30,7 @@ Open **Assigned clients**. Select the client with a current care relationship an
 
 ![Clinical history](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-history-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open Session notes
 
@@ -38,7 +38,7 @@ In Client history sections, select **Session notes**. Check the selected clinic 
 
 ![Session notes](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-history-link-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the saved history
 
@@ -46,7 +46,7 @@ Read any saved notes shown for this client. The checked example had no saved ses
 
 ![No session notes are recorded for Synthetic clinical session client 2225a161.](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-empty-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No session notes are recorded for Synthetic clinical session client 2225a161.](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-empty-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical history](../../assets/screenshots/short-guides/institutional-feedback-and-specialty-records-specialty-notes-save-region-visual-proof-lifestyle-medicine-physician-history-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

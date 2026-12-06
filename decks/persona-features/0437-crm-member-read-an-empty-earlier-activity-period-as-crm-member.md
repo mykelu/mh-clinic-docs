@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-437` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-437` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Read an empty earlier activity period as CRM Member
 
-Use this short guide as crm member.
+Use this short guide as [CRM](../../GLOSSARY.md) member.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Report Training with exact Member access. An Administrator sets up two stages and three fictional leads as prerequisites; a peer account is used successively as Manager, Member and Read-only. One lead belongs to the Administrator and two to the peer. The empty Closed stage has no leads or history. Report dates use Coordinated Universal Time ([UTC](../../GLOSSARY.md)); downloads use comma-separated values ([CSV](../../GLOSSARY.md)). Current totals and currently overdue counts are a present snapshot; the selected activity dates filter stage-entry and move history. These are different measures.
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact current role before filtering
 
@@ -30,7 +30,7 @@ Check Your access · Member in Synthetic [CRM](../../GLOSSARY.md) Report Trainin
 
 ![The native current-role label precedes each report task.](../../assets/screenshots/short-guides/crm-report-member-access-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Run the earlier UTC activity dates
 
@@ -38,7 +38,7 @@ Set both **Activity from ([UTC](../../GLOSSARY.md))** and **Activity through ([U
 
 ![The native report form selects the preceding UTC activity day without changing lead records.](../../assets/screenshots/short-guides/crm-report-member-past-prepared-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Compare empty activity with unchanged current totals
 
@@ -46,7 +46,7 @@ Read zero **Entered** and **Moved on**, a conversion dash and **No activity for 
 
 ![The native earlier-period table has zero period entries while retaining present lead and overdue totals.](../../assets/screenshots/short-guides/crm-report-member-past-table-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native earlier-period table has zero period entries while retaining present lead and overdue totals.](../../assets/screenshots/short-guides/crm-report-member-past-table-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native heading identifies the fictional reporting workspace.](../../assets/screenshots/short-guides/crm-report-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

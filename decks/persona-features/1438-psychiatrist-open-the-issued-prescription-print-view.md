@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1438` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1438` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/print` · **Path:** review
 
@@ -22,7 +22,7 @@ Work in an assigned client’s Clinical history as a qualified psychiatrist. Use
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-issued-print-link-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select Print / Save as PDF
 
@@ -30,7 +30,7 @@ Open the action for the issued prescription in Clinical history.
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-issued-print-link-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the Prescription heading
 
@@ -38,7 +38,7 @@ Confirm the issued document opened for the selected record.
 
 ![Prescription](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-issued-print-heading-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review the issuing facility
 
@@ -46,7 +46,7 @@ Read the issuer details in the printed snapshot before continuing.
 
 ![Synthetic licensed facility](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-issued-facility-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Prescription](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-print-after-review-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-issued-print-link-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

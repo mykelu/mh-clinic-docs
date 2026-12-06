@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1831` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1831` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked professional had current care for both participants, the exact assig
 
 ![Group session addenda](../../assets/screenshots/short-guides/signed-couples-charts-ihc-professional-group-session-addenda-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended participant’s Group session addenda
 
@@ -30,7 +30,7 @@ From the served and signed group session, select the intended participant’s se
 
 ![Group session addenda](../../assets/screenshots/short-guides/signed-couples-charts-ihc-professional-group-session-addenda-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the signed revision
 
@@ -38,7 +38,7 @@ Confirm the intended participant record and exact signed revision before using t
 
 ![Signed revision 1](../../assets/screenshots/short-guides/signed-couples-charts-ihc-professional-signed-addendum-revision-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review the individual addendum
 
@@ -46,7 +46,7 @@ Use the addendum in that participant’s chart. Return to the shared group chart
 
 ![Synthetic first participant addendum.](../../assets/screenshots/short-guides/signed-couples-charts-ihc-professional-first-addendum-only-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Synthetic first participant addendum.](../../assets/screenshots/short-guides/signed-couples-charts-ihc-professional-first-addendum-only-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Group session addenda](../../assets/screenshots/short-guides/signed-couples-charts-ihc-professional-group-session-addenda-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

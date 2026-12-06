@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-534` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-534` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has both Finance approver and **Payroll** operator grants and no owne
 
 ![The native access card identifies both Finance approver and Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-reviewer-access-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check both required grants and existing agency evidence
 
@@ -30,7 +30,7 @@ Check both Finance approver and **Payroll** operator in **Your access to this bo
 
 ![The native access card identifies both Finance approver and Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-reviewer-access-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the exact account, dates, currency and agency
 
@@ -38,7 +38,7 @@ Expand **Reconcile recorded agency receipts**. Choose SYN220, both dates 30 Nove
 
 ![The native Agency field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.](../../assets/screenshots/short-guides/accounting-payroll-remittance-closeup-reviewer-reconcile-prepared-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; separate focused fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; separate focused fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read receipt totals without creating another receipt
 
@@ -46,7 +46,7 @@ Select **Reconcile recorded agency receipts**. Read Allocated deductions 40, Rec
 
 ![The native saved-receipt reconciliation shows allocated 40, recorded 35, one receipt, zero unallocated and difference 5.](../../assets/screenshots/short-guides/accounting-payroll-remittance-reviewer-reconcile-result-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native saved-receipt reconciliation shows allocated 40, recorded 35, one receipt, zero unallocated and difference 5.](../../assets/screenshots/short-guides/accounting-payroll-remittance-reviewer-reconcile-result-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Reconcile saved agency receipts with explicit combined reviewer grants: confirm the recorded outcome above before leaving the selected fictional accounting book with both Finance approver and **Payroll** operator grants and no ownership.
+Summary — Reconcile saved agency receipts with explicit combined reviewer grants: confirm the recorded outcome above within the selected fictional accounting book with both Finance approver and **Payroll** operator grants and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies both Finance approver and Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-reviewer-access-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

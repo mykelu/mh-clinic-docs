@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-247` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-247` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional rows in the intended configured book. Comma-separated values ([CSV
 
 ![The native access card identifies the actual grants used for the opening-import or independent-review example.](../../assets/screenshots/short-guides/accounting-opening-import-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the malformed fictional file
 
@@ -30,7 +30,7 @@ In **Check opening import**, keep the intended **Batch reference** and clear pas
 
 ![The fictional malformed file is selected with pasted rows cleared.](../../assets/screenshots/short-guides/accounting-opening-import-bad-csv-form-2026-11-30.png)
 
-*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the exact header message
 
@@ -38,7 +38,7 @@ Select **Check opening import**. Read Use the seven column headers in the [CSV](
 
 ![The native check requires the seven CSV-template header names exactly once.](../../assets/screenshots/short-guides/accounting-opening-import-bad-csv-message-2026-11-30.png)
 
-*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Replace the file and rerun the check
 
@@ -46,7 +46,7 @@ Replace the file with synthetic-opening.csv using journalRef, lineRef, accountCo
 
 ![The corrected fictional CSV is selected for a new check.](../../assets/screenshots/short-guides/accounting-opening-import-corrected-csv-form-2026-11-30.png)
 
-*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The corrected file passes the two-row check without saving a journal.](../../assets/screenshots/short-guides/accounting-opening-import-corrected-csv-result-2026-11-30.png)
 
-*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct an opening-file header error and check again: confirm the recorded outcome above before leaving the selected import book, exact batch reference and original source rows.
+Summary — Correct an opening-file header error and check again: confirm the recorded outcome above within the selected import book, exact batch reference and original source rows.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies the actual grants used for the opening-import or independent-review example.](../../assets/screenshots/short-guides/accounting-opening-import-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper grant plus organization ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

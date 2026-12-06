@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1493` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1493` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/training` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as Company administrator in the regular Clinic installation.
 
 ![Company setup](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-company-setup-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start with your administration workspace
 
@@ -30,7 +30,7 @@ Confirm you are using your Company administrator account.
 
 ![Company setup](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-company-setup-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the Sandbox training page
 
@@ -38,7 +38,7 @@ In the checked Clinic installation, Sandbox training showed This page isn’t av
 
 ![This page isn’t available](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-training-unavailable-or-redirect-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the approved training entry
 
@@ -46,7 +46,7 @@ Open the workspace’s approved Sandbox training link if it is provided. Ask you
 
 ![This page isn’t available](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-training-unavailable-or-redirect-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-training-unavailable-or-redirect-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Company setup](../../assets/screenshots/short-guides/company-administrator-native-setup-navigation-company-setup-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

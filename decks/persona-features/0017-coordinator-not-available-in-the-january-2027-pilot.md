@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-17` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-17` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/ai-coordinator` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your assigned brand and the selected client. The page and action mus
 
 ![Coordinator workspace displaying the January 2027 pilot notice: native telehealth and the AI care coordinator are unavailable.](../../assets/screenshots/short-guides/ai-coordinator-pilot-notice-2026-11-29.png)
 
-*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the right workspace
 
@@ -30,7 +30,7 @@ Open Not available in the January 2027 pilot from the entry available to your ac
 
 ![Coordinator workspace displaying the January 2027 pilot notice: native telehealth and the AI care coordinator are unavailable.](../../assets/screenshots/short-guides/ai-coordinator-pilot-notice-2026-11-29.png)
 
-*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the required details
 
@@ -38,7 +38,7 @@ Read the availability notice before entering any information.
 
 ![Coordinator workspace displaying the January 2027 pilot notice: native telehealth and the AI care coordinator are unavailable.](../../assets/screenshots/short-guides/ai-coordinator-pilot-notice-2026-11-29.png)
 
-*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Choose the supported next step
 
@@ -46,7 +46,7 @@ If unavailable or marked as a preview, return to the supported workspace or cont
 
 ![Coordinator workspace displaying the January 2027 pilot notice: native telehealth and the AI care coordinator are unavailable.](../../assets/screenshots/short-guides/ai-coordinator-pilot-notice-2026-11-29.png)
 
-*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Coordinator workspace displaying the January 2027 pilot notice: native telehealth and the AI care coordinator are unavailable.](../../assets/screenshots/short-guides/ai-coordinator-pilot-notice-2026-11-29.png)
 
-*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Coordinator workspace displaying the January 2027 pilot notice: native telehealth and the AI care coordinator are unavailable.](../../assets/screenshots/short-guides/ai-coordinator-pilot-notice-2026-11-29.png)
 
-*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

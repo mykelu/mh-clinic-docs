@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/61-lifestyle-medicine-physician-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-1008` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1008` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/schedule` · **Path:** review
 
@@ -22,7 +22,7 @@ The account had a reviewed Lifestyle medicine credential, one matching specialty
 
 ![My schedule heading for the synthetic Lifestyle medicine physician.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-schedule-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open My schedule
 
@@ -30,7 +30,7 @@ Open **My schedule** as the assigned Lifestyle medicine physician.
 
 ![My schedule heading for the synthetic Lifestyle medicine physician.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-schedule-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the assigned visit
 
@@ -38,7 +38,7 @@ Find the confirmed Lifestyle medicine visit and match its service and appointmen
 
 ![Synthetic Lifestyle medicine session listed in the assigned appointment schedule.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-schedule-assigned-service-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the available actions
 
@@ -46,7 +46,7 @@ Check the visit for a **Session notes** link. If your clinic expects intake foll
 
 ![Synthetic Lifestyle medicine session listed in the assigned appointment schedule.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-schedule-assigned-service-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Synthetic Lifestyle medicine session listed in the assigned appointment schedule.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-schedule-assigned-service-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule heading for the synthetic Lifestyle medicine physician.](../../assets/screenshots/short-guides/lifestyle-medicine-physician-intake-followup-schedule-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

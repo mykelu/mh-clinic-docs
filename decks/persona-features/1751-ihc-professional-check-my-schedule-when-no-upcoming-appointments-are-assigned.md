@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1751` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1751` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/schedule` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked institutional counselor had one active professional assignment in th
 
 ![My schedule](../../assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-schedule-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open My schedule
 
@@ -30,7 +30,7 @@ Use the verified professional account for your assigned scope.
 
 ![My schedule](../../assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-schedule-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find Appointments
 
@@ -38,7 +38,7 @@ The checked schedule without a future assignment shows **No upcoming appointment
 
 ![Appointments](../../assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-appointments-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find assigned clients and session history
 
@@ -46,7 +46,7 @@ Use the separate history link if your task is to review assigned clients or earl
 
 ![View assigned clients and session history →](../../assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-assigned-client-history-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No upcoming appointments are assigned to you.](../../assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-empty-confirmed-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule](../../assets/screenshots/short-guides/governance-and-professional-schedules-ihc-professional-schedule-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

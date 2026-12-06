@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/06-reporting-and-analytics-guide.md)
 >
-> **Doc ID:** `MHD-DCK-1260` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1260` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-workplan/rtw` · **Path:** review
 
@@ -22,7 +22,7 @@ Use Company administrator access to an eligible institutional brand. Open Instit
 
 ![R21 workplace accommodation & RTW summary](../../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the report
 
@@ -30,7 +30,7 @@ Choose **R21 workplace accommodation & RTW summary** from Institutional workplan
 
 ![R21 workplace accommodation & RTW summary](../../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the authorized brand
 
@@ -38,7 +38,7 @@ Set the Brand selector to the institutional scope you intend to review.
 
 ![Synthetic institutional reporting brand](../../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-brand-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the reporting period
 
@@ -46,7 +46,7 @@ Choose a completed Manila year.
 
 ![Completed Manila year](../../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-period-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Report context: Synthetic institutional reporting brand · 2025](../../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-context-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![R21 workplace accommodation & RTW summary](../../assets/screenshots/short-guides/company-admin-institutional-reports-results-r21-menu-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

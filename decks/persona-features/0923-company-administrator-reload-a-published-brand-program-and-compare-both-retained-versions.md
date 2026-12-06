@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/49-company-administrator-brand-programs.md)
 >
-> **Doc ID:** `MHD-DCK-923` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-923` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-programs` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Reload and check the current version
 
@@ -30,7 +30,7 @@ Use browser Reload and accept its native leave-page confirmation. Check the inte
 
 ![After full browser reload the fictional company and brand card identify Current version 2.](../../assets/screenshots/short-guides/company-brand-programs-retained-version-two-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the editor reflects current values
 
@@ -38,7 +38,7 @@ Check **Direct / self-pay** and expiry 72 are loaded from the current configurat
 
 ![Full browser reload clears the local Reason for change while keeping published version 2.](../../assets/screenshots/short-guides/company-brand-programs-retained-cleared-reason-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open the two-entry history
 
@@ -46,7 +46,7 @@ Open **Version history (2)**. Read the newer **Direct / self-pay** version-2 ent
 
 ![The expanded history retains the newer Direct / self-pay version 2 with 72 hours and its fictional reason.](../../assets/screenshots/short-guides/company-brand-programs-retained-history-newer-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The expanded history retains the original Hybrid care version 1 with 48 hours and its original fictional reason, unchanged by version 2.](../../assets/screenshots/short-guides/company-brand-programs-retained-history-original-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

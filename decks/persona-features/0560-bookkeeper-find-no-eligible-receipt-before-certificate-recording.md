@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-560` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-560` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has Bookkeeper only; no ownership or statutory reviewer designation. 
 
 ![The separate nonowner Bookkeeper has only Bookkeeper access.](../../assets/screenshots/short-guides/accounting-tax-review-bookkeeper-access-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Inspect the required receipt selector
 
@@ -30,7 +30,7 @@ Expand **Record received withholding certificate**. **Posted customer receipt** 
 
 ![The native Bookkeeper receipt selector has no eligible posted customer receipt.](../../assets/screenshots/short-guides/accounting-tax-review-receipt-no-choices-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Search an exact fictional receivable reference
 
@@ -38,7 +38,7 @@ In the separate receipt search, enter **Receivable reference** SYN-RECEIPT-MISSI
 
 ![The native separate receipt search uses fictional receivable reference SYN-RECEIPT-MISSING.](../../assets/screenshots/short-guides/accounting-tax-review-receipt-lookup-reference-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the missing result and disabled recording control
 
@@ -46,7 +46,7 @@ Read No matching receipts on this page. The recording control stays disabled; no
 
 ![The native separate receipt search finds no matching receipt and creates no certificate.](../../assets/screenshots/short-guides/accounting-tax-review-receipt-not-found-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native separate receipt search finds no matching receipt and creates no certificate.](../../assets/screenshots/short-guides/accounting-tax-review-receipt-not-found-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Find no eligible receipt before certificate recording: confirm the recorded outcome above before leaving the selected fictional accounting book with Bookkeeper only; no ownership or statutory reviewer designation.
+Summary — Find no eligible receipt before certificate recording: confirm the recorded outcome above within the selected fictional accounting book with Bookkeeper only; no ownership or statutory reviewer designation.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The separate nonowner Bookkeeper has only Bookkeeper access.](../../assets/screenshots/short-guides/accounting-tax-review-bookkeeper-access-2026-11-30.png)
 
-*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only; no ownership or statutory reviewer designation; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

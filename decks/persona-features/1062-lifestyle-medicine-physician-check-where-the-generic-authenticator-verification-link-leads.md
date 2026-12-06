@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1062` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1062` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/verify` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic Lifestyle medicine physician signed in with a password and had on
 
 ![My schedule heading after opening the generic authenticator verification route.](../../assets/screenshots/short-guides/staff-identity-lifestyle-medicine-physician-verify-workspace-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from the signed-in workspace
 
@@ -30,7 +30,7 @@ Keep your existing session in the same browser. Start from **My schedule**.
 
 ![My schedule heading after opening the generic authenticator verification route.](../../assets/screenshots/short-guides/staff-identity-lifestyle-medicine-physician-verify-workspace-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Follow the generic verification link
 
@@ -38,7 +38,7 @@ If you were given a generic staff verification link, open it in the same browser
 
 ![My schedule heading after opening the generic authenticator verification route.](../../assets/screenshots/short-guides/staff-identity-lifestyle-medicine-physician-verify-workspace-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check whether a code prompt appears
 
@@ -46,7 +46,7 @@ Check the destination for a prompt. This account returned to **My schedule**, an
 
 ![My schedule heading after opening the generic authenticator verification route.](../../assets/screenshots/short-guides/staff-identity-lifestyle-medicine-physician-verify-workspace-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![My schedule heading after opening the generic authenticator verification route.](../../assets/screenshots/short-guides/staff-identity-lifestyle-medicine-physician-verify-workspace-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule heading after opening the generic authenticator verification route.](../../assets/screenshots/short-guides/staff-identity-lifestyle-medicine-physician-verify-workspace-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

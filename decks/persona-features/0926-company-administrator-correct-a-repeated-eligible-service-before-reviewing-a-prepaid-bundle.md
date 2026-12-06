@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/50-company-administrator-self-pay-plans.md)
 >
-> **Doc ID:** `MHD-DCK-926` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-926` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/self-pay-plans` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the duplicate-service validation
 
@@ -30,7 +30,7 @@ On the prepared bundle choose Demo consultation twice, with two credits on the f
 
 ![Choose each service only once is the native validation message; no save request is sent.](../../assets/screenshots/short-guides/company-self-pay-plans-duplicate-message-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Remove the repeated service row
 
@@ -38,7 +38,7 @@ Select **Remove service 2** to remove the repeated row from the unsent draft.
 
 ![Remove service 2 removes the local duplicate row without deleting any saved plan or credit.](../../assets/screenshots/short-guides/company-self-pay-plans-remove-control-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the corrected one-row draft
 
@@ -46,7 +46,7 @@ Check the remaining Demo consultation row still has two credits and the fictiona
 
 ![The original two-credit quantity remains after removing the second row.](../../assets/screenshots/short-guides/company-self-pay-plans-remove-credits-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review plan is available for a fresh review of the corrected draft.](../../assets/screenshots/short-guides/company-self-pay-plans-remove-review-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct a repeated eligible service before reviewing a prepaid bundle: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand’s self-pay catalog.
+Summary — Correct a repeated eligible service before reviewing a prepaid bundle: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand’s self-pay catalog.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Self-pay plans identifies the Company administrator’s native catalog workspace.](../../assets/screenshots/short-guides/company-self-pay-plans-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

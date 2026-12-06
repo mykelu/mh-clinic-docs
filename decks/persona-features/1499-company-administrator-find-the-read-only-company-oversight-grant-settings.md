@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1499` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1499` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-oversight` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in as Company administrator for the workspace you manage.
 
 ![Company oversight access](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-company-oversight-note-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Locate Company oversight access
 
@@ -30,7 +30,7 @@ Find Company oversight access in the administrator navigation.
 
 ![Company oversight access](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-company-oversight-note-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open Company oversight access
 
@@ -38,7 +38,7 @@ Check the Company oversight access heading. The page covers read-only cross-bran
 
 ![Company oversight access](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-heading-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Grant company oversight access
 
@@ -46,7 +46,7 @@ Review who should have access and which brands they should see before preparing 
 
 ![Grant company oversight access](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-oversight-entry-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Grant company oversight access](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-oversight-entry-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Company oversight access](../../assets/screenshots/short-guides/company-administrator-native-reference-navigation-oversight-company-oversight-note-2026-12-02.png)
 
-*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator setup walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

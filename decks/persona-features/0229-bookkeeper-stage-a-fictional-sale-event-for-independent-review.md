@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-229` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-229` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. A **Finance intake** receipt is a st
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the reviewed source mapping
 
@@ -30,7 +30,7 @@ In **Finance intake**, expand **Stage a finance event** and choose the fictional
 
 ![After reload, Source mappings retains the fictional company, brand, branch and Open intake state.](../../assets/screenshots/short-guides/accounting-finance-intake-mapping-readback-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the fictional event details
 
@@ -38,7 +38,7 @@ Enter SYNTHETIC-BRANCH-RECEIPT in **Event source ID**, sale in **Event type**, t
 
 ![The first fictional sale event has its source identifier, mapping, date, PHP currency and 100 minor units with PHP 1.00 preview.](../../assets/screenshots/short-guides/accounting-finance-intake-stage-form-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and reopen the pending receipt
 
@@ -46,7 +46,7 @@ Select **Stage a finance event** and read **Record saved.** Reload and locate th
 
 ![The native first-event staging action confirms Record saved.](../../assets/screenshots/short-guides/accounting-finance-intake-stage-receipt-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The first staged source event remains Pending after reload with its fictional mapping and amount.](../../assets/screenshots/short-guides/accounting-finance-intake-stage-readback-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Stage a fictional sale event for independent review: confirm the recorded outcome above before leaving the selected book, current grants and exact source event.
+Summary — Stage a fictional sale event for independent review: confirm the recorded outcome above within the selected book, current grants and exact source event.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

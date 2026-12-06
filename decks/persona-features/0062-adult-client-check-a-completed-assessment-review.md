@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-62` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-62` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your own linked client record and chosen brand. The page and action 
 
 ![The exact training form is Submitted for professional review with a timestamp.](../../assets/screenshots/short-guides/clinic-assessment-client-submitted-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the correct task
 
@@ -30,7 +30,7 @@ Open your own linked portal and find the intended **Assessment** task by its tit
 
 ![The exact training form is Submitted for professional review with a timestamp.](../../assets/screenshots/short-guides/clinic-assessment-client-submitted-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Compare status labels
 
@@ -38,7 +38,7 @@ Read its current status. **Submitted for professional review** means it is await
 
 ![Client task now says Reviewed by your professional for the same invented form.](../../assets/screenshots/short-guides/clinic-assessment-client-reviewed-status-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Follow up with your care team
 
@@ -46,7 +46,7 @@ Follow up with your care team for interpretation or next steps. A task status is
 
 ![Client task now says Reviewed by your professional for the same invented form.](../../assets/screenshots/short-guides/clinic-assessment-client-reviewed-status-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Client task now says Reviewed by your professional for the same invented form.](../../assets/screenshots/short-guides/clinic-assessment-client-reviewed-status-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The exact training form is Submitted for professional review with a timestamp.](../../assets/screenshots/short-guides/clinic-assessment-client-submitted-2026-11-29.png)
 
-*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

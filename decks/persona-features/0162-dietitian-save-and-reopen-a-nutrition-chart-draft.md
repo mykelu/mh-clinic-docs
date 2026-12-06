@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-162` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-162` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/nutrition-chart` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your own assigned confirmed nutrition visit and current reviewed dietitian c
 
 ![Nutrition chart identifies the fictional client and nutrition service before record entry.](../../assets/screenshots/short-guides/nutrition-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the assigned chart context
 
@@ -30,7 +30,7 @@ Open **Nutrition chart** from your assigned confirmed nutrition visit. Confirm t
 
 ![Nutrition chart identifies the fictional client and nutrition service before record entry.](../../assets/screenshots/short-guides/nutrition-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter fictional draft details
 
@@ -38,7 +38,7 @@ Enter fictional **Dietary recall**, **Weight (kg)**, **Height (cm)** and **Probl
 
 ![Dietary recall contains the fictional draft wording before saving.](../../assets/screenshots/short-guides/nutrition-draft-recall-form-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and verify after reload
 
@@ -46,7 +46,7 @@ Select **Save draft** and read **Draft saved.** Reload the chart and inspect the
 
 ![The native save confirms Draft saved. for this unsigned nutrition chart. This brief confirmation is captured in a separate fictional replay of the same draft-save task.](../../assets/screenshots/short-guides/nutrition-draft-draft-receipt-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit in a separate fictional replay capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit in a separate fictional replay capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native save confirms Draft saved. for this unsigned nutrition chart. This brief confirmation is captured in a separate fictional replay of the same draft-save task.](../../assets/screenshots/short-guides/nutrition-draft-draft-receipt-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit in a separate fictional replay capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit in a separate fictional replay capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save and reopen a nutrition chart draft: confirm the recorded outcome above before leaving your current reviewed dietitian capability and your assigned confirmed nutrition visit.
+Summary — Save and reopen a nutrition chart draft: confirm the recorded outcome above within your current reviewed dietitian capability and your assigned confirmed nutrition visit.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Nutrition chart identifies the fictional client and nutrition service before record entry.](../../assets/screenshots/short-guides/nutrition-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

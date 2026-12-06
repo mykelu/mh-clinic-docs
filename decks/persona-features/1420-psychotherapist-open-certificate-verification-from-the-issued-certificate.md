@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1420` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1420` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/verification` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an issued certificate for your assigned client. Signing actions require rece
 
 ![Synthetic supervised certificate for exact browser visit](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issued-certificate-heading-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the issued certificate
 
@@ -30,7 +30,7 @@ Open the authorized certificate print view for your client.
 
 ![Synthetic supervised certificate for exact browser visit](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issued-certificate-heading-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Certificate verification
 
@@ -38,7 +38,7 @@ Use Certificate verification to open the issuer workspace.
 
 ![Certificate verification](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issued-certificate-link-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review Previous requests
 
@@ -46,7 +46,7 @@ Check Previous requests for the certificate’s current permission state.
 
 ![No requests for this certificate.](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-request-empty-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Certificate verification](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-verification-heading-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Synthetic supervised certificate for exact browser visit](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-issued-certificate-heading-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

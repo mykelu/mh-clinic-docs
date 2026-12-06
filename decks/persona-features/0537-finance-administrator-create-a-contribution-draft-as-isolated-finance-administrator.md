@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-537` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-537` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only Finance administrator access, without ownership. Use the int
 
 ![The native book card identifies only Finance administrator with no ownership.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-administrator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact administrator grant and empty draft list
 
@@ -30,7 +30,7 @@ Check only Finance administrator in **Your access to this book**, with no owners
 
 ![The native book card identifies only Finance administrator with no ownership.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-administrator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the fictional edition, source and dates
 
@@ -38,7 +38,7 @@ Expand **Add statutory draft**. Choose SSS, edition Synthetic contribution train
 
 ![The native edition field contains Synthetic contribution training edition.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-draft-edition-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the draft’s missing-schedule readiness
 
@@ -46,7 +46,7 @@ Select **Add statutory draft** and read **Record saved.** Reload the same book. 
 
 ![The retained native draft still requires Attach the contribution schedule. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-draft-needs-schedule-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The retained native draft still requires Attach the contribution schedule. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-draft-needs-schedule-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Create a contribution draft as isolated Finance administrator: confirm the recorded outcome above before leaving the selected fictional accounting book with only Finance administrator access, without ownership.
+Summary — Create a contribution draft as isolated Finance administrator: confirm the recorded outcome above within the selected fictional accounting book with only Finance administrator access, without ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native book card identifies only Finance administrator with no ownership.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-administrator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

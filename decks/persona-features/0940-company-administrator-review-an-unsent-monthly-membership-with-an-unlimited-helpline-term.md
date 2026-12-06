@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/51-company-administrator-membership-draft-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-940` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-940` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/self-pay-plans` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Unlimited 24/7 access is selected only as a fictional unsent catalog term, not actual service availability.](../../assets/screenshots/short-guides/company-membership-details-unlimited-helpline-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the unlimited monthly draft term
 
@@ -30,7 +30,7 @@ Prepare code demo-monthly-unlimited, name Demo monthly unlimited, fictional pric
 
 ![Unlimited 24/7 access is selected only as a fictional unsent catalog term, not actual service availability.](../../assets/screenshots/short-guides/company-membership-details-unlimited-helpline-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Include the fictional learning term
 
@@ -38,7 +38,7 @@ Check **Include learning hub access** and enter reason Demo membership draft. Th
 
 ![The fictional unlimited monthly draft includes the learning term, without granting access.](../../assets/screenshots/short-guides/company-membership-details-unlimited-learning-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Inspect the separate review without saving
 
@@ -46,7 +46,7 @@ Select **Review plan** and read **Unlimited 24/7 access** in the full review. Le
 
 ![The complete unsent unlimited monthly review includes the fictional price, discount, check-ins, unlimited helpline term, learning inclusion and reason.](../../assets/screenshots/short-guides/company-membership-details-unlimited-full-review-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Unlimited 24/7 access is visible in the unsent review; no issuer approval, token or dispatch is demonstrated.](../../assets/screenshots/short-guides/company-membership-details-unlimited-review-helpline-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review an unsent monthly membership with an unlimited helpline term: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand’s unsent membership draft.
+Summary — Review an unsent monthly membership with an unlimited helpline term: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand’s unsent membership draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Unlimited 24/7 access is selected only as a fictional unsent catalog term, not actual service availability.](../../assets/screenshots/short-guides/company-membership-details-unlimited-helpline-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

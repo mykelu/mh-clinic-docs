@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1927` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1927` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/connected-workspaces` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked administrator selected a synthetic active Clinic coordinator assignm
 
 ![Connected workspace access](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Connected workspace access
 
@@ -30,7 +30,7 @@ Choose the authorized company and brand. Open Add a mapping for the intended sta
 
 ![Connected workspace access](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the staff assignment and select Review mapping
 
@@ -38,7 +38,7 @@ Choose the exact active Clinic assignment. Select the approved Accounting role a
 
 ![Review mapping](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-review-action-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read Confirm Clinic mapping
 
@@ -46,7 +46,7 @@ Compare the selected assignment, destination and member. **Save mapping** is the
 
 ![Confirm Clinic mapping](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-confirmation-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Save mapping](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-separate-save-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Connected workspace access](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-mapping-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

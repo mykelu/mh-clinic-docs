@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1424` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1424` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/certificate-verifications` · **Path:** action
 
@@ -22,7 +22,7 @@ Use Certificate sharing in your own linked client portal. Read the intended reci
 
 ![Permission recorded](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-permission-saved-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the existing permission
 
@@ -30,7 +30,7 @@ Find the certificate record with Permission recorded.
 
 ![Permission recorded](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-permission-saved-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Withdraw permission
 
@@ -38,7 +38,7 @@ Use Withdraw permission for the request whose permission you want to end.
 
 ![Withdraw permission](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-withdraw-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the portal confirmation
 
@@ -46,7 +46,7 @@ Review the updated Permission declined message.
 
 ![Permission declined](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-withdraw-saved-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Permission declined](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-withdraw-saved-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Withdraw certificate verification permission in your client portal: confirm the recorded outcome above before leaving your own linked client record and chosen brand.
+Summary — Withdraw certificate verification permission in your client portal: confirm the recorded outcome above within your own linked client record and chosen brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Permission recorded](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-permission-saved-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

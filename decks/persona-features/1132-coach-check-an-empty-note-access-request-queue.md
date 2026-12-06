@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1132` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1132` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/note-access` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the signed-in professional workspace. This synthetic account has no pending 
 
 ![Note access requests appears in the professional navigation.](../../assets/screenshots/short-guides/professional-note-access-empty-guides-coach-note-access-navigation-2026-12-02.png)
 
-*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Note access requests
 
@@ -30,7 +30,7 @@ In the professional workspace menu, choose **Note access requests**.
 
 ![Note access requests appears in the professional navigation.](../../assets/screenshots/short-guides/professional-note-access-empty-guides-coach-note-access-navigation-2026-12-02.png)
 
-*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the reviewer and expiry rules
 
@@ -38,7 +38,7 @@ Read the scope text. The note author or a designated clinical approver can decid
 
 ![The page explains permitted reviewers, read-only access, and expiry.](../../assets/screenshots/short-guides/professional-note-access-empty-guides-coach-read-only-expiring-scope-2026-12-02.png)
 
-*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check for pending requests
 
@@ -46,7 +46,7 @@ Check the queue for requests available to your account. If it is empty, reload o
 
 ![No pending requests are available in the tested account’s scope.](../../assets/screenshots/short-guides/professional-note-access-empty-guides-coach-no-pending-requests-2026-12-02.png)
 
-*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reload preserves the No pending requests message.](../../assets/screenshots/short-guides/professional-note-access-empty-guides-coach-empty-queue-reloaded-2026-12-02.png)
 
-*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Note access requests appears in the professional navigation.](../../assets/screenshots/short-guides/professional-note-access-empty-guides-coach-note-access-navigation-2026-12-02.png)
 
-*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach in an empty synthetic note access queue, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

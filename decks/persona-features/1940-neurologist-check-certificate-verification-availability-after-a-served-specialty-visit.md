@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1940` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1940` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/verification` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked account held only its own verified specialty after the assigned visi
 
 ![served](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-assigned-served-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the exact visit is served
 
@@ -30,7 +30,7 @@ Use the verified specialty account and review the completion of the assigned vis
 
 ![served](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-assigned-served-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the certificate handoff from that visit
 
@@ -38,7 +38,7 @@ Open the intended appointment’s Session notes path if directed there. The chec
 
 ![This page isn’t available](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-notes-unavailable-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use Go to home page and the approved handoff
 
@@ -46,7 +46,7 @@ Return to the workspace. Ask the clinic to confirm whether the intended issuer c
 
 ![Go to home page](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-return-home-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-notes-unavailable-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![served](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-neurologist-assigned-served-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

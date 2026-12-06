@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-243` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-243` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the intended book and an authorized source mapping. These examples use a fic
 
 ![The native book access card identifies the actual grants used to operate or review source intake.](../../assets/screenshots/short-guides/accounting-intake-controls-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the paused source
 
@@ -30,7 +30,7 @@ Use the intended book and an authorized source mapping. These examples use a fic
 
 ![After reload, the same source is Paused with its saved audit reason.](../../assets/screenshots/short-guides/accounting-intake-controls-paused-readback-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the changed preparation controls
 
@@ -38,7 +38,7 @@ Inspect **Operator actions** and expand **Stage a finance event**. Its **Source*
 
 ![Operator actions offers separate pause and resume forms when different mappings have different intake states.](../../assets/screenshots/short-guides/accounting-intake-controls-paused-actions-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the earlier receipt remains available
 
@@ -46,7 +46,7 @@ Locate SYNTHETIC-PAUSE-RECEIPT in the recent receipts. Its prior **Pending** sta
 
 ![The earlier fictional source receipt remains Pending while its mapping is paused.](../../assets/screenshots/short-guides/accounting-intake-controls-paused-existing-receipt-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The earlier fictional source receipt remains Pending while its mapping is paused.](../../assets/screenshots/short-guides/accounting-intake-controls-paused-existing-receipt-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native book access card identifies the actual grants used to operate or review source intake.](../../assets/screenshots/short-guides/accounting-intake-controls-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

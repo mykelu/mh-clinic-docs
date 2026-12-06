@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-616` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-616` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/controls` · **Path:** review
 
@@ -22,7 +22,7 @@ This is an exact Finance approver-only standalone account without ownership. The
 
 ![The native standalone reader has Finance approver only and no ownership in the intended fictional book.](../../assets/screenshots/short-guides/accounting-controls-entry-finance-approver-access-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact book role and open Reconciliation and close
 
@@ -30,7 +30,7 @@ In Synthetic Controls Entry Training, check Finance approver only in **Your acce
 
 ![The native standalone reader has Finance approver only and no ownership in the intended fictional book.](../../assets/screenshots/short-guides/accounting-controls-entry-finance-approver-access-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the empty bank-statement section
 
@@ -38,7 +38,7 @@ Read No bank statements have been imported. The **Statement** list contains only
 
 ![The native Finance approver view has no imported bank statements or configured bank accounts.](../../assets/screenshots/short-guides/accounting-controls-entry-finance-approver-empty-bank-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Recognize the unconfigured accounting-period state
 
@@ -46,7 +46,7 @@ In **Period close**, the **Accounting period** list contains only **Choose a per
 
 ![The native Finance approver view asks for a configured accounting period. No period is selected and no close or export action is shown.](../../assets/screenshots/short-guides/accounting-controls-entry-finance-approver-empty-period-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native Finance approver view asks for a configured accounting period. No period is selected and no close or export action is shown.](../../assets/screenshots/short-guides/accounting-controls-entry-finance-approver-empty-period-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native standalone reader has Finance approver only and no ownership in the intended fictional book.](../../assets/screenshots/short-guides/accounting-controls-entry-finance-approver-access-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1608` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1608` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Coach assigned to a fictional couples appointment.
 
 ![Enter an addendum for each participant who attended. Each addendum appears only in that participant’s chart.](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-individual-addendum-rule-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the attendance and individual addenda
 
@@ -30,7 +30,7 @@ After the visit is recorded as served, review the group narrative and the attend
 
 ![Enter an addendum for each participant who attended. Each addendum appears only in that participant’s chart.](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-individual-addendum-rule-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the signature fields
 
@@ -38,7 +38,7 @@ Review the name, typed confirmation and **Sign group chart** action before submi
 
 ![Your full account name, typed confirmation and Sign group chart](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-signature-controls-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the signing refusal
 
@@ -46,7 +46,7 @@ The checked session lacked the required identity verification. The signing form 
 
 ![Check current care access, attendance, each attended participant’s addendum and your signature.](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-signing-result-needs-review-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![My schedule](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-generic-mfa-entry-returns-to-schedule-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Enter an addendum for each participant who attended. Each addendum appears only in that participant’s chart.](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-individual-addendum-rule-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

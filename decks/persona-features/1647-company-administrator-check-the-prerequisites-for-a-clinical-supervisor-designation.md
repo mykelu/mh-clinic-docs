@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1647` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1647` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/supervision` · **Path:** review
 
@@ -22,7 +22,7 @@ You are a Company administrator with access to the selected clinic catalog or br
 
 ![Clinical supervision setup](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Clinical supervision setup
 
@@ -30,7 +30,7 @@ Open **Clinical supervision setup** for the clinic company. Check the intended b
 
 ![Clinical supervision setup](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the designation prerequisites
 
@@ -38,7 +38,7 @@ Identify the verified psychologist and prepare the supervision competence refere
 
 ![Designate a verified psychologist with a supervision-competence reference, then assign named professionals and a reviewed agreement. Qualification or an administrator title alone does not grant supervision access.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-designation-guidance-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Supervisor designation
 
@@ -46,7 +46,7 @@ Use the **Supervisor designation** section to configure the appropriate person a
 
 ![Supervisor designation](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-designation-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No supervisor is configured automatically. A saved membership can be pending MFA enrollment; current verified MFA and qualification are checked on every protected read. Configuration changes require authors to create newly reviewed requests; old note shares never revive automatically.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-access-guidance-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical supervision setup](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-supervision-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

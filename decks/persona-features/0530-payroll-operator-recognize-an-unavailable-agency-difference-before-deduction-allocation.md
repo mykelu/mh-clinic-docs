@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-530` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-530` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access and no ownership. Use the intend
 
 ![The native Payroll cutoff is explicitly 30 November 2026.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-cutoff-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the linked deduction run without allocations
 
@@ -30,7 +30,7 @@ The fictional run is linked with 100 posted deduction minor units in SYN220. Its
 
 ![The native linked run retains gross 1250, deductions 100 and net 1150 minor units.](../../assets/screenshots/short-guides/accounting-payroll-remittance-linked-deduction-run-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the agency comparison inputs
 
@@ -38,7 +38,7 @@ Expand **Compare agency remittance**. Choose SYN220, both dates 30 November 2026
 
 ![The native Remitted total in minor units field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.](../../assets/screenshots/short-guides/accounting-payroll-remittance-closeup-agency-unallocated-prepared-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; separate focused fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; separate focused fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read unallocated deductions and the unavailable difference
 
@@ -46,7 +46,7 @@ Select **Compare agency remittance**. Check Unallocated deductions 100 and Diffe
 
 ![The native agency comparison reports 100 unallocated minor units and Difference Unavailable.](../../assets/screenshots/short-guides/accounting-payroll-remittance-agency-unallocated-result-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native agency comparison reports 100 unallocated minor units and Difference Unavailable.](../../assets/screenshots/short-guides/accounting-payroll-remittance-agency-unallocated-result-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recognize an unavailable agency difference before deduction allocation: confirm the recorded outcome above before leaving the selected fictional accounting book with only **Payroll** operator access and no ownership.
+Summary — Recognize an unavailable agency difference before deduction allocation: confirm the recorded outcome above within the selected fictional accounting book with only **Payroll** operator access and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native Payroll cutoff is explicitly 30 November 2026.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-cutoff-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

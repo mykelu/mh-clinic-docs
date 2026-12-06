@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-67` · **Type:** Explanation · **Audience:** CRM read-only member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-67` · **Type:** Explanation · **Audience:** CRM read-only member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Use standalone CRM sign-in
 
-Use this short guide as crm read-only member.
+Use this short guide as CRM read-only member.
 
 Work within the CRM workspace shared for reading. The page and action must already be available to your account.
 
 ![Harbor Consulting shows Your access and the current Read-only role heading.](../../assets/screenshots/short-guides/crm-guide-read_only-workspace-2026-11-29.png)
 
-*Synthetic CRM read-only member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM read-only member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the native CRM form
 
@@ -46,7 +46,7 @@ After sign-in, use **Your workspaces** to open an assigned workspace. Check its 
 
 ![Harbor Consulting shows Your access and the current Read-only role heading.](../../assets/screenshots/short-guides/crm-guide-read_only-workspace-2026-11-29.png)
 
-*Synthetic CRM read-only member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM read-only member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Harbor Consulting shows Your access and the current Read-only role heading.](../../assets/screenshots/short-guides/crm-guide-read_only-workspace-2026-11-29.png)
 
-*Synthetic CRM read-only member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM read-only member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Harbor Consulting shows Your access and the current Read-only role heading.](../../assets/screenshots/short-guides/crm-guide-read_only-workspace-2026-11-29.png)
 
-*Synthetic CRM read-only member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM read-only member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

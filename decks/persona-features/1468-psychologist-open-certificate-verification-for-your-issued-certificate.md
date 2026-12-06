@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1468` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1468` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/verification` · **Path:** review
 
@@ -22,7 +22,7 @@ You signed and issued the consultation certificate for this client.
 
 ![Synthetic consultation certificate for training](../../assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-printed-certificate-2026-12-02.png)
 
-*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open your issued certificate
 
@@ -30,7 +30,7 @@ Start at the issued certificate’s print view.
 
 ![Synthetic consultation certificate for training](../../assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-printed-certificate-2026-12-02.png)
 
-*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Certificate verification
 
@@ -38,7 +38,7 @@ Open the Certificate verification link displayed for the issuer.
 
 ![Certificate verification link on the issued certificate](../../assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-verification-entry-2026-12-02.png)
 
-*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find the Certificate verification heading
 
@@ -46,7 +46,7 @@ Check the workspace before preparing a request for client permission.
 
 ![Certificate verification](../../assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-verification-heading-2026-12-02.png)
 
-*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Certificate verification](../../assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-verification-heading-2026-12-02.png)
 
-*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Synthetic consultation certificate for training](../../assets/screenshots/short-guides/professional-certificate-verification-independent-issuers-psychologist-printed-certificate-2026-12-02.png)
 
-*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic consultation certificate issuance, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1346` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1346` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an authorized assigned client. In the synthetic example, the same client rec
 
 ![Synthetic follow-up learner 2](../../assets/screenshots/short-guides/professional-history-follow-up-participation-psychotherapist-menu-2026-12-02.png)
 
-*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Assigned clients
 
@@ -38,7 +38,7 @@ Select the assigned client’s name.
 
 ![Synthetic follow-up learner 2](../../assets/screenshots/short-guides/professional-history-follow-up-participation-psychotherapist-menu-2026-12-02.png)
 
-*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the Disclosure and follow-up link
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Synthetic follow-up learner 2](../../assets/screenshots/short-guides/professional-history-follow-up-participation-psychotherapist-menu-2026-12-02.png)
 
-*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

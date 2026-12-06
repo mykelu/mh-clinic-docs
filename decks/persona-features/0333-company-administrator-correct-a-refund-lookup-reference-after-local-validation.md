@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-333` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-333` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/integration-status` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic lookup account has administrator, coordinator and professional st
 
 ![The native lookup exposes Brand as a separate scope choice.](../../assets/screenshots/short-guides/clinic-integration-status-brand-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the refund source type and inspect the entered prefix
 
@@ -30,7 +30,7 @@ Select Refund reconciliation event for the intended brand. The example first con
 
 ![The refund lookup initially contains an incompatible fictional collection-reference prefix.](../../assets/screenshots/short-guides/clinic-integration-status-refund-invalid-input-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the validation message before changing the source
 
@@ -38,7 +38,7 @@ Select **Check current status** and read the instruction to enter a numeric ID o
 
 ![The native refund validation requests a numeric ID or manual-refund: reference.](../../assets/screenshots/short-guides/clinic-integration-status-refund-invalid-error-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Enter the correct refund reference and check again
 
@@ -46,7 +46,7 @@ Replace the value with the intended fictional manual-refund: reference and selec
 
 ![The corrected native refund input uses the intended fictional manual-refund: reference.](../../assets/screenshots/short-guides/clinic-integration-status-refund-corrected-input-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The exact fictional Refund reconciliation event native result reads Reconciled with its explanatory text.](../../assets/screenshots/short-guides/clinic-integration-status-refund-reconciled-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native lookup exposes Brand as a separate scope choice.](../../assets/screenshots/short-guides/clinic-integration-status-brand-2026-11-30.png)
 
-*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator with coordinator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

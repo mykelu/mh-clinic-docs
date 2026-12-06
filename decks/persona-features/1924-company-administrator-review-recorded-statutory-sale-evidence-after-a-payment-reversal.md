@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1924` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1924` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/statutory-sales` · **Path:** review
 
@@ -22,7 +22,7 @@ This walkthrough begins after a separately recorded payment reversal.
 
 ![Statutory sale recorded](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-recorded-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the exact statutory sale evidence
 
@@ -30,7 +30,7 @@ Check the originally issued invoice and current settlement history.
 
 ![Statutory sale recorded](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-recorded-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the reversal review notice
 
@@ -38,7 +38,7 @@ If **Payment reversal requires finance review** is displayed, follow the clinic�
 
 ![Payment reversal requires finance review](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-reversal-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the invoice in the statutory register
 
@@ -46,7 +46,7 @@ Select the intended branch and invoice date. Check the matching invoice’s **Ne
 
 ![Needs review](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-register-review-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Needs review](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-register-review-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Statutory sale recorded](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-sale-recorded-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

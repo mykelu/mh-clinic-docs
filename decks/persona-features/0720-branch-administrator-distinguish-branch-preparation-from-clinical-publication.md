@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/22-branch-formulary-preparation.md)
 >
-> **Doc ID:** `MHD-DCK-720` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-720` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/formulary` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![The branch-only account is in Prepare formulary entries; it is not in the clinical review workspace.](../../assets/screenshots/short-guides/branch-formulary-preparation-boundary-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check that the branch workspace is Prepare formulary entries
 
@@ -30,7 +30,7 @@ Check the assigned **Brand catalog** and **Prepare formulary entries** heading. 
 
 ![The selected fictional item still says Awaiting review in the branch preparation page.](../../assets/screenshots/short-guides/branch-formulary-preparation-boundary-selection-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Recognize Save for review as the offered branch action
 
@@ -38,7 +38,7 @@ The offered action is **Save for review**. This branch preparation page has no *
 
 ![Save for review is the offered branch preparation action; it is not a publication control.](../../assets/screenshots/short-guides/branch-formulary-preparation-boundary-save-button-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check that the entry still awaits review
 
@@ -46,7 +46,7 @@ Reload and reselect the same **Awaiting review** entry. Check the retained unche
 
 ![After reload and reselection the same fictional item still awaits clinical review.](../../assets/screenshots/short-guides/branch-formulary-preparation-boundary-retained-selection-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The retained unchecked future-availability setting does not establish publication or a published retirement.](../../assets/screenshots/short-guides/branch-formulary-preparation-boundary-retained-availability-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The branch-only account is in Prepare formulary entries; it is not in the clinical review workspace.](../../assets/screenshots/short-guides/branch-formulary-preparation-boundary-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

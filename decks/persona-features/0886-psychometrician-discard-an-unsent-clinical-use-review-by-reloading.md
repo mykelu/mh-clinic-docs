@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/45-psychometrician-assessment-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-886` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-886` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your existing assigned Psychometrician account and complete its required sig
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter a fictional reference
 
@@ -30,7 +30,7 @@ On Demo review form v1 find **Clinical-use review**. Enter Unsent reference in *
 
 ![Unsent reference is fictional text entered into the clinical-use form without recording.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-reference-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the exact confirmation without submitting
 
@@ -38,7 +38,7 @@ Enter **APPROVE** in **Type APPROVE after reviewing this exact version**. Keep t
 
 ![APPROVE is typed in the clinical-use confirmation field but remains unsent on this path.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-confirmation-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the cleared fields
 
@@ -46,7 +46,7 @@ Use your browser’s Reload. Check the same version and the blank clinical refer
 
 ![The clinical-use evidence reference is blank after standard browser Reload discards the unsent entry.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-cleared-reference-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The clinical-use confirmation is also blank after reloading the unsent fields.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-unsent-cleared-confirmation-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Reviews and drafts identifies the professional page; this batch covers original draft reviews rather than patient-response review or release.](../../assets/screenshots/short-guides/psychometrician-assessment-reviews-read-heading-2026-12-01.png)
 
-*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician reviewing independently authored original nonclinical practice drafts, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1683` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1683` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/headache-instruments` · **Path:** review
 
@@ -22,7 +22,7 @@ Your neurologist access and brand assignment are current.
 
 ![Review headache score capture](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the review from the neurological chart
 
@@ -30,7 +30,7 @@ In the assigned visit’s neurological chart, find Externally scored headache me
 
 ![Review headache score capture](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the brand and instrument
 
@@ -38,7 +38,7 @@ Choose the brand and instrument for the intended scope. Check the reviewed editi
 
 ![Review the exact instrument edition, source, and recording rights before signing.](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-clinical-guidance-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Continue with the authorized clinical decision
 
@@ -46,7 +46,7 @@ Reviewers sign the brand’s publication or retirement. Ask the administrator to
 
 ![Publish score capture](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-publish-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review the exact instrument edition, source, and recording rights before signing.](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-clinical-guidance-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Review headache score capture](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

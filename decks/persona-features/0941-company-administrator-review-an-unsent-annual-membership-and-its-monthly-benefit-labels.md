@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/51-company-administrator-membership-draft-reviews.md)
 >
-> **Doc ID:** `MHD-DCK-941` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-941` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/self-pay-plans` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Annual is selected in Billing cadence for the separate unsent membership example.](../../assets/screenshots/short-guides/company-membership-details-annual-cadence-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the annual cadence
 
@@ -30,7 +30,7 @@ Prepare code demo-annual-membership, name Demo annual membership and fictional p
 
 ![Annual is selected in Billing cadence for the separate unsent membership example.](../../assets/screenshots/short-guides/company-membership-details-annual-cadence-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the fictional benefit terms
 
@@ -38,7 +38,7 @@ Set discount 12.5% and two monthly check-ins, choose **No helpline access** and 
 
 ![Learning access remains unchecked in the unsent annual example.](../../assets/screenshots/short-guides/company-membership-details-annual-learning-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the annual summary before any save
 
@@ -46,7 +46,7 @@ Select **Review plan**. Read annual · 12.5% discount · 2 monthly check-ins in 
 
 ![The complete annual unsent review shows annual cadence, a 12.5-percent discount, two monthly check-ins, no helpline, excluded learning and a fictional reason.](../../assets/screenshots/short-guides/company-membership-details-annual-full-review-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native summary distinguishes annual cadence from the two monthly check-in label.](../../assets/screenshots/short-guides/company-membership-details-annual-review-terms-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review an unsent annual membership and its monthly benefit labels: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand’s unsent membership draft.
+Summary — Review an unsent annual membership and its monthly benefit labels: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand’s unsent membership draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Annual is selected in Billing cadence for the separate unsent membership example.](../../assets/screenshots/short-guides/company-membership-details-annual-cadence-2026-12-01.png)
 
-*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a separate unsent membership exercise, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-539` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-539` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only Finance approver access, without ownership or a current stat
 
 ![The native initial book card identifies only Finance approver, before owner designation and without ownership.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-reviewer-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the separate Finance approver grant
 
@@ -30,7 +30,7 @@ Check only Finance approver in **Your access to this book**, with no ownership. 
 
 ![The native initial book card identifies only Finance approver, before owner designation and without ownership.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-reviewer-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the other author’s draft and enter review evidence
 
@@ -38,7 +38,7 @@ Expand **Approve configuration**, select the intended SSS edition and enter Synt
 
 ![The native review evidence is explicitly Synthetic independent configuration review.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-reason-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save the configuration review and inspect remaining readiness
 
@@ -46,7 +46,7 @@ Select **Approve configuration** and read **Record saved.** Reload and check Nee
 
 ![The retained native configuration still needs current accountant signoff before any owner designation has been recorded. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-needs-signoff-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The retained native configuration still needs current accountant signoff before any owner designation has been recorded. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-configuration-needs-signoff-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review another actor’s contribution configuration as Finance approver: confirm the recorded outcome above before leaving the selected fictional accounting book with only Finance approver access, without ownership or a current statutory reviewer designation.
+Summary — Review another actor’s contribution configuration as Finance approver: confirm the recorded outcome above within the selected fictional accounting book with only Finance approver access, without ownership or a current statutory reviewer designation.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native initial book card identifies only Finance approver, before owner designation and without ownership.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-reviewer-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

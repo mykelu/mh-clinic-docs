@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1871` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1871` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/work-email/confirm` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked adult had an exact linked clinic account for the eligible synthetic 
 
 ![Confirm your work email](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-email-confirm-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Reopen Confirm your work email
 
@@ -30,7 +30,7 @@ Use the correct clinic account and work-email confirmation for the sponsor progr
 
 ![Confirm your work email](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-email-confirm-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the recorded verification
 
@@ -38,7 +38,7 @@ Look for **Your work email is verified.**
 
 ![Your work email is verified.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-work-email-verified-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the benefit availability message
 
@@ -46,7 +46,7 @@ If no eligible sponsored benefit is open for the proof, use the program’s appr
 
 ![No eligible sponsored benefit is open for this proof.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-no-eligible-benefit-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No eligible sponsored benefit is open for this proof.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-no-eligible-benefit-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Confirm your work email](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-email-confirm-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

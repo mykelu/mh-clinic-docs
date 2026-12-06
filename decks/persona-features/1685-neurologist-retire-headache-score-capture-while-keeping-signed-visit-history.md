@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1685` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1685` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/headache-instruments` · **Path:** action
 
@@ -22,7 +22,7 @@ The instrument was published for this brand and the checked visit already had a 
 
 ![Review headache score capture](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the published instrument for the correct brand
 
@@ -30,7 +30,7 @@ Select Review brand instrument releases in the neurological chart. In **Review h
 
 ![Review headache score capture](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the retirement reason and sign
 
@@ -38,7 +38,7 @@ Enter the reason, the full name on your Crew account and the retirement phrase d
 
 ![Retire score capture](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-retire-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify the change in the clinical workspace
 
@@ -46,7 +46,7 @@ Check **Score capture retired.** Reopen the assigned visit and review the signed
 
 ![Score capture retired.](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-clinical-retired-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Headache score history](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-retained-history-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Retire headache score capture while keeping signed visit history: confirm the recorded outcome above before leaving your assigned consultation and verified specialty.
+Summary — Retire headache score capture while keeping signed visit history: confirm the recorded outcome above within your assigned consultation and verified specialty.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Review headache score capture](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-headache-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

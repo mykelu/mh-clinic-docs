@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-16` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-16` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** review
 
@@ -16,7 +16,7 @@
 
 ## Slide 1: Choose a staff sign-in method
 
-Use this short guide as hmo scheduler.
+Use this short guide as HMO scheduler.
 
 Work within your assigned payer contract and referral. The page and action must already be available to your account.
 

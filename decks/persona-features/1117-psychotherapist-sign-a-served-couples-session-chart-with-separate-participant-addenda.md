@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1117` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1117` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** action
 
@@ -22,7 +22,7 @@ The synthetic couples visit is recorded as served, with access to both participa
 
 ![The group signing section is available after service is recorded.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-sign-group-session-section-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the served outcome and open signing
 
@@ -30,7 +30,7 @@ Check the served outcome. Reopen **Group session chart** and locate **Sign group
 
 ![The group signing section is available after service is recorded.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-sign-group-session-section-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Complete the narrative, attendance and addenda
 
@@ -38,7 +38,7 @@ Enter the **Shared group narrative**. Set each participant’s **Attendance**. A
 
 ![The first synthetic participant is marked attended with one addendum.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-first-participant-attendance-addendum-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm and sign the chart
 
@@ -46,7 +46,7 @@ Enter your own account name and type **SIGN GROUP SESSION** as shown. Select **S
 
 ![The final section displays the account-name field, the confirmation phrase and the signing button.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-signature-controls-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Signed group narrative confirms revision 1.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-signed-group-narrative-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Sign a served couples session chart with separate participant addenda: confirm the recorded outcome above before leaving your assigned client and verified psychotherapy capabilities.
+Summary — Sign a served couples session chart with separate participant addenda: confirm the recorded outcome above within your assigned client and verified psychotherapy capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The group signing section is available after service is recorded.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-sign-group-session-section-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

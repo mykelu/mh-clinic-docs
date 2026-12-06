@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1568` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1568` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/appointments/[appointmentId]/prepare` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in to your linked adult client portal for an institutional appoin
 
 ![Duty station Do not share Headquarters Field office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-duty-station-default-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the Duty station field
 
@@ -30,7 +30,7 @@ Open Duty station. The checked starting choice was Do not share.
 
 ![Duty station Do not share Headquarters Field office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-duty-station-default-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the Headquarters choice
 
@@ -38,7 +38,7 @@ Selecting Headquarters leaves the field office type out of the form.
 
 ![Duty station Do not share Headquarters Field office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-headquarters-choice-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the Field office choice
 
@@ -46,7 +46,7 @@ Selecting Field office adds Field office type. In the example, the client select
 
 ![Duty station Do not share Headquarters Field office Field office type Not specified Resident mission Country office Representative office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-field-office-choice-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Duty station Do not share Headquarters Field office Field office type Not specified Resident mission Country office Representative office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-field-office-choice-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Duty station Do not share Headquarters Field office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-duty-station-default-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-538` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-538` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only Finance administrator access, without ownership. Use the int
 
 ![The native attachment form selects the administrator’s own SSS training edition.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-draft-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the administrator’s own contribution draft
 
@@ -30,7 +30,7 @@ In **Attach contribution schedule**, select SSS · Synthetic contribution traini
 
 ![The native attachment form selects the administrator’s own SSS training edition.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-draft-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the explicitly fictional schedule JSON
 
@@ -38,7 +38,7 @@ Enter the supplied JSON rate schedule with floorMinor 10000, capMinor 50000, emp
 
 ![The native Schedule JSON contains the fictional rate schedule, floor 10000, cap 50000 and 250 basis points for each side.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-json-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the retained rate settings
 
@@ -46,7 +46,7 @@ Select **Attach contribution schedule** and read **Record saved.** Reload, expan
 
 ![The native saved Employer rate (basis points) row retains 250 in a separately verified wider replay. Individual native scrolling keeps the complete label and value visible. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-retained-rate-employer-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native saved Employer rate (basis points) row retains 250 in a separately verified wider replay. Individual native scrolling keeps the complete label and value visible. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-retained-rate-employer-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Attach a fictional rate schedule before independent review: confirm the recorded outcome above before leaving the selected fictional accounting book with only Finance administrator access, without ownership.
+Summary — Attach a fictional rate schedule before independent review: confirm the recorded outcome above within the selected fictional accounting book with only Finance administrator access, without ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native attachment form selects the administrator’s own SSS training edition.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-schedule-draft-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance administrator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

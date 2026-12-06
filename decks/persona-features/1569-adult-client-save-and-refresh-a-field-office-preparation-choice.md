@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1569` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1569` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/appointments/[appointmentId]/prepare` · **Path:** action
 
@@ -22,7 +22,7 @@ You are signed in to your linked adult client portal for an institutional appoin
 
 ![Duty station Do not share Headquarters Field office Field office type Not specified Resident mission Country office Representative office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-field-office-choice-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review Field office type
 
@@ -30,7 +30,7 @@ If you chose Field office, check your selection under Field office type before s
 
 ![Duty station Do not share Headquarters Field office Field office type Not specified Resident mission Country office Representative office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-field-office-choice-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Save preparation
 
@@ -38,7 +38,7 @@ Select Save preparation for the current visit.
 
 ![Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-save-preparation-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the preparation confirmation
 
@@ -46,7 +46,7 @@ Read Preparation saved. and reopen or refresh the page to check the retained cho
 
 ![Preparation saved.](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-saved-preparation-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Duty station Do not share Headquarters Field office Field office type Not specified Resident mission Country office Representative office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-retained-field-office-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save and refresh a field office preparation choice: confirm the recorded outcome above before leaving your own linked client record and chosen brand.
+Summary — Save and refresh a field office preparation choice: confirm the recorded outcome above within your own linked client record and chosen brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Duty station Do not share Headquarters Field office Field office type Not specified Resident mission Country office Representative office Save preparation](../../assets/screenshots/short-guides/client-preparation-and-guardian-boundary-field-office-choice-2026-12-02.png)
 
-*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Client preparation or verified guardian portal, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

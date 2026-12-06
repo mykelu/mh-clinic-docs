@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1482` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1482` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ You tried to sign an unsigned appointment certificate without an enrolled MFA fa
 
 ![Complete MFA enrollment before signing.](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-signing-refused-2026-12-02.png)
 
-*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the signing message
 
@@ -30,7 +30,7 @@ Confirm the review shows Complete MFA enrollment before signing.
 
 ![Complete MFA enrollment before signing.](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-signing-refused-2026-12-02.png)
 
-*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Complete signing MFA
 
@@ -38,7 +38,7 @@ Open the in-context link beside the signing message.
 
 ![Complete signing MFA](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-complete-signing-mfa-2026-12-02.png)
 
-*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the destination
 
@@ -46,7 +46,7 @@ The checked account returned to My schedule. Ask your support team for the MFA r
 
 ![My schedule](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-signing-handoff-destination-2026-12-02.png)
 
-*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![My schedule](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-signing-handoff-destination-2026-12-02.png)
 
-*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Complete MFA enrollment before signing.](../../assets/screenshots/short-guides/professional-certificate-counselor-coach-signing-handoff-counselor-signing-refused-2026-12-02.png)
 
-*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate signing MFA handoff, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-174` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-174` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/acupuncture-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the authorized brand and the workspace available to your account. All protoc
 
 ![The assigned chart shows the exact fictional published protocol revision and reference evidence.](../../assets/screenshots/short-guides/acupuncture-protocol-published-chart-reference-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the assigned chart’s reference choices
 
@@ -30,7 +30,7 @@ Open Acupuncture chart for your own assigned confirmed visit. Start with an alre
 
 ![The assigned chart shows the exact fictional published protocol revision and reference evidence.](../../assets/screenshots/short-guides/acupuncture-protocol-published-chart-reference-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the exact published revision
 
@@ -38,7 +38,7 @@ Under **Published protocol**, choose the shown Synthetic governed routine revisi
 
 ![The assigned chart shows the exact fictional published protocol revision and reference evidence.](../../assets/screenshots/short-guides/acupuncture-protocol-published-chart-reference-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check that reference selection leaves clinical fields separate
 
@@ -46,7 +46,7 @@ In this example, selecting the reference leaves **Needles inserted** blank and *
 
 ![Selecting the published reference leaves Needles inserted blank.](../../assets/screenshots/short-guides/acupuncture-protocol-reference-empty-count-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Selecting the published reference leaves Needles inserted blank.](../../assets/screenshots/short-guides/acupuncture-protocol-reference-empty-count-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The assigned chart shows the exact fictional published protocol revision and reference evidence.](../../assets/screenshots/short-guides/acupuncture-protocol-published-chart-reference-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

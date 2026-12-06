@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-167` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-167` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/acupuncture-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your own assigned confirmed visit and current reviewed specialty capability.
 
 ![The assigned acupuncture visit offers its dedicated Acupuncture chart link.](../../assets/screenshots/short-guides/acupuncture-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the assigned acupuncture visit
 
@@ -30,7 +30,7 @@ Open your Professional schedule with the current reviewed medical acupuncturist 
 
 ![The assigned acupuncture visit offers its dedicated Acupuncture chart link.](../../assets/screenshots/short-guides/acupuncture-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm the client and procedure context
 
@@ -38,7 +38,7 @@ Confirm the fictional client and procedure service in **Acupuncture chart**. Thi
 
 ![Acupuncture chart names the fictional client and procedure service.](../../assets/screenshots/short-guides/acupuncture-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the dedicated procedure chart
 
@@ -46,7 +46,7 @@ Use the dedicated **Acupuncture chart** for the shown visit. Its generic Session
 
 ![The generic notes page for this acupuncture visit is unavailable; use the dedicated chart.](../../assets/screenshots/short-guides/acupuncture-draft-generic-notes-unavailable-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The generic notes page for this acupuncture visit is unavailable; use the dedicated chart.](../../assets/screenshots/short-guides/acupuncture-draft-generic-notes-unavailable-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The assigned acupuncture visit offers its dedicated Acupuncture chart link.](../../assets/screenshots/short-guides/acupuncture-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/22-branch-formulary-preparation.md)
 >
-> **Doc ID:** `MHD-DCK-719` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-719` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/branch-administration/formulary` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Branch administrator account with verified multi-factor authenti
 
 ![The reviewed local worksheet contains two rows ready for an intended preparation.](../../assets/screenshots/short-guides/branch-formulary-preparation-batch-count-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Preview and check the intended two-row worksheet
 
@@ -30,7 +30,7 @@ In **Prepare several products** for the intended branch, preview the two fiction
 
 ![The intended batch preview lists Training product B and C with distinct keys and revision zero.](../../assets/screenshots/short-guides/branch-formulary-preparation-batch-list-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Prepare worksheet entries for that preview
 
@@ -38,7 +38,7 @@ Select **Prepare worksheet entries**. Check the native notice 2 product entries 
 
 ![Prepare worksheet entries submits the intended two-row preparation batch.](../../assets/screenshots/short-guides/branch-formulary-preparation-batch-prepare-button-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and inspect both Awaiting review entries
 
@@ -46,7 +46,7 @@ Reload and select training-product-b and training-product-c in **Prepared entry*
 
 ![After reload Training product B remains an Awaiting review entry.](../../assets/screenshots/short-guides/branch-formulary-preparation-batch-retained-entry-b-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the matched batch receipt Worksheet cells is empty and the earlier preview is cleared.](../../assets/screenshots/short-guides/branch-formulary-preparation-batch-cleared-worksheet-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare two fictional worksheet rows for clinical review: confirm the recorded outcome above before leaving your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
+Summary — Prepare two fictional worksheet rows for clinical review: confirm the recorded outcome above within your existing branch_administrator grant for the one explicitly assigned fictional branch; no company-wide or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The reviewed local worksheet contains two rows ready for an intended preparation.](../../assets/screenshots/short-guides/branch-formulary-preparation-batch-count-2026-12-01.png)
 
-*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one fictional assigned branch, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

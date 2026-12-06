@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1883` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1883` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/learn` · **Path:** review
 
@@ -22,7 +22,7 @@ This walkthrough began without signing in on the checked Clinic configuration.
 
 ![Psychoeducation Library & Self-Reading Hub](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-library-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Psychoeducation Library & Self-Reading Hub
 
@@ -30,7 +30,7 @@ Start in the public learning workspace.
 
 ![Psychoeducation Library & Self-Reading Hub](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-library-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Search guides and homework by topic
 
@@ -38,7 +38,7 @@ Use the search field or topic controls to find a relevant guide.
 
 ![Search guides & homework](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-search-learning-guides-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Read guide
 
@@ -46,7 +46,7 @@ Open the intended guide. Select **Hide full guide** to close the expanded text.
 
 ![Read guide](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-read-guide-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Hide full guide](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-hide-full-guide-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Psychoeducation Library & Self-Reading Hub](../../assets/screenshots/short-guides/client-portal-benefit-access-visitor-library-heading-2026-12-02.png)
 
-*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Prospective client or visitor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

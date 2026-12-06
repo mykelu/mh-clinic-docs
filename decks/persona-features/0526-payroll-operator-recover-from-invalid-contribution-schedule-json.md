@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-526` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-526` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access and no ownership. Use the intend
 
 ![The native access card identifies only Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Keep the fictional preview inputs and inspect the invalid JSON
 
@@ -30,7 +30,7 @@ Check only **Payroll** operator in **Your access to this book**, with no ownersh
 
 ![The native access card identifies only Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the validation feedback before a preview request
 
@@ -38,7 +38,7 @@ Select **Preview contributions**. Read Enter a valid schedule JSON object. This 
 
 ![The native parsing feedback reads Enter a valid schedule JSON object; no preview request is sent.](../../assets/screenshots/short-guides/accounting-payroll-remittance-contribution-invalid-feedback-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Correct the JSON and verify the new preview
 
@@ -46,7 +46,7 @@ Replace the invalid JSON with the fictional rate schedule, floor 10000, cap 5000
 
 ![The successful native recovery returns 250, 250 and 500 minor units without saved payroll changes.](../../assets/screenshots/short-guides/accounting-payroll-remittance-contribution-recovered-result-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The successful native recovery returns 250, 250 and 500 minor units without saved payroll changes.](../../assets/screenshots/short-guides/accounting-payroll-remittance-contribution-recovered-result-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recover from invalid contribution schedule JSON: confirm the recorded outcome above before leaving the selected fictional accounting book with only **Payroll** operator access and no ownership.
+Summary — Recover from invalid contribution schedule JSON: confirm the recorded outcome above within the selected fictional accounting book with only **Payroll** operator access and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies only Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

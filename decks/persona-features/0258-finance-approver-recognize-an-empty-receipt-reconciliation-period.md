@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-258` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-258` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** review
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. This example manually stages five ev
 
 ![The access card identifies the actual preparation, review or combined review/export grants used for this case.](../../assets/screenshots/short-guides/accounting-receipt-period-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the earlier fictional period
 
@@ -30,7 +30,7 @@ In **Reconcile Crew receipts by period**, choose the day before the fictional ev
 
 ![The reviewer selects the earlier day that contains none of the fictional staged events.](../../assets/screenshots/short-guides/accounting-receipt-period-empty-form-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Run the requested event-date scope
 
@@ -38,7 +38,7 @@ Run the comparison. Read **No crew receipt reconciliation recorded.** for this r
 
 ![The native comparison reports no crew receipt reconciliation for the requested earlier period.](../../assets/screenshots/short-guides/accounting-receipt-period-empty-result-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the empty-result message and intended dates
 
@@ -46,7 +46,7 @@ Confirm the intended dates before retrying. Use the separate current-period guid
 
 ![The native comparison reports no crew receipt reconciliation for the requested earlier period.](../../assets/screenshots/short-guides/accounting-receipt-period-empty-result-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native comparison reports no crew receipt reconciliation for the requested earlier period.](../../assets/screenshots/short-guides/accounting-receipt-period-empty-result-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The access card identifies the actual preparation, review or combined review/export grants used for this case.](../../assets/screenshots/short-guides/accounting-receipt-period-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver grant without ownership for the fictional import book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

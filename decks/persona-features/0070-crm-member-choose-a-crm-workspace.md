@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-70` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-70` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Choose a CRM workspace
 
-Use this short guide as crm member.
+Use this short guide as CRM member.
 
 Work within the CRM records available to your membership. The page and action must already be available to your account.
 
 ![Harbor Consulting shows Your access and the current Member role heading.](../../assets/screenshots/short-guides/crm-guide-member-workspace-2026-11-29.png)
 
-*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the assigned workspace
 
@@ -30,7 +30,7 @@ After signing in to standalone CRM, select the intended name from **Your workspa
 
 ![Harbor Consulting shows Your access and the current Member role heading.](../../assets/screenshots/short-guides/crm-guide-member-workspace-2026-11-29.png)
 
-*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the actual role
 
@@ -38,7 +38,7 @@ Check the workspace heading and **Your access** · Member. If the workspace or r
 
 ![Harbor Consulting shows Your access and the current Member role heading.](../../assets/screenshots/short-guides/crm-guide-member-workspace-2026-11-29.png)
 
-*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Respect the visible access boundary
 
@@ -46,7 +46,7 @@ This Member view has no **Team access** roster or **Save access** form. Continue
 
 ![Harbor Consulting shows Your access and the current Member role heading.](../../assets/screenshots/short-guides/crm-guide-member-workspace-2026-11-29.png)
 
-*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Harbor Consulting shows Your access and the current Member role heading.](../../assets/screenshots/short-guides/crm-guide-member-workspace-2026-11-29.png)
 
-*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Harbor Consulting shows Your access and the current Member role heading.](../../assets/screenshots/short-guides/crm-guide-member-workspace-2026-11-29.png)
 
-*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic CRM member capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

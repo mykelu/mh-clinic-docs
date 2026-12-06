@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1562` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1562` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the assigned specialty professional for a confirmed sponsored visit befo
 
 ![Consultations to attest](../../assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-professional-header-2026-12-02.png)
 
-*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Consultations to attest
 
@@ -30,7 +30,7 @@ Open Consultations to attest for the assigned sponsored visit.
 
 ![Consultations to attest](../../assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-professional-header-2026-12-02.png)
 
-*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the confirmed booking
 
@@ -38,7 +38,7 @@ Check Booking: confirmed and Current outcome: not recorded before acting on the 
 
 ![Booking: confirmed · Current outcome: not recorded](../../assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-professional-confirmed-2026-12-02.png)
 
-*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Open neurological exam
 
@@ -46,7 +46,7 @@ Find Open neurological exam for this visit. The checked specialty workspace had 
 
 ![Open neurological exam](../../assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-clinical-chart-link-2026-12-02.png)
 
-*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Open neurological exam after reopening](../../assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-retained-clinical-chart-link-2026-12-02.png)
 
-*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Consultations to attest](../../assets/screenshots/short-guides/sponsor-specialty-confirmed-chart-neurologist-professional-header-2026-12-02.png)
 
-*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Confirmed sponsored specialty encounter, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

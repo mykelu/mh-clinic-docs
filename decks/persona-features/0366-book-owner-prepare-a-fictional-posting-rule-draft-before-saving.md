@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-366` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-366` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ The synthetic account has organization ownership with no additional book-role gr
 
 ![The native selected-book access panel identifies this captured author’s exact grant scope.](../../assets/screenshots/short-guides/accounting-rule-owner-access-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open posting rules for the intended book
 
@@ -30,7 +30,7 @@ Confirm the selected book and current access, then open its **Posting rules** co
 
 ![The native Posting rules heading identifies the selected fictional book.](../../assets/screenshots/short-guides/accounting-rule-owner-scope-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the fictional threshold and effective date
 
@@ -38,7 +38,7 @@ Enter 5000 in **Approval threshold (minor units)**, equivalent to PHP 50.00 in t
 
 ![Native separate unsaved replay close-up of the fictional threshold, conversion hint and effective date.](../../assets/screenshots/short-guides/accounting-rule-owner-prepared-upper-replay-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants (separate synthetic replay) capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants (separate synthetic replay) capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Prepare provenance and review the unsaved proposal
 
@@ -46,7 +46,7 @@ Enter the fictional **Source reference**, **Verified on** date and **Change reas
 
 ![Native separate unsaved replay close-up of the fictional source reference, verified date, change reason and separate save action.](../../assets/screenshots/short-guides/accounting-rule-owner-prepared-lower-replay-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants (separate synthetic replay) capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants (separate synthetic replay) capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Native separate unsaved replay close-up of the fictional source reference, verified date, change reason and separate save action.](../../assets/screenshots/short-guides/accounting-rule-owner-prepared-lower-replay-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants (separate synthetic replay) capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants (separate synthetic replay) capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare a fictional posting-rule draft before saving: confirm the recorded outcome above before leaving the selected fictional Accounting book and illustrated current rule version.
+Summary — Prepare a fictional posting-rule draft before saving: confirm the recorded outcome above within the selected fictional Accounting book and illustrated current rule version.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access panel identifies this captured author’s exact grant scope.](../../assets/screenshots/short-guides/accounting-rule-owner-access-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

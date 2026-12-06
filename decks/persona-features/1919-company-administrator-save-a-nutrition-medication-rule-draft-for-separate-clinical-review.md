@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1919` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1919` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/nutrition-medication-rules` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked administrator used the brand’s own rule preparation workspace.
 
 ![Prepare nutrition medication rules](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Prepare nutrition medication rules
 
@@ -30,7 +30,7 @@ Select the intended brand. Check the rule identification, exact formulary revisi
 
 ![Prepare nutrition medication rules](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the source fields
 
@@ -38,7 +38,7 @@ Enter the recorded source reference, source version and review note.
 
 ![Prepare a versioned rule for a credentialed psychiatrist to review.](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-scope-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Save rule draft
 
@@ -46,7 +46,7 @@ Check that the draft was saved for clinical review. Give the exact revision to t
 
 ![Save rule draft](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-draft-save-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Rule draft saved for clinical review.](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-draft-saved-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a nutrition medication rule draft for separate clinical review: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Save a nutrition medication rule draft for separate clinical review: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Prepare nutrition medication rules](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

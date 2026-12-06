@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1078` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1078` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic professional has an ended and an upcoming assigned visit. The end
 
 ![Consultations to attest heading.](../../assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-heading-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the consultation queue
 
@@ -30,7 +30,7 @@ Open **Consultations to attest**. The ended visit appears before the upcoming vi
 
 ![The queue explains how ended visits awaiting attestation are ordered.](../../assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-order-explained-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Locate the specialty chart link
 
@@ -38,7 +38,7 @@ Select the ended visit. Confirm its date and **Current outcome: not recorded**. 
 
 ![Open acupuncture chart on the ended appointment.](../../assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-open-specialty-chart-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check attestation availability
 
@@ -46,7 +46,7 @@ Check **Attest consultation served**. It is disabled while this visit lacks a si
 
 ![Attest consultation served is disabled for the ended visit with an unsigned chart.](../../assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-attest-unavailable-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Attest consultation served remains disabled after reopening the ended visit.](../../assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-still-unavailable-after-reload-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Consultations to attest heading.](../../assets/screenshots/short-guides/specialty-encounter-boundary-acupuncturist-heading-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/33-company-cancellation-cases.md)
 >
-> **Doc ID:** `MHD-DCK-782` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-782` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/cancellation-refunds` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the pending case and its evidence
 
@@ -30,7 +30,7 @@ Identify the intended pending case by its brand, service and appointment number.
 
 ![Appointment 1 is the separate pending case selected for a no-refund decision.](../../assets/screenshots/short-guides/company-cancellation-cases-no-refund-case-header-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the decision reason
 
@@ -38,7 +38,7 @@ Enter Demo close under **Decision reason** after reviewing the fictional case. D
 
 ![Demo close is the explicit fictional reason entered before the native submission.](../../assets/screenshots/short-guides/company-cancellation-cases-no-refund-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select No refund and check the saved result
 
@@ -46,7 +46,7 @@ Select **No refund**. Read the **Saved** notice and refreshed queue. Reload and 
 
 ![The native Saved notice confirms a refreshed case decision; it does not transfer money or adjust an invoice.](../../assets/screenshots/short-guides/company-cancellation-cases-no-refund-notice-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Two other cases still await financial review after the checked no-refund save.](../../assets/screenshots/short-guides/company-cancellation-cases-no-refund-remaining-count-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record a no-refund decision for a pending cancellation: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting owned fictional cancellation financial cases.
+Summary — Record a no-refund decision for a pending cancellation: confirm the recorded outcome above within your existing company-wide administrator grant, targeting owned fictional cancellation financial cases.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

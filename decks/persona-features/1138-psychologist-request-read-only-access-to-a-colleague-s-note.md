@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1138` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1138` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Open the assigned synthetic client history. A note authored by another professio
 
 ![The colleague’s note body is hidden before requesting access.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-body-hidden-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the note entry
 
@@ -30,7 +30,7 @@ Find the colleague’s note in **Client clinical history**. Check that the body 
 
 ![The colleague’s note body is hidden before requesting access.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-body-hidden-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the reason for access
 
@@ -38,7 +38,7 @@ Enter the legitimate care reason in **Reason to request access**. Use a fictiona
 
 ![The requester enters a fictional authorized care reason.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-reason-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Send and check the request
 
@@ -46,7 +46,7 @@ Select **Request access**. Check the **Saved.** message. In this walkthrough the
 
 ![Request access submits the completed reason.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-action-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The requester sees the generic Saved. confirmation.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-request-saved-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Request read-only access to a colleague’s note: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities.
+Summary — Request read-only access to a colleague’s note: confirm the recorded outcome above within your assigned client and verified professional capabilities.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The colleague’s note body is hidden before requesting access.](../../assets/screenshots/short-guides/psychotherapist-note-access-decisions-approved-peer-body-hidden-2026-12-02.png)
 
-*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist in a synthetic note access review, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

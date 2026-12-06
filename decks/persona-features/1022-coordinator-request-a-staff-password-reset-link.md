@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/64-coordinator-password-recovery.md)
 >
-> **Doc ID:** `MHD-DCK-1022` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1022` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff-password` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your own staff email. The confirmation text and the delivery of the private 
 
 ![Forgot your staff password link in staff sign-in.](../../assets/screenshots/short-guides/clinic-staff-entry-reset-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open staff password recovery
 
@@ -30,7 +30,7 @@ From staff sign-in, select **Forgot your staff password?**
 
 ![Forgot your staff password link in staff sign-in.](../../assets/screenshots/short-guides/clinic-staff-entry-reset-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Request the reset link
 
@@ -38,7 +38,7 @@ Enter the staff email and select **Request reset link**.
 
 ![Request reset link button.](../../assets/screenshots/short-guides/clinic-staff-entry-reset-link-request-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the inbox
 
@@ -46,7 +46,7 @@ Read the request message and check the inbox and spam folder. If you still need 
 
 ![Generic reset confirmation describes eligible delivery and where to check for the link.](../../assets/screenshots/short-guides/clinic-staff-entry-reset-link-requested-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Generic reset confirmation describes eligible delivery and where to check for the link.](../../assets/screenshots/short-guides/clinic-staff-entry-reset-link-requested-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Request a staff password reset link: confirm the recorded outcome above before leaving the synthetic coordinator account and its issued password link.
+Summary — Request a staff password reset link: confirm the recorded outcome above within the synthetic coordinator account and its issued password link.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Forgot your staff password link in staff sign-in.](../../assets/screenshots/short-guides/clinic-staff-entry-reset-entry-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

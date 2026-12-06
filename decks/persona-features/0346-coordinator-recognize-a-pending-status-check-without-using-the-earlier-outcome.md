@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-346` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-346` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic account has administrator, coordinator and professional staff gra
 
 ![The native existing-request status shows a recorded contact attempt, its exact fictional follow-up date and an open task; the opaque training reference is minimized.](../../assets/screenshots/short-guides/clinic-outreach-status-contact-attempted-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from the previously displayed contact-attempt result
 
@@ -30,7 +30,7 @@ This sequence starts from a previously read fictional Contact attempted outcome 
 
 ![The native existing-request status shows a recorded contact attempt, its exact fictional follow-up date and an open task; the opaque training reference is minimized.](../../assets/screenshots/short-guides/clinic-outreach-status-contact-attempted-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read Checking CRM status while the new read is held
 
@@ -38,7 +38,7 @@ Select **Check [CRM](../../GLOSSARY.md) status**. The training sequence delibera
 
 ![The held native status read shows Checking CRM status with the prior outcome and date absent.](../../assets/screenshots/short-guides/clinic-outreach-status-checking-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Wait for the new current result
 
@@ -46,7 +46,7 @@ After the held response is released, read **Client reached.** [CRM](../../GLOSSA
 
 ![The released native read shows Client reached and CRM task closure, with a minimized training reference.](../../assets/screenshots/short-guides/clinic-outreach-status-reached-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The released native read shows Client reached and CRM task closure, with a minimized training reference.](../../assets/screenshots/short-guides/clinic-outreach-status-reached-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native existing-request status shows a recorded contact attempt, its exact fictional follow-up date and an open task; the opaque training reference is minimized.](../../assets/screenshots/short-guides/clinic-outreach-status-contact-attempted-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

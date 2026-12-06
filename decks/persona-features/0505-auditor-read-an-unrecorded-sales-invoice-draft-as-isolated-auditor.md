@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-505` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-505` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/invoice-preview` · **Path:** review
 
@@ -22,7 +22,7 @@ This example uses Synthetic Subledger Reader Training with only Auditor access a
 
 ![The native selected-book access card identifies the single reader grant; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-subledger-readers-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact book role
 
@@ -30,7 +30,7 @@ Check Auditor in **Your access to this book** for the intended book, then open *
 
 ![The native selected-book access card identifies the single reader grant; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-subledger-readers-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the intended receivable’s draft
 
@@ -38,7 +38,7 @@ Select **View invoice draft SYN-SALE-READER**. Check **Sales invoice draft**, th
 
 ![The native invoice fields show the fictional customer, original PHP 17.00 total and no internal number before recording.](../../assets/screenshots/short-guides/accounting-subledger-readers-auditor-draft-fields-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Distinguish review from recording or issuance
 
@@ -46,7 +46,7 @@ Read For review only. This document has not been issued. **Record internal invoi
 
 ![The native purpose text keeps the unissued review draft separate from customer issuance.](../../assets/screenshots/short-guides/accounting-subledger-readers-auditor-draft-purpose-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native purpose text keeps the unissued review draft separate from customer issuance.](../../assets/screenshots/short-guides/accounting-subledger-readers-auditor-draft-purpose-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies the single reader grant; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-subledger-readers-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-297` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-297` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** action
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses com
 
 ![After refresh, the saved row retains Invoice issued and its fictional series number.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issued-readback-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from the retained issued-invoice state
 
@@ -30,7 +30,7 @@ Read Invoice issued for the intended saved record. Use the issued-invoice action
 
 ![After refresh, the saved row retains Invoice issued and its fictional series number.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issued-readback-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Download the issued invoice
 
@@ -38,7 +38,7 @@ Select **Download issued invoice**. The native browser download is hmo-issued-in
 
 ![The native Download issued invoice control is separate from draft and statement downloads.](../../assets/screenshots/short-guides/clinic-hmo-invoice-invoice-download-button-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Compare the downloaded document with the review
 
@@ -46,7 +46,7 @@ Open the native downloaded document. Compare the fictional issuer and invoice nu
 
 ![The actual native downloaded issued invoice contains the fictional issuer, two visits and reviewed gross, withholding and net amounts.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issued-document-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants viewing the native downloaded document capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants viewing the native downloaded document capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The actual native downloaded issued invoice contains the fictional issuer, two visits and reviewed gross, withholding and net amounts.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issued-document-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants viewing the native downloaded document capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants viewing the native downloaded document capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Download and compare the issued fictional invoice: confirm the recorded outcome above before leaving the exact fictional payer contract, service period, confirmed statement and issued invoice.
+Summary — Download and compare the issued fictional invoice: confirm the recorded outcome above within the exact fictional payer contract, service period, confirmed statement and issued invoice.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After refresh, the saved row retains Invoice issued and its fictional series number.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issued-readback-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

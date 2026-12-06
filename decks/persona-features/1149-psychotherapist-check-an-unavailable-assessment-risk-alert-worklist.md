@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1149` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1149` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/risk-alerts` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the synthetic signed-in role shown here. The workspace checks current design
 
 ![The menu offers Risk alerts.](../../assets/screenshots/short-guides/professional-worklist-review-guides-psychotherapist-risk-menu-2026-12-02.png)
 
-*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Risk alerts
 
@@ -30,7 +30,7 @@ Choose **Risk alerts** in the professional workspace. The page is titled **Asses
 
 ![The menu offers Risk alerts.](../../assets/screenshots/short-guides/professional-worklist-review-guides-psychotherapist-risk-menu-2026-12-02.png)
 
-*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the access requirements
 
@@ -38,7 +38,7 @@ Read the requirements shown for current designation, qualification, brand author
 
 ![The page lists the access requirements instead of loading alert details.](../../assets/screenshots/short-guides/professional-worklist-review-guides-psychotherapist-risk-scope-message-2026-12-02.png)
 
-*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the guidance and reload
 
@@ -46,7 +46,7 @@ The page offers **Verify MFA**. In this training case reloading the same session
 
 ![The unavailable workspace offers Verify MFA.](../../assets/screenshots/short-guides/professional-worklist-review-guides-psychotherapist-risk-verify-control-2026-12-02.png)
 
-*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The same requirements are shown after the page is reloaded.](../../assets/screenshots/short-guides/professional-worklist-review-guides-psychotherapist-risk-reloaded-2026-12-02.png)
 
-*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The menu offers Risk alerts.](../../assets/screenshots/short-guides/professional-worklist-review-guides-psychotherapist-risk-menu-2026-12-02.png)
 
-*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

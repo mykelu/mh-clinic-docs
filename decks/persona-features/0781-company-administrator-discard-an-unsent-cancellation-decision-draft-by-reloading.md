@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/33-company-cancellation-cases.md)
 >
-> **Doc ID:** `MHD-DCK-781` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-781` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/cancellation-refunds` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the pending appointment
 
@@ -30,7 +30,7 @@ Identify the intended pending case by its brand, service and appointment number.
 
 ![The pending fictional psychotherapy appointment is identified as appointment 2.](../../assets/screenshots/short-guides/company-cancellation-cases-read-case-header-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a fictional decision reason
 
@@ -38,7 +38,7 @@ Enter Demo draft under **Decision reason**. Leave both **No refund** and **Appro
 
 ![Demo draft is entered only in the local unsent decision reason.](../../assets/screenshots/short-guides/company-cancellation-cases-draft-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload before submitting a decision
 
@@ -46,7 +46,7 @@ Reload the page before either decision button is selected. Locate the same appoi
 
 ![Reload restores the blank decision reason without submitting a decision.](../../assets/screenshots/short-guides/company-cancellation-cases-draft-restored-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The refund-share field remains blank after discarding the unsent reason.](../../assets/screenshots/short-guides/company-cancellation-cases-draft-restored-share-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Discard an unsent cancellation decision draft by reloading: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting owned fictional cancellation financial cases.
+Summary — Discard an unsent cancellation decision draft by reloading: confirm the recorded outcome above within your existing company-wide administrator grant, targeting owned fictional cancellation financial cases.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Cancellation refund policies is the entry point for company-wide financial case review and tracking.](../../assets/screenshots/short-guides/company-cancellation-cases-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional company-wide cancellation financial cases, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

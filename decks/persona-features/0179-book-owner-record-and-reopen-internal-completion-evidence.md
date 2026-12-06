@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-179` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-179` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/obligations` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the selected accounting book and the permissions granted for it. Dates, sour
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-owner-role-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended pending record
 
@@ -30,7 +30,7 @@ In the selected book’s current calendar, expand **Record completion** and choo
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-owner-role-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the fictional completion reference
 
@@ -38,7 +38,7 @@ Enter Synthetic owner completion reference in **Completion evidence**. It is a f
 
 ![Record completion contains the intended obligation and fictional evidence reference.](../../assets/screenshots/short-guides/accounting-obligation-owner-complete-form-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect retained completion evidence
 
@@ -46,7 +46,7 @@ Select **Record completion** and read **Record saved.** Reload and inspect the s
 
 ![The native internal-completion action confirms Record saved.](../../assets/screenshots/short-guides/accounting-obligation-owner-completed-receipt-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reloaded completion evidence retains the fictional internal reference.](../../assets/screenshots/short-guides/accounting-obligation-owner-completed-evidence-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record and reopen internal completion evidence: confirm the recorded outcome above before leaving your selected organization and accounting book, the selected obligations calendar and its current date/filter.
+Summary — Record and reopen internal completion evidence: confirm the recorded outcome above within your selected organization and accounting book, the selected obligations calendar and its current date/filter.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The fictional selected-book header shows this account’s exact granted role combination.](../../assets/screenshots/short-guides/accounting-obligation-owner-role-2026-11-29.png)
 
-*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner with isolated grants for a fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/31-company-booking-policies.md)
 >
-> **Doc ID:** `MHD-DCK-771` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-771` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/booking-policies` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Booking policies is the Company administrator policy entry point.](../../assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter fictional windows for the intended brand
 
@@ -30,7 +30,7 @@ At the intended brand, enter 36 hours minimum lead time, 45 days maximum horizon
 
 ![The fictional minimum lead-time draft is 36 hours.](../../assets/screenshots/short-guides/company-booking-policy-windows-minimum-lead-hours-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the review target and every proposed change
 
@@ -38,7 +38,7 @@ Select **Review policy changes**. Check the intended company and brand and the f
 
 ![The native review lists each of the four before-and-after window changes.](../../assets/screenshots/short-guides/company-booking-policy-windows-changes-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the save and reload the policy
 
@@ -46,7 +46,7 @@ Select **Confirm save policy** and wait for **Saved**. Reload the page and inspe
 
 ![Saved appears after the native client matches the reviewed window-save receipt.](../../assets/screenshots/short-guides/company-booking-policy-windows-saved-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reload retains the saved 36-hour minimum lead time.](../../assets/screenshots/short-guides/company-booking-policy-windows-retained-lead-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review and save brand booking and notice windows: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand.
+Summary — Review and save brand booking and notice windows: confirm the recorded outcome above within your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Booking policies is the Company administrator policy entry point.](../../assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

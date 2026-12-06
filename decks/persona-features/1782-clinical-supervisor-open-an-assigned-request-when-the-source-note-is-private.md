@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1782` · **Type:** Explanation · **Audience:** Clinical supervisor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1782` · **Type:** Explanation · **Audience:** Clinical supervisor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/supervision` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked psychologist had a current reviewed supervisor designation and the e
 
 ![Clinical supervision](../../assets/screenshots/short-guides/supervision-and-monitoring-supervisor-heading-2026-12-02.png)
 
-*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Clinical supervision
 
@@ -30,7 +30,7 @@ Use your verified account with the current designation.
 
 ![Clinical supervision](../../assets/screenshots/short-guides/supervision-and-monitoring-supervisor-heading-2026-12-02.png)
 
-*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the intended request in My supervision requests
 
@@ -38,7 +38,7 @@ Check the assignment and review the author’s question and learning goal.
 
 ![My supervision requests](../../assets/screenshots/short-guides/supervision-and-monitoring-supervisor-queue-2026-12-02.png)
 
-*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check Read selected shared note revision
 
@@ -46,7 +46,7 @@ The checked button stayed disabled while the author’s source share was inactiv
 
 ![Read selected shared note revision](../../assets/screenshots/short-guides/supervision-and-monitoring-supervisor-read-disabled-2026-12-02.png)
 
-*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Read selected shared note revision](../../assets/screenshots/short-guides/supervision-and-monitoring-supervisor-read-disabled-2026-12-02.png)
 
-*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical supervision](../../assets/screenshots/short-guides/supervision-and-monitoring-supervisor-heading-2026-12-02.png)
 
-*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Clinical supervisor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

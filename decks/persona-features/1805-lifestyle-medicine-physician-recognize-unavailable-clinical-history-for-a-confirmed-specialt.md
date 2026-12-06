@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1805` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1805` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ The exact reviewed lifestyle medicine physician had a confirmed specialty appoin
 
 ![Confirmed](../../assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-confirmed-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the intended appointment in My schedule
 
@@ -30,7 +30,7 @@ The checked confirmed row was visible. Check the assigned appointment scope befo
 
 ![Confirmed](../../assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-confirmed-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read This page isn’t available
 
@@ -38,7 +38,7 @@ The checked Clinical history link returned this message without showing an editi
 
 ![This page isn’t available](../../assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-history-unavailable-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Go to home page
 
@@ -46,7 +46,7 @@ Return to the professional workspace. Use the applicable specialty route or the 
 
 ![Go to home page](../../assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-history-back-home-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![PAGE NOT FOUND](../../assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-history-not-found-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Confirmed](../../assets/screenshots/short-guides/supervision-and-monitoring-lifestyle-medicine-physician-confirmed-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

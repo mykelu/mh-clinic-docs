@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1938` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1938` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/connected-apps/return` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked Clinic account had its own exact role. No destination mapping was av
 
 ![Staff sign-in](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-sign-in-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the existing Clinic return link
 
@@ -30,7 +30,7 @@ Use the current link for the intended company and brand. Complete **Staff sign-i
 
 ![Staff sign-in](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-sign-in-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read Connected workspaces
 
@@ -38,7 +38,7 @@ Confirm the return has arrived at the Clinic workspace picker in the original sc
 
 ![Connected workspaces](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the current access message
 
@@ -46,7 +46,7 @@ Open Connected workspace access to review the intended brand and assignment when
 
 ![No connected workspaces are available for your current Clinic access.](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-no-mappings-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No connected workspaces are available for your current Clinic access.](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-no-mappings-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Staff sign-in](../../assets/screenshots/short-guides/sponsor-and-clinic-access-workflows-company-administrator-company-administrator-return-sign-in-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1040` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1040` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/verify` · **Path:** action
 
@@ -22,7 +22,7 @@ This synthetic Medical acupuncturist had one verified specialty and one professi
 
 ![Verify your identity on the page opened from Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-heading-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the passkey-focused identity check
 
@@ -30,7 +30,7 @@ On **Staff passkeys**, select **Verify MFA again**. Check that **Verify your ide
 
 ![Verify your identity on the page opened from Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-heading-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the authenticator method
 
@@ -38,7 +38,7 @@ Choose **Authenticator code**. Get the current code from your enrolled authentic
 
 ![Verification method selector on the identity recheck.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-method-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify and return to Staff passkeys
 
@@ -46,7 +46,7 @@ Enter the code and select **Verify and continue**. Check that **Staff passkeys**
 
 ![Masked authenticator code input and Verify and continue control.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-code-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Staff passkeys after the accepted identity recheck.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-return-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Reverify identity before managing Medical acupuncturist passkeys: confirm the recorded outcome above before leaving your existing staff account and its verified specialty for the assigned brand.
+Summary — Reverify identity before managing Medical acupuncturist passkeys: confirm the recorded outcome above within your existing staff account and its verified specialty for the assigned brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Verify your identity on the page opened from Staff passkeys.](../../assets/screenshots/short-guides/staff-identity-acupuncturist-verify-purpose-heading-2026-12-02.png)
 
-*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist with its synthetic verified specialty, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

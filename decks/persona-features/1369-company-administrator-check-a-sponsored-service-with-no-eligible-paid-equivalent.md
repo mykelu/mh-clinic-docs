@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/11-configurations-and-reference.md)
 >
-> **Doc ID:** `MHD-DCK-1369` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1369` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/workflows` · **Path:** review
 
@@ -22,7 +22,7 @@ In Care pathways, select the authorized brand and open **Manage sponsored benefi
 
 ![Synthetic service without a paid equivalent](../../assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-sponsored-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose a sponsored service
 
@@ -30,7 +30,7 @@ In Discounted self-pay service, select the sponsored service.
 
 ![Synthetic service without a paid equivalent](../../assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-sponsored-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the paid options
 
@@ -38,7 +38,7 @@ Inspect **Paid equivalent** for an eligible option.
 
 ![Choose an equivalent service](../../assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-paid-empty-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the eligibility instruction
 
@@ -46,7 +46,7 @@ Inspect **Paid equivalent** for an eligible option.
 
 ![Configure an eligible paid service with the same duration and currency.](../../assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-eligibility-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Save paid service mapping](../../assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-disabled-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Synthetic service without a paid equivalent](../../assets/screenshots/short-guides/company-admin-care-pathways-sponsor-fields-unmatched-sponsored-2026-12-02.png)
 
-*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a synthetic workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

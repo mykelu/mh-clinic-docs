@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-1965` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1965` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/helpline-desk` · **Path:** review
 
@@ -22,7 +22,7 @@ This checked the desk entry under three exact staff scopes and made no change to
 
 ![L1–L4 Crisis Helpline Responder Desk](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-admin-desk-heading-2026-12-02.png)
 
-*Synthetic Verified company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Verified company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Ask the company administrator to confirm the desk account
 
@@ -30,7 +30,7 @@ Check that the operational desk is approved and use the account identified by th
 
 ![L1–L4 Crisis Helpline Responder Desk](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-admin-desk-heading-2026-12-02.png)
 
-*Synthetic Verified company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Verified company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the staff desk link and read the result
 
@@ -38,7 +38,7 @@ The checked brand coordinator and ordinary professional both saw an unavailable 
 
 ![This page isn’t available](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-coordinator-desk-unavailable-2026-12-02.png)
 
-*Synthetic Verified brand coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Verified brand coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the clinic’s confirmed responder handoff
 
@@ -46,7 +46,7 @@ Record the page result and contact the team that manages desk access. The verifi
 
 ![Go to home page](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-coordinator-desk-return-2026-12-02.png)
 
-*Synthetic Verified brand coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Verified brand coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![← Staff workspace](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-admin-desk-return-2026-12-02.png)
 
-*Synthetic Verified company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Verified company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![L1–L4 Crisis Helpline Responder Desk](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-helpline-responder-admin-desk-heading-2026-12-02.png)
 
-*Synthetic Verified company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Verified company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

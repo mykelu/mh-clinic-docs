@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/37-case-manager-care-gap-summary.md)
 >
-> **Doc ID:** `MHD-DCK-821` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-821` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes/care-gap` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing account with verified multi-factor authentication ([MFA](../../G
 
 ![Care-gap summary is the native Case manager aggregate workspace.](../../assets/screenshots/short-guides/case-manager-care-gap-common-heading-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the small-cohort brand
 
@@ -30,7 +30,7 @@ Select the assigned Demo C small caseload brand and apply **Switch brand**. Veri
 
 ![The native Brand form identifies Demo C small caseload and its company after this assigned scope is loaded.](../../assets/screenshots/short-guides/case-manager-care-gap-small-brand-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the minimum-cohort explanation
 
@@ -38,7 +38,7 @@ Read the privacy note. The known fictional fixture contains one client with one 
 
 ![The native note says counts show active episodes, a follow-up state is withheld when a populated tier has fewer than five distinct clients, and empty cells also show Withheld for privacy.](../../assets/screenshots/short-guides/case-manager-care-gap-common-privacy-note-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Respect the withheld Tier 1 result
 
@@ -46,7 +46,7 @@ Read **Withheld for privacy** in the **Tier 1** row under **Upcoming**. Do not t
 
 ![The native Tier 1 row for Demo C small caseload reads Upcoming: Withheld for privacy; Due now: Withheld for privacy; Overdue: Withheld for privacy; On hold: Withheld for privacy.](../../assets/screenshots/short-guides/case-manager-care-gap-small-tier-1-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The complete fixed sixteen-cell matrix for Demo C small caseload shows only eligible reported episode counts or Withheld for privacy; withheld values are not numeric zeros.](../../assets/screenshots/short-guides/case-manager-care-gap-small-matrix-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Care-gap summary is the native Case manager aggregate workspace.](../../assets/screenshots/short-guides/case-manager-care-gap-common-heading-2026-12-01.png)
 
-*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager reviewing assigned synthetic cohort summaries and their related episode queues, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

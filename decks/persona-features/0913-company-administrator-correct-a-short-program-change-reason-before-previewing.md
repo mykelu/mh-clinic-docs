@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/49-company-administrator-brand-programs.md)
 >
-> **Doc ID:** `MHD-DCK-913` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-913` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-programs` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account and complete its required sign-i
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter the short fictional reason
 
@@ -30,7 +30,7 @@ For the validation exercise enter Short in **Reason for change**. Its five chara
 
 ![Short is deliberately entered as a five-character reason below the native editor’s eight-character minimum.](../../assets/screenshots/short-guides/company-brand-programs-reason-short-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check that preview stays unavailable
 
@@ -38,7 +38,7 @@ Check **Preview changes** remains disabled. No publication or server rejection i
 
 ![Preview changes remains disabled with the short fictional reason; no request is sent.](../../assets/screenshots/short-guides/company-brand-programs-reason-disabled-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Replace it with a meaningful training reason
 
@@ -46,7 +46,7 @@ Replace the short value with Demo hybrid program. Keep the corrected reason unse
 
 ![Demo hybrid program replaces the short reason and remains unsent.](../../assets/screenshots/short-guides/company-brand-programs-reason-corrected-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Preview changes becomes available with the corrected reason and supported default draft values.](../../assets/screenshots/short-guides/company-brand-programs-reason-enabled-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct a short program-change reason before previewing: confirm the recorded outcome above before leaving your current company-wide administrator workspace and the intended fictional brand program.
+Summary — Correct a short program-change reason before previewing: confirm the recorded outcome above within your current company-wide administrator workspace and the intended fictional brand program.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Business rules and workflow templates identifies the native administrator workspace for the fictional program exercise.](../../assets/screenshots/short-guides/company-brand-programs-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator exercising synthetic brand-program draft review and publication, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

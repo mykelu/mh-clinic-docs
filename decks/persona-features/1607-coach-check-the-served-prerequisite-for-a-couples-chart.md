@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1607` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1607` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Coach assigned to a fictional couples appointment.
 
 ![Couples · 2 participants](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-couples-participants-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the couples chart
 
@@ -30,7 +30,7 @@ Open **Group session chart** for the exact confirmed visit with both care relati
 
 ![Couples · 2 participants](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-couples-participants-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the served prerequisite
 
@@ -38,7 +38,7 @@ The chart requests a served attestation before the signing form appears.
 
 ![Attest the consultation as served before signing the group chart.](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-before-served-signing-prerequisite-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the recorded outcome
 
@@ -46,7 +46,7 @@ After recording the appropriate outcome for the fictional visit, the checked app
 
 ![Booking: confirmed · Current outcome: served](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-recorded-served-outcome-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Sign group session](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-sign-group-session-section-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Couples · 2 participants](../../assets/screenshots/short-guides/group-chart-care-and-signing-coach-couples-participants-2026-12-02.png)
 
-*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-279` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-279` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Recover from an unavailable branch without using another program
 
-Use this short guide as hmo scheduler.
+Use this short guide as [HMO](../../GLOSSARY.md) scheduler.
 
 Health maintenance organization ([HMO](../../GLOSSARY.md)) entry and program selection are separate from submitting a request or confirming an appointment. Public branch pages can be configured differently. This sequence uses fictional branch information and one explicitly assigned synthetic contract. It does not demonstrate a Google sign-in, a new request submission or a confirmed consultation.
 
 ![The native unmatched-branch close-up shows the instruction and empty HMO program selector.](../../assets/screenshots/short-guides/clinic-hmo-entry-unknown-branch-close-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the unavailable-branch instruction
 
@@ -30,7 +30,7 @@ If a supplied branch cannot be matched, read **Choose an authorized [HMO](../../
 
 ![The native unmatched-branch close-up shows the instruction and empty HMO program selector.](../../assets/screenshots/short-guides/clinic-hmo-entry-unknown-branch-close-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Keep the program unselected
 
@@ -38,7 +38,7 @@ Keep patient details unentered and do not treat another contract as an automatic
 
 ![The native unmatched-branch close-up shows the instruction and empty HMO program selector.](../../assets/screenshots/short-guides/clinic-hmo-entry-unknown-branch-close-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return through the intended authorized branch link
 
@@ -46,7 +46,7 @@ Return using the original clinic-provided authorized branch link. Check that **[
 
 ![The native recovery close-up shows the exact assigned payer and branch restored without a request submission.](../../assets/screenshots/short-guides/clinic-hmo-entry-recovered-program-close-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native recovery close-up shows the exact assigned payer and branch restored without a request submission.](../../assets/screenshots/short-guides/clinic-hmo-entry-recovered-program-close-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native unmatched-branch close-up shows the instruction and empty HMO program selector.](../../assets/screenshots/short-guides/clinic-hmo-entry-unknown-branch-close-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

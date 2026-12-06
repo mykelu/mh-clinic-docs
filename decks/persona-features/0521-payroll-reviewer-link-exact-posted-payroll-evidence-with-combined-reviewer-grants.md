@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-521` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-521` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has both Finance approver and **Payroll** operator grants and no owne
 
 ![The native selected-book access card identifies both Finance approver and Payroll operator grants; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-reviewer-access-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the separate posting prerequisite
 
@@ -30,7 +30,7 @@ Check both required reviewer grants for the intended book. A separate Bookkeeper
 
 ![The native selected-book access card identifies both Finance approver and Payroll operator grants; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-reviewer-access-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the approved run and matching posted journal
 
@@ -38,7 +38,7 @@ Expand **Link posted payroll journal**. Select the intended approved run and the
 
 ![The native linking form selects the exact matching fictional posted journal for PHP 12.50.](../../assets/screenshots/short-guides/accounting-payroll-core-link-matching-prepared-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Link and inspect the retained journal evidence
 
@@ -46,7 +46,7 @@ Select **Link posted payroll journal** and read **Record saved.** Reload and che
 
 ![The native pay-run summary retains linked status and the original fictional amounts after reload.](../../assets/screenshots/short-guides/accounting-payroll-core-link-retained-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native pay-run summary retains linked status and the original fictional amounts after reload.](../../assets/screenshots/short-guides/accounting-payroll-core-link-retained-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Link exact posted payroll evidence with combined reviewer grants: confirm the recorded outcome above before leaving the selected fictional accounting book with both Finance approver and **Payroll** operator grants and no ownership.
+Summary — Link exact posted payroll evidence with combined reviewer grants: confirm the recorded outcome above within the selected fictional accounting book with both Finance approver and **Payroll** operator grants and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access card identifies both Finance approver and Payroll operator grants; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-reviewer-access-2026-11-30.png)
 
-*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic combined Finance approver and Payroll operator grants; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1092` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1092` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic Lifestyle medicine physician has a confirmed visit in **My schedu
 
 ![My schedule heading for the assigned synthetic physician.](../../assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-schedule-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open My schedule
 
@@ -30,7 +30,7 @@ Open **My schedule** and locate **Appointments**.
 
 ![My schedule heading for the assigned synthetic physician.](../../assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-schedule-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the confirmed appointment
 
@@ -38,7 +38,7 @@ Confirm the selected Lifestyle medicine visit. In this example the confirmed row
 
 ![The synthetic confirmed appointment appears under a demo service label and has no Session notes link.](../../assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-specialty-confirmed-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the appointment note result
 
@@ -46,7 +46,7 @@ If you have the appointment notes link, open it in the same signed-in session. T
 
 ![The direct appointment notes page shows This page isn’t available.](../../assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-notes-unavailable-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The direct appointment notes page shows This page isn’t available.](../../assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-notes-unavailable-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule heading for the assigned synthetic physician.](../../assets/screenshots/short-guides/mse-context-boundary-retry-lifestyle-medicine-physician-schedule-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

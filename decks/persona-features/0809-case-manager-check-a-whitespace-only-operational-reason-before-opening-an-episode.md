@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/36-case-manager-operational-episodes.md)
 >
-> **Doc ID:** `MHD-DCK-809` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-809` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing verified account with multi-factor authentication ([MFA](../../G
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the client and tier
 
@@ -30,7 +30,7 @@ Select **New case episode**, search for Demo episode One, select that client and
 
 ![Tier 1 is selected for the deliberate whitespace-only reason validation example.](../../assets/screenshots/short-guides/case-manager-episodes-invalid-tier-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter an intentionally whitespace-only reason
 
@@ -38,7 +38,7 @@ Enter exactly five spaces under **Operational reason**. The field appears blank.
 
 ![The deliberately blank-looking Operational reason contains exactly five spaces; the app trims them before validating.](../../assets/screenshots/short-guides/case-manager-episodes-invalid-spaces-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read validation without an episode save
 
@@ -46,7 +46,7 @@ Select **Open case episode**. Read Check the tier, status, and operational reaso
 
 ![Open case episode is selected with the deliberate whitespace-only reason.](../../assets/screenshots/short-guides/case-manager-episodes-invalid-submit-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native inline message says Check the tier, status, and operational reason. before any episode record submission.](../../assets/screenshots/short-guides/case-manager-episodes-invalid-error-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Check a whitespace-only operational reason before opening an episode: confirm the recorded outcome above before leaving your existing active verified brand Coordinator staff grant and separate case-management assignment in one preconfigured fictional brand.
+Summary — Check a whitespace-only operational reason before opening an episode: confirm the recorded outcome above within your existing active verified brand Coordinator staff grant and separate case-management assignment in one preconfigured fictional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Case episodes is the assigned Case manager’s operational workspace, separate from clinical notes.](../../assets/screenshots/short-guides/case-manager-episodes-read-heading-2026-12-01.png)
 
-*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Case manager with an existing verified brand Coordinator staff grant and separate case-management assignment, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

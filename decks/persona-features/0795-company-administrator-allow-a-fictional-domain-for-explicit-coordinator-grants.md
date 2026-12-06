@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/34-company-staff-domain-eligibility.md)
 >
-> **Doc ID:** `MHD-DCK-795` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-795` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-staff-domains` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing **Company** administrator account with verified multi-factor aut
 
 ![Company staff domains is the entry point for company-wide staff eligibility rules.](../../assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the intended company and new domain
 
@@ -30,7 +30,7 @@ Confirm the intended **Company**. Enter example.test under **Exact email domain*
 
 ![The Company selector identifies the one company in the fictional administrator’s grant.](../../assets/screenshots/short-guides/company-staff-domains-read-company-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose Coordinator and review the allowance
 
@@ -38,7 +38,7 @@ Choose **Coordinator** under **Eligible role** and keep **Allow this domain for 
 
 ![Coordinator is selected for the new role-specific eligibility rule.](../../assets/screenshots/short-guides/company-staff-domains-allow-role-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Record a reason, save and reload the rule
 
@@ -46,7 +46,7 @@ Enter Demo allow under **Change reason** and select **Save policy version**. Rea
 
 ![The native verified-receipt notice says domain eligibility is recorded and no user, role or clinical access was granted.](../../assets/screenshots/short-guides/company-staff-domains-allow-notice-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Full-page reload retains eligible coordinator version 1 and zero active assignments.](../../assets/screenshots/short-guides/company-staff-domains-allow-reloaded-status-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Allow a fictional domain for explicit **Coordinator** grants: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting fictional example.test eligibility for separate **Coordinator** and **Professional** grants.
+Summary — Allow a fictional domain for explicit **Coordinator** grants: confirm the recorded outcome above within your existing company-wide administrator grant, targeting fictional example.test eligibility for separate **Coordinator** and **Professional** grants.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Company staff domains is the entry point for company-wide staff eligibility rules.](../../assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

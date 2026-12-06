@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/40-company-administrator-assessment-drafts.md)
 >
-> **Doc ID:** `MHD-DCK-845` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-845` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/assessments` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your existing Company administrator account with verified multi-factor authe
 
 ![Assessment versions identifies the Company administrator setup page.](../../assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Set the brand and original version identity
 
@@ -30,7 +30,7 @@ Under **Create a draft version** select **Brand** and enter **Assessment code**,
 
 ![The custom draft explicitly uses Demo assessment training as its Brand.](../../assets/screenshots/short-guides/company-assessment-drafts-create-brand-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter source context and practice items
 
@@ -38,7 +38,7 @@ Enter **Source reference and usage-rights context** and **Question items ([JSON]
 
 ![Source context describes original fictional training content without real instrument wording or licensing claims.](../../assets/screenshots/short-guides/company-assessment-drafts-create-source-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and check the retained Draft
 
@@ -46,7 +46,7 @@ Select **Save draft**. Find the matching title under **Configured versions**, th
 
 ![Save draft directly submits the original fictional definition without a separate review-confirmation dialog.](../../assets/screenshots/short-guides/company-assessment-drafts-create-save-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After full reload the stored form shows v1 and Draft with the intended code, language and fictional edition.](../../assets/screenshots/short-guides/company-assessment-drafts-create-retained-version-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save an original fictional assessment as an inactive draft: confirm the recorded outcome above before leaving your existing verified Company administrator authority for the selected brand and its original fictional inactive assessment draft.
+Summary — Save an original fictional assessment as an inactive draft: confirm the recorded outcome above within your existing verified Company administrator authority for the selected brand and its original fictional inactive assessment draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Assessment versions identifies the Company administrator setup page.](../../assets/screenshots/short-guides/company-assessment-drafts-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring an original fictional inactive assessment draft, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

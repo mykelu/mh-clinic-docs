@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1959` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1959` · **Type:** Explanation · **Audience:** Parent or guardian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/appointments/[appointmentId]/intake` · **Path:** review
 
@@ -22,7 +22,7 @@ Clinic staff verified guardian authority and linked the assisted case to the chi
 
 ![Appointment intake](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-intake-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the child’s appointment intake link
 
@@ -30,7 +30,7 @@ Check that you are working with the clinic that reviewed your guardian case.
 
 ![Appointment intake](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-intake-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the form-access message
 
@@ -38,7 +38,7 @@ The checked page showed Form access could not be verified. Local responses were 
 
 ![Form access could not be verified. Local responses were cleared. Sign in or refresh your care checklist before continuing.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-intake-status-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the clinic’s assisted intake route
 
@@ -46,7 +46,7 @@ Ask the clinic how to provide the requested information for the verified child c
 
 ![Reload forms](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-intake-reload-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Form access could not be verified. Local responses were cleared. Sign in or refresh your care checklist before continuing.](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-intake-status-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Appointment intake](../../assets/screenshots/short-guides/guardian-and-specialist-handoffs-guardian-unlinked-appointment-intake-2026-12-02.png)
 
-*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Parent or guardian, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-95` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-95` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/book` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your selected organization and accounting book. The page and action 
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Organization owner.](../../assets/screenshots/short-guides/accounting-guide-owner-book-card-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the book’s access form
 
@@ -30,7 +30,7 @@ Open the intended book as its Organization owner. In **Book access grants**, exp
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Organization owner.](../../assets/screenshots/short-guides/accounting-guide-owner-book-card-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the member and Bookkeeper role
 
@@ -38,7 +38,7 @@ Compare the person’s **Accounting member ID** with their account record. Enter
 
 ![Native book grant form has a hidden Accounting member ID, Bookkeeper selected and Review and grant role.](../../assets/screenshots/short-guides/accounting-guide-owner-grant-bookkeeper-bookkeeper-form-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm and verify the recorded grant
 
@@ -46,7 +46,7 @@ Select **Review and grant role**. Check the role and member in the confirmation 
 
 ![Saved native access receipt says Role grant recorded.](../../assets/screenshots/short-guides/accounting-guide-owner-grant-bookkeeper-bookkeeper-receipt-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved native access receipt says Role grant recorded.](../../assets/screenshots/short-guides/accounting-guide-owner-grant-bookkeeper-bookkeeper-receipt-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Grant Bookkeeper access to an Accounting member: confirm the recorded outcome above before leaving your selected organization and accounting book.
+Summary — Grant Bookkeeper access to an Accounting member: confirm the recorded outcome above within your selected organization and accounting book.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Organization owner.](../../assets/screenshots/short-guides/accounting-guide-owner-book-card-2026-11-29.png)
 
-*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting book owner capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

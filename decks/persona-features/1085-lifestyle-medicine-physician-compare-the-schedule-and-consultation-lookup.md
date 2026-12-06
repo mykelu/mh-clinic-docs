@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1085` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1085` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic Lifestyle medicine physician has two confirmed visits in one bran
 
 ![The consultation queue shows zero scoped appointments.](../../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-queue-count-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the upcoming appointment in My schedule
 
@@ -30,7 +30,7 @@ In **My schedule**, find the upcoming visit under **Appointments**. Confirm its 
 
 ![The synthetic upcoming visit appears as confirmed under Appointments.](../../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-schedule-upcoming-confirmed-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Compare the consultation queue
 
@@ -38,7 +38,7 @@ Open **Consultations to attest** and read the scoped appointment count. This syn
 
 ![The consultation queue shows zero scoped appointments.](../../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-queue-count-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the direct-link result
 
@@ -46,7 +46,7 @@ When you have the direct encounter link for your visit, open it in the same sign
 
 ![The ended visit link shows an encounter access verification message.](../../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-lookup-ended-unavailable-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The upcoming visit link shows the same access verification message.](../../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-lookup-upcoming-unavailable-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The consultation queue shows zero scoped appointments.](../../assets/screenshots/short-guides/lifestyle-queue-comparison-retry-queue-count-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

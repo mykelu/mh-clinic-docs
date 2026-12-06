@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1091` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1091` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic Institutional counselor has a confirmed visit in **IHC Today**. T
 
 ![My schedule heading before entering IHC Today.](../../assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-schedule-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the institutional calendar
 
@@ -30,7 +30,7 @@ From **My schedule**, open **IHC Today** and find the confirmed visit.
 
 ![Open session notes on the confirmed institutional visit.](../../assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-institutional-open-notes-2026-12-02.png)
 
-*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open notes for the confirmed visit
 
@@ -38,7 +38,7 @@ Select **Open session notes**. Expand **Mental Status Examination (MSE)** in the
 
 ![Mental Status Examination disclosure in the note workspace.](../../assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-disclosure-2026-12-02.png)
 
-*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the MSE preview
 
@@ -46,7 +46,7 @@ Read the Preview only message and check that **Review MSE narrative** is disable
 
 ![The preview says the brand has not enabled the guided form and ordinary SOAP remains available.](../../assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-preview-status-2026-12-02.png)
 
-*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The preview says the brand has not enabled the guided form and ordinary SOAP remains available.](../../assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-preview-status-2026-12-02.png)
 
-*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule heading before entering IHC Today.](../../assets/screenshots/short-guides/mse-context-boundary-retry-ihc-professional-schedule-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

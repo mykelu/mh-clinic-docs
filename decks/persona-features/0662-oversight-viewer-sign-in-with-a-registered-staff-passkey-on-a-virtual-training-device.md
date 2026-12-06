@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-662` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-662` · **Type:** Explanation · **Audience:** Company oversight viewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Company oversight viewer has only its existing company-wide overs
 
 ![Sign in with a passkey is the actual web control for the owned virtual training credential; a real device chooser is not pictured.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-signin-button-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the offered staff passkey sign-in control
 
@@ -30,7 +30,7 @@ Open **Staff sign-in** in a fresh signed-out browser state with your own registe
 
 ![Sign in with a passkey is the actual web control for the owned virtual training credential; a real device chooser is not pictured.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-signin-button-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select passkey sign-in for your registered training credential
 
@@ -38,7 +38,7 @@ Select **Sign in with a passkey** and complete your own device’s requested ver
 
 ![Sign in with a passkey is the actual web control for the owned virtual training credential; a real device chooser is not pictured.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-signin-button-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the verified workspace after reload
 
@@ -46,7 +46,7 @@ Check that **Cross-brand oversight** opens with **COMPANY OVERSIGHT / READ ONLY*
 
 ![Cross-brand oversight opens after the actual native passkey sign-in.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-signin-workspace-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Cross-brand oversight opens after the actual native passkey sign-in.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-signin-workspace-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Sign in with a registered staff passkey on a virtual training device: confirm the recorded outcome above before leaving your existing company-wide Company oversight viewer grant; its native oversight destination is read-only.
+Summary — Sign in with a registered staff passkey on a virtual training device: confirm the recorded outcome above within your existing company-wide Company oversight viewer grant; its native oversight destination is read-only.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Sign in with a passkey is the actual web control for the owned virtual training credential; a real device chooser is not pictured.](../../assets/screenshots/short-guides/oversight-auth-lifecycle-oversight-viewer-signin-button-2026-11-30.png)
 
-*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company oversight viewer with only the existing company-wide read-only oversight grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

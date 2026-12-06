@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-232` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-232` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. A **Finance intake** receipt is a st
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the separate pending example
 
@@ -30,7 +30,7 @@ Open **Receipts awaiting my review** and select the separate SYNTHETIC-REJECTED-
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the rejection decision
 
@@ -38,7 +38,7 @@ In **Review staged receipt**, choose that **Receipt** and **Reject invalid sourc
 
 ![Review staged receipt selects the separate rejection-path source and Reject invalid source decision.](../../assets/screenshots/short-guides/accounting-finance-intake-decline-form-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and reopen the rejected record
 
@@ -46,7 +46,7 @@ Select **Review staged receipt** and read **Record saved.** Search the exact sou
 
 ![The native rejection review confirms Record saved.](../../assets/screenshots/short-guides/accounting-finance-intake-decline-receipt-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The separate fictional source remains rejected when reopened by exact identifier.](../../assets/screenshots/short-guides/accounting-finance-intake-declined-readback-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Reject a separate fictional staged finance receipt: confirm the recorded outcome above before leaving the selected book, current grants and exact source event.
+Summary — Reject a separate fictional staged finance receipt: confirm the recorded outcome above within the selected book, current grants and exact source event.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native book access card identifies the actual grants used for the fictional workflow.](../../assets/screenshots/short-guides/accounting-finance-intake-reviewer-role-2026-11-30.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

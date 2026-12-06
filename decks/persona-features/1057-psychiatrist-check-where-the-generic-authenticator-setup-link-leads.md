@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1057` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1057` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/setup` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic, brand-scoped Psychiatrist signed in with a password. The account
 
 ![My schedule heading after opening the generic authenticator setup route.](../../assets/screenshots/short-guides/staff-identity-psychiatrist-setup-workspace-2026-12-02.png)
 
-*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from your signed-in workspace
 
@@ -30,7 +30,7 @@ Use the already signed-in account matching this example. Start from **My schedul
 
 ![My schedule heading after opening the generic authenticator setup route.](../../assets/screenshots/short-guides/staff-identity-psychiatrist-setup-workspace-2026-12-02.png)
 
-*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Follow the setup link when available
 
@@ -38,7 +38,7 @@ If you were given a generic staff authenticator setup link, open it in the same 
 
 ![My schedule heading after opening the generic authenticator setup route.](../../assets/screenshots/short-guides/staff-identity-psychiatrist-setup-workspace-2026-12-02.png)
 
-*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check where the browser lands
 
@@ -46,7 +46,7 @@ Check the destination. This account returned to **My schedule**, and no enrollme
 
 ![My schedule heading after opening the generic authenticator setup route.](../../assets/screenshots/short-guides/staff-identity-psychiatrist-setup-workspace-2026-12-02.png)
 
-*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![My schedule heading after opening the generic authenticator setup route.](../../assets/screenshots/short-guides/staff-identity-psychiatrist-setup-workspace-2026-12-02.png)
 
-*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![My schedule heading after opening the generic authenticator setup route.](../../assets/screenshots/short-guides/staff-identity-psychiatrist-setup-workspace-2026-12-02.png)
 
-*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

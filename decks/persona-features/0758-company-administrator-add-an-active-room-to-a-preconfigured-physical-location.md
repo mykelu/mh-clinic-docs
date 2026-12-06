@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/29-company-rooms.md)
 >
-> **Doc ID:** `MHD-DCK-758` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-758` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/rooms` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Rooms is the Company administrator room-configuration entry point.](../../assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Add room and choose the intended location
 
@@ -30,7 +30,7 @@ Select **+ Add room** for the company. Explicitly choose the intended **Location
 
 ![The selected fictional brand and physical site identify where the new room will be added.](../../assets/screenshots/short-guides/company-rooms-create-location-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the fictional room name and active state
 
@@ -38,7 +38,7 @@ Enter Demo consulting room under **Room name**. Keep **Active for booking** sele
 
 ![Demo consulting room is the explicit fictional room name.](../../assets/screenshots/short-guides/company-rooms-create-name-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save directly and check the retained room
 
@@ -46,7 +46,7 @@ Select **Save room** directly and check **Room added.** Reload the page, find th
 
 ![Room added follows native matching of the room-create receipt.](../../assets/screenshots/short-guides/company-rooms-create-notice-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reopening shows the saved fictional room and Active state.](../../assets/screenshots/short-guides/company-rooms-create-saved-summary-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add an active room to a preconfigured physical location: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting room definitions at one explicitly selected fictional brand and preconfigured physical location.
+Summary — Add an active room to a preconfigured physical location: confirm the recorded outcome above within your existing company-wide administrator grant, targeting room definitions at one explicitly selected fictional brand and preconfigured physical location.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Rooms is the Company administrator room-configuration entry point.](../../assets/screenshots/short-guides/company-rooms-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring rooms at one fictional brand and preconfigured physical location, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

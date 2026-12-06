@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1917` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1917` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/acupuncture-ratings` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked professional held the relevant verified specialty and the report was
 
 ![Acupuncture rating changes](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-heading-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Acupuncture rating changes
 
@@ -30,7 +30,7 @@ Use the report link in the authorized professional schedule. Confirm which clini
 
 ![Acupuncture rating changes](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-heading-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Run report for the intended month
 
@@ -38,7 +38,7 @@ Choose the brand and start and end month. Use a closed Manila month for the chec
 
 ![Run report](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-run-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the privacy result
 
@@ -46,7 +46,7 @@ Read **Withheld for privacy** as a protected result. Use the report’s permitte
 
 ![Withheld for privacy](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-withheld-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Withheld for privacy](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-withheld-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Acupuncture rating changes](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-acupuncturist-acupuncture-report-heading-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

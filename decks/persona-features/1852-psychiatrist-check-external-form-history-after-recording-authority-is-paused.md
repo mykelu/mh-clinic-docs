@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/03-psychiatrist-and-prescriber.md)
 >
-> **Doc ID:** `MHD-DCK-1852` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1852` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/controlled-prescriptions` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked psychiatrist retained authorized clinical history access after the s
 
 ![Controlled prescription records](../../assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Controlled prescription records for the same client
 
@@ -30,7 +30,7 @@ Confirm the intended clinical record after the administrator updates the brand a
 
 ![Controlled prescription records](../../assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the current recording notice
 
@@ -38,7 +38,7 @@ Refresh or reopen the record and read the message about current verified S2 auth
 
 ![Recording requires a current verified S2 authorization for this brand.](../../assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-required-after-pause-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check External form history for the prior evidence
 
@@ -46,7 +46,7 @@ Verify that the earlier external form remains available in history for the inten
 
 ![Synthetic training product · Synthetic strength · Synthetic form](../../assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-history-kept-after-pause-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Synthetic training product · Synthetic strength · Synthetic form](../../assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-history-kept-after-pause-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Controlled prescription records](../../assets/screenshots/short-guides/controlled-prescription-authority-psychiatrist-controlled-heading-2026-12-02.png)
 
-*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychiatrist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

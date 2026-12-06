@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1437` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1437` · **Type:** Explanation · **Audience:** Psychiatrist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/documents/[documentId]/medication-reconciliation` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the issued structured prescription for your assigned client. Verify your ide
 
 ![Medication reconciliation](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-reconciliation-link-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Medication reconciliation
 
@@ -30,7 +30,7 @@ Use the link alongside the issued prescription in Clinical history.
 
 ![Medication reconciliation](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-reconciliation-link-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the workspace
 
@@ -38,7 +38,7 @@ Check the issued prescription and select the medication line you need to review.
 
 ![Medication reconciliation](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-reconciliation-heading-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read Issued · use unconfirmed
 
@@ -46,7 +46,7 @@ Check whether a medication status has already been recorded.
 
 ![Issued · use unconfirmed](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-use-unconfirmed-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Issued · use unconfirmed](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-use-unconfirmed-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Medication reconciliation](../../assets/screenshots/short-guides/professional-psychiatrist-structured-medication-native-reconciliation-link-2026-12-02.png)
 
-*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic psychiatrist review walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

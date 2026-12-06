@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/26-company-brand-themes.md)
 >
-> **Doc ID:** `MHD-DCK-738` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-738` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Brand portal profiles contains separate company and brand theme controls.](../../assets/screenshots/short-guides/company-brand-theme-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended brand theme editor
 
@@ -30,7 +30,7 @@ Open **Brand portal profiles** with your existing verified Company administrator
 
 ![Edit brand theme opens the intended fictional brand’s palette editor.](../../assets/screenshots/short-guides/company-brand-theme-read-open-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect light-background colors and contrast
 
@@ -38,7 +38,7 @@ Read the minimum 4.5:1 contrast note. Inspect **Primary** and **Accent** under *
 
 ![The unsaved default light Primary color shows its numeric fields and native contrast feedback.](../../assets/screenshots/short-guides/company-brand-theme-read-light-primary-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Inspect dark-background colors and reload
 
@@ -46,7 +46,7 @@ Inspect **Primary** and **Accent** under **Dark background**. Reload, reopen **E
 
 ![The separate default dark Primary color shows its fields and contrast feedback.](../../assets/screenshots/short-guides/company-brand-theme-read-dark-primary-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native editor requires at least 4.5:1 contrast for primary and accent text against each background.](../../assets/screenshots/short-guides/company-brand-theme-read-explanation-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Brand portal profiles contains separate company and brand theme controls.](../../assets/screenshots/short-guides/company-brand-theme-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

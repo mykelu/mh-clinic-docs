@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1171` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1171` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/safety-followup` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the signed-in professional workspace. The synthetic account has no authorize
 
 ![Clinical follow-up appears in the professional navigation.](../../assets/screenshots/short-guides/professional-worklist-review-guides-neurologist-followup-menu-2026-12-02.png)
 
-*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Clinical follow-up
 
@@ -30,7 +30,7 @@ Choose **Clinical follow-up** in the professional menu. The page is titled **Dis
 
 ![Clinical follow-up appears in the professional navigation.](../../assets/screenshots/short-guides/professional-worklist-review-guides-neurologist-followup-menu-2026-12-02.png)
 
-*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the worklist scope
 
@@ -38,7 +38,7 @@ Read the scope text about authorized episode metadata. The clinical narrative st
 
 ![The worklist describes authorized metadata and where clinical narrative remains.](../../assets/screenshots/short-guides/professional-worklist-review-guides-neurologist-followup-scope-2026-12-02.png)
 
-*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Refresh and check the list
 
@@ -46,7 +46,7 @@ Select **Refresh worklist**. Check the **No authorized disclosure follow-up reco
 
 ![Refresh worklist reads the current authorized scope.](../../assets/screenshots/short-guides/professional-worklist-review-guides-neurologist-followup-refresh-2026-12-02.png)
 
-*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After refresh the worklist remains empty.](../../assets/screenshots/short-guides/professional-worklist-review-guides-neurologist-followup-reloaded-2026-12-02.png)
 
-*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Clinical follow-up appears in the professional navigation.](../../assets/screenshots/short-guides/professional-worklist-review-guides-neurologist-followup-menu-2026-12-02.png)
 
-*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in a synthetic role workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

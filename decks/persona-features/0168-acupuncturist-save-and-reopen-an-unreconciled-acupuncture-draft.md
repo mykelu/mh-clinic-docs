@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-168` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-168` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/acupuncture-chart` · **Path:** action
 
@@ -22,7 +22,7 @@ Use your own assigned confirmed visit and current reviewed specialty capability.
 
 ![Acupuncture chart names the fictional client and procedure service.](../../assets/screenshots/short-guides/acupuncture-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the assigned chart and reference
 
@@ -30,7 +30,7 @@ Start with the assigned **Acupuncture chart** and an already published fictional
 
 ![Acupuncture chart names the fictional client and procedure service.](../../assets/screenshots/short-guides/acupuncture-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the fictional draft discrepancy
 
@@ -38,7 +38,7 @@ Inspect the fictional **Recorded indication** and the discrepant counts: 2 **Nee
 
 ![Recorded indication contains the fictional wording before saving the draft.](../../assets/screenshots/short-guides/acupuncture-draft-indication-form-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and verify the retained draft
 
@@ -46,7 +46,7 @@ Select **Save draft** and read **Draft saved.** Reload and inspect the retained 
 
 ![The acupuncture chart confirms Draft saved. without resolving the fictional discrepancy.](../../assets/screenshots/short-guides/acupuncture-draft-draft-receipt-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The acupuncture chart confirms Draft saved. without resolving the fictional discrepancy.](../../assets/screenshots/short-guides/acupuncture-draft-draft-receipt-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save and reopen an unreconciled acupuncture draft: confirm the recorded outcome above before leaving your current reviewed specialty capability and your assigned confirmed visit.
+Summary — Save and reopen an unreconciled acupuncture draft: confirm the recorded outcome above within your current reviewed specialty capability and your assigned confirmed visit.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Acupuncture chart names the fictional client and procedure service.](../../assets/screenshots/short-guides/acupuncture-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

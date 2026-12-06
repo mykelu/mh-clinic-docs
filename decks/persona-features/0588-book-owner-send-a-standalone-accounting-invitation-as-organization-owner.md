@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-588` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-588` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/book` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the intended fictional book with Organization owner; no additional book role
 
 ![The native invitation operator has Organization owner; no additional book role in the intended fictional book.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the inviter’s exact book access
 
@@ -30,7 +30,7 @@ Open Synthetic Invitation Training and check Organization owner; no additional b
 
 ![The native invitation operator has Organization owner; no additional book role in the intended fictional book.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the fictional recipient address
 
@@ -38,7 +38,7 @@ In **Recipient email**, enter synthetic-owner-invite@example.test. The panel exp
 
 ![The native Organization owner prepares the fictional recipient email before sending the invitation.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-invite-prepared-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Send explicitly and inspect the pending invitation
 
@@ -46,7 +46,7 @@ Select **Send invitation**. Read Invitation accepted by the email relay. Inspect
 
 ![The explicit native Organization owner invitation returns Invitation accepted by the email relay. This synthetic relay receipt does not establish real inbox delivery.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-invite-receipt-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The explicit native Organization owner invitation returns Invitation accepted by the email relay. This synthetic relay receipt does not establish real inbox delivery.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-invite-receipt-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Send a standalone Accounting invitation as Organization owner: confirm the recorded outcome above before leaving the selected fictional Synthetic Invitation Training book and Organization owner; no additional book role.
+Summary — Send a standalone Accounting invitation as Organization owner: confirm the recorded outcome above within the selected fictional Synthetic Invitation Training book and Organization owner; no additional book role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native invitation operator has Organization owner; no additional book role in the intended fictional book.](../../assets/screenshots/short-guides/accounting-invitation-admin-owner-access-2026-11-30.png)
 
-*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner; no additional book role; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

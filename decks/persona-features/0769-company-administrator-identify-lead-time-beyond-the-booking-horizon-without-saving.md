@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/31-company-booking-policies.md)
 >
-> **Doc ID:** `MHD-DCK-769` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-769` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/booking-policies` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Booking policies is the Company administrator policy entry point.](../../assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter a 49-hour minimum lead-time draft
 
@@ -30,7 +30,7 @@ At the intended fictional brand, enter 49 in **Minimum lead time (hours)**. This
 
 ![A deliberate 49-hour lead-time draft is still unsaved.](../../assets/screenshots/short-guides/company-booking-policy-invalid-cross-lead-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Set a one-day maximum horizon
 
@@ -38,7 +38,7 @@ Set **Maximum booking horizon (days)** to 1. One day is 24 hours, so this draft 
 
 ![The unsaved one-day horizon cannot contain a 49-hour lead time.](../../assets/screenshots/short-guides/company-booking-policy-invalid-cross-horizon-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Review and inspect both linked errors
 
@@ -46,7 +46,7 @@ Select **Review policy changes**. Read the two linked errors: lead time must fit
 
 ![The two linked errors identify the inconsistent lead-time and horizon relationship.](../../assets/screenshots/short-guides/company-booking-policy-invalid-cross-errors-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The unconfigured default policy has no recorded changes.](../../assets/screenshots/short-guides/company-booking-policy-read-history-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Identify lead time beyond the booking horizon without saving: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand.
+Summary — Identify lead time beyond the booking horizon without saving: confirm the recorded outcome above within your existing company-wide administrator grant, targeting booking-policy configuration at one explicitly identified fictional brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Booking policies is the Company administrator policy entry point.](../../assets/screenshots/short-guides/company-booking-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reading and reviewing fictional brand booking policies, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

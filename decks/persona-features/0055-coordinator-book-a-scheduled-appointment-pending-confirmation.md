@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-55` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-55` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/appointments` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your assigned brand and the selected client. The page and action mus
 
 ![Scheduled hours booking method and reminder that successful booking reserves time pending confirmation.](../../assets/screenshots/short-guides/journey-staff-booking-method-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check client and method
 
@@ -30,7 +30,7 @@ Open the correct brand and selected client. In Book appointment choose the **Sch
 
 ![Scheduled hours booking method and reminder that successful booking reserves time pending confirmation.](../../assets/screenshots/short-guides/journey-staff-booking-method-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Set and review the time
 
@@ -38,7 +38,7 @@ Set the **Date** and **Start time** in the displayed time zone and choose an eli
 
 ![Start time control explicitly uses Asia/Manila.](../../assets/screenshots/short-guides/journey-staff-booking-time-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save a pending booking
 
@@ -46,7 +46,7 @@ Select **Book pending confirmation** once. Wait for the booked notice, then insp
 
 ![Book pending confirmation control before submitting the scheduled booking.](../../assets/screenshots/short-guides/journey-staff-booking-submit-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Fictional staff-booked appointment at 9 AM, pending confirmation with Confirm and Reschedule controls.](../../assets/screenshots/short-guides/clinic-staff-scheduled-booking-pending-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Book a scheduled appointment pending confirmation: confirm the recorded outcome above before leaving your assigned brand and the selected client.
+Summary — Book a scheduled appointment pending confirmation: confirm the recorded outcome above within your assigned brand and the selected client.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Scheduled hours booking method and reminder that successful booking reserves time pending confirmation.](../../assets/screenshots/short-guides/journey-staff-booking-method-2026-11-29.png)
 
-*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator workflow training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

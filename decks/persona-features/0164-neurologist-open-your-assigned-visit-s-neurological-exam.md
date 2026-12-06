@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-164` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-164` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/neurology-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your own assigned confirmed visit and current reviewed specialty capability.
 
 ![The assigned neurology visit offers the dedicated Neurological exam link.](../../assets/screenshots/short-guides/neurology-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the assigned neurology visit
 
@@ -30,7 +30,7 @@ Open your Professional schedule with the current reviewed neurologist capability
 
 ![The assigned neurology visit offers the dedicated Neurological exam link.](../../assets/screenshots/short-guides/neurology-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Confirm the client and service
 
@@ -38,7 +38,7 @@ Check the fictional client and neurology service in the **Neurological exam** wo
 
 ![Neurological exam names the fictional client and neurology service.](../../assets/screenshots/short-guides/neurology-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep the dedicated chart distinct from generic notes
 
@@ -46,7 +46,7 @@ Use the dedicated **Neurological exam** workspace for the shown visit. Its gener
 
 ![The generic notes page for this neurology visit is unavailable; use the dedicated chart.](../../assets/screenshots/short-guides/neurology-draft-generic-notes-unavailable-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The generic notes page for this neurology visit is unavailable; use the dedicated chart.](../../assets/screenshots/short-guides/neurology-draft-generic-notes-unavailable-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The assigned neurology visit offers the dedicated Neurological exam link.](../../assets/screenshots/short-guides/neurology-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist in an assigned fictional specialty visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

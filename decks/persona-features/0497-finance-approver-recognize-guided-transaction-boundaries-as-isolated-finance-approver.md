@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-497` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-497` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/reports` · **Path:** review
 
@@ -22,7 +22,7 @@ This example uses Synthetic Financial Reports Training with only Finance approve
 
 ![The native selected-book access card identifies the single named role; the synthetic member ID is hidden.](../../assets/screenshots/short-guides/accounting-financial-reports-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact current book role
 
@@ -30,7 +30,7 @@ Check Finance approver in **Your access to this book** and open **Transactions a
 
 ![The native selected-book access card identifies the single named role; the synthetic member ID is hidden.](../../assets/screenshots/short-guides/accounting-financial-reports-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the available report workspace
 
@@ -38,7 +38,7 @@ Check Finance approver in **Your access to this book** and open **Transactions a
 
 ![The native exact-role workspace offers Financial reports without Guided transactions preparation controls.](../../assets/screenshots/short-guides/accounting-financial-reports-finance-approver-guided-boundary-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use a report read within the existing role
 
@@ -46,7 +46,7 @@ Choose **Trial balance**, set **As of** to 30 November 2026 with **All branches*
 
 ![The native trial result displays the checked fictional opening-journal figures for the selected scope.](../../assets/screenshots/short-guides/accounting-financial-reports-finance-approver-trial-result-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native trial result displays the checked fictional opening-journal figures for the selected scope.](../../assets/screenshots/short-guides/accounting-financial-reports-finance-approver-trial-result-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies the single named role; the synthetic member ID is hidden.](../../assets/screenshots/short-guides/accounting-financial-reports-finance-approver-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Finance approver only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-679` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-679` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Use an HMO passkey to open the assigned program
 
-Use this short guide as hmo scheduler.
+Use this short guide as [HMO](../../GLOSSARY.md) scheduler.
 
 This fictional health maintenance organization ([HMO](../../GLOSSARY.md)) scheduler has one assigned contract and no staff role or clinical qualification. This account is not required to enroll an authenticator for multi-factor authentication ([MFA](../../GLOSSARY.md)). This example checks one saved virtual passkey and one assigned contract. Real-device selection, biometric screens and failed sign-in variants remain separate tasks.
 
 ![Sign in with a passkey is the native action; the virtual device prompt is not pictured.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-signin-button-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose passkey sign-in
 
@@ -30,7 +30,7 @@ At **[HMO](../../GLOSSARY.md) coordinator sign-in** with the [HMO](../../GLOSSAR
 
 ![Sign in with a passkey is the native action; the virtual device prompt is not pictured.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-signin-button-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the assigned HMO destination
 
@@ -38,7 +38,7 @@ Check **Consultation requests** and the selected **[HMO](../../GLOSSARY.md) prog
 
 ![The same one assigned HMO program is selected after passkey sign-in.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-signin-program-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the same workspace
 
@@ -46,7 +46,7 @@ Reload and check the same [HMO](../../GLOSSARY.md) workspace. A successful sign-
 
 ![The assigned workspace remains after reload of the recorded passkey session.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-signin-retained-workspace-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The assigned workspace remains after reload of the recorded passkey session.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-signin-retained-workspace-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Use an [HMO](../../GLOSSARY.md) passkey to open the assigned program: confirm the recorded outcome above before leaving your own existing [HMO](../../GLOSSARY.md) scheduler identity, its one assigned contract and its saved training passkey where stated.
+Summary — Use an [HMO](../../GLOSSARY.md) passkey to open the assigned program: confirm the recorded outcome above within your own existing [HMO](../../GLOSSARY.md) scheduler identity, its one assigned contract and its saved training passkey where stated.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Sign in with a passkey is the native action; the virtual device prompt is not pictured.](../../assets/screenshots/short-guides/hmo-auth-lifecycle-signin-button-2026-12-01.png)
 
-*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic HMO-only scheduler with one fictional assigned contract, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

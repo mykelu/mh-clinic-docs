@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-112` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-112` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/controls` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within the accounting book and permissions granted to you. The page and act
 
 ![Correct statement evidence selects Remove a match for QA,BANK-1 with Synthetic wrong match as the correction reason.](../../assets/screenshots/short-guides/accounting-guide-bank-unmatch-form-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the open statement and current match
 
@@ -30,7 +30,7 @@ Open the intended unreconciled statement with Bookkeeper access. If it is reconc
 
 ![Correct statement evidence selects Remove a match for QA,BANK-1 with Synthetic wrong match as the correction reason.](../../assets/screenshots/short-guides/accounting-guide-bank-unmatch-form-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select the exact movement and correction reason
 
@@ -38,7 +38,7 @@ In **Correct statement evidence**, choose **Remove a match**. Select the intende
 
 ![Correct statement evidence selects Remove a match for QA,BANK-1 with Synthetic wrong match as the correction reason.](../../assets/screenshots/short-guides/accounting-guide-bank-unmatch-form-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Remove and verify the unmatched readback
 
@@ -46,7 +46,7 @@ Select **Record correction** and wait for **Correction recorded.** Check the Mat
 
 ![After removal, the statement shows one unmatched movement, Match removed and Reopened reasons, and Unmatched posted evidence.](../../assets/screenshots/short-guides/accounting-guide-bank-unmatched-readback-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After removal, the statement shows one unmatched movement, Match removed and Reopened reasons, and Unmatched posted evidence.](../../assets/screenshots/short-guides/accounting-guide-bank-unmatched-readback-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Remove an incorrect bank-statement match: confirm the recorded outcome above before leaving the accounting book and permissions granted to you.
+Summary — Remove an incorrect bank-statement match: confirm the recorded outcome above within the accounting book and permissions granted to you.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Correct statement evidence selects Remove a match for QA,BANK-1 with Synthetic wrong match as the correction reason.](../../assets/screenshots/short-guides/accounting-guide-bank-unmatch-form-2026-11-29.png)
 
-*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting bookkeeper training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-634` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-634` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -38,7 +38,7 @@ In **Record received withholding certificate**, choose the Posted customer recei
 
 ![The native certificate form selects the existing posted receipt for SYN-RECEIPT-INVOICE and Synthetic certificate payer.](../../assets/screenshots/short-guides/accounting-inbound-withholding-certificate-receipt-prepared-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Record and check the retained certificate
 
@@ -46,7 +46,7 @@ Select **Record received withholding certificate** and check **Record saved.** I
 
 ![The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.](../../assets/screenshots/short-guides/accounting-inbound-withholding-certificate-recorded-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,11 +56,11 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.](../../assets/screenshots/short-guides/accounting-inbound-withholding-certificate-retained-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Record received withholding certificate** against a posted customer receipt: confirm the recorded outcome above before leaving the fictional Synthetic Inbound Withholding Training book with the exact named grant and stated prerequisites.
+Summary — **Record received withholding certificate** against a posted customer receipt: confirm the recorded outcome above within the fictional Synthetic Inbound Withholding Training book with the exact named grant and stated prerequisites.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 

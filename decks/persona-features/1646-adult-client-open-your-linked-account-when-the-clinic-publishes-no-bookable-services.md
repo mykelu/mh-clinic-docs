@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1646` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1646` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client-access/[brand]` · **Path:** review
 
@@ -22,7 +22,7 @@ You are already signed in to the adult account linked to the selected clinic.
 
 ![A secure place for your appointments.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the clinic’s account access page
 
@@ -30,7 +30,7 @@ Use the clinic’s account access page for the linked adult account.
 
 ![A secure place for your appointments.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the service catalog message
 
@@ -38,7 +38,7 @@ If the page says No online-bookable services are published for this brand yet, c
 
 ![No online-bookable services are published for this brand yet. Sign in to access your linked account.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-message-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Choose Open your client account
 
@@ -46,7 +46,7 @@ If you are already signed in, select **Open your client account** to reach your 
 
 ![G Open your client account](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-open-account-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Welcome to your MindWell.PH account.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-linked-account-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![A secure place for your appointments.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-empty-access-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

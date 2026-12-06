@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/34-company-staff-domain-eligibility.md)
 >
-> **Doc ID:** `MHD-DCK-798` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-798` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-staff-domains` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing **Company** administrator account with verified multi-factor aut
 
 ![Company staff domains is the entry point for company-wide staff eligibility rules.](../../assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Load the saved Coordinator rule
 
@@ -30,7 +30,7 @@ Find example.test · coordinator and select its **Edit this rule** button. Check
 
 ![Edit this rule loads Coordinator from its saved rule card.](../../assets/screenshots/short-guides/company-staff-domains-independence-coordinator-role-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect its retained allowance and version
 
@@ -38,7 +38,7 @@ Read the unchecked **Allow this domain for the selected role** and **Rule v2 · 
 
 ![The saved Coordinator rule loads an unchecked allowance without a new save.](../../assets/screenshots/short-guides/company-staff-domains-independence-coordinator-allowed-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Load the Professional rule and compare its state
 
@@ -46,7 +46,7 @@ Select **Edit this rule** on example.test · professional. Its editor loads **Pr
 
 ![Edit this rule loads Professional from its separate saved card.](../../assets/screenshots/short-guides/company-staff-domains-independence-professional-role-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The separate Professional rule remains Eligible for explicit grants at version 1 during the read-only comparison.](../../assets/screenshots/short-guides/company-staff-domains-independence-retained-professional-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Company staff domains is the entry point for company-wide staff eligibility rules.](../../assets/screenshots/short-guides/company-staff-domains-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional domain and role eligibility, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

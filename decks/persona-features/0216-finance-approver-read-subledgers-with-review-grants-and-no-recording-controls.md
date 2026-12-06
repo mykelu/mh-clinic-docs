@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-216` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-216` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/subledgers` · **Path:** review
 
@@ -22,7 +22,7 @@ Use fictional records in the intended book. Registering posted evidence, viewing
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-finance-approver-role-2026-11-29.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the actual selected-book grants
 
@@ -30,7 +30,7 @@ Open the intended book and inspect **Your access to this book**. This capture sh
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-finance-approver-role-2026-11-29.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the dated document balances
 
@@ -38,7 +38,7 @@ Open **Receivables and payables**. Confirm the selected book and **As of** date,
 
 ![The workspace names the fictional selected book.](../../assets/screenshots/short-guides/accounting-subledger-finance-approver-scope-2026-11-29.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Recognize the recording boundary
 
@@ -46,7 +46,7 @@ Open **Receivables and payables**. Confirm the selected book and **As of** date,
 
 ![Current totals show receivables, payables, general-ledger comparisons and differences for the selected cutoff.](../../assets/screenshots/short-guides/accounting-subledger-finance-approver-totals-2026-11-29.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current totals show receivables, payables, general-ledger comparisons and differences for the selected cutoff.](../../assets/screenshots/short-guides/accounting-subledger-finance-approver-totals-2026-11-29.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native selected-book access card identifies the exact grants used for these examples.](../../assets/screenshots/short-guides/accounting-subledger-finance-approver-role-2026-11-29.png)
 
-*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Finance approver and Payroll operator grants without ownership for the fictional selected book capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

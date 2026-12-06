@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/14-platform-company-administrator-access.md)
 >
-> **Doc ID:** `MHD-DCK-672` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-672` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-admins` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Platform administrator selects one company explicitly. A known ex
 
 ![Company administrator access identifies the captured Platform administrator workspace.](../../assets/screenshots/short-guides/platform-company-access-blocked-heading-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select and check the intended company
 
@@ -30,7 +30,7 @@ Open **Company administrator access** and select the intended company in **Compa
 
 ![Company scope explicitly selects the intended training company.](../../assets/screenshots/short-guides/platform-company-access-blocked-company-scope-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the empty account picker and displayed message
 
@@ -38,7 +38,7 @@ Check **Verified staff account** and the displayed No eligible verified accounts
 
 ![The native No eligible verified accounts are available message explains the offered empty-list state; its suggested sign-in remedy is not verified here.](../../assets/screenshots/short-guides/platform-company-access-blocked-message-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check that a reason alone cannot apply a grant
 
@@ -46,7 +46,7 @@ Enter a fictional **Reason for grant** and check that **Grant access** remains d
 
 ![Grant access remains disabled with the reason filled because no account is offered.](../../assets/screenshots/short-guides/platform-company-access-blocked-disabled-filled-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Grant access remains disabled with the reason filled because no account is offered.](../../assets/screenshots/short-guides/platform-company-access-blocked-disabled-filled-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Company administrator access identifies the captured Platform administrator workspace.](../../assets/screenshots/short-guides/platform-company-access-blocked-heading-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-355` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-355` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ This synthetic account has organization ownership with no additional book-role g
 
 ![The native selected-book access panel identifies this captured account’s exact configuration role.](../../assets/screenshots/short-guides/accounting-book-config-owner-access-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare the branch code and name for the intended book
 
@@ -30,7 +30,7 @@ In the intended book’s settings, enter OWN as **Branch code** and the fictiona
 
 ![The native branch form contains the fictional book branch code and name.](../../assets/screenshots/short-guides/accounting-book-config-owner-branch-prepared-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Add branch and read its receipt
 
@@ -38,7 +38,7 @@ Select **Add branch** and read Branch added. The action records that configurati
 
 ![The explicit native branch action returns its recorded-save receipt.](../../assets/screenshots/short-guides/accounting-book-config-owner-branch-receipt-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and compare the retained branch row
 
@@ -46,7 +46,7 @@ Reload and reopen the same book’s settings. Read the retained OWN code and fic
 
 ![The fictional Accounting branch code and name remain after reopening.](../../assets/screenshots/short-guides/accounting-book-config-owner-branch-retained-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The fictional Accounting branch code and name remain after reopening.](../../assets/screenshots/short-guides/accounting-book-config-owner-branch-retained-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add a fictional Accounting branch and verify its retained row: confirm the recorded outcome above before leaving the selected fictional organization and Accounting book at this captured configuration stage.
+Summary — Add a fictional Accounting branch and verify its retained row: confirm the recorded outcome above within the selected fictional organization and Accounting book at this captured configuration stage.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access panel identifies this captured account’s exact configuration role.](../../assets/screenshots/short-guides/accounting-book-config-owner-access-2026-11-30.png)
 
-*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic organization owner without additional book-role grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

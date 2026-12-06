@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1689` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1689` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/hmo-requests` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the Front desk coordinator for the selected clinic brand.
 
 ![HMO consultation follow-up](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-staff-hmo-workspace-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open HMO requests
 
@@ -30,7 +30,7 @@ In the staff workspace, select HMO requests. In **HMO consultation follow-up**, 
 
 ![HMO consultation follow-up](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-staff-hmo-workspace-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Identify the work you need to do
 
@@ -38,7 +38,7 @@ Use **Add referral** for incoming referral details. For a held slot, find the ex
 
 ![Add referral](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-add-referral-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the existing referral status before continuing
 
@@ -46,7 +46,7 @@ Confirm whether the referral is still waiting for scheduling or already has a he
 
 ![Review clinic confirmation](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-review-clinic-confirm-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Referral saved to the queue. Scheduling is still pending.](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-capture-referral-saved-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![HMO consultation follow-up](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-staff-hmo-workspace-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

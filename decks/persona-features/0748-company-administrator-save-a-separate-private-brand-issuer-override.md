@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/27-company-document-headers.md)
 >
-> **Doc ID:** `MHD-DCK-748` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-748` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Brand portal profiles contains separate company and brand private document-header editors.](../../assets/screenshots/short-guides/company-document-header-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the brand that currently uses the company default
 
@@ -30,7 +30,7 @@ Select **Edit brand document header** for the intended fictional brand. Check th
 
 ![The brand editor begins with the inherited fictional company issuer name.](../../assets/screenshots/short-guides/company-document-header-override-before-name-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter separate fictional branch issuer fields and a reason
 
@@ -38,7 +38,7 @@ Enter Demo Br Issuer under **Legal issuer name** and Fictional B Ave under **Iss
 
 ![The local brand override uses a separate fictional branch issuer address.](../../assets/screenshots/short-guides/company-document-header-override-address-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and check the retained brand override
 
@@ -46,7 +46,7 @@ Select **Save private header** and check **Private header saved.** Reload and re
 
 ![The brand editor confirms that its private header was saved.](../../assets/screenshots/short-guides/company-document-header-override-notice-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reload and reopening retain the brand’s own fictional issuer name.](../../assets/screenshots/short-guides/company-document-header-override-retained-name-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a separate private brand issuer override: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting private company defaults and one fictional brand override.
+Summary — Save a separate private brand issuer override: confirm the recorded outcome above within your existing company-wide administrator grant, targeting private company defaults and one fictional brand override.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Brand portal profiles contains separate company and brand private document-header editors.](../../assets/screenshots/short-guides/company-document-header-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with fictional private company and brand issuer defaults, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

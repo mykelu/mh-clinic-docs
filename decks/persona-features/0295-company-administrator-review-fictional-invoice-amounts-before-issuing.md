@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-295` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-295` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** review
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses com
 
 ![After configured terms exist, the saved statement offers Review invoice issuance.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issuance-entry-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Refresh the statement after terms are configured
 
@@ -30,7 +30,7 @@ After the clinic’s terms prerequisite is satisfied, select **Refresh saved sta
 
 ![After configured terms exist, the saved statement offers Review invoice issuance.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issuance-entry-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Open the separate issuance review
 
@@ -38,7 +38,7 @@ Select **Review invoice issuance** for the intended confirmed statement. Opening
 
 ![The native issuance review shows the fictional issuer, terms revision, gross, withholding and net amounts before issuance.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issuance-review-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Compare issuer, revision and amounts without issuing
 
@@ -46,7 +46,7 @@ Compare the fictional issuer, address, terms revision and series. Check gross [P
 
 ![The native issuance review shows the fictional issuer, terms revision, gross, withholding and net amounts before issuance.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issuance-review-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native issuance review shows the fictional issuer, terms revision, gross, withholding and net amounts before issuance.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issuance-review-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![After configured terms exist, the saved statement offers Review invoice issuance.](../../assets/screenshots/short-guides/clinic-hmo-invoice-issuance-entry-2026-11-30.png)
 
-*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic administrator account with coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

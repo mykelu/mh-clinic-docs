@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1503` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1503` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/ihc-calendar-import` · **Path:** review
 
@@ -22,7 +22,7 @@ You previewed the selected institutional calendar file and are reviewing its unr
 
 ![Unresolved 1](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-unresolved-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read Unresolved
 
@@ -30,7 +30,7 @@ Find the unresolved count in Calendar preview. The checked file showed one.
 
 ![Unresolved 1](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-unresolved-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the exact match rule
 
@@ -38,7 +38,7 @@ Only reviewed appointment references with matching times will be linked. Unresol
 
 ![Only reviewed appointment references with matching times will be linked. Unresolved events stay unchanged.](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-exact-scope-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find Edit appointment references
 
@@ -46,7 +46,7 @@ Use Edit appointment references when you need to review or correct a reference b
 
 ![Edit appointment references](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-edit-references-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Unresolved 1](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-unresolved-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Unresolved 1](../../assets/screenshots/short-guides/company-administrator-institutional-calendar-walkthrough-sanitized-preview-unresolved-2026-12-02.png)
 
-*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic institutional calendar import, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

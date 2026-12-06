@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-515` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-515` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access and no ownership. Use the intend
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Prepare the same period for an already included employee
 
@@ -30,7 +30,7 @@ With the first fictional draft still present, prepare the same employee, account
 
 ![The native repeat pay-line preparation uses the already included employee and same fictional amounts.](../../assets/screenshots/short-guides/accounting-payroll-core-overlap-prepared-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the native conflict feedback
 
@@ -38,7 +38,7 @@ Select **Prepare pay run**. Read The request conflicts with a saved record. Refr
 
 ![The native overlapping request reports a conflict with a saved record rather than a successful duplicate save.](../../assets/screenshots/short-guides/accounting-payroll-core-overlap-feedback-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check that the original draft remains
 
@@ -46,7 +46,7 @@ Check the original draft’s gross 1250, deductions 0 and net 1250 minor units. 
 
 ![The short native original-draft summary was captured at initial retained readback; native before-and-after reads prove it remains unchanged after the rejected overlap.](../../assets/screenshots/short-guides/accounting-payroll-core-draft-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The short native original-draft summary was captured at initial retained readback; native before-and-after reads prove it remains unchanged after the rejected overlap.](../../assets/screenshots/short-guides/accounting-payroll-core-draft-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recognize an overlapping pay-draft conflict as **Payroll** operator: confirm the recorded outcome above before leaving the selected fictional accounting book with only **Payroll** operator access and no ownership.
+Summary — Recognize an overlapping pay-draft conflict as **Payroll** operator: confirm the recorded outcome above within the selected fictional accounting book with only **Payroll** operator access and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native selected-book access card identifies only Payroll operator access; the synthetic member reference is hidden.](../../assets/screenshots/short-guides/accounting-payroll-core-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

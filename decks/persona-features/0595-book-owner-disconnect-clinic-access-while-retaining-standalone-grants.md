@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-595` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-595` · **Type:** Explanation · **Audience:** Accounting book owner · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/book` · **Path:** action
 
@@ -22,7 +22,7 @@ Use only the intended fictional training book. These synthetic illustrations beg
 
 ![The owner identifies Disconnect Clinic access in the connected fictional book panel.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-before-disconnect-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the connected book setting
 
@@ -30,7 +30,7 @@ In the intended fictional book, read This book accepts approved Clinic access ma
 
 ![The owner identifies Disconnect Clinic access in the connected fictional book panel.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-before-disconnect-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Disconnect and confirm connected access is off
 
@@ -38,7 +38,7 @@ Choose **Disconnect Clinic access**. Confirm Connected access is off. Members ca
 
 ![After the native owner disconnects, the panel says connected access is off and standalone Accounting sign-in remains available.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-disconnected-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check standalone continuity and the separate connected viewer
 
@@ -46,7 +46,7 @@ Return to **Your access to this book** in the original standalone owner session.
 
 ![The original standalone owner retains Organization owner access after Clinic access is disconnected.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-standalone-after-disconnect-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The original standalone owner retains Organization owner access after Clinic access is disconnected.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-standalone-after-disconnect-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Disconnect Clinic access** while retaining standalone grants: confirm the recorded outcome above before leaving the fictional Synthetic Clinic Entry Training book with Organization owner without an additional book role.
+Summary — **Disconnect Clinic access** while retaining standalone grants: confirm the recorded outcome above within the fictional Synthetic Clinic Entry Training book with Organization owner without an additional book role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The owner identifies Disconnect Clinic access in the connected fictional book panel.](../../assets/screenshots/short-guides/accounting-clinic-entry-owner-before-disconnect-2026-11-30.png)
 
-*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Organization owner without an additional book role; native standalone or entry page capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

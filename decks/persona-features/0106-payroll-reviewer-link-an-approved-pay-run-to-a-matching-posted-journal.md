@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-106` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-106` · **Type:** Explanation · **Audience:** Payroll reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your assigned book with both payroll read and journal approval permi
 
 ![Saved reviewer readback shows approved with gross 1250, deductions 100 and net 1150 in minor units.](../../assets/screenshots/short-guides/accounting-guide-payroll-approved-readback-2026-11-29.png)
 
-*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Identify the approved run and existing posting
 
@@ -30,7 +30,7 @@ Open **Payroll** for the intended book with the required review grants and ident
 
 ![Saved reviewer readback shows approved with gross 1250, deductions 100 and net 1150 in minor units.](../../assets/screenshots/short-guides/accounting-guide-payroll-approved-readback-2026-11-29.png)
 
-*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the exact matching journal
 
@@ -38,7 +38,7 @@ Expand **Link posted payroll journal**. Choose the intended **Pay run** and **Ma
 
 ![Link posted payroll journal selects the intended approved run and offered posted journal with its date, memo and PHP 12.50 total.](../../assets/screenshots/short-guides/accounting-guide-payroll-link-form-2026-11-29.png)
 
-*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Link and check the saved evidence
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved reviewer readback shows linked with the same period and retained minor-unit totals.](../../assets/screenshots/short-guides/accounting-guide-payroll-linked-readback-2026-11-29.png)
 
-*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Link an approved pay run to a matching posted journal: confirm the recorded outcome above before leaving your assigned book with both payroll read and journal approval permissions; review another author’s draft.
+Summary — Link an approved pay run to a matching posted journal: confirm the recorded outcome above within your assigned book with both payroll read and journal approval permissions; review another author’s draft.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Saved reviewer readback shows approved with gross 1250, deductions 100 and net 1150 in minor units.](../../assets/screenshots/short-guides/accounting-guide-payroll-approved-readback-2026-11-29.png)
 
-*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll reviewer training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

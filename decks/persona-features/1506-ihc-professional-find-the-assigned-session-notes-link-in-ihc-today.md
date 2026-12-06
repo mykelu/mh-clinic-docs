@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1506` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1506` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/ihc` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the assigned Institutional counselor for the checked institutional visit
 
 ![IHC Today](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-today-heading-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open IHC Today
 
@@ -30,7 +30,7 @@ Go to the IHC Today workspace for your institutional work.
 
 ![IHC Today](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-today-heading-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the appointment in Session calendar
 
@@ -38,7 +38,7 @@ Use the Session calendar and locate your assigned visit.
 
 ![Session calendar](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-session-calendar-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check Open session notes
 
@@ -46,7 +46,7 @@ Find the Open session notes link on the assigned visit.
 
 ![Open session notes](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-open-session-notes-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Open session notes](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-open-session-notes-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![IHC Today](../../assets/screenshots/short-guides/institutional-walk-in-and-today-guide-captures-retry-today-heading-2026-12-02.png)
 
-*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic IHC Today or walk-in desk, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

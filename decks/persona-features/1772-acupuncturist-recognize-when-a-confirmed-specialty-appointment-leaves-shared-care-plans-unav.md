@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1772` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1772` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/shared-care-plan` · **Path:** review
 
@@ -22,7 +22,7 @@ The professional role and the confirmed specialty appointment were checked in th
 
 ![PAGE NOT FOUND](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-generic-not-found-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check which page opened from the link
 
@@ -30,7 +30,7 @@ If Page not found appears, check the intended appointment. The checked specialty
 
 ![PAGE NOT FOUND](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-generic-not-found-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read This page isn’t available
 
@@ -38,7 +38,7 @@ If a shared care plan link was passed to you, check for this message.
 
 ![This page isn’t available](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-generic-unavailable-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Go to home page
 
@@ -46,7 +46,7 @@ Use the permitted appointment workflow. Ask the clinic whether a separate curren
 
 ![Go to home page](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-back-home-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![This page isn’t available](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-generic-unavailable-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![PAGE NOT FOUND](../../assets/screenshots/short-guides/shared-care-and-encounter-handoffs-acupuncturist-generic-not-found-2026-12-02.png)
 
-*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

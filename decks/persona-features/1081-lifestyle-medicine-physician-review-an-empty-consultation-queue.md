@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1081` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1081` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/encounters` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic Lifestyle medicine physician had two assigned, confirmed visits i
 
 ![Consultations to attest heading.](../../assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the consultation queue
 
@@ -30,7 +30,7 @@ Open **Consultations to attest** and confirm the active professional workspace.
 
 ![The queue shows zero scoped appointments.](../../assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-empty-count-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the empty queue details
 
@@ -38,7 +38,7 @@ Read **Showing 0 of 0 scoped appointments** and **No appointments are visible wi
 
 ![No appointments are visible within this scope/window.](../../assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-empty-state-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and check the same scope
 
@@ -46,7 +46,7 @@ Reload to check whether the queue still shows no appointments. Use **Back to My 
 
 ![Back to My schedule link on the consultation queue.](../../assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-back-to-schedule-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The empty queue remains after reload.](../../assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-empty-after-reload-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Consultations to attest heading.](../../assets/screenshots/short-guides/specialty-encounter-boundary-lifestyle-medicine-physician-heading-2026-12-02.png)
 
-*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Lifestyle medicine physician with assigned synthetic visits, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

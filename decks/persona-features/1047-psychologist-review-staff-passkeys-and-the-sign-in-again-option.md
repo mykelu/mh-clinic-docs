@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1047` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1047` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/passkeys` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic, brand-scoped Psychologist signed in with a password. The account
 
 ![Staff passkeys heading.](../../assets/screenshots/short-guides/staff-identity-psychologist-manager-heading-2026-12-02.png)
 
-*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the account’s passkey page
 
@@ -30,7 +30,7 @@ Open **Staff passkeys** from an existing signed-in account. Check the page headi
 
 ![Staff passkeys heading.](../../assets/screenshots/short-guides/staff-identity-psychologist-manager-heading-2026-12-02.png)
 
-*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the current credential status
 
@@ -38,7 +38,7 @@ Check the status message. The synthetic account begins with **No passkeys added 
 
 ![No passkeys added yet status.](../../assets/screenshots/short-guides/staff-identity-psychologist-manager-empty-2026-12-02.png)
 
-*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Identify the offered sign-in option
 
@@ -46,7 +46,7 @@ Locate **Sign out and verify again**. This is the account’s sign-in-again opti
 
 ![Sign out and verify again is the offered identity refresh control.](../../assets/screenshots/short-guides/staff-identity-psychologist-manager-refresh-identity-2026-12-02.png)
 
-*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Sign out and verify again is the offered identity refresh control.](../../assets/screenshots/short-guides/staff-identity-psychologist-manager-refresh-identity-2026-12-02.png)
 
-*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Staff passkeys heading.](../../assets/screenshots/short-guides/staff-identity-psychologist-manager-heading-2026-12-02.png)
 
-*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist with assigned brand and verified professional qualification, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-137` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-137` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your assigned client and permitted care pathway, your assigned appoi
 
 ![Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.](../../assets/screenshots/short-guides/clinical-note-counselor-context-2026-11-29.png)
 
-*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Match the client and appointment
 
@@ -30,7 +30,7 @@ Open the assigned appointment’s **Session notes**. Match **Current client and 
 
 ![Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.](../../assets/screenshots/short-guides/clinical-note-counselor-context-2026-11-29.png)
 
-*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Write applicable note sections
 
@@ -38,7 +38,7 @@ Write the applicable **Subjective**, objective, assessment and plan ([SOAP](../.
 
 ![Subjective contains fictional training wording before the first note save; this editable local text is not yet evidence of saving.](../../assets/screenshots/short-guides/clinical-note-counselor-draft-subjective-2026-11-29.png)
 
-*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the recorded draft
 
@@ -46,7 +46,7 @@ Select **Save current draft**, then reload the notes. Check your author card say
 
 ![The reloaded author card reads Draft version 1; the note is saved but not finalized.](../../assets/screenshots/short-guides/clinical-note-counselor-draft-header-2026-11-29.png)
 
-*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The reloaded author card reads Draft version 1; the note is saved but not finalized.](../../assets/screenshots/short-guides/clinical-note-counselor-draft-header-2026-11-29.png)
 
-*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save an assigned appointment’s session note draft: confirm the recorded outcome above before leaving your assigned client and permitted care pathway, your assigned appointment and your own authored note.
+Summary — Save an assigned appointment’s session note draft: confirm the recorded outcome above within your assigned client and permitted care pathway, your assigned appointment and your own authored note.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Current client and appointment identifies the fictional client, visit and session type for the author’s own assigned appointment.](../../assets/screenshots/short-guides/clinical-note-counselor-context-2026-11-29.png)
 
-*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

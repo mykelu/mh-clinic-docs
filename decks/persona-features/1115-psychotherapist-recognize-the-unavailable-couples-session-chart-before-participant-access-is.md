@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1115` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1115` · **Type:** Explanation · **Audience:** Psychotherapist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ Use the assigned synthetic couples visit. The clinician initially has access to 
 
 ![Group session chart is offered in Session notes.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-group-chart-link-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Session notes
 
@@ -30,7 +30,7 @@ Open **Session notes** for the assigned appointment.
 
 ![Group session chart is offered in Session notes.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-group-chart-link-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Follow Group session chart
 
@@ -38,7 +38,7 @@ Choose **Group session chart**. This example shows **This page isn’t available
 
 ![The chart opened to This page isn’t available before second-participant current care was established.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-no-secondary-care-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return after participant access is confirmed
 
@@ -46,7 +46,7 @@ Ask authorized staff to verify care access for the roster. When access is confir
 
 ![The chart opens after authorized staff confirm the permitted care scope.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-group-chart-heading-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The reopened chart shows Couples and 2 participants.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-couples-participants-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Group session chart is offered in Session notes.](../../assets/screenshots/short-guides/psychotherapist-group-chart-guide-group-chart-link-2026-12-02.png)
 
-*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychotherapist with a synthetic couples appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-1678` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1678` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/appointments` · **Path:** action
 
@@ -22,7 +22,7 @@ You are the Front desk coordinator for the branch. The checked example used a sy
 
 ![Why can’t I book?](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-reveal-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Why can’t I book?
 
@@ -30,7 +30,7 @@ Open Appointments for the intended branch and select **Why can’t I book?** in 
 
 ![Why can’t I book?](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-reveal-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter the sample booking facts and run the checks
 
@@ -38,7 +38,7 @@ Check the service, booking channel, date and age when known. Select **Run bookin
 
 ![Run booking checks](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-run-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the guardian handoff
 
@@ -46,7 +46,7 @@ When the result says Use the staff-assisted guardian workflow for a minor, use t
 
 ![Use the staff-assisted guardian workflow for a minor.](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-guardian-result-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Review in workspace](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-guardian-link-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Run booking checks** and find the staff-assisted guardian path: confirm the recorded outcome above before leaving your assigned brand and the selected client.
+Summary — **Run booking checks** and find the staff-assisted guardian path: confirm the recorded outcome above within your assigned brand and the selected client.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Why can’t I book?](../../assets/screenshots/short-guides/booking-diagnostics-and-readiness-booking-diagnostics-reveal-2026-12-02.png)
 
-*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Front desk coordinator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

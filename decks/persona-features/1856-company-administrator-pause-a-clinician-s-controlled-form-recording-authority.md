@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1856` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1856` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/prescription-authority` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the brand’s approved governance process and confirm the exact clinician be
 
 ![S2 authorization](../../assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-authorization-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Select the intended authority brand and clinician
 
@@ -30,7 +30,7 @@ Open **S2 authorization** for the exact clinician under the intended brand.
 
 ![S2 authorization](../../assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-authorization-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the enabled checkbox and document the approval
 
@@ -38,7 +38,7 @@ Confirm **Enable this approved authority** was selected. Clear the checkbox for 
 
 ![Enable this approved authority checkbox selected](../../assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-enabled-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Save controlled authorization
 
@@ -46,7 +46,7 @@ Look for **Prescription authority recorded.** Check that the clinician’s enabl
 
 ![Save controlled authorization](../../assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-save-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Prescription authority recorded.](../../assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-paused-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Pause a clinician’s controlled-form recording authority: confirm the recorded outcome above before leaving your assigned company and brand.
+Summary — Pause a clinician’s controlled-form recording authority: confirm the recorded outcome above within your assigned company and brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![S2 authorization](../../assets/screenshots/short-guides/controlled-prescription-authority-company-administrator-controlled-authorization-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

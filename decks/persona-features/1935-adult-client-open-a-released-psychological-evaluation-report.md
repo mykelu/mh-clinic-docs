@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1935` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1935` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/evaluation-reports` · **Path:** review
 
@@ -22,7 +22,7 @@ The synthetic linked adult started without a released report. The report appeare
 
 ![Evaluation reports](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-report-list-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the evaluation report list
 
@@ -30,7 +30,7 @@ Sign in to the verified linked adult portal and open the evaluation report works
 
 ![Evaluation reports](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-report-list-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Psychological evaluation report
 
@@ -38,7 +38,7 @@ Choose the intended report after the professional has completed and released the
 
 ![Psychological evaluation report · Dec 2, 2026 · revision 2](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-released-link-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open Print / Save as PDF when needed
 
@@ -46,7 +46,7 @@ Check the report title and release. Use the printable view when you need the aut
 
 ![Print / Save as PDF](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-print-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Psychological evaluation report](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-open-report-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Evaluation reports](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-adult-client-adult-report-list-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

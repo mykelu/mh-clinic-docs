@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/05-ihc-and-case-management.md)
 >
-> **Doc ID:** `MHD-DCK-1612` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1612` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/group-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the assigned Institutional counselor for a confirmed no-charge couples a
 
 ![Enter an addendum for each participant who attended. Each addendum appears only in that participant’s chart.](../../assets/screenshots/short-guides/institutional-couples-chart-attended-addendum-rule-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the attendance and addendum rule
 
@@ -30,7 +30,7 @@ For a served appointment, review the shared narrative and the required separate 
 
 ![Enter an addendum for each participant who attended. Each addendum appears only in that participant’s chart.](../../assets/screenshots/short-guides/institutional-couples-chart-attended-addendum-rule-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the signature controls
 
@@ -38,7 +38,7 @@ Check the account name, typed confirmation and **Sign group chart** button befor
 
 ![Your full account name, Type SIGN GROUP SESSION and Sign group chart](../../assets/screenshots/short-guides/institutional-couples-chart-signature-controls-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the signing response
 
@@ -46,7 +46,7 @@ The checked session had no enrolled authenticator or recent verification. The fo
 
 ![Check current care access, attendance, each attended participant’s addendum and your signature.](../../assets/screenshots/short-guides/institutional-couples-chart-signing-needs-review-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Check current care access, attendance, each attended participant’s addendum and your signature.](../../assets/screenshots/short-guides/institutional-couples-chart-signing-needs-review-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Enter an addendum for each participant who attended. Each addendum appears only in that participant’s chart.](../../assets/screenshots/short-guides/institutional-couples-chart-attended-addendum-rule-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

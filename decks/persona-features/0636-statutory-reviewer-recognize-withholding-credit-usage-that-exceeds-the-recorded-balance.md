@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-636` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-636` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** review
 
@@ -38,7 +38,7 @@ In **Link posted withholding credit usage**, choose Received certificate SYN-CER
 
 ![The deliberate usage request is 101 minor units against a certificate and posted line of 100 minor units.](../../assets/screenshots/short-guides/accounting-inbound-withholding-usage-excess-amount-prepared-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the refusal and check unchanged credit evidence
 
@@ -46,7 +46,7 @@ Select **Link posted withholding credit usage**. Read Check the submitted fields
 
 ![The native excessive credit-usage submission reports Check the submitted fields, current status, and review requirements.](../../assets/screenshots/short-guides/accounting-inbound-withholding-usage-excess-rejected-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.](../../assets/screenshots/short-guides/accounting-inbound-withholding-usage-excess-unchanged-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-567` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-567` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has Finance administrator only in the original book; no ownership the
 
 ![The native original-book account has only Finance administrator access and no ownership before separate organization creation.](../../assets/screenshots/short-guides/accounting-root-readers-administrator-access-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize a name that is empty after trimming
 
@@ -30,7 +30,7 @@ In **Set up an organization**, the **Organization name** contains only accidenta
 
 ![The native organization-name input contains only accidental spaces, which the client trims to an empty name.](../../assets/screenshots/short-guides/accounting-root-readers-organization-spaces-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the missing-name feedback
 
@@ -38,7 +38,7 @@ Select **Create organization and book**. Read Enter both names. This local check
 
 ![The native client returns Enter both names. without sending an organization-creation request.](../../assets/screenshots/short-guides/accounting-root-readers-organization-missing-feedback-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Correct the organization name before a separate save
 
@@ -46,7 +46,7 @@ Replace **Organization name** with Synthetic Separate Organization while retaini
 
 ![The native corrected organization name is Synthetic Separate Organization, prepared before the explicit creation command.](../../assets/screenshots/short-guides/accounting-root-readers-organization-name-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native corrected organization name is Synthetic Separate Organization, prepared before the explicit creation command.](../../assets/screenshots/short-guides/accounting-root-readers-organization-name-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recover an empty organization name before creating a book: confirm the recorded outcome above before leaving the selected fictional accounting book with Finance administrator only in the original book; no ownership there.
+Summary — Recover an empty organization name before creating a book: confirm the recorded outcome above within the selected fictional accounting book with Finance administrator only in the original book; no ownership there.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native original-book account has only Finance administrator access and no ownership before separate organization creation.](../../assets/screenshots/short-guides/accounting-root-readers-administrator-access-2026-11-30.png)
 
-*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only in the original book; no ownership there; original native sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

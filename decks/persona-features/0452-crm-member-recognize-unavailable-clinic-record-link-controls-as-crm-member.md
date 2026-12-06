@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-452` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-452` · **Type:** Explanation · **Audience:** CRM member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Recognize unavailable Clinic record-link controls as CRM Member
 
-Use this short guide as crm member.
+Use this short guide as [CRM](../../GLOSSARY.md) member.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Connection Training with exact Member access. One Administrator owns the workspace; one peer has successive Manager, Member and Read-only states. A fictional organization and peer-owned contact already exist. The received inquiry is a synthetic fixture prerequisite, not a demonstrated Clinic export or real scope approval. Actual identifiers, credentials and generated handoff values are minimized in public images; use the actual intended records and current values in your authorized workspace.
 
 ![The native heading identifies the fictional connection-training workspace.](../../assets/screenshots/short-guides/crm-connection-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the exact current membership
 
@@ -30,7 +30,7 @@ Open Synthetic [CRM](../../GLOSSARY.md) Connection Training and check Your acces
 
 ![The native access label states the exact current membership before the relevant controls are inspected.](../../assets/screenshots/short-guides/crm-connection-member-access-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the available outreach panel
 
@@ -38,7 +38,7 @@ The current view has no **Clinic status connections** or Link a [CRM](../../GLOS
 
 ![The native current-role outreach panel has no default configuration and no visible tasks in this fixture.](../../assets/screenshots/short-guides/crm-connection-member-connection-boundary-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep the existing contact separate from connector administration
 
@@ -46,7 +46,7 @@ The existing Synthetic handoff contact remains visible. Arrange any separate con
 
 ![The native fictional contact remains visible during the connection-control boundary inspection.](../../assets/screenshots/short-guides/crm-connection-member-retained-contact-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native fictional contact remains visible during the connection-control boundary inspection.](../../assets/screenshots/short-guides/crm-connection-member-retained-contact-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native heading identifies the fictional connection-training workspace.](../../assets/screenshots/short-guides/crm-connection-member-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Member state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

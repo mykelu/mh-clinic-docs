@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1645` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1645` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client-access/[brand]` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in to a linked adult clinic account. The selected clinic has an o
 
 ![Choose a service to continue](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Choose a service to continue
 
@@ -30,7 +30,7 @@ Open the clinic’s service catalog. Under **Choose a service to continue**, cho
 
 ![Choose a service to continue](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check Session type and Location
 
@@ -38,7 +38,7 @@ Check the offered session type and location. Read the local time and booking pol
 
 ![Schedule times use Asia/Manila. Booking policy: at least 24 hours ahead, up to 30 days.](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-schedule-guidance-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Continue to available times
 
@@ -46,7 +46,7 @@ Select **Continue to available times**. Confirm the intended service in the link
 
 ![G Continue to available times](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-continue-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Choose a service and time](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-linked-booking-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Choose a service to continue](../../assets/screenshots/short-guides/clinic-service-catalog-and-admin-catalog-heading-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

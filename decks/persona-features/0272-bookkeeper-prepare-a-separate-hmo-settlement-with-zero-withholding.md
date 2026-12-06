@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-272` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-272` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/finance-intake` · **Path:** action
 
@@ -22,7 +22,7 @@ This separate health maintenance organization ([HMO](../../GLOSSARY.md)) example
 
 ![The native access card identifies the exact grant combination used for this separate no-withholding example.](../../assets/screenshots/short-guides/accounting-hmo-zero-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the separate posted receivable and reviewed file
 
@@ -30,7 +30,7 @@ Open the settlement workspace for the separate fictional SYNTHETIC-[HMO](../../G
 
 ![The native access card identifies the exact grant combination used for this separate no-withholding example.](../../assets/screenshots/short-guides/accounting-hmo-zero-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the accounting date and cash destination
 
@@ -38,7 +38,7 @@ Expand **Prepare [HMO](../../GLOSSARY.md) settlement draft**. Choose synthetic-h
 
 ![The matching separate file and posted receivable are selected while the withholding account remains unselected.](../../assets/screenshots/short-guides/accounting-hmo-zero-prepare-form-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and reload the zero-withholding draft
 
@@ -46,7 +46,7 @@ Select **Prepare [HMO](../../GLOSSARY.md) settlement draft** and read **Record s
 
 ![The native zero-withholding draft save confirms Record saved.](../../assets/screenshots/short-guides/accounting-hmo-zero-prepare-receipt-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the separate settlement remains Draft with deposit 1000 and withholding 0 minor units.](../../assets/screenshots/short-guides/accounting-hmo-zero-draft-readback-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare a separate **[HMO](../../GLOSSARY.md) settlement** with zero withholding: confirm the recorded outcome above before leaving a separate fictional invoice whose reviewed details record zero withholding.
+Summary — Prepare a separate **[HMO](../../GLOSSARY.md) settlement** with zero withholding: confirm the recorded outcome above within a separate fictional invoice whose reviewed details record zero withholding.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies the exact grant combination used for this separate no-withholding example.](../../assets/screenshots/short-guides/accounting-hmo-zero-operator-role-2026-11-30.png)
 
-*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic account with Bookkeeper and Payroll operator grants plus organization ownership for the separate fictional zero-withholding example capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

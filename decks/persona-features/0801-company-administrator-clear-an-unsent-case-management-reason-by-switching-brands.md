@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/35-company-case-management-assignments.md)
 >
-> **Doc ID:** `MHD-DCK-801` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-801` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/case-management` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Case management assignments is the Company administrator entry point for separate operational designations.](../../assets/screenshots/short-guides/company-case-assignments-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter a fictional unsent reason for the selected member
 
@@ -30,7 +30,7 @@ Select the intended Demo case team brand and Synthetic case colleague, who is **
 
 ![Demo draft is entered as an unsent assignment reason for the unassigned colleague.](../../assets/screenshots/short-guides/company-case-assignments-draft-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Switch to the separate empty brand
 
@@ -38,7 +38,7 @@ Switch **Brand** to Demo empty team. The previous staff selection and reason are
 
 ![Switching to the separate empty brand clears the previous staff selection and unsent reason without a save.](../../assets/screenshots/short-guides/company-case-assignments-draft-switched-brand-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return and reselect the original member
 
@@ -46,7 +46,7 @@ Return to the original Demo case team brand and explicitly reselect Synthetic ca
 
 ![Assignment reason is blank after switching away and explicitly reselecting the original member.](../../assets/screenshots/short-guides/company-case-assignments-draft-restored-reason-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The member remains Unassigned after the unsent brand-switch example.](../../assets/screenshots/short-guides/company-case-assignments-draft-retained-status-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Clear an unsent case-management reason by switching brands: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member.
+Summary — Clear an unsent case-management reason by switching brands: confirm the recorded outcome above within your existing company-wide administrator grant, targeting a preconfigured fictional brand and its eligible Coordinator staff member.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Case management assignments is the Company administrator entry point for separate operational designations.](../../assets/screenshots/short-guides/company-case-assignments-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator reviewing fictional brand operational case-management assignments, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

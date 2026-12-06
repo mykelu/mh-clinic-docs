@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/02-scheduling-and-hmo-operations.md)
 >
-> **Doc ID:** `MHD-DCK-1565` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1565` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/appointments/[appointmentId]/intake` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in to your linked adult client portal and have an appointment wit
 
 ![Open intake](../../assets/screenshots/short-guides/adult-booked-appointment-intake-open-intake-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find Open intake on the matching appointment
 
@@ -30,7 +30,7 @@ On your client checklist, find the correct appointment and select Open intake.
 
 ![Open intake](../../assets/screenshots/short-guides/adult-booked-appointment-intake-open-intake-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the Appointment intake heading
 
@@ -38,7 +38,7 @@ The link opens the Appointment intake page for that visit.
 
 ![Appointment intake](../../assets/screenshots/short-guides/adult-booked-appointment-intake-intake-heading-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the assigned form title
 
@@ -46,7 +46,7 @@ Read the form title before entering answers. The checked visit opened its assign
 
 ![Synthetic booked return form](../../assets/screenshots/short-guides/adult-booked-appointment-intake-booked-form-title-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Synthetic booked return form](../../assets/screenshots/short-guides/adult-booked-appointment-intake-booked-form-title-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Open intake](../../assets/screenshots/short-guides/adult-booked-appointment-intake-open-intake-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/05-counselor-and-ihc-specialist.md)
 >
-> **Doc ID:** `MHD-DCK-1834` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1834` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/institutional-profile` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked institutional counselor was assigned to the exact institutional appo
 
 ![Institutional intake attachment](../../assets/screenshots/short-guides/institutional-profile-files-and-code-intake-attachment-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Institutional intake attachment
 
@@ -30,7 +30,7 @@ In the intended Institutional profile, find **Institutional intake attachment**.
 
 ![Institutional intake attachment](../../assets/screenshots/short-guides/institutional-profile-files-and-code-intake-attachment-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the safety-check status
 
@@ -38,7 +38,7 @@ When the status says that the PDF is undergoing a file safety check, wait for pr
 
 ![The PDF is undergoing a file safety check.](../../assets/screenshots/short-guides/institutional-profile-files-and-code-pdf-safety-check-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Refresh file status
 
@@ -46,17 +46,17 @@ Check the current outcome after refreshing. Wait if the safety check is still in
 
 ![Refresh file status](../../assets/screenshots/short-guides/institutional-profile-files-and-code-refresh-file-status-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
 When the PDF was under review, the download action was absent. In the checked example, it appeared after the file passed the safety check and the counselor refreshed.
 
-If the intended result is not shown, read the message and keep the current record until the outcome is clear.
+If the intended result is not shown, read the message and keep the current record until the outcome is clear. On-screen export readiness or download control pictured; downloaded file payload was verified separately in QA.
 
 ![The PDF is ready to download.](../../assets/screenshots/short-guides/institutional-profile-files-and-code-pdf-ready-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Institutional intake attachment](../../assets/screenshots/short-guides/institutional-profile-files-and-code-intake-attachment-heading-2026-12-02.png)
 
-*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

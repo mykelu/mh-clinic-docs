@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-146` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-146` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your assigned client and verified professional capabilities, your as
 
 ![The reloaded author card reads Draft version 1; the note is saved but not finalized.](../../assets/screenshots/short-guides/clinical-note-psychologist-draft-header-2026-11-29.png)
 
-*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open your own saved draft
 
@@ -30,7 +30,7 @@ Open your own saved appointment note and confirm **Draft · version 1**. Only th
 
 ![The reloaded author card reads Draft version 1; the note is saved but not finalized.](../../assets/screenshots/short-guides/clinical-note-psychologist-draft-header-2026-11-29.png)
 
-*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the local change
 
@@ -38,7 +38,7 @@ In **Continue draft**, edit only the applicable sections. This example adds fict
 
 ![The Plan field contains fictional follow-up wording before saving changes to the author’s own draft.](../../assets/screenshots/short-guides/clinical-note-psychologist-edit-plan-2026-11-29.png)
 
-*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and compare the next version
 
@@ -46,7 +46,7 @@ Select **Save changes** (the current-appointment toolbar also offers **Save curr
 
 ![Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.](../../assets/screenshots/short-guides/clinical-note-psychologist-revised-version-2026-11-29.png)
 
-*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reloaded Version 2 Revised draft retains the original fictional Subjective text and the new fictional Plan wording.](../../assets/screenshots/short-guides/clinical-note-psychologist-revised-version-2026-11-29.png)
 
-*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Save changes** to your session note draft: confirm the recorded outcome above before leaving your assigned client and verified professional capabilities, your assigned appointment and your own authored note.
+Summary — **Save changes** to your session note draft: confirm the recorded outcome above within your assigned client and verified professional capabilities, your assigned appointment and your own authored note.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The reloaded author card reads Draft version 1; the note is saved but not finalized.](../../assets/screenshots/short-guides/clinical-note-psychologist-draft-header-2026-11-29.png)
 
-*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist author in an assigned fictional appointment capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

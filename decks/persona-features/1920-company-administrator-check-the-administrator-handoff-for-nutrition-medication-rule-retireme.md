@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1920` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1920` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/configuration/nutrition-medication-rules` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked company administrator opened the same rule after its separate clinic
 
 ![Prepare nutrition medication rules](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended rule in the administrator workspace
 
@@ -30,7 +30,7 @@ Choose the brand and reviewed rule from the preparation workspace.
 
 ![Prepare nutrition medication rules](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the rule preparation scope
 
@@ -38,7 +38,7 @@ The administrator prepares the versioned draft for clinical review.
 
 ![Save rule draft](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-draft-save-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the designated clinical reviewer handoff
 
@@ -46,7 +46,7 @@ Give the exact rule and its revision to the designated psychiatrist for retireme
 
 ![Prepare a versioned rule for a credentialed psychiatrist to review.](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-scope-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Prepare a versioned rule for a credentialed psychiatrist to review.](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-scope-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Prepare nutrition medication rules](../../assets/screenshots/short-guides/institutional-specialty-and-statutory-workflows-company-administrator-admin-rule-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-175` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-175` · **Type:** Explanation · **Audience:** Medical acupuncturist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/acupuncture-protocols` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the authorized brand and the workspace available to your account. All protoc
 
 ![Reloaded review shows Published release 1, based on draft 1.](../../assets/screenshots/short-guides/acupuncture-protocol-published-readback-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the intended published release
 
@@ -30,7 +30,7 @@ Open **Review acupuncture protocols**, choose the intended **Brand** and **Proto
 
 ![Reloaded review shows Published release 1, based on draft 1.](../../assets/screenshots/short-guides/acupuncture-protocol-published-readback-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Record the retirement reason and confirmation
 
@@ -38,7 +38,7 @@ Enter **Retirement reason**, **Full name on your Crew account** and the displaye
 
 ![Clinical signature includes the fictional retirement reason, account name, confirmation and Retire protocol control.](../../assets/screenshots/short-guides/acupuncture-protocol-retire-form-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Retire and inspect the retained status
 
@@ -46,7 +46,7 @@ Select **Retire protocol** and read **Protocol retired.** Reload, select the sam
 
 ![The native protocol retirement receipt confirms Protocol retired.](../../assets/screenshots/short-guides/acupuncture-protocol-retired-receipt-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native protocol retirement receipt confirms Protocol retired.](../../assets/screenshots/short-guides/acupuncture-protocol-retired-receipt-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Retire a published acupuncture protocol release: confirm the recorded outcome above before leaving your authorized brand and the currently available protocol workspace.
+Summary — Retire a published acupuncture protocol release: confirm the recorded outcome above within your authorized brand and the currently available protocol workspace.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Reloaded review shows Published release 1, based on draft 1.](../../assets/screenshots/short-guides/acupuncture-protocol-published-readback-2026-11-29.png)
 
-*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Medical acupuncturist in a fictional brand protocol workflow capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

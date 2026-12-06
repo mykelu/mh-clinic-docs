@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/02-front-desk-coordinator.md)
 >
-> **Doc ID:** `MHD-DCK-349` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-349` · **Type:** Explanation · **Audience:** Front desk coordinator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/outreach` · **Path:** review
 
@@ -22,7 +22,7 @@ This synthetic account has administrator, coordinator and professional staff gra
 
 ![The setup-required example identifies the separately scoped appointment brand.](../../assets/screenshots/short-guides/clinic-outreach-status-setup-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Confirm the appointment brand and existing request
 
@@ -30,7 +30,7 @@ This fictional appointment belongs to a separate brand with an existing Clinic r
 
 ![The setup-required example identifies the separately scoped appointment brand.](../../assets/screenshots/short-guides/clinic-outreach-status-setup-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check that request’s current status
 
@@ -38,7 +38,7 @@ Select the existing request’s **Check [CRM](../../GLOSSARY.md) status** contro
 
 ![The separate-brand request already exists in Clinic before its status is checked; its training reference is minimized.](../../assets/screenshots/short-guides/clinic-outreach-status-setup-entry-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the setup instruction without assuming delivery
 
@@ -46,7 +46,7 @@ Read Ask your Clinic administrator to set up [CRM](../../GLOSSARY.md) status for
 
 ![The native request lookup asks the Clinic administrator to set up CRM status for this brand.](../../assets/screenshots/short-guides/clinic-outreach-status-setup-required-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native request lookup asks the Clinic administrator to set up CRM status for this brand.](../../assets/screenshots/short-guides/clinic-outreach-status-setup-required-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The setup-required example identifies the separately scoped appointment brand.](../../assets/screenshots/short-guides/clinic-outreach-status-setup-brand-2026-11-30.png)
 
-*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic front desk coordinator with administrator and professional staff grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

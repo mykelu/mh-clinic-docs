@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/25-company-brand-profiles.md)
 >
-> **Doc ID:** `MHD-DCK-736` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-736` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals/preview/[companyId]/[brandId]` · **Path:** review
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![The administrator preview opens with the current saved public name.](../../assets/screenshots/short-guides/company-brand-profiles-preview-heading-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Profile preview for the intended saved brand
 
@@ -30,7 +30,7 @@ On the intended fictional brand card, select **Profile preview**. Check the curr
 
 ![The administrator preview opens with the current saved public name.](../../assets/screenshots/short-guides/company-brand-profiles-preview-heading-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the administrator-only preview boundary
 
@@ -38,7 +38,7 @@ Read the notice: this preview is visible only to administrators of the company. 
 
 ![The native preview notice explicitly says it does not publish a visitor page or change access.](../../assets/screenshots/short-guides/company-brand-profiles-preview-boundary-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Inspect the current fields and return to the directory
 
@@ -46,7 +46,7 @@ Inspect the fictional name, address and phone. This administrator preview does n
 
 ![Brand portal profiles returns to the unchanged saved directory.](../../assets/screenshots/short-guides/company-brand-profiles-preview-back-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The administrator-only preview shows the saved fictional name, address and phone, but omits email.](../../assets/screenshots/short-guides/company-brand-profiles-preview-card-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The administrator preview opens with the current saved public name.](../../assets/screenshots/short-guides/company-brand-profiles-preview-heading-2026-12-01.png)
 
-*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with one fictional company-wide grant, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

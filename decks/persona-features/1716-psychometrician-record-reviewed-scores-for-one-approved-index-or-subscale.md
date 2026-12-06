@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1716` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1716` · **Type:** Explanation · **Audience:** Psychometrician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/evaluations/scorebook` · **Path:** action
 
@@ -22,7 +22,7 @@ The checked psychometrician had the explicit case assignment and a verified sess
 
 ![Record an index or subscale](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-score-entry-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the assigned scorebook
 
@@ -30,7 +30,7 @@ Check the intended case and choose the approved instrument version.
 
 ![Psychometric scorebook](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-scorebook-heading-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select an index or subscale
 
@@ -38,7 +38,7 @@ Enter the reviewed score values for the selected instrument, using the allowed f
 
 ![Record an index or subscale](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-score-entry-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Record scores
 
@@ -46,7 +46,7 @@ Review the saved row under **Recorded results**. Compare the metric values with 
 
 ![Record scores](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-record-scores-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Recorded results](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-recorded-results-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record reviewed scores for one approved index or subscale: confirm the recorded outcome above before leaving your assigned client, current psychometrician capability and explicitly permitted record-entry tasks.
+Summary — Record reviewed scores for one approved index or subscale: confirm the recorded outcome above within your assigned client, current psychometrician capability and explicitly permitted record-entry tasks.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Record an index or subscale](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-tester-score-entry-2026-12-02.png)
 
-*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychometrician, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

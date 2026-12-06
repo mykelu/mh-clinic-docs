@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-49` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-49` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within your own linked client record and the clinic brand shown in your por
 
 ![Intake section heading: Contact and care preferences.](../../assets/screenshots/short-guides/guide-intake-preferences-heading-2026-11-29.png)
 
-*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the correct section
 
@@ -30,7 +30,7 @@ Open your clinic-provided client portal with your own linked account. In your in
 
 ![Intake section heading: Contact and care preferences.](../../assets/screenshots/short-guides/guide-intake-preferences-heading-2026-11-29.png)
 
-*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose what to share
 
@@ -38,7 +38,7 @@ Share language, communication or accessibility needs and preferences that could 
 
 ![Optional Contact and care preferences field and explanatory guidance; fictional answers or blank controls.](../../assets/screenshots/short-guides/guide-intake-preferences-field-1-2026-11-29.png)
 
-*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Move on without submitting
 
@@ -46,7 +46,7 @@ Select **Review your answers** to inspect your intake before submitting. Moving 
 
 ![Navigation controls for Contact and care preferences; moving between sections does not submit answers.](../../assets/screenshots/short-guides/guide-intake-preferences-navigation-2026-11-29.png)
 
-*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Unsubmitted intake status: Not submitted yet.](../../assets/screenshots/short-guides/guide-intake-about-save-state-2026-11-29.png)
 
-*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Intake section heading: Contact and care preferences.](../../assets/screenshots/short-guides/guide-intake-preferences-heading-2026-11-29.png)
 
-*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic adult client intake training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

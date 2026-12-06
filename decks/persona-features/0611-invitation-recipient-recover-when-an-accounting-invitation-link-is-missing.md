@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-611` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-611` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/accept-invitation` · **Path:** action
 
@@ -22,7 +22,7 @@ These synthetic examples use a standalone invitation accepted by a synthetic ema
 
 ![The native standalone invitation destination is open without a link; no recipient is authenticated.](../../assets/screenshots/short-guides/accounting-invitation-recipient-missing-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize the standalone setup destination
 
@@ -30,7 +30,7 @@ Open the standalone **Set up your Accounting account** destination without an in
 
 ![The native standalone invitation destination is open without a link; no recipient is authenticated.](../../assets/screenshots/short-guides/accounting-invitation-recipient-missing-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read why the password form is unavailable
 
@@ -38,7 +38,7 @@ Read Open the invitation link in your email. The password form is hidden, so thi
 
 ![Without an invitation link, the native page says Open the invitation link in your email. The password form is hidden.](../../assets/screenshots/short-guides/accounting-invitation-recipient-missing-feedback-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to sign-in or obtain your own intended invitation
 
@@ -46,7 +46,7 @@ Read Open the invitation link in your email. The password form is hidden, so thi
 
 ![Go to Accounting sign-in opens the native sign-in page without creating an account or authenticating the recipient.](../../assets/screenshots/short-guides/accounting-invitation-recipient-missing-sign-in-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Go to Accounting sign-in opens the native sign-in page without creating an account or authenticating the recipient.](../../assets/screenshots/short-guides/accounting-invitation-recipient-missing-sign-in-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Recover when an Accounting invitation link is missing: confirm the recorded outcome above before leaving your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
+Summary — Recover when an Accounting invitation link is missing: confirm the recorded outcome above within your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native standalone invitation destination is open without a link; no recipient is authenticated.](../../assets/screenshots/short-guides/accounting-invitation-recipient-missing-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

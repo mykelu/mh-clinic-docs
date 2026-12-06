@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/14-platform-company-administrator-access.md)
 >
-> **Doc ID:** `MHD-DCK-675` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-675` · **Type:** Explanation · **Audience:** Platform administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/company-admins` · **Path:** review
 
@@ -22,7 +22,7 @@ This fictional Platform administrator selects one company explicitly. A known ex
 
 ![The native recent-access-history disclosure is collapsed before opening.](../../assets/screenshots/short-guides/platform-company-access-history-closed-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the recent access-history disclosure
 
@@ -30,7 +30,7 @@ Select **Recent company administrator access history** to open the native disclo
 
 ![The native recent-access-history disclosure is collapsed before opening.](../../assets/screenshots/short-guides/platform-company-access-history-closed-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the known revoked event and reason
 
@@ -38,7 +38,7 @@ Read the known account’s **revoked** entry. Check its company, reason, actor a
 
 ![The real native revoked event records the known account, company, fictional actor and saved reason.](../../assets/screenshots/short-guides/platform-company-access-history-revoked-event-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reload and reopen the same recorded change
 
@@ -46,7 +46,7 @@ Reload the page. The disclosure is collapsed in the checked flow. Open it again 
 
 ![After reopening following reload, the same revoked event remains unchanged.](../../assets/screenshots/short-guides/platform-company-access-history-reopened-event-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reopening following reload, the same revoked event remains unchanged.](../../assets/screenshots/short-guides/platform-company-access-history-reopened-event-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native recent-access-history disclosure is collapsed before opening.](../../assets/screenshots/short-guides/platform-company-access-history-closed-2026-12-01.png)
 
-*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Platform administrator in a fictional company-access example, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

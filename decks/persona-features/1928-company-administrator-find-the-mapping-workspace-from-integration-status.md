@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-1928` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1928` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/integration-status` · **Path:** review
 
@@ -22,7 +22,7 @@ The walkthrough checked both screens through the administrator navigation and st
 
 ![Integration status](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Integration status
 
@@ -30,7 +30,7 @@ Read the page purpose for Finance events in Accounting or Clinic referrals in CR
 
 ![Integration status](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Identify Check current status
 
@@ -38,7 +38,7 @@ Use this lookup to verify a source event or referral when you have the approved 
 
 ![Check current status](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-lookup-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Open Connected workspace access for mappings
 
@@ -46,7 +46,7 @@ Follow the existing **Connected workspace access** link. Continue with the separ
 
 ![Connected workspace access](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-mapping-link-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Connected workspace access](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-mapping-link-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Integration status](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-company-administrator-status-heading-2026-12-02.png)
 
-*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

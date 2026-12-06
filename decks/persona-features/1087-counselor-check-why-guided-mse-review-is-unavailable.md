@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/03-clinical-workflows-and-prescribing.md)
 >
-> **Doc ID:** `MHD-DCK-1087` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1087` · **Type:** Explanation · **Audience:** Counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** review
 
@@ -22,7 +22,7 @@ The synthetic brand had a recorded review for other eligible practice types. Thi
 
 ![Collapsed MSE panel says capture awaits clinical review or setup.](../../assets/screenshots/short-guides/mse-narrative-review-nonpilot-counselor-disclosure-2026-12-02.png)
 
-*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the MSE panel
 
@@ -30,7 +30,7 @@ Open **Session notes** for the assigned visit. Expand **Mental Status Examinatio
 
 ![Collapsed MSE panel says capture awaits clinical review or setup.](../../assets/screenshots/short-guides/mse-narrative-review-nonpilot-counselor-disclosure-2026-12-02.png)
 
-*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the practice-type message
 
@@ -38,7 +38,7 @@ Read the **Preview only** notice. It says the guided form is unavailable for you
 
 ![Preview explains that guided MSE is unavailable for the current practice type.](../../assets/screenshots/short-guides/mse-narrative-review-nonpilot-counselor-practice-boundary-2026-12-02.png)
 
-*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the available note workspace
 
@@ -46,7 +46,7 @@ Check that **Review MSE narrative** is disabled. Ordinary SOAP documentation rem
 
 ![Review MSE narrative is disabled.](../../assets/screenshots/short-guides/mse-narrative-review-nonpilot-counselor-review-initial-2026-12-02.png)
 
-*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The Session notes workspace remains available.](../../assets/screenshots/short-guides/mse-narrative-review-nonpilot-counselor-soap-available-2026-12-02.png)
 
-*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Collapsed MSE panel says capture awaits clinical review or setup.](../../assets/screenshots/short-guides/mse-narrative-review-nonpilot-counselor-disclosure-2026-12-02.png)
 
-*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Counselor with a synthetic appointment, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

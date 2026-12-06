@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-309` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-309` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager` · **Path:** review
 
@@ -22,7 +22,7 @@ This contact-preparation example uses a separate account with coordinator-only a
 
 ![The operational contact workspace shows the coordinator’s selected working brand.](../../assets/screenshots/short-guides/clinic-case-episode-contact-brand-2026-11-30.png)
 
-*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the working brand
 
@@ -30,7 +30,7 @@ Open Case manager with the coordinator account and verify **Working brand**. Thi
 
 ![The operational contact workspace shows the coordinator’s selected working brand.](../../assets/screenshots/short-guides/clinic-case-episode-contact-brand-2026-11-30.png)
 
-*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the intended fictional client
 
@@ -38,7 +38,7 @@ Enter the intended fictional name in **Find a client** and select **Search brand
 
 ![The native brand-scoped search contains the intended fictional client name.](../../assets/screenshots/short-guides/clinic-case-episode-contact-filter-2026-11-30.png)
 
-*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read readiness before using the preparation workflow
 
@@ -46,7 +46,7 @@ Read the intended client’s **Current consent** and **Current intake** readines
 
 ![The native readiness fields show current consent and intake status without contact details.](../../assets/screenshots/short-guides/clinic-case-episode-contact-readiness-2026-11-30.png)
 
-*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native readiness fields show current consent and intake status without contact details.](../../assets/screenshots/short-guides/clinic-case-episode-contact-readiness-2026-11-30.png)
 
-*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The operational contact workspace shows the coordinator’s selected working brand.](../../assets/screenshots/short-guides/clinic-case-episode-contact-brand-2026-11-30.png)
 
-*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic coordinator with selected-brand operational access capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

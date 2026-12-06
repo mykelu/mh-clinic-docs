@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-34` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-34` · **Type:** Explanation · **Audience:** Helpline responder · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/staff/helpline-desk` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within a configured company and brand where your account can open the respo
 
 ![Fictional alias ANON-DEMO01, L1 badge and Open triage & closeout control.](../../assets/screenshots/short-guides/helpline-l1-queue-card-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the matching alias
 
@@ -30,7 +30,7 @@ Confirm the correct company and brand, then select **Open triage & closeout** on
 
 ![Fictional alias ANON-DEMO01, L1 badge and Open triage & closeout control.](../../assets/screenshots/short-guides/helpline-l1-queue-card-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review level and de-identified summary
 
@@ -38,7 +38,7 @@ Following your clinical protocol, select **Final triage level** L1 — Imminent 
 
 ![L1 closeout form for ANON-DEMO01, fictional summary, scrubbed email preview and Close control.](../../assets/screenshots/short-guides/helpline-l1-closeout-form-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Close and check the receipt
 
@@ -46,7 +46,7 @@ Select Close ANON-DEMO01 once. Wait for the closed confirmation and the refreshe
 
 ![Confirmation that ANON-DEMO01 closed as L1 with mandatory cooldown.](../../assets/screenshots/short-guides/helpline-l1-closed-notice-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Confirmation that ANON-DEMO01 closed as L1 with mandatory cooldown.](../../assets/screenshots/short-guides/helpline-l1-closed-notice-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Close an anonymous session — L1: confirm the recorded outcome above before leaving a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol.
+Summary — Close an anonymous session — L1: confirm the recorded outcome above within a configured company and brand where your account can open the responder desk; clinical duties require your organization’s authorization and protocol.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Fictional alias ANON-DEMO01, L1 badge and Open triage & closeout control.](../../assets/screenshots/short-guides/helpline-l1-queue-card-2026-11-29.png)
 
-*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic fictional authorized helpline responder workspace capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

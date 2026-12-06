@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-628` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-628` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -38,7 +38,7 @@ In **Link supplier withholding evidence**, enter the Posted withholding journal 
 
 ![The native single-bill link form contains fictional bill SYN-BILL-A, tax identifier SYN-TAX-A and classification SYN-CLASS; its journal identifier is concealed.](../../assets/screenshots/short-guides/accounting-supplier-withholding-single-bill-prepared-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Link and check the retained evidence
 
@@ -46,7 +46,7 @@ Select **Link supplier withholding evidence** and check **Record saved.** In **R
 
 ![The linked single-bill group shows SYN-TAX-A, SYN-CLASS, PHP and gross 1000, cash 900 and withheld 100 minor units.](../../assets/screenshots/short-guides/accounting-supplier-withholding-single-linked-group-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,11 +56,11 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The linked single-bill group shows SYN-TAX-A, SYN-CLASS, PHP and gross 1000, cash 900 and withheld 100 minor units. Reload retains this linked evidence.](../../assets/screenshots/short-guides/accounting-supplier-withholding-single-linked-retained-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Link single-bill supplier withholding evidence: confirm the recorded outcome above before leaving the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites.
+Summary — Link single-bill supplier withholding evidence: confirm the recorded outcome above within the fictional Synthetic Supplier Withholding Training book with the exact named grant and stated prerequisites.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 

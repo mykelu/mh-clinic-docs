@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/02-scheduling-and-hmo-operations.md)
 >
-> **Doc ID:** `MHD-DCK-1566` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1566` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/appointments/[appointmentId]/intake` · **Path:** action
 
@@ -22,7 +22,7 @@ You are signed in to your linked adult client portal and have an appointment wit
 
 ![Name you would like us to use (optional) Optional. Your registered full name remains linked to your account.](../../assets/screenshots/short-guides/adult-booked-appointment-intake-synthetic-field-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Enter the information requested by the assigned form
 
@@ -30,7 +30,7 @@ Use the fields on the form linked to your appointment. The checked form included
 
 ![Name you would like us to use (optional) Optional. Your registered full name remains linked to your account.](../../assets/screenshots/short-guides/adult-booked-appointment-intake-synthetic-field-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Review your answers
 
@@ -38,7 +38,7 @@ Review the information before sending it to the clinic.
 
 ![Review your answers](../../assets/screenshots/short-guides/adult-booked-appointment-intake-review-answers-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Submit intake
 
@@ -46,7 +46,7 @@ After reviewing the answers, use Submit intake and look for the saved response c
 
 ![Submit intake](../../assets/screenshots/short-guides/adult-booked-appointment-intake-submit-intake-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Your intake response was saved.](../../assets/screenshots/short-guides/adult-booked-appointment-intake-saved-intake-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review and submit the assigned appointment intake: confirm the recorded outcome above before leaving your own linked client record and chosen brand.
+Summary — Review and submit the assigned appointment intake: confirm the recorded outcome above within your own linked client record and chosen brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Name you would like us to use (optional) Optional. Your registered full name remains linked to your account.](../../assets/screenshots/short-guides/adult-booked-appointment-intake-synthetic-field-2026-12-02.png)
 
-*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult appointment intake, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

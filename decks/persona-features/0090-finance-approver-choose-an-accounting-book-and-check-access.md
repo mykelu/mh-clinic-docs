@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-90` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-90` · **Type:** Explanation · **Audience:** Accounting finance approver · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/` · **Path:** review
 
@@ -22,7 +22,7 @@ Work within the book and review work assigned to you; authorship and review rema
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Finance approver.](../../assets/screenshots/short-guides/accounting-guide-finance-approver-book-card-2026-11-29.png)
 
-*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the intended book card
 
@@ -30,7 +30,7 @@ In **Your accounting books**, compare the book name and organization. The fictio
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Finance approver.](../../assets/screenshots/short-guides/accounting-guide-finance-approver-book-card-2026-11-29.png)
 
-*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the actual role label
 
@@ -38,7 +38,7 @@ On **Book home**, check **Your access to this book**. The captured role label is
 
 ![Your access to this book shows Finance approver and a hidden Accounting member ID.](../../assets/screenshots/short-guides/accounting-guide-finance-approver-access-2026-11-29.png)
 
-*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the work areas for your grants
 
@@ -46,7 +46,7 @@ Finance approver provides ledger reading and journal review authority, with sepa
 
 ![Book work areas available to the captured Finance approver grants in the selected fictional book.](../../assets/screenshots/short-guides/accounting-guide-finance-approver-navigation-2026-11-29.png)
 
-*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Your access to this book shows Finance approver and a hidden Accounting member ID.](../../assets/screenshots/short-guides/accounting-guide-finance-approver-access-2026-11-29.png)
 
-*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The fictional Accounting book card shows its organization and the work-area links available to Finance approver.](../../assets/screenshots/short-guides/accounting-guide-finance-approver-book-card-2026-11-29.png)
 
-*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Accounting finance approver capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

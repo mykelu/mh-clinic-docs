@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/26-company-brand-themes.md)
 >
-> **Doc ID:** `MHD-DCK-740` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-740` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/brand-portals` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Brand portal profiles contains separate company and brand theme controls.](../../assets/screenshots/short-guides/company-brand-theme-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intended brand’s current colors
 
@@ -30,7 +30,7 @@ Select **Edit brand theme** for the intended fictional branch. Check the saved o
 
 ![The brand theme editor starts with its current default light Primary color.](../../assets/screenshots/short-guides/company-brand-theme-brand-before-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a fictional neutral palette and reason
 
@@ -38,7 +38,7 @@ Set both **Light background** colors to **Lightness** 40, **Chroma** 0 and **Hue
 
 ![The fictional brand palette uses a neutral light Primary color with sufficient contrast.](../../assets/screenshots/short-guides/company-brand-theme-brand-light-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save directly and check retained light and dark colors
 
@@ -46,7 +46,7 @@ Select **Save theme** directly. Check **Theme saved.** Reload and reopen **Edit 
 
 ![Theme saved follows native client verification of the new brand revision.](../../assets/screenshots/short-guides/company-brand-theme-brand-notice-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reload and reopening retain the brand’s chosen dark Primary color.](../../assets/screenshots/short-guides/company-brand-theme-brand-retained-dark-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save a separate brand palette with valid contrast: confirm the recorded outcome above before leaving your existing company-wide administrator grant, with separate company-level and intended fictional-brand theme targets.
+Summary — Save a separate brand palette with valid contrast: confirm the recorded outcome above within your existing company-wide administrator grant, with separate company-level and intended fictional-brand theme targets.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Brand portal profiles contains separate company and brand theme controls.](../../assets/screenshots/short-guides/company-brand-theme-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with separate fictional company and brand theme targets, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

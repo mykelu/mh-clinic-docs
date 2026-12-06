@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-637` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-637` · **Type:** Explanation · **Audience:** Statutory configuration reviewer · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -38,7 +38,7 @@ In **Link posted withholding credit usage**, choose Received certificate SYN-CER
 
 ![The corrected usage amount is 100 minor units, representing PHP 1.00.](../../assets/screenshots/short-guides/accounting-inbound-withholding-usage-valid-amount-prepared-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Link and check the retained usage history
 
@@ -46,7 +46,7 @@ Select **Link posted withholding credit usage** and check **Record saved.** In *
 
 ![After the independent link, SYN-CERT / SYN-PAYER shows PHP 1.00 amount, PHP 1.00 used and PHP 0.00 remaining, including after reload.](../../assets/screenshots/short-guides/accounting-inbound-withholding-usage-linked-table-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,11 +56,11 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After the independent link, SYN-CERT / SYN-PAYER shows PHP 1.00 amount, PHP 1.00 used and PHP 0.00 remaining, including after reload.](../../assets/screenshots/short-guides/accounting-inbound-withholding-usage-retained-table-2026-11-30.png)
 
-*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only, without ownership, with a separate statutory-reviewer designation; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Link independently reviewed posted withholding credit usage: confirm the recorded outcome above before leaving the fictional Synthetic Inbound Withholding Training book with the exact named grant and stated prerequisites.
+Summary — Link independently reviewed posted withholding credit usage: confirm the recorded outcome above within the fictional Synthetic Inbound Withholding Training book with the exact named grant and stated prerequisites.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 

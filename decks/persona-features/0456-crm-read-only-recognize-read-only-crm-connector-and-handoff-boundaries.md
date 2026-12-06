@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/09-crm-inquiries-and-outreach.md)
 >
-> **Doc ID:** `MHD-DCK-456` · **Type:** Explanation · **Audience:** CRM read-only member · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-456` · **Type:** Explanation · **Audience:** CRM read-only member · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** CRM · **Workspace:** `/` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Recognize Read-only CRM connector and handoff boundaries
 
-Use this short guide as crm read-only member.
+Use this short guide as [CRM](../../GLOSSARY.md) read-only member.
 
 This standalone customer relationship management ([CRM](../../GLOSSARY.md)) example uses Synthetic [CRM](../../GLOSSARY.md) Connection Training with exact Read-only access. One Administrator owns the workspace; one peer has successive Manager, Member and Read-only states. A fictional organization and peer-owned contact already exist. The received inquiry is a synthetic fixture prerequisite, not a demonstrated Clinic export or real scope approval. Actual identifiers, credentials and generated handoff values are minimized in public images; use the actual intended records and current values in your authorized workspace.
 
 ![The native heading identifies the fictional connection-training workspace.](../../assets/screenshots/short-guides/crm-connection-read-only-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the current Read-only membership
 
@@ -30,7 +30,7 @@ Open Synthetic [CRM](../../GLOSSARY.md) Connection Training and check Your acces
 
 ![The native access label states the exact current membership before the relevant controls are inspected.](../../assets/screenshots/short-guides/crm-connection-read-only-access-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the remaining directory view
 
@@ -38,7 +38,7 @@ The current view has no **Clinic status connections**, record-link, default-assi
 
 ![The native Read-only directory remains visible without connector, outreach or handoff writer panels.](../../assets/screenshots/short-guides/crm-connection-read-only-boundary-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep the visible contact separate from unavailable writer controls
 
@@ -46,7 +46,7 @@ Synthetic handoff contact remains visible with its fictional email. Arrange a se
 
 ![The native Read-only directory retains the fictional contact and its email.](../../assets/screenshots/short-guides/crm-connection-read-only-retained-contact-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native Read-only directory retains the fictional contact and its email.](../../assets/screenshots/short-guides/crm-connection-read-only-retained-contact-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native heading identifies the fictional connection-training workspace.](../../assets/screenshots/short-guides/crm-connection-read-only-workspace-2026-11-30.png)
 
-*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone CRM Read-only state; same peer memberships used sequentially capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

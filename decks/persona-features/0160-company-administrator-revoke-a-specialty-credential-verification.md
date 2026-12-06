@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-160` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-160` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/professionals/[profileId]/specialty-credentials` · **Path:** action
 
@@ -22,7 +22,7 @@ This example uses an already linked profile with **Neurologist** removed from it
 
 ![Neurologist review is removed from the onboarding plan and includes the fictional withdrawal reason and Revoke verification.](../../assets/screenshots/short-guides/specialty-prerequisite-revoke-credential-form-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the selected verified specialty
 
@@ -30,7 +30,7 @@ Open the intended linked profile’s **Specialty credential review** with a curr
 
 ![Neurologist review is removed from the onboarding plan and includes the fictional withdrawal reason and Revoke verification.](../../assets/screenshots/short-guides/specialty-prerequisite-revoke-credential-form-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Give the reason for withdrawal
 
@@ -38,7 +38,7 @@ Read the displayed current state and enter a specific **Reason for this decision
 
 ![Neurologist review is removed from the onboarding plan and includes the fictional withdrawal reason and Revoke verification.](../../assets/screenshots/short-guides/specialty-prerequisite-revoke-credential-form-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Revoke and inspect the retained result
 
@@ -46,7 +46,7 @@ Select **Revoke verification**. Reload and inspect **Verification revoked** and 
 
 ![Reloaded specialty shows Verification revoked, the removed-plan state and the retained withdrawal reason.](../../assets/screenshots/short-guides/specialty-prerequisite-revoked-credential-readback-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Reloaded specialty shows Verification revoked, the removed-plan state and the retained withdrawal reason.](../../assets/screenshots/short-guides/specialty-prerequisite-revoked-credential-readback-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Revoke a specialty credential verification: confirm the recorded outcome above before leaving your assigned company and brand, an authorized professional profile and a current administrator session.
+Summary — Revoke a specialty credential verification: confirm the recorded outcome above within your assigned company and brand, an authorized professional profile and a current administrator session.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Neurologist review is removed from the onboarding plan and includes the fictional withdrawal reason and Revoke verification.](../../assets/screenshots/short-guides/specialty-prerequisite-revoke-credential-form-2026-11-29.png)
 
-*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator in a fictional specialty profile capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

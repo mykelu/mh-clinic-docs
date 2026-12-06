@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1853` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1853` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/clients/[clientId]/controlled-prescriptions` · **Path:** review
 
@@ -22,7 +22,7 @@ This result applies to the checked exact specialty account and appointment confi
 
 ![Controlled prescription records](../../assets/screenshots/short-guides/controlled-prescription-authority-neurologist-controlled-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the intended client workspace
 
@@ -30,7 +30,7 @@ Confirm that you are signed in for the intended assignment and visit.
 
 ![Controlled prescription records](../../assets/screenshots/short-guides/controlled-prescription-authority-neurologist-controlled-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the controlled prescription access message
 
@@ -38,7 +38,7 @@ In the checked case, opening **Controlled prescription records** displayed **Con
 
 ![Controlled prescription access could not be verified.](../../assets/screenshots/short-guides/controlled-prescription-authority-neurologist-controlled-access-unavailable-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Look for the next permitted action
 
@@ -46,7 +46,7 @@ Check your current clinical assignment and use the clinic’s approved help path
 
 ![Back to clinical record](../../assets/screenshots/short-guides/controlled-prescription-authority-neurologist-back-to-record-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Controlled prescription access could not be verified.](../../assets/screenshots/short-guides/controlled-prescription-authority-neurologist-controlled-access-unavailable-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Controlled prescription records](../../assets/screenshots/short-guides/controlled-prescription-authority-neurologist-controlled-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

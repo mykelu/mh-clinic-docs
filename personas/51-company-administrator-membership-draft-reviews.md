@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../README.md) · [Master Index](../INDEX.md) · [Short Deck Library](../decks/04-persona-feature-library.md) · [Self-Pay Plans](50-company-administrator-self-pay-plans.md) · [Glossary](../GLOSSARY.md)
 >
-> **Doc ID:** `MHD-PER-51` · **Type:** How-to guide · **Audience:** Company administrator · **Revised:** 1 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-PER-51` · **Type:** How-to guide · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 Open `/admin/configuration/self-pay-plans` with your existing Company administrator account and complete its required sign-in checks. Choose **Demo membership training** in **Demo membership company**. The company display name, new brand and one company-wide administrator account/grant are operator fixtures; no service, plan, policy or funded entitlement is prepared for this brand.
 
@@ -98,7 +98,7 @@ Other combinations, existing purchases, renewals, real benefit admission, issuer
 
 ## 9. Export rendering limitation
 
-Converted PowerPoint previews can omit persona labels, leading letters or words, or text at the left edge of an embedded screenshot. Checked source text remains in editable PowerPoint and converted PDF extraction; independent rasterization is not a complete visual correction. Microsoft PowerPoint itself is not visually verified. Use browser HTML or the browser-generated printable PDF when converted preview text is unclear. Shared small secondary text, soft enlarged controls, tight long headings, summary wording and reused heading illustrations remain recorded for the final library review.
+The generator applies padded PowerPoint text boxes, 96 DPI screenshot caps (`F-004`), widened strip framing (`F-003`/`F-112`), and verified LibreOffice Impress exports, retaining leading glyphs and checked source wording across Markdown, HTML, PDF, and `.pptx` extraction. Microsoft PowerPoint itself is not yet visually verified (`F-001`); use browser HTML or the printable PDF when zooming wide screenshots (`0938`).
 
 ---
 

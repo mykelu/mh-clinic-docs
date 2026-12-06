@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-544` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-544` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** review
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access, without ownership. Use the inte
 
 ![The native book card identifies only Payroll operator with no ownership. The operator’s grant is unchanged during the separate reviewer-designation changes.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Apply a date before the edition’s effective start
 
@@ -30,7 +30,7 @@ Set **Payroll as of** to 1 January 2001 and select **Apply cutoff**. The fiction
 
 ![The native Payroll cutoff is prepared as 1 January 2001, before the fictional edition’s start.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-earlier-cutoff-prepared-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the unavailable reviewed-preview form at that date
 
@@ -38,7 +38,7 @@ At the earlier cutoff, **Preview reviewed contributions** is absent because the 
 
 ![At the earlier date, the native form list has no reviewed-schedule preview; this does not delete the edition.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-earlier-no-reviewed-form-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Restore the original cutoff and select the returned edition
 
@@ -46,7 +46,7 @@ Restore **Payroll as of** to 30 November 2026 and select **Apply cutoff**. Expan
 
 ![The native same SSS edition returns for selection after the original cutoff is restored, without another preview calculation.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-restored-reviewed-selection-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native same SSS edition returns for selection after the original cutoff is restored, without another preview calculation.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-restored-reviewed-selection-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native book card identifies only Payroll operator with no ownership. The operator’s grant is unchanged during the separate reviewer-designation changes.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

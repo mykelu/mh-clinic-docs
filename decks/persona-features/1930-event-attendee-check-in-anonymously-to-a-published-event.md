@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/65-event-attendee-check-in.md)
 >
-> **Doc ID:** `MHD-DCK-1930` · **Type:** Explanation · **Audience:** Event attendee · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1930` · **Type:** Explanation · **Audience:** Event attendee · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/events/[eventSlug]/check-in` · **Path:** action
 
@@ -22,7 +22,7 @@ The organizer published an anonymous event link. The linked work-email flow uses
 
 ![Synthetic public event workshop](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-title-2026-12-02.png)
 
-*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the event check-in link
 
@@ -30,7 +30,7 @@ Use the link or QR provided by the organizer. Confirm the public title and the M
 
 ![Synthetic public event workshop](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-title-2026-12-02.png)
 
-*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Select Check in during the window
 
@@ -38,7 +38,7 @@ When the Manila check-in window opens, select **Check in** on the anonymous even
 
 ![Check in](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-check-in-2026-12-02.png)
 
-*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the confirmation
 
@@ -46,7 +46,7 @@ Read **You’re checked in.** The event can offer a separate optional feedback f
 
 ![You’re checked in.](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-retained-2026-12-02.png)
 
-*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![You’re checked in.](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-retained-2026-12-02.png)
 
-*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — **Check in** anonymously to a published event: confirm the recorded outcome above before leaving the published check-in link and event window.
+Summary — **Check in** anonymously to a published event: confirm the recorded outcome above within the published check-in link and event window.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Synthetic public event workshop](../../assets/screenshots/short-guides/admin-and-specialty-entry-workflows-event-attendee-attendee-title-2026-12-02.png)
 
-*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Event attendee, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

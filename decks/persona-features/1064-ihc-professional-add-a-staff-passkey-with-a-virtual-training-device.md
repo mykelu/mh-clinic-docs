@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1064` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1064` · **Type:** Explanation · **Audience:** Institutional counselor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/passkeys` · **Path:** action
 
@@ -22,7 +22,7 @@ This synthetic Institutional counselor signed in with a password and had one bra
 
 ![Blank Passkey label input and Add a passkey button.](../../assets/screenshots/short-guides/staff-identity-ihc-professional-add-form-2026-12-02.png)
 
-*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the registration controls
 
@@ -30,7 +30,7 @@ With a fresh signed-in session, open **Staff passkeys** and locate **Passkey lab
 
 ![Blank Passkey label input and Add a passkey button.](../../assets/screenshots/short-guides/staff-identity-ihc-professional-add-form-2026-12-02.png)
 
-*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Name and add the passkey
 
@@ -38,7 +38,7 @@ Enter a recognizable label and select **Add a passkey**. Complete your device’
 
 ![Named synthetic passkey in the list immediately after registration.](../../assets/screenshots/short-guides/staff-identity-ihc-professional-add-listed-2026-12-02.png)
 
-*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check the named credential after reload
 
@@ -46,7 +46,7 @@ Check the named credential list. Reload and verify that **Synthetic training lap
 
 ![Named synthetic passkey remains after reload.](../../assets/screenshots/short-guides/staff-identity-ihc-professional-add-retained-2026-12-02.png)
 
-*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Passkey added confirmation.](../../assets/screenshots/short-guides/staff-identity-ihc-professional-add-result-2026-12-02.png)
 
-*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Add a staff passkey with a virtual training device: confirm the recorded outcome above before leaving your existing staff account and verified professional scope for the assigned brand.
+Summary — Add a staff passkey with a virtual training device: confirm the recorded outcome above within your existing staff account and verified professional scope for the assigned brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Blank Passkey label input and Add a passkey button.](../../assets/screenshots/short-guides/staff-identity-ihc-professional-add-form-2026-12-02.png)
 
-*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Institutional counselor with its verified synthetic professional context, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

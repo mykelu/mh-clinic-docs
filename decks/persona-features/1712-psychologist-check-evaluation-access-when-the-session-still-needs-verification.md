@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/04-psychologist-and-psychometrician.md)
 >
-> **Doc ID:** `MHD-DCK-1712` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1712` · **Type:** Explanation · **Audience:** Psychologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/evaluations` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked psychologist already had the current client assignment.
 
 ![Open a psychological evaluation case](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-readiness-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open the intake for the intended client
 
@@ -30,7 +30,7 @@ From the selected client’s evaluation work, open **Open a psychological evalua
 
 ![Open a psychological evaluation case](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-readiness-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the assignment and session message
 
@@ -38,7 +38,7 @@ If Current evaluation access could not be verified appears, check the client ass
 
 ![Current evaluation access could not be verified. Check your assignment and verified session.](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-verified-session-required-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen the exact intake after verification
 
@@ -46,7 +46,7 @@ Return to the intended client and check that **Open evaluation case** is availab
 
 ![Open evaluation case](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-lead-open-case-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Current evaluation access could not be verified. Check your assignment and verified session.](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-verified-session-required-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Open a psychological evaluation case](../../assets/screenshots/short-guides/evaluation-signoff-and-payment-evidence-psychologist-readiness-heading-2026-12-02.png)
 
-*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Psychologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

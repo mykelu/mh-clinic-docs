@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-1686` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1686` · **Type:** Explanation · **Audience:** Neurologist · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/neuro-diagnostics` · **Path:** review
 
@@ -22,7 +22,7 @@ You are the assigned neurologist with access to the intended appointment.
 
 ![Neurological diagnostic orders](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Diagnostic orders and results for the assigned visit
 
@@ -30,7 +30,7 @@ Open the intended appointment’s neurological workspace. Choose Diagnostic orde
 
 ![Neurological diagnostic orders](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the order-set requirement
 
@@ -38,7 +38,7 @@ Review the brand-specific status. An order set approved for the brand is require
 
 ![A brand-approved order set is needed to draft or sign new orders. Existing signed orders can still receive a result.](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-order-set-missing-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Check any existing order separately
 
@@ -46,7 +46,7 @@ Check the existing order history in the exact appointment. An existing signed or
 
 ![Awaiting result](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-existing-order-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Awaiting result](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-existing-order-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Neurological diagnostic orders](../../assets/screenshots/short-guides/referral-authorization-and-governed-settings-diagnostic-professional-heading-2026-12-02.png)
 
-*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Neurologist, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-633` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-633` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** review
 
@@ -38,7 +38,7 @@ In **Apply reviewed withholding to Payables**, enter the same Reviewed withholdi
 
 ![The native Bookkeeper only, without ownership form is prepared with the intended existing reviewed journal identifier concealed in the public image.](../../assets/screenshots/short-guides/accounting-supplier-withholding-repeat-application-form-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the already-applied result and check Payables
 
@@ -46,7 +46,7 @@ Select **Apply reviewed withholding to Payables**. Read This withholding journal
 
 ![The repeat submission reports This withholding journal is already fully applied. with a Review Payables link.](../../assets/screenshots/short-guides/accounting-supplier-withholding-repeat-application-noop-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The repeat submission reports This withholding journal is already fully applied. with a Review Payables link.](../../assets/screenshots/short-guides/accounting-supplier-withholding-repeat-application-noop-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 

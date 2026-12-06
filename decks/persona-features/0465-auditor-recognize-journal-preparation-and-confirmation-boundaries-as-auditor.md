@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-465` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-465` · **Type:** Explanation · **Audience:** Accounting auditor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/ledger` · **Path:** review
 
@@ -22,7 +22,7 @@ This standalone Accounting example uses Synthetic Ledger Access Training under S
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check isolated Auditor access
 
@@ -30,7 +30,7 @@ Check Auditor in **Your access to this book**, then open **Chart and journals** 
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Inspect the current Journals section
 
@@ -38,7 +38,7 @@ Inspect **Journals**. **Recent journals** is visible and the list says No journa
 
 ![The exact role’s native Journals section shows its available navigation and empty list without journal-preparation controls.](../../assets/screenshots/short-guides/accounting-ledger-access-auditor-journal-boundary-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Keep reading separate from transaction actions
 
@@ -46,7 +46,7 @@ No journal action or Confirm panel is available in this empty-book view. Keep th
 
 ![The selected book’s native journal list states that no journals are recorded.](../../assets/screenshots/short-guides/accounting-ledger-access-auditor-empty-journals-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The selected book’s native journal list states that no journals are recorded.](../../assets/screenshots/short-guides/accounting-ledger-access-auditor-empty-journals-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The native book-access card states the exact isolated role; its member ID is hidden.](../../assets/screenshots/short-guides/accounting-ledger-access-auditor-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Auditor only; separate exact-role actor capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1869` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1869` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]` · **Path:** review
 
@@ -22,7 +22,7 @@ The checked adult had an exact linked clinic account for the eligible synthetic 
 
 ![Use a sponsor voucher](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-entry-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Find the result for your submitted voucher
 
@@ -30,7 +30,7 @@ Stay in the intended linked client account.
 
 ![Use a sponsor voucher](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-entry-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the confirmation problem
 
@@ -38,7 +38,7 @@ If the workspace cannot confirm the result, use the displayed guidance for the s
 
 ![We could not confirm the result. Retry this voucher to check whether it was applied.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-interrupted-receipt-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Reopen the account and check the benefit
 
@@ -46,7 +46,7 @@ Look for Voucher applied and review the approved sessions and dates before enter
 
 ![Voucher applied. Your benefit includes 6 sessions from 2026-12-02 through 2027-01-01.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-applied-after-reload-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Voucher applied. Your benefit includes 6 sessions from 2026-12-02 through 2027-01-01.](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-applied-after-reload-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Use a sponsor voucher](../../assets/screenshots/short-guides/client-portal-benefit-access-adult-client-voucher-entry-2026-12-02.png)
 
-*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Adult client, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-1543` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1543` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional-invite` · **Path:** review
 
@@ -22,7 +22,7 @@ Your clinic sent a professional access invitation for your intended brand. This 
 
 ![Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-activated-message-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the activation result
 
@@ -30,7 +30,7 @@ After acceptance, check the confirmation for the pre-approved brand.
 
 ![Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-activated-message-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the planned professional type
 
@@ -38,7 +38,7 @@ Find Planned types and confirm the role the clinic entered. The page says creden
 
 ![Planned types: Registered nutritionist-dietitian. These are not a credential-verification result.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-planned-professional-type-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Find the staff workspace entry
 
@@ -46,7 +46,7 @@ Find Open your authorized staff workspace to continue.
 
 ![Open your authorized staff workspace](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-open-workspace-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Open your authorized staff workspace](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-open-workspace-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Professional workspace access activated for the pre-approved brands. Qualification, scheduling and signing checks remain in place.](../../assets/screenshots/short-guides/professional-invitation-persona-guide-native-dietitian-activated-message-2026-12-02.png)
 
-*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Pre-approved professional invitation, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

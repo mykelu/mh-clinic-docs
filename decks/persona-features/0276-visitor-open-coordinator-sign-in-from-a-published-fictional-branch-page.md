@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-276` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-276` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/aventus` · **Path:** review
 
@@ -22,7 +22,7 @@ Health maintenance organization ([HMO](../../GLOSSARY.md)) entry and program sel
 
 ![The published fictional branch page has distinct coordinator sign-in and client login entrances.](../../assets/screenshots/short-guides/clinic-hmo-entry-published-branch-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the published branch identity
 
@@ -30,7 +30,7 @@ Open the branch page supplied by the clinic and check its displayed identity. Th
 
 ![The published fictional branch page has distinct coordinator sign-in and client login entrances.](../../assets/screenshots/short-guides/clinic-hmo-entry-published-branch-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the coordinator entrance rather than client login
 
@@ -38,7 +38,7 @@ Select **[HMO](../../GLOSSARY.md) coordinator sign-in** when you are the assigne
 
 ![The native published entrance links distinguish HMO coordinator sign-in from client sign-in.](../../assets/screenshots/short-guides/clinic-hmo-entry-published-entrances-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify the coordinator sign-in destination
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The published fictional branch page has distinct coordinator sign-in and client login entrances.](../../assets/screenshots/short-guides/clinic-hmo-entry-published-branch-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

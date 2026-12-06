@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/06-specialty-clinicians-neuro-rnd-cma.md)
 >
-> **Doc ID:** `MHD-DCK-161` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-161` · **Type:** Explanation · **Audience:** Registered nutritionist-dietitian · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/nutrition-chart` · **Path:** review
 
@@ -22,7 +22,7 @@ Use your own assigned confirmed nutrition visit and current reviewed dietitian c
 
 ![The assigned nutrition appointment offers its dedicated Nutrition chart link.](../../assets/screenshots/short-guides/nutrition-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Choose the assigned nutrition visit
 
@@ -30,7 +30,7 @@ Open your Professional schedule with the current dietitian capability. Find the 
 
 ![The assigned nutrition appointment offers its dedicated Nutrition chart link.](../../assets/screenshots/short-guides/nutrition-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Check the client and service context
 
@@ -38,7 +38,7 @@ On **Nutrition chart**, confirm the intended fictional client, nutrition service
 
 ![Nutrition chart identifies the fictional client and nutrition service before record entry.](../../assets/screenshots/short-guides/nutrition-draft-assigned-context-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the dedicated chart workspace
 
@@ -46,7 +46,7 @@ Use this dedicated **Nutrition chart** for the nutrition visit. The generic Sess
 
 ![The generic notes route for this nutrition visit displays an unavailable page; no note was saved here.](../../assets/screenshots/short-guides/nutrition-draft-generic-notes-unavailable-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The generic notes route for this nutrition visit displays an unavailable page; no note was saved here.](../../assets/screenshots/short-guides/nutrition-draft-generic-notes-unavailable-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The assigned nutrition appointment offers its dedicated Nutrition chart link.](../../assets/screenshots/short-guides/nutrition-draft-schedule-entry-2026-11-29.png)
 
-*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Registered nutritionist-dietitian in an assigned fictional nutrition visit capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

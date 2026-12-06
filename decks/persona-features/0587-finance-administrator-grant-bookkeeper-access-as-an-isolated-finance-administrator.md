@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-587` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-587` · **Type:** Explanation · **Audience:** Accounting finance administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/book` · **Path:** action
 
@@ -22,7 +22,7 @@ Use the intended fictional book with Finance administrator only; no ownership. T
 
 ![The native grantor has Finance administrator only and no ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-access-2026-11-30.png)
 
-*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the Finance administrator’s intended book
 
@@ -30,7 +30,7 @@ In Synthetic Invitation Training, check Finance administrator only in **Your acc
 
 ![The native grantor has Finance administrator only and no ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-access-2026-11-30.png)
 
-*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Review the existing member ID and Bookkeeper role
 
@@ -38,7 +38,7 @@ Open **Grant a role to an existing Accounting member**. Enter the recipient’s 
 
 ![The native Finance administrator prepares the intended existing Accounting member and Bookkeeper role before confirmation. The member ID is concealed.](../../assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-prepared-2026-11-30.png)
 
-*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Confirm the grant and verify the recipient’s access
 
@@ -46,7 +46,7 @@ Select **Review and grant role** and confirm the **Bookkeeper** grant for the in
 
 ![The explicit native Finance administrator grant returns Role grant recorded. after confirmation.](../../assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-receipt-2026-11-30.png)
 
-*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -60,13 +60,13 @@ If the intended result is not shown, read the message and keep the current recor
 
 ## Slide 6: Continue from here
 
-Summary — Grant **Bookkeeper** access as an isolated Finance administrator: confirm the recorded outcome above before leaving the selected fictional Synthetic Invitation Training book and Finance administrator only; no ownership.
+Summary — Grant **Bookkeeper** access as an isolated Finance administrator: confirm the recorded outcome above within the selected fictional Synthetic Invitation Training book and Finance administrator only; no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native grantor has Finance administrator only and no ownership in the fictional book.](../../assets/screenshots/short-guides/accounting-invitation-admin-administrator-grant-access-2026-11-30.png)
 
-*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance administrator only; no ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

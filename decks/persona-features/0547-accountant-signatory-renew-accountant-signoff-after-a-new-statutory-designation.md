@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-547` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-547` · **Type:** Explanation · **Audience:** Designated accountant signatory · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only the Finance approver book grant and a current owner-recorded
 
 ![After a new owner designation, the native rule draft still requires current accountant signoff; the old signoff has not renewed itself. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-needs-new-signoff-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the still-required current signoff after redesignation
 
@@ -30,7 +30,7 @@ The owner has separately recorded a new synthetic qualification reference and cu
 
 ![After a new owner designation, the native rule draft still requires current accountant signoff; the old signoff has not renewed itself. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-needs-new-signoff-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare fresh evidence for the renewed designation
 
@@ -38,7 +38,7 @@ Expand **Record accountant signoff**, select the intended SSS edition and enter 
 
 ![The native fresh signoff evidence explicitly identifies the designation renewal.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-signoff-evidence-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the renewed signoff evidence
 
@@ -46,7 +46,7 @@ Select **Record accountant signoff** and read **Record saved.** Reload and inspe
 
 ![The native retained review evidence includes Synthetic fresh signoff after designation renewal for the same edition. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-signoff-retained-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native retained review evidence includes Synthetic fresh signoff after designation renewal for the same edition. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-signoff-retained-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Renew accountant signoff after a new statutory designation: confirm the recorded outcome above before leaving the selected fictional accounting book with only the Finance approver book grant and a current owner-recorded synthetic statutory reviewer designation, without ownership.
+Summary — Renew accountant signoff after a new statutory designation: confirm the recorded outcome above within the selected fictional accounting book with only the Finance approver book grant and a current owner-recorded synthetic statutory reviewer designation, without ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After a new owner designation, the native rule draft still requires current accountant signoff; the old signoff has not renewed itself. This wider close-up comes from a separately verified native replay of the same fictional inputs and grants.](../../assets/screenshots/short-guides/accounting-reviewed-contribution-renewed-needs-new-signoff-2026-11-30.png)
 
-*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Finance approver only with a current owner-recorded synthetic statutory reviewer designation; no ownership; separate wider fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

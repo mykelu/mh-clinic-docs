@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-104` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-104` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your assigned payroll book and period. The page and action must alre
 
 ![Prepare pay run contains the fictional period, selected book accounts and minor-unit input row before saving.](../../assets/screenshots/short-guides/accounting-payroll-prepare-draft-2026-11-29.png)
 
-*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check period and reviewed accounts
 
@@ -30,7 +30,7 @@ Open **Payroll** in the intended book with **Payroll** operator access. Expand *
 
 ![Prepare pay run contains the fictional period, selected book accounts and minor-unit input row before saving.](../../assets/screenshots/short-guides/accounting-payroll-prepare-draft-2026-11-29.png)
 
-*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter employee amounts in minor units
 
@@ -38,7 +38,7 @@ Enter a tab-separated employee ID, salary, allowance and deduction in minor unit
 
 ![Input label specifies employee ID, salary, allowance and deduction in minor units; the hidden example employee has 1000, 250 and 100.](../../assets/screenshots/short-guides/accounting-guide-payroll-minor-unit-lines-2026-11-29.png)
 
-*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Prepare and read back the draft
 
@@ -46,7 +46,7 @@ Select **Prepare pay run** and wait for **Record saved.** In **Pay runs**, check
 
 ![Saved Pay runs row is draft with gross 1250, deductions 100 and net 1150, explicitly labeled minor units.](../../assets/screenshots/short-guides/accounting-guide-payroll-draft-readback-2026-11-29.png)
 
-*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved Pay runs row is draft with gross 1250, deductions 100 and net 1150, explicitly labeled minor units.](../../assets/screenshots/short-guides/accounting-guide-payroll-draft-readback-2026-11-29.png)
 
-*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Prepare a payroll draft with reviewed amounts: confirm the recorded outcome above before leaving your assigned payroll book and period.
+Summary — Prepare a payroll draft with reviewed amounts: confirm the recorded outcome above within your assigned payroll book and period.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Prepare pay run contains the fictional period, selected book accounts and minor-unit input row before saving.](../../assets/screenshots/short-guides/accounting-payroll-prepare-draft-2026-11-29.png)
 
-*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Payroll operator training example capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

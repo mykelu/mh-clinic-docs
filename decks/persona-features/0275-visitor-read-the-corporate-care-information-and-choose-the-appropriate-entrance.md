@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-275` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-275` · **Type:** Explanation · **Audience:** Prospective client or visitor · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/aventus` · **Path:** review
 
@@ -22,7 +22,7 @@ Health maintenance organization ([HMO](../../GLOSSARY.md)) entry and program sel
 
 ![The fallback corporate-care page separates coordinator and client entrances and states that it does not reserve an appointment.](../../assets/screenshots/short-guides/clinic-hmo-entry-fallback-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the program information and its limits
 
@@ -30,7 +30,7 @@ Open the corporate-care information page supplied by the clinic. This captured f
 
 ![The fallback corporate-care page separates coordinator and client entrances and states that it does not reserve an appointment.](../../assets/screenshots/short-guides/clinic-hmo-entry-fallback-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Distinguish coordinator access from client access
 
@@ -38,7 +38,7 @@ Read the separate coordinator and client cards. **Manage consultation requests**
 
 ![The native entrance close-up distinguishes assigned coordinator access from separate client access.](../../assets/screenshots/short-guides/clinic-hmo-entry-fallback-entrances-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Use the entrance that matches your assigned role
 
@@ -46,7 +46,7 @@ Identify the matching entrance before continuing. The captured page shows **Open
 
 ![The native entrance close-up distinguishes assigned coordinator access from separate client access.](../../assets/screenshots/short-guides/clinic-hmo-entry-fallback-entrances-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native entrance close-up distinguishes assigned coordinator access from separate client access.](../../assets/screenshots/short-guides/clinic-hmo-entry-fallback-entrances-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The fallback corporate-care page separates coordinator and client entrances and states that it does not reserve an appointment.](../../assets/screenshots/short-guides/clinic-hmo-entry-fallback-2026-11-30.png)
 
-*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic anonymous visitor to a fictional branch capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

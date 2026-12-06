@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/07-case-manager-and-safety-responder.md)
 >
-> **Doc ID:** `MHD-DCK-311` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-311` · **Type:** Explanation · **Audience:** Case manager · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/case-manager/episodes` · **Path:** action
 
@@ -22,7 +22,7 @@ This example uses a professional staff account with an explicit case-management 
 
 ![After reload, the intended episode retains Tier 2, its operational reason and revision 1.](../../assets/screenshots/short-guides/clinic-case-episode-opened-readback-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start from the intended saved episode
 
@@ -30,7 +30,7 @@ Read the intended episode’s client, current tier, follow-up window and revisio
 
 ![After reload, the intended episode retains Tier 2, its operational reason and revision 1.](../../assets/screenshots/short-guides/clinic-case-episode-opened-readback-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Edit the fictional tier and operational reason
 
@@ -38,7 +38,7 @@ In Update case episode, choose the fictional **Tier** 4 and record the revised *
 
 ![The same episode’s native update form contains the fictional Tier 4 and revised operational reason.](../../assets/screenshots/short-guides/clinic-case-episode-update-form-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and reload the same episode
 
@@ -46,7 +46,7 @@ Select **Save episode update** and reload. Check the retained **Tier** 4, revise
 
 ![After reload, the same episode retains Tier 4, its revised reason and revision 2.](../../assets/screenshots/short-guides/clinic-case-episode-updated-readback-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![After reload, the same episode retains Tier 4, its revised reason and revision 2.](../../assets/screenshots/short-guides/clinic-case-episode-updated-readback-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Update a fictional episode tier and check the retained revision: confirm the recorded outcome above before leaving the exact authorized brand and fictional client or case episode.
+Summary — Update a fictional episode tier and check the retained revision: confirm the recorded outcome above within the exact authorized brand and fictional client or case episode.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![After reload, the intended episode retains Tier 2, its operational reason and revision 1.](../../assets/screenshots/short-guides/clinic-case-episode-opened-readback-2026-11-30.png)
 
-*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic professional staff account with a brand case-management assignment capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

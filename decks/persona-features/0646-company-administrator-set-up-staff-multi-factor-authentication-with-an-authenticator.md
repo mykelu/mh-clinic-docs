@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/01-getting-started-and-mfa.md)
 >
-> **Doc ID:** `MHD-DCK-646` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-646` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/mfa/setup` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Company administrator already has the intended staff grant. The w
 
 ![Set up staff MFA identifies the intended fictional account; the displayed email is anonymized.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-heading-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start authenticator setup for the intended account
 
@@ -30,7 +30,7 @@ On **Set up staff [MFA](../../GLOSSARY.md)**, check the intended account. Enter 
 
 ![The native Set up authenticator form shows the optional Current password control with its private value concealed.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-form-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare your authenticator privately
 
@@ -38,7 +38,7 @@ Follow the private QR or Manual setup key instructions in your authenticator app
 
 ![The enrollment form offers Authenticator code and Verify and continue. The private input is empty and concealed; the setup key, QR and backup-code list are outside this capture.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-enrollment-code-form-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify and check your workspace
 
@@ -46,7 +46,7 @@ Select **Verify and continue**. Check that **Your workspace** opens and **Your a
 
 ![Your workspace opens after accepted authenticator enrollment and remains available after reload.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-workspace-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Your workspace opens after accepted authenticator enrollment and remains available after reload.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-workspace-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Set up staff multi-factor authentication with an authenticator: confirm the recorded outcome above before leaving your existing company-wide Company administrator account.
+Summary — Set up staff multi-factor authentication with an authenticator: confirm the recorded outcome above within your existing company-wide Company administrator account.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Set up staff MFA identifies the intended fictional account; the displayed email is anonymized.](../../assets/screenshots/short-guides/staff-mfa-admin-coordinator-company-administrator-setup-heading-2026-11-30.png)
 
-*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator with only the stated existing staff grant; independently captured authenticator web flow, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

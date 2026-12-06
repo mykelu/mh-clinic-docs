@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/32-company-cancellation-policies.md)
 >
-> **Doc ID:** `MHD-DCK-774` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-774` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/cancellation-refunds` · **Path:** action
 
@@ -22,7 +22,7 @@ Use an existing Company administrator account with verified multi-factor authent
 
 ![Cancellation refund policies is the Company administrator configuration entry point.](../../assets/screenshots/short-guides/company-cancellation-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Add a local rule in the intended brand scope
 
@@ -30,7 +30,7 @@ Choose the intended **Brand** and **All services in this brand**. Select **Add r
 
 ![Add rule starts a local unsent cancellation-policy draft.](../../assets/screenshots/short-guides/company-cancellation-policy-draft-add-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Enter a fictional notice draft
 
@@ -38,7 +38,7 @@ Enter 24 under **Minimum hours before session**. Keep the initial **Manual revie
 
 ![The unsaved minimum-notice example is 24 hours.](../../assets/screenshots/short-guides/company-cancellation-policy-draft-minimum-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Remove the rule before saving
 
@@ -46,7 +46,7 @@ Select **Remove rule** before **Save versioned policy**. The local rule disappea
 
 ![Remove rule is selected before any Save versioned policy submission.](../../assets/screenshots/short-guides/company-cancellation-policy-draft-remove-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Removing the unsent rule restores the empty local editor without a policy save.](../../assets/screenshots/short-guides/company-cancellation-policy-draft-restored-empty-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Remove an unsent cancellation-policy rule without saving: confirm the recorded outcome above before leaving your existing company-wide administrator grant, targeting cancellation recommendation policies at one fictional brand and its preconfigured service.
+Summary — Remove an unsent cancellation-policy rule without saving: confirm the recorded outcome above within your existing company-wide administrator grant, targeting cancellation recommendation policies at one fictional brand and its preconfigured service.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Cancellation refund policies is the Company administrator configuration entry point.](../../assets/screenshots/short-guides/company-cancellation-policy-read-heading-2026-12-01.png)
 
-*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Company administrator configuring fictional brand and service cancellation recommendations, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

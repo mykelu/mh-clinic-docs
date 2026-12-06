@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-533` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-533` · **Type:** Explanation · **Audience:** Payroll operator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/payroll` · **Path:** action
 
@@ -22,7 +22,7 @@ This actor has only **Payroll** operator access and no ownership. Use the intend
 
 ![The native access card identifies only Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the current operator and allocated deduction evidence
 
@@ -30,7 +30,7 @@ Check only **Payroll** operator in **Your access to this book**, with no ownersh
 
 ![The native access card identifies only Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Prepare the synthetic SSS receipt fields
 
@@ -38,7 +38,7 @@ Expand **Record agency remittance evidence**. Choose SYN220, both dates 30 Novem
 
 ![The native Receipt reference field is shown at readable size in a separately verified fictional replay of the same grants and inputs. The original full prepared form remains supporting context.](../../assets/screenshots/short-guides/accounting-payroll-remittance-closeup-agency-record-prepared-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; separate focused fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; separate focused fictional replay capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and inspect the retained agency receipt
 
@@ -46,7 +46,7 @@ Select **Record agency remittance evidence** and read **Record saved.** Reload *
 
 ![The native retained agency receipt identifies SYN-AGENCY-01, SSS, posted 40, remitted 35 and difference 5.](../../assets/screenshots/short-guides/accounting-payroll-remittance-agency-record-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native retained agency receipt identifies SYN-AGENCY-01, SSS, posted 40, remitted 35 and difference 5.](../../assets/screenshots/short-guides/accounting-payroll-remittance-agency-record-retained-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Record fictional agency remittance evidence: confirm the recorded outcome above before leaving the selected fictional accounting book with only **Payroll** operator access and no ownership.
+Summary — Record fictional agency remittance evidence: confirm the recorded outcome above within the selected fictional accounting book with only **Payroll** operator access and no ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native access card identifies only Payroll operator with no ownership.](../../assets/screenshots/short-guides/accounting-payroll-remittance-operator-access-2026-11-30.png)
 
-*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic standalone Accounting Payroll operator only; no ownership; original exact-grant sequence capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

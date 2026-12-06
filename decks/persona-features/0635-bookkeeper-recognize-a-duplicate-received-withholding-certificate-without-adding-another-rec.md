@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-635` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-635` · **Type:** Explanation · **Audience:** Accounting bookkeeper · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/statutory` · **Path:** review
 
@@ -38,7 +38,7 @@ In **Record received withholding certificate**, the illustrated repeat uses the 
 
 ![The repeat submission contains the same fictional certificate reference SYN-CERT as the existing record.](../../assets/screenshots/short-guides/accounting-inbound-withholding-duplicate-certificate-prepared-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the duplicate refusal and review the original
 
@@ -46,7 +46,7 @@ Select **Record received withholding certificate**. Read The request conflicts w
 
 ![The native duplicate certificate submission reports The request conflicts with a saved record. Refresh before retrying.](../../assets/screenshots/short-guides/accounting-inbound-withholding-duplicate-certificate-rejected-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The fictional SYN-CERT / SYN-PAYER record shows PHP 1.00 amount, PHP 0.00 used and PHP 1.00 remaining, before any credit usage is linked.](../../assets/screenshots/short-guides/accounting-inbound-withholding-duplicate-certificate-unchanged-2026-11-30.png)
 
-*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Bookkeeper only, without ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 

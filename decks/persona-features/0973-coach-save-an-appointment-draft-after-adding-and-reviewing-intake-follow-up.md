@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/56-coach-intake-followup.md)
 >
-> **Doc ID:** `MHD-DCK-973` · **Type:** Explanation · **Audience:** Coach · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-973` · **Type:** Explanation · **Audience:** Coach · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/appointments/[appointmentId]/notes` · **Path:** action
 
@@ -22,7 +22,7 @@ Sign in with a Coach account and use an assigned appointment. The illustrated ex
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/coach-intake-followup-appointment-heading-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Review the destination section
 
@@ -30,7 +30,7 @@ Use the review button for the destination section and check the added wording in
 
 ![Review assessment draft appears after adding the follow-up to the local draft.](../../assets/screenshots/short-guides/coach-intake-followup-interpret-review-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Find the save control
 
@@ -38,7 +38,7 @@ Read the reminder to save the draft separately. Find **Save current draft** in t
 
 ![The insertion message mentions Save draft or Save changes while the save bar uses Save current draft.](../../assets/screenshots/short-guides/coach-intake-followup-save-label-message-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Save and check the confirmation
 
@@ -46,7 +46,7 @@ Select **Save current draft**. Wait until the confirmation says **Saved.** befor
 
 ![Save current draft control in the appointment notes workspace.](../../assets/screenshots/short-guides/coach-intake-followup-save-action-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Saved confirmation in the appointment note workspace.](../../assets/screenshots/short-guides/coach-intake-followup-save-status-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Save an appointment draft after adding and reviewing intake follow-up: confirm the recorded outcome above before leaving the assigned fictional client and appointment.
+Summary — Save an appointment draft after adding and reviewing intake follow-up: confirm the recorded outcome above within the assigned fictional client and appointment.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Session notes page heading for the selected appointment.](../../assets/screenshots/short-guides/coach-intake-followup-appointment-heading-2026-12-01.png)
 
-*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Coach, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

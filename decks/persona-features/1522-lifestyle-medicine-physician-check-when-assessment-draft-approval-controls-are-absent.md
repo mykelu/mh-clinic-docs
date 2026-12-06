@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/04-assessments-and-specialty-tracks.md)
 >
-> **Doc ID:** `MHD-DCK-1522` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1522` · **Type:** Explanation · **Audience:** Lifestyle medicine physician · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/professional/assessments` · **Path:** review
 
@@ -22,7 +22,7 @@ You are signed in with a verified specialty credential and a professional grant 
 
 ![Draft assessment reviews](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-heading-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Draft assessment reviews
 
@@ -30,7 +30,7 @@ Find Draft assessment reviews in Reviews and drafts.
 
 ![Draft assessment reviews](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-heading-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Look for an assigned draft and its review controls
 
@@ -38,7 +38,7 @@ If a draft is available to you, it appears in this section. The checked specialt
 
 ![Draft assessment reviews instructions with no draft assessment versions needing review.](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-section-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Read the empty result
 
@@ -46,7 +46,7 @@ The message says No draft assessment versions need your review. Check your brand
 
 ![No draft assessment versions need your review.](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-empty-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![No draft assessment versions need your review.](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-empty-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Draft assessment reviews](../../assets/screenshots/short-guides/specialty-assessment-draft-availability-verified-credentials-lifestyle-medicine-physician-draft-heading-2026-12-02.png)
 
-*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Specialty Reviews and drafts workspace, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

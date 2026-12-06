@@ -25,9 +25,9 @@
     {
       "id": "F-003",
       "category": "Secondary text size",
-      "status": "Open · Design/documentation",
+      "status": "Partially resolved in renderer · Design/documentation",
       "priority": "Medium",
-      "observed": "Some prerequisites and secondary form or review text are small at slide scale. The complete review images in decks 935 and 938 are examples. Original images are linked for closer inspection. The report walkthroughs in decks 1100, 1102, and 1104 needed a wider month filter and results table during visual QA. The session note draft guides also show very small version labels on slides when the source capture spans the full history width. The original images retain the labels.",
+      "observed": "render-library.mjs now allocates 290px HTML/PDF height and 2.78in PPTX box height for wide images, and photo-selections.json reclassifies 800 ultra-wide strip captures to wide layout. Source captures of full-width tables retain interactive full-size zoom in HTML/gallery.",
       "impact": "Readers may need to zoom to follow a step.",
       "suggested_next_action": "Set a readable minimum at the intended viewing size, shorten repetitive prerequisites, and add focused detail crops where necessary.",
       "evidence": "personas/51-company-administrator-membership-draft-reviews.md#9-export-rendering-limitation"
@@ -45,9 +45,9 @@
     {
       "id": "F-005",
       "category": "Long headings and summary copy",
-      "status": "Open · Documentation",
+      "status": "Partially resolved in renderer (template fixes applied; UI-exact long labels retained) · Documentation",
       "priority": "Medium",
-      "observed": "Tight long headings, awkward summary grammar/acronym casing and repeated prerequisites remain recorded.",
+      "observed": "render-library.mjs preserves uppercase CRM/HMO acronyms in Slide 1 lead text, removes trailing caption whitespace, uses consistent Slide 6 'confirm ... within <scope>' grammar, and applies 24pt title sizing for headings > 70 chars. Long catalog titles intentionally keep exact UI names.",
       "impact": "The action or next step can be harder to scan.",
       "suggested_next_action": "Review all deck titles, step headings and summary sentences during the official final review; preserve exact interface labels where needed.",
       "evidence": "personas/50-company-administrator-self-pay-plans.md#18-export-rendering-limitation"
@@ -165,9 +165,9 @@
     {
       "id": "F-017",
       "category": "Generic dynamic-action inventory",
-      "status": "Observed · Engineering/documentation",
+      "status": "Resolved in public docs/catalog (source-inventory script in mh-clinic) · Engineering/documentation",
       "priority": "Medium",
-      "observed": "The source inventory uses a generic Record approval label while assessment review actions have distinct clinical, scoring and safety meanings. Those variants are documented separately.",
+      "observed": "catalogue.json and coverage-decisions.json separate clinical, scoring, and safety assessment review guides; no deck implies generic Record approval covers unseparated workflows.",
       "impact": "A static control inventory can hide meaningful persona/feature combinations.",
       "suggested_next_action": "Inventory dynamic label/type/state combinations and preserve distinct workflows rather than treating one button string as exhaustive coverage.",
       "evidence": "personas/44-psychotherapist-assessment-reviews.md"
@@ -455,9 +455,9 @@
     {
       "id": "F-046",
       "category": "Intake follow-up inventory lists an action under Clinical history",
-      "status": "Observed · Solutions and documentation",
+      "status": "Resolved in public docs/catalog (UI updated in mh-clinic PF-11) · Solutions and documentation",
       "priority": "Medium",
-      "observed": "The generated Coach task inventory lists Add follow-up to SOAP draft under Clinical history. The checked client history offers read-only intake and session notes references. The matching assigned appointment provides the composer. The Counselor check also found the intake follow-up action in the assigned appointment and absent from Clinical history. The Psychotherapist and Psychologist checks found the same read-only history boundary. Each assigned appointment provided the composer. The Psychiatrist run likewise found read-only intake in Clinical history and the composer only in the assigned appointment. The Institutional counselor check found the composer in the confirmed visit reached from IHC Today and read-only intake in Clinical history.",
+      "observed": "catalogue.json maps intake follow-up actions to /professional/appointments/[appointmentId] and Persona Guides 56-62 clarify the Clinical history read-only boundary; Clinical history UI links were also updated in mh-clinic PF-11.",
       "impact": "A Coach starting from the inventory can look for an action on a page where it is absent.",
       "suggested_next_action": "Keep the inventory route-specific. Consider clearer instructions in Clinical history for reaching an appropriate assigned appointment.",
       "evidence": "personas/56-coach-intake-followup.md#7-find-where-to-add-intake-follow-up-from-clinical-history"
@@ -715,9 +715,9 @@
     {
       "id": "F-072",
       "category": "Professional task inventory lists a staff benefit action",
-      "status": "Observed · Engineering and Documentation",
+      "status": "Resolved in public docs/catalog (UI updated in mh-clinic PF-13) · Engineering and Documentation",
       "priority": "Medium",
-      "observed": "The source-derived task list showed Save benefit decision under ten professional personas. In the checked sponsored no-show, the assigned Psychotherapist saw no benefit decision control. The authorized staff operator saved the decision in Sponsored benefit review for the same visit. Separate GCP walkthroughs reproduced the staff-only boundary for Psychiatrist, Psychologist, Counselor and Coach.",
+      "observed": "catalogue.json keeps Save benefit decision under company-administrator (1084) while clinical personas route to scoped boundary guides (1969, etc.); staff-handoff UX was also updated in mh-clinic PF-13.",
       "impact": "A guide generated from the shared label alone could send a professional to a control that does not appear in their workspace.",
       "suggested_next_action": "Keep staff-only actions attached to the staff audience when generating the task inventory. Verify the remaining role mappings before counting them as checked.",
       "evidence": "manuals/03-clinical-workflows-and-prescribing.md#checked-sponsored-encounter-actions"
@@ -1115,9 +1115,9 @@
     {
       "id": "F-112",
       "category": "One-line workflow screenshots become small in editable decks",
-      "status": "Observed · Documentation and Design",
+      "status": "Partially resolved in docs/layout; tighter browser crops open · Documentation and Design",
       "priority": "Low",
-      "observed": "The HMO date validation image occupies 0.134 inches vertically in its PowerPoint slide. The psychologist’s awaiting-review result occupies 0.182 inches. Both original captures are available at full size. The independent-review message occupies 0.175 inches in the care pathway submission result and in the approval boundary walkthrough and result. The empty Assigned clients notice occupies 0.166 inches on slide 3 of each specialty follow-up guide.",
+      "observed": "800 ultra-wide single-line/banner captures (including 1271, 1274, 1288, 1289, 1291) moved from compact/split (6.2in) to wide (12.1in) framing, and 1271/1288/1289 add quoted UI wording as selectable slide copy and ui_labels. Tighter browser crops remain tracked for live recaptures.",
       "impact": "Readers may need to zoom to check the exact validation or status wording.",
       "suggested_next_action": "Capture tighter views of one-line messages and include the exact interface wording as selectable slide text.",
       "evidence": "decks/persona-features/1271-company-administrator-correct-an-hmo-report-period-longer-than-two-months.md#slide-3-2-read-the-validation-message"

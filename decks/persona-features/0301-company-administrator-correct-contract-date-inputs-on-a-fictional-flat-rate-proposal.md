@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-301` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-301` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/hmo-payer-review` · **Path:** action
 
@@ -22,7 +22,7 @@ This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses a p
 
 ![The native flat-rate group also contains a contract-term date, the input combination being corrected.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-flat-with-date-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Check the flat-rate input and incompatible date
 
@@ -30,7 +30,7 @@ Open **Contract rate review** for the intended **Payer contract**. The example s
 
 ![The native flat-rate group also contains a contract-term date, the input combination being corrected.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-flat-with-date-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the validation message before saving
 
@@ -38,7 +38,7 @@ Select **Save terms for review** and read Enter contract dates only for a contra
 
 ![The native validation asks for contract dates only with a contract-term tier schedule and performs no save.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-validation-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Clear the date that belongs to a tier schedule
 
@@ -46,7 +46,7 @@ Clear **Contract starts (contract-term tiers)**, leaving both contract-date fiel
 
 ![The fictional flat-rate fields retain their amounts after clearing the incompatible contract date.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-corrected-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The fictional flat-rate fields retain their amounts after clearing the incompatible contract date.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-corrected-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct contract-date inputs on a fictional flat-rate proposal: confirm the recorded outcome above before leaving the selected fictional payer contract and exact proposed terms revision.
+Summary — Correct contract-date inputs on a fictional flat-rate proposal: confirm the recorded outcome above within the selected fictional payer contract and exact proposed terms revision.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native flat-rate group also contains a contract-term date, the input combination being corrected.](../../assets/screenshots/short-guides/clinic-hmo-terms-rate-flat-with-date-2026-11-30.png)
 
-*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic clinic preparer with administrator, coordinator and professional grants capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

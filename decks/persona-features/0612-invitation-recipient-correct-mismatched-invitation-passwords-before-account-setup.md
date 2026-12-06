@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../manuals/08-accounting-invoicing-and-payouts.md)
 >
-> **Doc ID:** `MHD-DCK-612` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-612` · **Type:** Explanation · **Audience:** Accounting invitation recipient (no book role) · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Accounting · **Workspace:** `/accept-invitation` · **Path:** action
 
@@ -22,7 +22,7 @@ These synthetic examples use a standalone invitation accepted by a synthetic ema
 
 ![The native valid fictional invitation offers the two password fields and Set password. No book role is implied.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Start with your valid invitation form
 
@@ -30,7 +30,7 @@ Open your own valid fictional invitation so **Choose a password** and **Confirm 
 
 ![The native valid fictional invitation offers the two password fields and Set password. No book role is implied.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the local password mismatch
 
@@ -38,7 +38,7 @@ For this training boundary, enter different values and select **Set password**. 
 
 ![The native valid-invitation page reports The passwords must match. No acceptance request was sent.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-mismatch-feedback-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Match the confirmation before submitting again
 
@@ -46,7 +46,7 @@ Correct **Confirm your password** to match **Choose a password**. Matching the f
 
 ![The recipient corrects the two concealed password values to match. No acceptance request has yet been sent.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-matching-prepared-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The recipient corrects the two concealed password values to match. No acceptance request has yet been sent.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-matching-prepared-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Correct mismatched invitation passwords before account setup: confirm the recorded outcome above before leaving your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
+Summary — Correct mismatched invitation passwords before account setup: confirm the recorded outcome above within your own fictional standalone invitation and newly created identity, without any assigned book or ownership.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![The native valid fictional invitation offers the two password fields and Set password. No book role is implied.](../../assets/screenshots/short-guides/accounting-invitation-recipient-recipient-entry-2026-11-30.png)
 
-*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Invitation recipient without an assigned book role or ownership; native responsive capture, Philippine Time capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/09-client-patient-and-guardian.md)
 >
-> **Doc ID:** `MHD-DCK-1423` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-1423` · **Type:** Explanation · **Audience:** Adult client · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/client/[brand]/certificate-verifications` · **Path:** review
 
@@ -22,7 +22,7 @@ Use Certificate sharing in your own linked client portal. Read the intended reci
 
 ![Certificate sharing](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-sharing-heading-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Open Certificate sharing
 
@@ -30,7 +30,7 @@ In your client portal, open Certificate sharing to find the request.
 
 ![Certificate sharing](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-sharing-heading-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Read the verification purpose
 
@@ -38,7 +38,7 @@ Check who requested verification and the reason.
 
 ![Verify attendance for the requested synthetic program](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-purpose-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Select Allow verification
 
@@ -46,7 +46,7 @@ Choose Allow verification when you agree to the stated request.
 
 ![Allow verification](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-allow-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Permission recorded](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-permission-saved-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![Certificate sharing](../../assets/screenshots/short-guides/professional-certificate-verification-lifecycle-focused-client-sharing-heading-2026-12-02.png)
 
-*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic certificate verification walkthrough, Philippine Time capture, 2 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

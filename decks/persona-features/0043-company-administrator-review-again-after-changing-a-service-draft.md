@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/01-company-and-branch-administrator.md)
 >
-> **Doc ID:** `MHD-DCK-43` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-43` · **Type:** Explanation · **Audience:** Company administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/admin/services` · **Path:** action
 
@@ -22,7 +22,7 @@ Work within your authorized company and the selected service brand. The page and
 
 ![First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.](../../assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the first comparison
 
@@ -30,7 +30,7 @@ Prepare a draft and select **Review service change**. Read the comparison before
 
 ![First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.](../../assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Edit and invalidate the review
 
@@ -38,7 +38,7 @@ Change **Service name** from Synthetic training consultation to Synthetic traini
 
 ![Edited service name now includes reviewed; prior comparison is gone and the draft needs fresh review.](../../assets/screenshots/short-guides/service-edit-invalidated-review-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Inspect the fresh comparison
 
@@ -46,7 +46,7 @@ Select **Review service change** again. Check the fresh comparison includes the 
 
 ![Fresh comparison includes Synthetic training consultation reviewed, duration 60 and PHP 100.00.](../../assets/screenshots/short-guides/service-fresh-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Fresh comparison includes Synthetic training consultation reviewed, duration 60 and PHP 100.00.](../../assets/screenshots/short-guides/service-fresh-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Review again after changing a service draft: confirm the recorded outcome above before leaving your authorized company and the selected service brand.
+Summary — Review again after changing a service draft: confirm the recorded outcome above within your authorized company and the selected service brand.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![First comparison for Synthetic training consultation with duration 60 and PHP 100.00, before the later name edit.](../../assets/screenshots/short-guides/service-reviewed-comparison-2026-11-29.png)
 
-*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic company administrator service training capture, 29 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

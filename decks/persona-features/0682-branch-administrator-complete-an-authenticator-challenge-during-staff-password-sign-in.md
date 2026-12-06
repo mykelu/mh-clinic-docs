@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/15-branch-administrator-authentication.md)
 >
-> **Doc ID:** `MHD-DCK-682` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-682` · **Type:** Explanation · **Audience:** Branch administrator · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/sign-in` · **Path:** action
 
@@ -22,7 +22,7 @@ This fictional Branch administrator has one explicit branch grant and no clinica
 
 ![Verify your sign-in identifies the inline staff password challenge.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Recognize the inline sign-in challenge
 
@@ -30,7 +30,7 @@ Use the permitted email and password sign-in method for your already enrolled ac
 
 ![Verification method selects Authenticator code for the inline password challenge.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-method-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Choose the authenticator method and enter your code
 
@@ -38,7 +38,7 @@ In **Verification method**, select **Authenticator code**. Enter the current cod
 
 ![The actual inline challenge offers Authenticator code and Verify code; its private code input is empty and concealed.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-code-form-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Verify the code and check your workspace
 
@@ -46,7 +46,7 @@ Select **Verify code**. Check **Branch administration** and the heading for your
 
 ![Branch administration opens after accepted inline authenticator verification.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-workspace-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,17 +56,17 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![Branch administration opens after accepted inline authenticator verification.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-workspace-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
-Summary — Complete an authenticator challenge during staff password sign-in: confirm the recorded outcome above before leaving your existing branch_administrator grant for one explicit branch; no company-wide administrator or clinical role.
+Summary — Complete an authenticator challenge during staff password sign-in: confirm the recorded outcome above within your existing branch_administrator grant for one explicit branch; no company-wide administrator or clinical role.
 
 Opening screen shown as scope context only; confirm results on Slide 5. Return to the library for a different persona, action or outcome. Practise only with fictional data.
 
 ![Verify your sign-in identifies the inline staff password challenge.](../../assets/screenshots/short-guides/branch-auth-lifecycle-branch-administrator-verify-heading-2026-12-01.png)
 
-*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden. *
+*Synthetic Branch administrator with one explicit fictional branch grant; independently captured authenticator/virtual training passkey web flow, Philippine Time capture, 1 December 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 

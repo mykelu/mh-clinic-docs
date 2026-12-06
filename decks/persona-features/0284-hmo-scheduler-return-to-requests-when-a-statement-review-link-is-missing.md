@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](../../README.md) · [Short Deck Library](../04-persona-feature-library.md) · [Role Guide](../../personas/08-hmo-billing-and-finance-officer.md)
 >
-> **Doc ID:** `MHD-DCK-284` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 5 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-DCK-284` · **Type:** Explanation · **Audience:** HMO scheduler · **Revised:** 6 December 2026 · All examples use synthetic data.
 
 **Application:** Clinic · **Workspace:** `/hmo/statements` · **Path:** review
 
@@ -16,13 +16,13 @@
 
 ## Slide 1: Return to requests when a statement review link is missing
 
-Use this short guide as hmo scheduler.
+Use this short guide as [HMO](../../GLOSSARY.md) scheduler.
 
 This health maintenance organization ([HMO](../../GLOSSARY.md)) example uses one assigned synthetic contract and request-guide@example.test. Pasting or applying fields does not submit a request. **Requested** is distinct from **Confirmed**; scheduling preferences do not reserve a time. The separate missing-link example does not open or confirm a statement.
 
 ![The statement page without a target instructs the user to open the clinic-provided statement link.](../../assets/screenshots/short-guides/clinic-hmo-request-missing-statement-link-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 2: 1. Read the statement-page instruction
 
@@ -30,7 +30,7 @@ If you open the statement page without its statement target, read **Open the sta
 
 ![The statement page without a target instructs the user to open the clinic-provided statement link.](../../assets/screenshots/short-guides/clinic-hmo-request-missing-statement-link-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 3: 2. Obtain the exact statement link from the clinic
 
@@ -38,7 +38,7 @@ Use the exact statement link supplied by the clinic for any later review. Do not
 
 ![The statement page without a target instructs the user to open the clinic-provided statement link.](../../assets/screenshots/short-guides/clinic-hmo-request-missing-statement-link-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 4: 3. Return to the existing consultation request board
 
@@ -46,7 +46,7 @@ Select **Consultation requests** to return to the board. Check the previously sa
 
 ![The native Consultation requests link returns to the existing fictional Requested record.](../../assets/screenshots/short-guides/clinic-hmo-request-return-from-statements-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 5: Check the result
 
@@ -56,7 +56,7 @@ If the intended result is not shown, read the message and keep the current recor
 
 ![The native Consultation requests link returns to the existing fictional Requested record.](../../assets/screenshots/short-guides/clinic-hmo-request-return-from-statements-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Slide 6: Continue from here
 
@@ -66,7 +66,7 @@ Opening screen shown as scope context only; confirm results on Slide 5. Return t
 
 ![The statement page without a target instructs the user to open the clinic-provided statement link.](../../assets/screenshots/short-guides/clinic-hmo-request-missing-statement-link-2026-11-30.png)
 
-*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden. *
+*Synthetic assigned coordinator account with one active synthetic contract and a fictional request capture, 30 November 2026. Contact details anonymized; setup values hidden.*
 
 ## Summary & Next Steps
 
