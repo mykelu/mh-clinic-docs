@@ -2,7 +2,7 @@
 
 > **Navigation:** [Knowledge Base Home](README.md) · [Master Index](INDEX.md) · [Short Deck Library](decks/04-persona-feature-library.md) · [Reviewed Images](decks/persona-features/screenshots.md) · [Coverage](decks/persona-features/coverage.csv)
 >
-> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 6 December 2026 · All examples use synthetic data.
+> **Doc ID:** `MHD-REF-10` · **Type:** Reference · **Audience:** Engineering, solutions, design and documentation teams · **Revised:** 7 December 2026 · All examples use synthetic data.
 
 This register brings together findings noticed while following processes, checking variations and capturing visual guides. It separates observed behavior, design questions, missing evidence and resolved documentation defects. A suggestion is not a confirmed product bug or an approved change. Priorities below are triage suggestions; team assignment and acceptance remain pending.
 
@@ -39,7 +39,7 @@ The [findings CSV](decks/persona-features/process-findings.csv) contains every f
 | [F-017](#f-017) | Generic dynamic-action inventory | Resolved in public docs/catalog · Engineering/documentation | Medium |
 | [F-018](#f-018) | Placeholder versus stored rules | Observed · Solutions decision requested | Medium |
 | [F-019](#f-019) | Unverified variations and missing options | Open verification backlog · Solutions/engineering | High |
-| [F-020](#f-020) | Accessibility and translation coverage | Partially resolved (library counts refreshed; human reviews open) · Design/documentation | Medium |
+| [F-020](#f-020) | Accessibility and translation coverage | Partially resolved (Taglish guides reviewed; raster pixel contrast audit open) · Design/documentation | Medium |
 | [F-021](#f-021) | Saved targets in a draft editor preview | Observed · Solutions decision requested | Medium |
 | [F-022](#f-022) | Workplan browser confirmation evidence | Open capture follow-up · Documentation | Low |
 | [F-023](#f-023) | Assessment confirmation error wording | Observed · Solutions decision requested | Medium |
@@ -557,13 +557,13 @@ Evidence: [recorded guide or source](decks/persona-features/coverage.csv).
 
 ### F-020
 
-**Accessibility and translation coverage** — Partially resolved (library counts refreshed; human reviews open) · Design/documentation. Suggested priority: Medium.
+**Accessibility and translation coverage** — Partially resolved (Taglish guides reviewed; raster pixel contrast audit open) · Design/documentation. Suggested priority: Medium.
 
-Observed: [ACCESSIBILITY.md](ACCESSIBILITY.md) has been refreshed on 5 December 2026 PHT with current measurements covering all 1,968 decks (HTML keyboard/zoom/mobile checks and Markdown headings), 8,024 reviewed screenshots, and 8 WCAG 2.2 AA SVGs. Pixel-level raster contrast and Filipino/Taglish native-speaker reviews remain open.
+Observed: [ACCESSIBILITY.md](ACCESSIBILITY.md) has been refreshed with full measurements covering all 1,968 decks (HTML keyboard/zoom/mobile checks and Markdown headings), 8,024 reviewed screenshots, and 8 WCAG 2.2 AA SVGs; Product Owner reviewed `GETTING_STARTED_FIL.md` and `personas/09-client-patient-and-guardian-fil.md` on 7 December 2026 PHT. Pixel-level raster contrast audit remains open.
 
-Reader or process impact: Maintainers now have exact library-wide counts while human accessibility and translation reviews remain clearly separated.
+Reader or process impact: Maintainers now have exact library-wide counts and reviewed Filipino/Taglish starter/client guides while raster pixel-level contrast audit remains separated.
 
-Suggested next action: Complete native-speaker Filipino/Taglish reviews and keep accessibility disclosures aligned on future library updates.
+Suggested next action: Keep accessibility disclosures aligned on future library updates and audit raster pixel contrast where needed.
 
 Evidence: [recorded guide or source](ACCESSIBILITY.md).
 
